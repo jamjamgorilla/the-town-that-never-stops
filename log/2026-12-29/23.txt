@@ -49,3 +49,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ob
 18:47 | Tobias named a seagull Barbara. The seagull did not agree to this. | {"t":29976467,"at":"the-fire-station","who":["tobias"],"k":"small","mv":{"penny":"gary-s-hot-dogs"},"w":"clouds"}
 18:48 | Chuck did one push-up and told everybody at The Park. | {"t":29976468,"at":"the-park","who":["chuck"],"k":"small","mv":{"priya":"gary-s-hot-dogs","gary":"lorraine-s-ice-cream"},"w":"clouds"}
 18:49 | Dizzy applauded a squirrel for crossing the road. | {"t":29976469,"at":"lorraine-s-ice-cream","who":["dizzy"],"k":"small","mv":{"rocco":"steve-s-bakery","linda":"gary-s-hot-dogs"},"w":"clouds"}
+18:50 | Claude is trying to return spaghetti without a receipt. | {"t":29976470,"at":"the-hospital","who":["claude"],"k":"small","mv":{"lou":"steve-s-bakery","lorraine":"steve-s-bakery","claude":"the-hospital"},"w":"clouds"}
