@@ -53,3 +53,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-ob
 16:51 | Gary found a dollar outside Duck Pond and bragged about it. | {"t":29976351,"at":"duck-pond","who":["gary"],"k":"small","mv":{"juniper":"town-hall","gladys":"the-school"},"w":"rain"}
 16:52 | Pickles stared into Duck Pond's window, then realized people were inside. | {"t":29976352,"at":"duck-pond","who":["pickles"],"k":"small","mv":{"bucky":"lorraine-s-ice-cream","officer-dan":"hank-s-farm"},"w":"rain"}
 16:53 | Dizzy proposed a toast at Gary's Hot Dogs, to toast. | {"t":29976353,"at":"gary-s-hot-dogs","who":["dizzy"],"k":"small","mv":{"james":"the-school","mo":"the-park","dizzy":"gary-s-hot-dogs"},"w":"rain"}
+16:54 | Theo pressed every button at The Park. | {"t":29976354,"at":"the-park","who":["theo"],"k":"small","mv":{"gladys":"the-hospital","penny":"duck-pond","theo":"the-park"},"w":"rain"}
