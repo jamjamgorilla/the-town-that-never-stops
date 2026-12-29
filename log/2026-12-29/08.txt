@@ -28,3 +28,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:26 | Tobias talked in their sleep. It was mostly the word "soup." | {"t":29975546,"who":["tobias"],"k":"night","w":"rain"}
 03:27 | A microwave finishing came from The Bank. Then nothing. | {"t":29975547,"at":"the-bank","k":"night","w":"fog"}
 03:28 | A frog is asleep on the steps of The Courthouse. | {"t":29975548,"at":"the-courthouse","k":"night","w":"fog"}
+03:29 | Earl dreamed about a corn dog. It dreamed back. | {"t":29975549,"who":["earl"],"k":"night","w":"fog"}
