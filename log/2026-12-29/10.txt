@@ -45,3 +45,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:43 | Earl opened a door at Lorraine's Ice Cream that nobody has seen before. Closed it. | {"t":29975683,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"fog"}
 05:44 | Lorraine is winning an argument with Tobias in the shower. | {"t":29975684,"who":["lorraine"],"k":"night","w":"fog"}
 05:45 | Delphine can't sleep and has sorted every sock by how sleepy it looks. | {"t":29975685,"who":["delphine"],"k":"night","w":"fog"}
+05:46 | Somebody left the door at The School open. The pigeon is inside. | {"t":29975686,"at":"the-school","k":"night","w":"fog"}
