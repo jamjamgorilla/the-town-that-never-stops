@@ -48,3 +48,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:46 | Linda gave a long speech about being somebody who runs the bank. | {"t":29976166,"at":"the-hospital","who":["linda"],"k":"small","mv":{"linda":"the-hospital"},"w":"rain"}
 13:47 | A goose followed Otis all the way to Gary's Hot Dogs. | {"t":29976167,"at":"gary-s-hot-dogs","who":["otis"],"k":"small","mv":{"claude":"steve-s-bakery","hank":"lorraine-s-ice-cream"},"w":"rain"}
 13:48 | Wendell laughed at something from last week. | {"t":29976168,"at":"the-library","who":["wendell"],"k":"small","mv":{"roxy":"steve-s-bakery","rocco":"lorraine-s-ice-cream","wendell":"the-library"},"w":"rain"}
+13:49 | Bucky started a slow clap for Nurse Kim. It stayed slow. | {"t":29976169,"at":"gary-s-hot-dogs","who":["bucky","nurse-kim"],"k":"small","mv":{"coach-reggie":"steve-s-bakery"},"w":"rain"}
