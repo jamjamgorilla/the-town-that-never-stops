@@ -57,3 +57,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","du
 11:55 | Penny gave Coach Reggie a nickname. Coach Reggie hates it. | {"t":29976055,"at":"the-observatory","who":["penny","coach-reggie"],"k":"small","mv":{"priya":"town-hall","mo":"mo-s-garage","coach-reggie":"the-observatory"},"w":"rain"}
 11:56 | Beatrix forgot an umbrella and is using cereal with orange juice. | {"t":29976056,"at":"duck-pond","who":["beatrix"],"k":"small","mv":{"lorraine":"the-fire-station","penny":"duck-pond"},"w":"rain"}
 11:57 | Rocco fixed a wobbly table at The Fire Station with waffles. | {"t":29976057,"at":"the-fire-station","who":["rocco"],"k":"small","mv":{"hank":"the-fire-station","wendell":"steve-s-bakery"},"w":"rain"}
+11:58 | Officer Dan applauded a goat for crossing the road. | {"t":29976058,"at":"the-park","who":["officer-dan"],"k":"small","mv":{"theo":"the-school","coach-reggie":"the-school"},"w":"rain"}
