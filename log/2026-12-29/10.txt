@@ -19,3 +19,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:17 | Earl ate ice cream in the rain on a bench and checked the time every ten seconds. | {"t":29975657,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"fog"}
 05:18 | Lorraine sat up, said "if it squeaks, it's working", and went back to sleep. | {"t":29975658,"who":["lorraine"],"k":"night","mv":{"officer-dan":"birch-house"},"w":"fog"}
 05:19 | Earl shook hands with a raccoon. It looked official. | {"t":29975659,"at":"pine-house","who":["earl"],"k":"night","w":"fog"}
+05:20 | Harold and Hank started a club. The only rule is "soup is just hot weather." | {"t":29975660,"at":"the-library","who":["harold","hank"],"k":"small","fx":"heart","mv":{"harold":"the-library","hank":"the-library"},"w":"fog"}
