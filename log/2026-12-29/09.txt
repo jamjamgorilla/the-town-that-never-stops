@@ -40,3 +40,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:38 | The clock at The Arcade struck thirteen. Everyone let it. | {"t":29975618,"at":"the-arcade","k":"night","w":"fog"}
 04:39 | Two chickens had a meeting outside Town Hall. | {"t":29975619,"at":"town-hall","k":"night","w":"fog"}
 04:40 | Officer Dan just remembered they left a bun with no hot dog at The School. | {"t":29975620,"who":["officer-dan"],"k":"night","w":"fog"}
+04:41 | Lorraine dreamed that their third grade teacher was driving the bus. | {"t":29975621,"who":["lorraine"],"k":"night","w":"fog"}
