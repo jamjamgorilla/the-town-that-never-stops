@@ -25,3 +25,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ob
 18:23 | James got a phone call and just listened. For an hour. | {"t":29976443,"at":"the-observatory","who":["james"],"k":"small","mv":{"theo":"gary-s-hot-dogs","big-steve":"gary-s-hot-dogs"},"w":"clouds"}
 18:24 | Fern tried to pet a duck that turned out to be a hat. | {"t":29976444,"at":"lorraine-s-ice-cream","who":["fern"],"k":"small","mv":{"dizzy":"gary-s-hot-dogs","roxy":"steve-s-bakery"},"w":"clouds"}
 18:25 | Priya raced a squirrel up a tree at The Park and is still up there. | {"t":29976445,"at":"the-park","who":["priya"],"k":"small","mv":{"gary":"gary-s-hot-dogs","big-steve":"steve-s-bakery"},"w":"clouds"}
+18:26 | Big Steve is allergic to Steve's Bakery now, apparently. | {"t":29976446,"at":"steve-s-bakery","who":["big-steve"],"k":"small","mv":{"brenda":"gary-s-hot-dogs","rocco":"steve-s-bakery"},"w":"clouds"}
