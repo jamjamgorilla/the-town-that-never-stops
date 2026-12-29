@@ -17,3 +17,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:15 | Fog rolled in around The Park, stayed a bit, and left without buying anything. | {"t":29975355,"at":"the-park","k":"night","w":"clear"}
 00:16 | Lou ate seven pancakes standing up. | {"t":29975356,"at":"duck-pond","who":["lou"],"k":"small","mv":{"lou":"duck-pond"},"w":"clear"}
 00:17 | Coach Reggie is sleepwalking near The Diner. Very polite about it. | {"t":29975357,"at":"the-diner","who":["coach-reggie"],"k":"night","mv":{"lou":"willow-house","coach-reggie":"the-diner"},"w":"clear"}
+00:18 | Mrs. Crumb talked in their sleep. It was mostly the word "soup." | {"t":29975358,"who":["mrs-crumb"],"k":"night","w":"clear"}
