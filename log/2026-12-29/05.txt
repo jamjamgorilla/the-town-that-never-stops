@@ -42,3 +42,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:40 | Somebody left the door at The Bank open. The duck is inside. | {"t":29975380,"at":"the-bank","k":"night","w":"clear"}
 00:41 | Theo dreamed that the pigeons work for somebody. | {"t":29975381,"who":["theo"],"k":"night","w":"clear"}
 00:42 | Priya is winning an argument with Coach Reggie in the shower. | {"t":29975382,"who":["priya"],"k":"night","w":"clear"}
+00:43 | Earl paid a turtle in cash. | {"t":29975383,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
