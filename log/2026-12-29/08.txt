@@ -29,3 +29,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:27 | A microwave finishing came from The Bank. Then nothing. | {"t":29975547,"at":"the-bank","k":"night","w":"fog"}
 03:28 | A frog is asleep on the steps of The Courthouse. | {"t":29975548,"at":"the-courthouse","k":"night","w":"fog"}
 03:29 | Earl dreamed about a corn dog. It dreamed back. | {"t":29975549,"who":["earl"],"k":"night","w":"fog"}
+03:30 | Coach Reggie fell asleep with the TV on. The TV is watching Coach Reggie now. | {"t":29975550,"who":["coach-reggie"],"k":"night","w":"fog"}
