@@ -21,3 +21,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:19 | A crow got into the trash behind Town Hall. It has a system. | {"t":29975359,"at":"town-hall","k":"night","w":"clear"}
 00:20 | Juniper and Priya are both awake and don't know it. | {"t":29975360,"who":["juniper"],"k":"night","w":"clear"}
 00:21 | Otis beat Priya at rock paper scissors, nine to nothing. | {"t":29975361,"at":"mo-s-garage","who":["otis","priya"],"k":"small","mv":{"otis":"mo-s-garage","priya":"mo-s-garage"},"w":"clear"}
+00:22 | A very small bell came from under Gary's Hot Dogs. | {"t":29975362,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
