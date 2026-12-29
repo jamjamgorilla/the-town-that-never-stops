@@ -36,3 +36,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:34 | The clock at The Hospital struck thirteen. Everyone let it. | {"t":29975554,"at":"the-hospital","k":"night","w":"fog"}
 03:35 | Mrs. Crumb got up for water and stepped on something. The town heard about it. | {"t":29975555,"who":["mrs-crumb"],"k":"night","w":"fog"}
 03:36 | A car drove through town slowly, changed its mind, and drove back. | {"t":29975556,"at":"hazel-house","k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"fog"}
+03:37 | Bucky found a map of a different town in a bush near The Fire Station and kept it. | {"t":29975557,"at":"the-fire-station","who":["bucky"],"k":"small","mv":{"bucky":"the-fire-station"},"w":"fog"}
