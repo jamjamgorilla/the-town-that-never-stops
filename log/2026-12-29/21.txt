@@ -36,3 +36,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-ob
 16:34 | Dizzy got recognized as "the one who plays the trumpet" and signed a napkin. | {"t":29976334,"at":"duck-pond","who":["dizzy"],"k":"small","mv":{"dizzy":"duck-pond","small-steve":"the-bank"},"w":"rain"}
 16:35 | Lou said "watch this" at Lorraine's Ice Cream. Nobody was watching. | {"t":29976335,"at":"lorraine-s-ice-cream","who":["lou"],"k":"small","mv":{"agnes":"the-hospital","doris":"the-fire-station"},"w":"rain"}
 16:36 | Harold and Hank argued about whether a whole onion counts as a meal. | {"t":29976336,"at":"gary-s-hot-dogs","who":["harold","hank"],"k":"small","mv":{"gladys":"the-park","mo":"steve-s-bakery","hank":"gary-s-hot-dogs"},"w":"rain"}
+16:37 | Penny caught a boot at Duck Pond. It fits. | {"t":29976337,"at":"duck-pond","who":["penny"],"k":"small","mv":{"rocco":"gary-s-hot-dogs","otis":"the-courthouse","penny":"duck-pond"},"w":"rain"}
