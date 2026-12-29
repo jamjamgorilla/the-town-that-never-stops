@@ -7,3 +7,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:05 | A shopping cart rolled past The Observatory on its own. | {"t":29975525,"at":"the-observatory","k":"night","w":"rain"}
 03:06 | Mo is practicing bonsai in the dark. The neighbors know. | {"t":29975526,"who":["mo"],"k":"night","w":"rain"}
 03:07 | The moon came out over The Observatory for exactly one minute. | {"t":29975527,"at":"the-observatory","k":"night","w":"rain"}
+03:08 | Harold is snoring. Mo can hear it from across town. | {"t":29975528,"who":["harold"],"k":"night","w":"rain"}
