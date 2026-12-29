@@ -5,3 +5,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:03 | A long, slow creak came from under The Park. | {"t":29975583,"at":"the-park","k":"night","w":"fog"}
 04:04 | Earl walked past The Diner, nodded at nothing, and kept going. | {"t":29975584,"at":"the-diner","who":["earl"],"k":"night","mv":{"earl":"the-diner"},"w":"fog"}
 04:05 | A seagull got into the trash behind Town Hall. It has a system. | {"t":29975585,"at":"town-hall","k":"night","w":"fog"}
+04:06 | The moon came out over The School for exactly one minute. | {"t":29975586,"at":"the-school","k":"night","w":"fog"}
