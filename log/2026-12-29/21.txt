@@ -51,3 +51,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-ob
 16:49 | Roxy keeps saying "long story short" and then telling all of it. | {"t":29976349,"at":"the-park","who":["roxy"],"k":"small","mv":{"moira":"the-hospital","officer-dan":"the-hospital","roxy":"the-park"},"w":"rain"}
 16:50 | Mo got stuck in a chair at Duck Pond and acted like it was on purpose. | {"t":29976350,"at":"duck-pond","who":["mo"],"k":"small","mv":{"juniper":"suds-laundromat","dizzy":"the-park","mo":"duck-pond"},"w":"rain"}
 16:51 | Gary found a dollar outside Duck Pond and bragged about it. | {"t":29976351,"at":"duck-pond","who":["gary"],"k":"small","mv":{"juniper":"town-hall","gladys":"the-school"},"w":"rain"}
+16:52 | Pickles stared into Duck Pond's window, then realized people were inside. | {"t":29976352,"at":"duck-pond","who":["pickles"],"k":"small","mv":{"bucky":"lorraine-s-ice-cream","officer-dan":"hank-s-farm"},"w":"rain"}
