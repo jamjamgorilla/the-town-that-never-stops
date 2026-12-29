@@ -14,3 +14,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:12 | Earl is at The Hospital. The Hospital is closed. | {"t":29975592,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"fog"}
 04:13 | A stray dog walked down the middle of the road like it owns The School. | {"t":29975593,"at":"the-school","k":"night","w":"fog"}
 04:14 | Stan did a cartwheel at Mo's Garage. Most of one. | {"t":29975594,"at":"mo-s-garage","who":["stan"],"k":"small","mv":{"stan":"mo-s-garage"},"w":"fog"}
+04:15 | Roxy talked in their sleep. It was mostly the word "soup." | {"t":29975595,"who":["roxy"],"k":"night","w":"fog"}
