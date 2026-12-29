@@ -48,3 +48,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:46 | Juniper got into a staring contest with a goat. The goat won. | {"t":29975746,"at":"the-school","who":["juniper"],"k":"small","mv":{"juniper":"the-school"},"w":"fog"}
 06:47 | Theo named a cat Beans. The cat did not agree to this. | {"t":29975747,"at":"hank-s-farm","who":["theo"],"k":"small","w":"fog"}
 06:48 | Mrs. Crumb beat Small Steve at rock paper scissors, nine to nothing. | {"t":29975748,"at":"duck-pond","who":["mrs-crumb","small-steve"],"k":"small","mv":{"small-steve":"duck-pond"},"w":"fog"}
+06:49 | Agnes gave directions to The School. They were for a different town. | {"t":29975749,"at":"the-school","who":["agnes"],"k":"small","w":"fog"}
