@@ -53,3 +53,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:51 | A shopping cart rolled past Town Hall on its own. | {"t":29975691,"at":"town-hall","k":"night","w":"fog"}
 05:52 | Brenda rolled over and is now fully off the bed. | {"t":29975692,"who":["brenda"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"fog"}
 05:53 | Earl said "not yet" to Duck Pond and left. | {"t":29975693,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"fog"}
+05:54 | Ferris dreamed about Walt. In the dream, Walt taught them to fly, badly. | {"t":29975694,"who":["ferris"],"k":"night","w":"fog"}
