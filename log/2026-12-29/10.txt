@@ -29,3 +29,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:27 | Gladys is snoring. Fern can hear it from across town. | {"t":29975667,"who":["gladys"],"k":"night","w":"fog"}
 05:28 | Nurse Kim texted Earl "you up?" by mistake. Earl was up. | {"t":29975668,"who":["nurse-kim"],"k":"night","w":"fog"}
 05:29 | Linda dreamed that an owl named Greg won an argument. | {"t":29975669,"who":["linda"],"k":"night","w":"fog"}
+05:30 | Pickles is practicing magic tricks in the dark. The neighbors know. | {"t":29975670,"who":["pickles"],"k":"night","w":"fog"}
