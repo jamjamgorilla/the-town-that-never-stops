@@ -39,3 +39,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 14:37 | Nurse Kim feels electric and won't say why. | {"t":29976217,"at":"town-hall","who":["nurse-kim"],"k":"small","mv":{"priya":"hank-s-farm","theo":"mo-s-garage"},"w":"rain"}
 14:38 | Roxy tripped over nothing and blamed Priya. | {"t":29976218,"at":"duck-pond","who":["roxy","priya"],"k":"small","mv":{"gladys":"suds-laundromat","theo":"the-park","priya":"duck-pond"},"w":"rain"}
 14:39 | Theo told Coach Reggie "we need to talk", then forgot about what. | {"t":29976219,"at":"the-park","who":["theo","coach-reggie"],"k":"small","mv":{"mo":"the-courthouse","linda":"town-hall","coach-reggie":"the-park"},"w":"rain"}
+14:40 | Bucky forgot an umbrella and is using a melted sundae. | {"t":29976220,"at":"lorraine-s-ice-cream","who":["bucky"],"k":"small","mv":{"nurse-kim":"suds-laundromat","mrs-crumb":"suds-laundromat"},"w":"rain"}
