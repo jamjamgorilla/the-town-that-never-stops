@@ -56,3 +56,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:54 | Officer Dan ate a baked potato and said it tasted like a Wednesday. | {"t":29975754,"at":"hank-s-farm","who":["officer-dan"],"k":"small","mv":{"theo":"elm-house"},"w":"fog"}
 06:55 | Pickles gave a long speech about being somebody who is a clown. | {"t":29975755,"at":"the-arcade","who":["pickles"],"k":"small","mv":{"mrs-crumb":"birch-house"},"w":"fog"}
 06:56 | Agnes did a cartwheel at The School. Most of one. | {"t":29975756,"at":"the-school","who":["agnes"],"k":"small","mv":{"lorraine":"spruce-house"},"w":"fog"}
+06:57 | Delphine caught a boot at Duck Pond. It fits. | {"t":29975757,"at":"duck-pond","who":["delphine"],"k":"small","mv":{"delphine":"duck-pond"},"w":"fog"}
