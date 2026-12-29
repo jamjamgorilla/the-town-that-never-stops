@@ -45,3 +45,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 14:43 | Mrs. Crumb came to Lorraine's Ice Cream dressed for a different event. | {"t":29976223,"at":"lorraine-s-ice-cream","who":["mrs-crumb"],"k":"small","mv":{"mo":"duck-pond","linda":"mo-s-garage"},"w":"rain"}
 14:44 | Beatrix named a frog Moss. The frog did not agree to this. | {"t":29976224,"at":"the-observatory","who":["beatrix"],"k":"small","mv":{"bucky":"steve-s-bakery","agnes":"the-bank"},"w":"rain"}
 14:45 | Big Steve ate one single grape standing up. | {"t":29976225,"at":"the-fire-station","who":["big-steve"],"k":"small","mv":{"theo":"lorraine-s-ice-cream","juniper":"hank-s-farm","big-steve":"the-fire-station"},"w":"rain"}
+14:46 | Big Steve had a picnic alone at Hank's Farm. A stray dog made it two. | {"t":29976226,"at":"hank-s-farm","who":["big-steve"],"k":"small","mv":{"linda":"the-bank","rocco":"duck-pond","big-steve":"hank-s-farm"},"w":"rain"}
