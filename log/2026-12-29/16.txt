@@ -26,3 +26,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","du
 11:24 | Theo and Claude are having a contest to see who cares less. Both are losing. | {"t":29976024,"at":"the-bank","who":["theo","claude"],"k":"small","mv":{"rocco":"suds-laundromat","lou":"the-bank","claude":"the-bank"},"w":"clear"}
 11:25 | Mo has decided to only walk in straight lines today. | {"t":29976025,"at":"the-library","who":["mo"],"k":"small","mv":{"lou":"the-school","mo":"the-library"},"w":"clear"}
 11:26 | Bucky gave a long speech about being somebody who digs holes. | {"t":29976026,"at":"duck-pond","who":["bucky"],"k":"small","mv":{"brenda":"gary-s-hot-dogs","delphine":"gary-s-hot-dogs"},"w":"clear"}
+11:27 | Chuck said "you too" when nobody had said anything. | {"t":29976027,"at":"lorraine-s-ice-cream","who":["chuck"],"k":"small","mv":{"small-steve":"gary-s-hot-dogs","bucky":"suds-laundromat"},"w":"clear"}
