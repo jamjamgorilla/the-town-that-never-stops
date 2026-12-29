@@ -46,3 +46,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","town-h
 15:44 | Lou said "you too" when nobody had said anything. | {"t":29976284,"at":"steve-s-bakery","who":["lou"],"k":"small","mv":{"hank":"the-hospital","mrs-crumb":"hank-s-farm","lou":"steve-s-bakery"},"w":"rain"}
 15:45 | Walt is grading everybody at Mo's Garage. Highest so far: C plus. | {"t":29976285,"at":"mo-s-garage","who":["walt"],"k":"small","mv":{"penny":"steve-s-bakery","small-steve":"town-hall","walt":"mo-s-garage"},"w":"rain"}
 15:46 | Theo feels suspicious and won't say why. | {"t":29976286,"at":"the-fire-station","who":["theo"],"k":"small","mv":{"juniper":"the-school","rocco":"the-courthouse","theo":"the-fire-station"},"w":"rain"}
+15:47 | Beatrix got banned from The Library, apologized, and got un-banned. | {"t":29976287,"at":"the-library","who":["beatrix"],"k":"small","mv":{"theo":"town-hall","gary":"the-bank","beatrix":"the-library"},"w":"rain"}
