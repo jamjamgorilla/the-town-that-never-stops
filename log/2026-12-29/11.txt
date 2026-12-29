@@ -42,3 +42,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:40 | Bucky did one push-up and told everybody at Steve's Bakery. | {"t":29975740,"at":"steve-s-bakery","who":["bucky"],"k":"small","mv":{"gary":"birch-house","bucky":"steve-s-bakery"},"w":"fog"}
 06:41 | Doris took the long way to Mo's Garage and is proud of it. | {"t":29975741,"at":"mo-s-garage","who":["doris"],"k":"small","mv":{"doris":"mo-s-garage"},"w":"fog"}
 06:42 | Linda opened an umbrella indoors at The Observatory. Everybody left. | {"t":29975742,"at":"the-observatory","who":["linda"],"k":"small","mv":{"linda":"the-observatory"},"w":"fog"}
+06:43 | Officer Dan practiced stand-up comedy at Hank's Farm until somebody asked them to stop. | {"t":29975743,"at":"hank-s-farm","who":["officer-dan"],"k":"small","mv":{"mo":"cedar-house"},"w":"fog"}
