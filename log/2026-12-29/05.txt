@@ -8,3 +8,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:06 | Nurse Kim just remembered they left one single grape at The Hospital. | {"t":29975346,"who":["nurse-kim"],"k":"night","w":"clear"}
 00:07 | Hank got banned from The Library, apologized, and got un-banned. | {"t":29975347,"at":"the-library","who":["hank"],"k":"small","mv":{"hank":"the-library"},"w":"clear"}
 00:08 | Nurse Kim dreamed about Marge. In the dream, Marge owed them nine dollars. | {"t":29975348,"who":["nurse-kim"],"k":"night","w":"clear"}
+00:09 | Earl opened a door at The School that nobody has seen before. Closed it. | {"t":29975349,"at":"the-school","who":["earl"],"k":"night","mv":{"hank":"cedar-house","earl":"the-school"},"w":"clear"}
