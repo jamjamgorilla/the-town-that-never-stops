@@ -49,3 +49,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","duc
 10:47 | Lou fixed a wobbly table at Duck Pond with toast. | {"t":29975987,"at":"duck-pond","who":["lou"],"k":"small","mv":{"roxy":"the-hospital","big-steve":"the-park","lou":"duck-pond"},"w":"clear"}
 10:48 | Mo feels unstoppable and won't say why. | {"t":29975988,"at":"the-park","who":["mo"],"k":"small","mv":{"tobias":"gary-s-hot-dogs"},"w":"clear"}
 10:49 | Doris laughed at something from last week. | {"t":29975989,"at":"mo-s-garage","who":["doris"],"k":"small","mv":{"bucky":"suds-laundromat","agnes":"hank-s-farm"},"w":"clear"}
+10:50 | Roxy fell in at Duck Pond and said it was on purpose. | {"t":29975990,"at":"duck-pond","who":["roxy"],"k":"small","mv":{"lou":"the-bank","roxy":"duck-pond"},"w":"clear"}
