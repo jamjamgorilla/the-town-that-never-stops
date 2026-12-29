@@ -11,3 +11,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:09 | Juniper sneezed so loud that The School went quiet. | {"t":29975709,"at":"the-school","who":["juniper"],"k":"small","mv":{"juniper":"the-school"},"w":"fog"}
 06:10 | Marge fell asleep at Hank's Farm and woke up with a chicken on them. | {"t":29975710,"at":"hank-s-farm","who":["marge"],"k":"small","mv":{"beatrix":"pine-house","marge":"hank-s-farm"},"w":"fog"}
 06:11 | Small Steve bought waffles for a seagull. It wanted the receipt. | {"t":29975711,"at":"the-diner","who":["small-steve"],"k":"small","mv":{"small-steve":"the-diner"},"w":"fog"}
+06:12 | Coach Reggie bought a snow globe at Gary's Hot Dogs. There was no plan. | {"t":29975712,"at":"gary-s-hot-dogs","who":["coach-reggie"],"k":"small","mv":{"rocco":"hazel-house","dizzy":"maple-house","coach-reggie":"gary-s-hot-dogs"},"w":"fog"}
