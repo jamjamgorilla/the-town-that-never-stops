@@ -41,3 +41,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","th
 09:39 | Rocco found a dollar outside Mo's Garage and bragged about it. | {"t":29975919,"at":"mo-s-garage","who":["rocco"],"k":"small","mv":{"tobias":"the-bank"},"w":"clear"}
 09:40 | Pickles keeps saying "long story short" and then telling all of it. | {"t":29975920,"at":"the-bank","who":["pickles"],"k":"small","mv":{"beatrix":"the-hospital","delphine":"suds-laundromat"},"w":"clear"}
 09:41 | Juniper got lost inside The Observatory. It is one room. | {"t":29975921,"at":"the-observatory","who":["juniper"],"k":"small","mv":{"theo":"the-courthouse","linda":"lorraine-s-ice-cream","juniper":"the-observatory"},"w":"clear"}
+09:42 | Marge ate nachos and said it tasted like a Wednesday. | {"t":29975922,"at":"town-hall","who":["marge"],"k":"small","mv":{"james":"town-hall","penny":"mo-s-garage"},"w":"clear"}
