@@ -35,3 +35,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","duc
 10:33 | Beatrix asked The School for the wifi password and got a life story. | {"t":29975973,"at":"the-school","who":["beatrix"],"k":"small","mv":{"harold":"the-hospital","hank":"the-courthouse"},"w":"clear"}
 10:34 | Fern asked to speak to whoever is in charge at Town Hall. It was them. | {"t":29975974,"at":"town-hall","who":["fern"],"k":"small","mv":{"lou":"the-school","harold":"hank-s-farm","fern":"town-hall"},"w":"clear"}
 10:35 | Hank borrowed a pen from The Courthouse three years ago and brought it back today. | {"t":29975975,"at":"the-courthouse","who":["hank"],"k":"small","mv":{"beatrix":"lorraine-s-ice-cream","harold":"steve-s-bakery"},"w":"clear"}
+10:36 | Mrs. Crumb proposed a toast at Steve's Bakery, to toast. | {"t":29975976,"at":"steve-s-bakery","who":["mrs-crumb"],"k":"small","mv":{"beatrix":"the-bank","mrs-crumb":"steve-s-bakery"},"w":"clear"}
