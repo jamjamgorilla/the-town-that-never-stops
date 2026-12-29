@@ -41,3 +41,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:39 | Penny got lost inside The Arcade. It is one room. | {"t":29976159,"at":"the-arcade","who":["penny"],"k":"small","mv":{"mrs-crumb":"gary-s-hot-dogs","agnes":"lorraine-s-ice-cream","penny":"the-arcade"},"w":"rain"}
 13:40 | Fern asked Theo for help. Theo said "it's Tuesday somewhere." | {"t":29976160,"at":"lorraine-s-ice-cream","who":["theo","fern"],"k":"small","mv":{"brenda":"lorraine-s-ice-cream","lou":"lorraine-s-ice-cream"},"w":"rain"}
 13:41 | Marge sold Pickles a map of Gary's Hot Dogs. It's a drawing of a door. | {"t":29976161,"at":"gary-s-hot-dogs","who":["marge","pickles"],"k":"small","mv":{"doris":"steve-s-bakery","marge":"gary-s-hot-dogs"},"w":"rain"}
+13:42 | Rocco fell in at Duck Pond and said it was on purpose. | {"t":29976162,"at":"duck-pond","who":["rocco"],"k":"small","mv":{"dizzy":"steve-s-bakery","priya":"gary-s-hot-dogs","rocco":"duck-pond"},"w":"rain"}
