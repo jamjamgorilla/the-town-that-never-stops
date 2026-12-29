@@ -45,3 +45,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:43 | Officer Dan practiced stand-up comedy at Hank's Farm until somebody asked them to stop. | {"t":29975743,"at":"hank-s-farm","who":["officer-dan"],"k":"small","mv":{"mo":"cedar-house"},"w":"fog"}
 06:44 | Nurse Kim wrote a strongly worded letter to a raccoon. | {"t":29975744,"at":"the-observatory","who":["nurse-kim"],"k":"small","mv":{"gladys":"cedar-house"},"w":"fog"}
 06:45 | Theo is burying something at Hank's Farm and humming. | {"t":29975745,"at":"hank-s-farm","who":["theo"],"k":"small","mv":{"bucky":"hazel-house","theo":"hank-s-farm"},"w":"fog"}
+06:46 | Juniper got into a staring contest with a goat. The goat won. | {"t":29975746,"at":"the-school","who":["juniper"],"k":"small","mv":{"juniper":"the-school"},"w":"fog"}
