@@ -16,3 +16,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 14:14 | Mo got recognized as "the one who fixes cars" and signed a napkin. | {"t":29976194,"at":"the-fire-station","who":["mo"],"k":"small","mv":{"rocco":"the-school","mrs-crumb":"gary-s-hot-dogs"},"w":"rain"}
 14:15 | Agnes told a stranger "every door is a maybe" and walked off. | {"t":29976195,"at":"steve-s-bakery","who":["agnes"],"k":"small","mv":{"mrs-crumb":"the-park","gladys":"the-fire-station"},"w":"rain"}
 14:16 | Theo is whispering to a parking meter. | {"t":29976196,"at":"town-hall","who":["theo"],"k":"small","mv":{"big-steve":"hank-s-farm","brenda":"duck-pond"},"w":"rain"}
+14:17 | Big Steve set a record at The Library. Nobody was keeping records. | {"t":29976197,"at":"the-library","who":["big-steve"],"k":"small","mv":{"claude":"gary-s-hot-dogs","delphine":"town-hall","big-steve":"the-library"},"w":"rain"}
