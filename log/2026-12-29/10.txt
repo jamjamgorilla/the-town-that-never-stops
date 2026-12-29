@@ -55,3 +55,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:53 | Earl said "not yet" to Duck Pond and left. | {"t":29975693,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"fog"}
 05:54 | Ferris dreamed about Walt. In the dream, Walt taught them to fly, badly. | {"t":29975694,"who":["ferris"],"k":"night","w":"fog"}
 05:55 | Coach Reggie fell asleep with the TV on. The TV is watching Coach Reggie now. | {"t":29975695,"who":["coach-reggie"],"k":"night","w":"fog"}
+05:56 | Earl is at Town Hall. Town Hall is closed. | {"t":29975696,"at":"town-hall","who":["earl"],"k":"night","mv":{"earl":"town-hall"},"w":"fog"}
