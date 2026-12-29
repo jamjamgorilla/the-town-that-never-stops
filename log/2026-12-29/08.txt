@@ -12,3 +12,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:10 | Earl is at Hank's Farm. Hank's Farm is closed. | {"t":29975530,"at":"hank-s-farm","who":["earl"],"k":"night","mv":{"earl":"hank-s-farm"},"w":"rain"}
 03:11 | Fog rolled in around The Observatory, stayed a bit, and left without buying anything. | {"t":29975531,"at":"the-observatory","k":"night","w":"rain"}
 03:12 | Earl shook hands with a squirrel. It looked official. | {"t":29975532,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
+03:13 | Dizzy just remembered they left spaghetti at Hank's Farm. | {"t":29975533,"who":["dizzy"],"k":"night","w":"rain"}
