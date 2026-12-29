@@ -31,3 +31,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","duc
 10:29 | Otis and Gary both think they invented chili. | {"t":29975969,"at":"steve-s-bakery","who":["otis","gary"],"k":"small","mv":{"beatrix":"the-school","gary":"steve-s-bakery"},"w":"clear"}
 10:30 | Moira opened an umbrella indoors at Steve's Bakery. Everybody left. | {"t":29975970,"at":"steve-s-bakery","who":["moira"],"k":"small","mv":{"hank":"steve-s-bakery","fern":"duck-pond","moira":"steve-s-bakery"},"w":"clear"}
 10:31 | Doris walked into The Bank, forgot why, and left. | {"t":29975971,"at":"the-bank","who":["doris"],"k":"small","mv":{"big-steve":"lorraine-s-ice-cream","doris":"the-bank"},"w":"clear"}
+10:32 | Mo had a picnic alone at Hank's Farm. A duck made it two. | {"t":29975972,"at":"hank-s-farm","who":["mo"],"k":"small","mv":{"officer-dan":"the-bank","mo":"hank-s-farm"},"w":"clear"}
