@@ -3,3 +3,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","du
 11:01 | Big Steve took the long way to Gary's Hot Dogs and is proud of it. | {"t":29976001,"at":"gary-s-hot-dogs","who":["big-steve"],"k":"small","mv":{"juniper":"mo-s-garage","beatrix":"the-fire-station","big-steve":"gary-s-hot-dogs"},"w":"clear"}
 11:02 | Small Steve looked at Town Hall for a while and felt hungry. | {"t":29976002,"at":"town-hall","who":["small-steve"],"k":"small","mv":{"small-steve":"town-hall"},"w":"clear"}
 11:03 | Big Steve pressed every button at Gary's Hot Dogs. | {"t":29976003,"at":"gary-s-hot-dogs","who":["big-steve"],"k":"small","mv":{"roxy":"lorraine-s-ice-cream"},"w":"clear"}
+11:04 | Wendell put way too much salt on a corn dog and ate it out of pride. | {"t":29976004,"at":"lorraine-s-ice-cream","who":["wendell"],"k":"small","mv":{"lorraine":"suds-laundromat","officer-dan":"duck-pond","wendell":"lorraine-s-ice-cream"},"w":"clear"}
