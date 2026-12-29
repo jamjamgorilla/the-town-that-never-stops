@@ -43,3 +43,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:41 | Doris took the long way to Mo's Garage and is proud of it. | {"t":29975741,"at":"mo-s-garage","who":["doris"],"k":"small","mv":{"doris":"mo-s-garage"},"w":"fog"}
 06:42 | Linda opened an umbrella indoors at The Observatory. Everybody left. | {"t":29975742,"at":"the-observatory","who":["linda"],"k":"small","mv":{"linda":"the-observatory"},"w":"fog"}
 06:43 | Officer Dan practiced stand-up comedy at Hank's Farm until somebody asked them to stop. | {"t":29975743,"at":"hank-s-farm","who":["officer-dan"],"k":"small","mv":{"mo":"cedar-house"},"w":"fog"}
+06:44 | Nurse Kim wrote a strongly worded letter to a raccoon. | {"t":29975744,"at":"the-observatory","who":["nurse-kim"],"k":"small","mv":{"gladys":"cedar-house"},"w":"fog"}
