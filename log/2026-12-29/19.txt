@@ -41,3 +41,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 14:39 | Theo told Coach Reggie "we need to talk", then forgot about what. | {"t":29976219,"at":"the-park","who":["theo","coach-reggie"],"k":"small","mv":{"mo":"the-courthouse","linda":"town-hall","coach-reggie":"the-park"},"w":"rain"}
 14:40 | Bucky forgot an umbrella and is using a melted sundae. | {"t":29976220,"at":"lorraine-s-ice-cream","who":["bucky"],"k":"small","mv":{"nurse-kim":"suds-laundromat","mrs-crumb":"suds-laundromat"},"w":"rain"}
 14:41 | Rocco found a dollar outside The School and bragged about it. | {"t":29976221,"at":"the-school","who":["rocco"],"k":"small","mv":{"theo":"the-school","rocco":"the-school"},"w":"rain"}
+14:42 | Gladys got lost inside The Library. It is one room. | {"t":29976222,"at":"the-library","who":["gladys"],"k":"small","mv":{"mrs-crumb":"lorraine-s-ice-cream","officer-dan":"mo-s-garage","gladys":"the-library"},"w":"rain"}
