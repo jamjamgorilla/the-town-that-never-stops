@@ -17,3 +17,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:15 | Officer Dan caught Earl talking to a goose about them. | {"t":29975715,"at":"hank-s-farm","who":["earl","officer-dan"],"k":"small","mv":{"lorraine":"spruce-house","earl":"hank-s-farm","officer-dan":"hank-s-farm"},"w":"fog"}
 06:16 | Lou works at Suds Laundromat now, because they stood there too long. | {"t":29975716,"at":"suds-laundromat","who":["lou"],"k":"small","mv":{"lou":"suds-laundromat"},"w":"fog"}
 06:17 | Otis asked Mo's Garage if they had this in blue. It was a wall. | {"t":29975717,"at":"mo-s-garage","who":["otis"],"k":"small","mv":{"otis":"mo-s-garage"},"w":"fog"}
+06:18 | Lorraine asked Lorraine's Ice Cream for a menu and read it like a novel. | {"t":29975718,"at":"lorraine-s-ice-cream","who":["lorraine"],"k":"small","mv":{"lorraine":"lorraine-s-ice-cream"},"w":"fog"}
