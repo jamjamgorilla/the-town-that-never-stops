@@ -44,3 +44,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","duc
 10:42 | Marge is trying to return fried rice without a receipt. | {"t":29975982,"at":"steve-s-bakery","who":["marge"],"k":"small","mv":{"mrs-crumb":"the-park","marge":"steve-s-bakery"},"w":"clear"}
 10:43 | Ferris skipped a rock at Duck Pond. It skipped back. | {"t":29975983,"at":"duck-pond","who":["ferris"],"k":"small","mv":{"doris":"steve-s-bakery","mo":"the-park","ferris":"duck-pond"},"w":"clear"}
 10:44 | James tried to high five a street sign. | {"t":29975984,"at":"gary-s-hot-dogs","who":["james"],"k":"small","w":"clear"}
+10:45 | Doris applauded a squirrel for crossing the road. | {"t":29975985,"at":"steve-s-bakery","who":["doris"],"k":"small","mv":{"big-steve":"steve-s-bakery","bucky":"the-fire-station"},"w":"clear"}
