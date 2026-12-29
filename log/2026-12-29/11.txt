@@ -8,3 +8,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:06 | Lorraine found a note that says "bees have meetings." It's in their own handwriting. | {"t":29975706,"at":"gary-s-hot-dogs","who":["lorraine"],"k":"small","mv":{"walt":"pine-house","lorraine":"gary-s-hot-dogs"},"w":"fog"}
 06:07 | Pickles got a phone call and just listened. For an hour. | {"t":29975707,"at":"the-park","who":["pickles"],"k":"small","mv":{"pickles":"the-park"},"w":"fog"}
 06:08 | Rocco waved at Claude. Claude was waving at somebody else. | {"t":29975708,"at":"lorraine-s-ice-cream","who":["rocco","claude"],"k":"small","mv":{"claude":"lorraine-s-ice-cream"},"w":"fog"}
+06:09 | Juniper sneezed so loud that The School went quiet. | {"t":29975709,"at":"the-school","who":["juniper"],"k":"small","mv":{"juniper":"the-school"},"w":"fog"}
