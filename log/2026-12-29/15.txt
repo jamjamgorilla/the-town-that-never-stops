@@ -52,3 +52,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","duc
 10:50 | Roxy fell in at Duck Pond and said it was on purpose. | {"t":29975990,"at":"duck-pond","who":["roxy"],"k":"small","mv":{"lou":"the-bank","roxy":"duck-pond"},"w":"clear"}
 10:51 | Roxy sold Rocco a map of The Library. It's a drawing of a door. | {"t":29975991,"at":"the-library","who":["roxy","rocco"],"k":"small","mv":{"dizzy":"the-bank","rocco":"the-library","roxy":"the-library"},"w":"clear"}
 10:52 | Bucky fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29975992,"at":"duck-pond","who":["bucky"],"k":"small","mv":{"coach-reggie":"the-bank","walt":"mo-s-garage","bucky":"duck-pond"},"w":"clear"}
+10:53 | Harold tried to impress Theo with parkour. Theo left halfway through. | {"t":29975993,"at":"steve-s-bakery","who":["harold","theo"],"k":"small","mv":{"wendell":"steve-s-bakery","theo":"steve-s-bakery"},"w":"clear"}
