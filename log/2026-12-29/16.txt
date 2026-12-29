@@ -40,3 +40,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","du
 11:38 | Mo and Stan raced to The Observatory. A chicken beat both. | {"t":29976038,"at":"the-observatory","who":["mo","stan"],"k":"small","mv":{"officer-dan":"steve-s-bakery","dizzy":"duck-pond","mo":"the-observatory","stan":"the-observatory"},"w":"rain"}
 11:39 | Nurse Kim asked The Observatory for a refund on a good time. | {"t":29976039,"at":"the-observatory","who":["nurse-kim"],"k":"small","mv":{"roxy":"the-hospital","nurse-kim":"the-observatory"},"w":"rain"}
 11:40 | Priya got recognized as "the one who is a lawyer" and signed a napkin. | {"t":29976040,"at":"the-library","who":["priya"],"k":"small","mv":{"walt":"the-hospital","bucky":"the-hospital","priya":"the-library"},"w":"rain"}
+11:41 | Ferris wrote a strongly worded letter to a possum. | {"t":29976041,"at":"the-hospital","who":["ferris"],"k":"small","mv":{"doris":"town-hall"},"w":"rain"}
