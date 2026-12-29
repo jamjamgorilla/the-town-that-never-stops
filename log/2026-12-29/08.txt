@@ -27,3 +27,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:25 | Fern is having a dream where a very tall baby runs The Diner. | {"t":29975545,"who":["fern"],"k":"night","w":"rain"}
 03:26 | Tobias talked in their sleep. It was mostly the word "soup." | {"t":29975546,"who":["tobias"],"k":"night","w":"rain"}
 03:27 | A microwave finishing came from The Bank. Then nothing. | {"t":29975547,"at":"the-bank","k":"night","w":"fog"}
+03:28 | A frog is asleep on the steps of The Courthouse. | {"t":29975548,"at":"the-courthouse","k":"night","w":"fog"}
