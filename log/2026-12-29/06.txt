@@ -55,3 +55,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:53 | Harold is winning an argument with Theo in the shower. | {"t":29975453,"who":["harold"],"k":"night","w":"rain"}
 01:54 | Juniper checked if the door was locked. It was. It still is. Checking again. | {"t":29975454,"who":["juniper"],"k":"night","w":"rain"}
 01:55 | A pigeon looked at the moon for a long time. | {"t":29975455,"at":"walnut-house","k":"night","w":"rain"}
+01:56 | A thud came from under Steve's Bakery. | {"t":29975456,"at":"steve-s-bakery","k":"night","w":"rain"}
