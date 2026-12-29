@@ -58,3 +58,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:56 | Linda dreamed that the park bench is worth millions. | {"t":29975576,"who":["linda"],"k":"night","w":"fog"}
 03:57 | The vending machine near The School hummed a song. | {"t":29975577,"at":"the-school","k":"night","w":"fog"}
 03:58 | A leaf blew all the way from Town Hall to somewhere better. | {"t":29975578,"at":"town-hall","k":"night","w":"fog"}
+03:59 | Small Steve wrote down a dream. In the morning it'll just say "a melted sundae." | {"t":29975579,"who":["small-steve"],"k":"night","w":"fog"}
