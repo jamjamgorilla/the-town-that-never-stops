@@ -43,3 +43,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:41 | Two geese had a meeting outside Town Hall. | {"t":29975501,"at":"town-hall","k":"night","w":"rain"}
 02:42 | Walt dreamed about Dizzy. In the dream, Dizzy taught them to fly, badly. | {"t":29975502,"who":["walt"],"k":"night","w":"rain"}
 02:43 | Roxy and Pickles had the same dream and will never find out. | {"t":29975503,"who":["roxy"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"rain"}
+02:44 | Lorraine started learning parkour. It is not going well. | {"t":29975504,"at":"gary-s-hot-dogs","who":["lorraine"],"k":"small","mv":{"lorraine":"gary-s-hot-dogs"},"w":"rain"}
