@@ -25,3 +25,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:23 | Gladys sat up, said "never trust a quiet goose", and went back to sleep. | {"t":29975483,"who":["gladys"],"k":"night","w":"rain"}
 02:24 | A car drove through town slowly, changed its mind, and drove back. | {"t":29975484,"at":"elm-house","k":"night","w":"rain"}
 02:25 | Earl shook hands with a chicken. It looked official. | {"t":29975485,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
+02:26 | Ferris is looking out the window at a crow. The crow is looking in. | {"t":29975486,"who":["ferris"],"k":"night","w":"rain"}
