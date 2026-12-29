@@ -37,3 +37,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:35 | Mrs. Crumb got up for water and stepped on something. The town heard about it. | {"t":29975555,"who":["mrs-crumb"],"k":"night","w":"fog"}
 03:36 | A car drove through town slowly, changed its mind, and drove back. | {"t":29975556,"at":"hazel-house","k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"fog"}
 03:37 | Bucky found a map of a different town in a bush near The Fire Station and kept it. | {"t":29975557,"at":"the-fire-station","who":["bucky"],"k":"small","mv":{"bucky":"the-fire-station"},"w":"fog"}
+03:38 | Earl is carrying a ladder away from The Hospital. They arrived without one. | {"t":29975558,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"fog"}
