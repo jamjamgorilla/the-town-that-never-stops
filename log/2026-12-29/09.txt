@@ -36,3 +36,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:34 | Stan is sleepwalking near The Arcade. Very polite about it. | {"t":29975614,"at":"the-arcade","who":["stan"],"k":"night","mv":{"stan":"the-arcade"},"w":"fog"}
 04:35 | Theo texted Bucky "you up?" by mistake. Bucky was up. | {"t":29975615,"who":["theo"],"k":"night","mv":{"stan":"spruce-house"},"w":"fog"}
 04:36 | A pigeon looked at the moon for a long time. | {"t":29975616,"at":"walnut-house","k":"night","w":"fog"}
+04:37 | A goose is asleep on the steps of The Diner. | {"t":29975617,"at":"the-diner","k":"night","w":"fog"}
