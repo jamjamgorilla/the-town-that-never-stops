@@ -48,3 +48,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","town-h
 15:46 | Theo feels suspicious and won't say why. | {"t":29976286,"at":"the-fire-station","who":["theo"],"k":"small","mv":{"juniper":"the-school","rocco":"the-courthouse","theo":"the-fire-station"},"w":"rain"}
 15:47 | Beatrix got banned from The Library, apologized, and got un-banned. | {"t":29976287,"at":"the-library","who":["beatrix"],"k":"small","mv":{"theo":"town-hall","gary":"the-bank","beatrix":"the-library"},"w":"rain"}
 15:48 | Linda got into a staring contest with a crow. The crow won. | {"t":29976288,"at":"lorraine-s-ice-cream","who":["linda"],"k":"small","mv":{"linda":"lorraine-s-ice-cream"},"w":"rain"}
+15:49 | Earl told Linda "we need to talk", then forgot about what. | {"t":29976289,"at":"the-observatory","who":["earl","linda"],"k":"small","mv":{"lou":"duck-pond","nurse-kim":"the-courthouse","linda":"the-observatory"},"w":"rain"}
