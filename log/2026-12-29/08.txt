@@ -20,3 +20,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:18 | Mo called Mrs. Crumb about a baked potato. It couldn't wait. | {"t":29975538,"who":["mo"],"k":"night","w":"rain"}
 03:19 | Somebody is playing lifting medium weights music far away. Nobody knows what that means. | {"t":29975539,"at":"willow-house","k":"night","mv":{"mo":"cedar-house"},"w":"rain"}
 03:20 | Lou and Claude are both awake and don't know it. | {"t":29975540,"who":["lou"],"k":"night","w":"rain"}
+03:21 | Claude dreamed they were confused. Woke up important. | {"t":29975541,"who":["claude"],"k":"night","w":"rain"}
