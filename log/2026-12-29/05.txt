@@ -24,3 +24,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:22 | A very small bell came from under Gary's Hot Dogs. | {"t":29975362,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
 00:23 | Earl is carrying a ladder away from Hank's Farm. They arrived without one. | {"t":29975363,"at":"hank-s-farm","who":["earl"],"k":"night","mv":{"priya":"elm-house","earl":"hank-s-farm"},"w":"clear"}
 00:24 | Earl tried counting sheep and got a squirrel. | {"t":29975364,"who":["earl"],"k":"night","w":"clear"}
+00:25 | Two pigeons had a meeting outside The Library. | {"t":29975365,"at":"the-library","k":"night","w":"clear"}
