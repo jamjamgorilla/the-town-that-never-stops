@@ -7,3 +7,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:05 | A seagull got into the trash behind Town Hall. It has a system. | {"t":29975585,"at":"town-hall","k":"night","w":"fog"}
 04:06 | The moon came out over The School for exactly one minute. | {"t":29975586,"at":"the-school","k":"night","w":"fog"}
 04:07 | Earl paid a turtle in cash. | {"t":29975587,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"fog"}
+04:08 | A shopping cart rolled past The Courthouse on its own. | {"t":29975588,"at":"the-courthouse","k":"night","w":"fog"}
