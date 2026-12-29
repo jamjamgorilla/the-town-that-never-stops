@@ -21,3 +21,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 14:19 | Marge rang the little bell at The Fire Station and ran. | {"t":29976199,"at":"the-fire-station","who":["marge"],"k":"small","mv":{"marge":"the-fire-station"},"w":"rain"}
 14:20 | Beatrix found a note that says "rain is free." It's in their own handwriting. | {"t":29976200,"at":"the-observatory","who":["beatrix"],"k":"small","mv":{"walt":"steve-s-bakery","priya":"mo-s-garage"},"w":"rain"}
 14:21 | Marge and Wendell both think they invented a pickle. | {"t":29976201,"at":"the-fire-station","who":["marge","wendell"],"k":"small","mv":{"fern":"gary-s-hot-dogs","wendell":"the-fire-station"},"w":"rain"}
+14:22 | Delphine said "you too" when nobody had said anything. | {"t":29976202,"at":"town-hall","who":["delphine"],"k":"small","mv":{"coach-reggie":"mo-s-garage","wendell":"the-school"},"w":"rain"}
