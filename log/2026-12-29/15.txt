@@ -54,3 +54,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","duc
 10:52 | Bucky fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29975992,"at":"duck-pond","who":["bucky"],"k":"small","mv":{"coach-reggie":"the-bank","walt":"mo-s-garage","bucky":"duck-pond"},"w":"clear"}
 10:53 | Harold tried to impress Theo with parkour. Theo left halfway through. | {"t":29975993,"at":"steve-s-bakery","who":["harold","theo"],"k":"small","mv":{"wendell":"steve-s-bakery","theo":"steve-s-bakery"},"w":"clear"}
 10:54 | Earl spent an hour at Mo's Garage and bought one screw. | {"t":29975994,"at":"mo-s-garage","who":["earl"],"k":"small","mv":{"gladys":"hank-s-farm","hank":"the-park","earl":"mo-s-garage"},"w":"clear"}
+10:55 | Earl saved Wendell a seat at Steve's Bakery. | {"t":29975995,"at":"steve-s-bakery","who":["earl","wendell"],"k":"small","mv":{"james":"hank-s-farm","penny":"the-school","earl":"steve-s-bakery"},"w":"clear"}
