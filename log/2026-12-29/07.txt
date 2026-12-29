@@ -33,3 +33,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:31 | Tobias dreamed about gas station sushi. It dreamed back. | {"t":29975491,"who":["tobias"],"k":"night","mv":{"chuck":"spruce-house"},"w":"rain"}
 02:32 | Tobias dreamed they were calm. Woke up betrayed. | {"t":29975492,"who":["tobias"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"rain"}
 02:33 | Otis is sleepwalking near The Courthouse. Very polite about it. | {"t":29975493,"at":"the-courthouse","who":["otis"],"k":"night","mv":{"otis":"the-courthouse"},"w":"rain"}
+02:34 | Somebody whispering "no" came from Lorraine's Ice Cream. Then nothing. | {"t":29975494,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
