@@ -52,3 +52,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:50 | Agnes is having a dream where an owl named Greg runs The Park. | {"t":29975450,"who":["agnes"],"k":"night","w":"rain"}
 01:51 | Beatrix is practicing whittling in the dark. The neighbors know. | {"t":29975451,"who":["beatrix"],"k":"night","w":"rain"}
 01:52 | Two raccoons had a meeting outside The Observatory. | {"t":29975452,"at":"the-observatory","k":"night","w":"rain"}
+01:53 | Harold is winning an argument with Theo in the shower. | {"t":29975453,"who":["harold"],"k":"night","w":"rain"}
