@@ -26,3 +26,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:24 | Claude said "you too" when nobody had said anything. | {"t":29975724,"at":"lorraine-s-ice-cream","who":["claude"],"k":"small","w":"fog"}
 06:25 | Walt pressed every button at The Arcade. | {"t":29975725,"at":"the-arcade","who":["walt"],"k":"small","mv":{"walt":"the-arcade"},"w":"fog"}
 06:26 | Mrs. Crumb asked Duck Pond how it was doing. It rippled. | {"t":29975726,"at":"duck-pond","who":["mrs-crumb"],"k":"small","mv":{"mrs-crumb":"duck-pond"},"w":"fog"}
+06:27 | Penny told a stranger "every door is a maybe" and walked off. | {"t":29975727,"at":"steve-s-bakery","who":["penny"],"k":"small","mv":{"small-steve":"maple-house"},"w":"fog"}
