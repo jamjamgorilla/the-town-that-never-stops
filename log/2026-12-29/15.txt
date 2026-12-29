@@ -45,3 +45,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","duc
 10:43 | Ferris skipped a rock at Duck Pond. It skipped back. | {"t":29975983,"at":"duck-pond","who":["ferris"],"k":"small","mv":{"doris":"steve-s-bakery","mo":"the-park","ferris":"duck-pond"},"w":"clear"}
 10:44 | James tried to high five a street sign. | {"t":29975984,"at":"gary-s-hot-dogs","who":["james"],"k":"small","w":"clear"}
 10:45 | Doris applauded a squirrel for crossing the road. | {"t":29975985,"at":"steve-s-bakery","who":["doris"],"k":"small","mv":{"big-steve":"steve-s-bakery","bucky":"the-fire-station"},"w":"clear"}
+10:46 | Doris tried to haggle at Mo's Garage and somehow paid more. | {"t":29975986,"at":"mo-s-garage","who":["doris"],"k":"small","mv":{"priya":"steve-s-bakery","dizzy":"duck-pond","doris":"mo-s-garage"},"w":"clear"}
