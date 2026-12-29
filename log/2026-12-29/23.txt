@@ -32,3 +32,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ob
 18:30 | Mo and Coach Reggie did the thing where you both step the same way. Six times. | {"t":29976450,"at":"steve-s-bakery","who":["mo","coach-reggie"],"k":"small","mv":{"juniper":"steve-s-bakery","theo":"steve-s-bakery","coach-reggie":"steve-s-bakery"},"w":"clouds"}
 18:31 | Fern returned something to Mo's Garage that was never from Mo's Garage. | {"t":29976451,"at":"mo-s-garage","who":["fern"],"k":"small","mv":{"agnes":"steve-s-bakery","fern":"mo-s-garage"},"w":"clouds"}
 18:32 | Pickles laughed at something from last week. | {"t":29976452,"at":"suds-laundromat","who":["pickles"],"k":"small","mv":{"fern":"gary-s-hot-dogs"},"w":"clouds"}
+18:33 | Rocco gave Theo a compliment by accident. | {"t":29976453,"at":"the-park","who":["rocco","theo"],"k":"small","mv":{"priya":"gary-s-hot-dogs","rocco":"the-park","theo":"the-park"},"w":"clouds"}
