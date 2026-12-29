@@ -25,3 +25,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:23 | Earl is carrying a ladder away from Hank's Farm. They arrived without one. | {"t":29975363,"at":"hank-s-farm","who":["earl"],"k":"night","mv":{"priya":"elm-house","earl":"hank-s-farm"},"w":"clear"}
 00:24 | Earl tried counting sheep and got a squirrel. | {"t":29975364,"who":["earl"],"k":"night","w":"clear"}
 00:25 | Two pigeons had a meeting outside The Library. | {"t":29975365,"at":"the-library","k":"night","w":"clear"}
+00:26 | Linda feels hungry and won't say why. | {"t":29975366,"at":"steve-s-bakery","who":["linda"],"k":"small","mv":{"linda":"steve-s-bakery"},"w":"clear"}
