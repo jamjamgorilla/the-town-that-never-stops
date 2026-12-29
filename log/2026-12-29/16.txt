@@ -7,3 +7,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","du
 11:05 | Tobias asked Duck Pond how it was doing. It rippled. | {"t":29976005,"at":"duck-pond","who":["tobias"],"k":"small","mv":{"officer-dan":"suds-laundromat"},"w":"clear"}
 11:06 | Lou started learning yoga. It is not going well. | {"t":29976006,"at":"the-bank","who":["lou"],"k":"small","mv":{"harold":"hank-s-farm"},"w":"clear"}
 11:07 | Pickles thanked Wendell for something somebody else did. Wendell took it. | {"t":29976007,"at":"steve-s-bakery","who":["pickles","wendell"],"k":"small","mv":{"linda":"duck-pond","roxy":"hank-s-farm","wendell":"steve-s-bakery"},"w":"clear"}
+11:08 | Gary taught Big Steve a secret handshake. It takes four minutes. | {"t":29976008,"at":"the-courthouse","who":["gary","big-steve"],"k":"small","fx":"heart","mv":{"harold":"gary-s-hot-dogs","theo":"gary-s-hot-dogs","gary":"the-courthouse","big-steve":"the-courthouse"},"w":"clear"}
