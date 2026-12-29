@@ -17,3 +17,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","town-h
 15:15 | Chuck tried to impress Tobias with juggling. Tobias left halfway through. | {"t":29976255,"at":"town-hall","who":["chuck","tobias"],"k":"small","mv":{"small-steve":"duck-pond","gladys":"duck-pond","tobias":"town-hall"},"w":"rain"}
 15:16 | Linda fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29976256,"at":"duck-pond","who":["linda"],"k":"small","mv":{"hank":"steve-s-bakery","linda":"duck-pond"},"w":"rain"}
 15:17 | Harold stared into The Library's window, then realized people were inside. | {"t":29976257,"at":"the-library","who":["harold"],"k":"small","mv":{"lorraine":"the-bank","doris":"lorraine-s-ice-cream"},"w":"rain"}
+15:18 | Gladys lost a race against a paper bag. | {"t":29976258,"at":"duck-pond","who":["gladys"],"k":"small","mv":{"bucky":"the-hospital","coach-reggie":"hank-s-farm"},"w":"rain"}
