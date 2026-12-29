@@ -37,3 +37,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:35 | Agnes moved a chair at The School one inch. Much better. | {"t":29975735,"at":"the-school","who":["agnes"],"k":"small","mv":{"earl":"pine-house","otis":"maple-house","agnes":"the-school"},"w":"fog"}
 06:36 | Pickles is trying to return soup without a receipt. | {"t":29975736,"at":"the-arcade","who":["pickles"],"k":"small","mv":{"tobias":"elm-house"},"w":"fog"}
 06:37 | Gary looked at The Diner for a while and felt betrayed. | {"t":29975737,"at":"the-diner","who":["gary"],"k":"small","mv":{"rocco":"hazel-house","claude":"willow-house"},"w":"fog"}
+06:38 | Walt and Nurse Kim raced to The Observatory. A frog beat both. | {"t":29975738,"at":"the-observatory","who":["walt","nurse-kim"],"k":"small","mv":{"nurse-kim":"the-observatory"},"w":"fog"}
