@@ -58,3 +58,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ob
 18:56 | Big Steve said "watch this" at Steve's Bakery. Nobody was watching. | {"t":29976476,"at":"steve-s-bakery","who":["big-steve"],"k":"small","mv":{"big-steve":"steve-s-bakery","theo":"lorraine-s-ice-cream"},"w":"clouds"}
 18:57 | Walt is standing in an empty lot, pointing. Something is getting built. | {"t":29976477,"at":"spruce-house","who":["walt"],"k":"build","mv":{"gary":"steve-s-bakery","walt":"spruce-house"},"w":"clouds"}
 18:58 | Harold read a whole sign at The Library out loud, slowly. | {"t":29976478,"at":"the-library","who":["harold"],"k":"small","mv":{"ferris":"gary-s-hot-dogs"},"w":"clouds"}
+18:59 | Mo is telling people that Earl is actually three people. | {"t":29976479,"at":"steve-s-bakery","who":["mo"],"k":"small","mv":{"gladys":"lorraine-s-ice-cream"},"w":"clouds"}
