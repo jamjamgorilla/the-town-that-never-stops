@@ -25,3 +25,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:23 | The sign at The Hospital buzzed, said "PEN", and went dark. | {"t":29975543,"at":"the-hospital","k":"night","w":"rain"}
 03:24 | Stan woke up at the best part: a talking sandwich finally asked for directions. | {"t":29975544,"who":["stan"],"k":"night","w":"rain"}
 03:25 | Fern is having a dream where a very tall baby runs The Diner. | {"t":29975545,"who":["fern"],"k":"night","w":"rain"}
+03:26 | Tobias talked in their sleep. It was mostly the word "soup." | {"t":29975546,"who":["tobias"],"k":"night","w":"rain"}
