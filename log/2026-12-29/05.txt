@@ -12,3 +12,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:10 | Juniper checked if the door was locked. It was. It still is. Checking again. | {"t":29975350,"who":["juniper"],"k":"night","w":"clear"}
 00:11 | Priya wrote down a dream. In the morning it'll just say "a bun with no hot dog." | {"t":29975351,"who":["priya"],"k":"night","w":"clear"}
 00:12 | The wind moved a chair outside The Library. It looks better there. | {"t":29975352,"at":"the-library","k":"night","w":"clear"}
+00:13 | Small Steve dreamed they were electric. Woke up suspicious. | {"t":29975353,"who":["small-steve"],"k":"night","w":"clear"}
