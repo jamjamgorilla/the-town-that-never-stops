@@ -13,3 +13,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","duc
 10:11 | Marge started a slow clap for Walt. It stayed slow. | {"t":29975951,"at":"the-park","who":["marge","walt"],"k":"small","mv":{"gladys":"mo-s-garage","penny":"the-bank","marge":"the-park","walt":"the-park"},"w":"clear"}
 10:12 | Beatrix said "the moon owes me money" to a full room at Hank's Farm. Silence. | {"t":29975952,"at":"hank-s-farm","who":["beatrix"],"k":"small","mv":{"lou":"hank-s-farm","roxy":"the-courthouse"},"w":"clear"}
 10:13 | Big Steve showed up at The Diner with the hose. It's the wrong hose. | {"t":29975953,"at":"the-diner","k":"fire","fx":"fire","mv":{"dizzy":"the-hospital","wendell":"town-hall"},"w":"clear"}
+10:14 | Gary described Tobias as "talks constantly." Tobias is thinking about it. | {"t":29975954,"at":"suds-laundromat","who":["tobias","gary"],"k":"small","mv":{"rocco":"town-hall","agnes":"steve-s-bakery","gary":"suds-laundromat"},"w":"clear"}
