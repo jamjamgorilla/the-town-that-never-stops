@@ -33,3 +33,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","duc
 10:31 | Doris walked into The Bank, forgot why, and left. | {"t":29975971,"at":"the-bank","who":["doris"],"k":"small","mv":{"big-steve":"lorraine-s-ice-cream","doris":"the-bank"},"w":"clear"}
 10:32 | Mo had a picnic alone at Hank's Farm. A duck made it two. | {"t":29975972,"at":"hank-s-farm","who":["mo"],"k":"small","mv":{"officer-dan":"the-bank","mo":"hank-s-farm"},"w":"clear"}
 10:33 | Beatrix asked The School for the wifi password and got a life story. | {"t":29975973,"at":"the-school","who":["beatrix"],"k":"small","mv":{"harold":"the-hospital","hank":"the-courthouse"},"w":"clear"}
+10:34 | Fern asked to speak to whoever is in charge at Town Hall. It was them. | {"t":29975974,"at":"town-hall","who":["fern"],"k":"small","mv":{"lou":"the-school","harold":"hank-s-farm","fern":"town-hall"},"w":"clear"}
