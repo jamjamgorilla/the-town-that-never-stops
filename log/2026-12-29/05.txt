@@ -33,3 +33,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:31 | Beatrix is practicing tap dancing in the dark. The neighbors know. | {"t":29975371,"who":["beatrix"],"k":"night","w":"clear"}
 00:32 | Hank is asleep with one eye open. The other one is the problem. | {"t":29975372,"who":["hank"],"k":"night","w":"clear"}
 00:33 | A cat walked down the middle of the road like it owns Mo's Garage. | {"t":29975373,"at":"mo-s-garage","k":"night","w":"clear"}
+00:34 | Earl ate fried rice on a bench and checked the time every ten seconds. | {"t":29975374,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
