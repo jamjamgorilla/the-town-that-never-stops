@@ -15,3 +15,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:13 | Big Steve is trying to return nachos without a receipt. | {"t":29976133,"at":"lorraine-s-ice-cream","who":["big-steve"],"k":"small","mv":{"bucky":"gary-s-hot-dogs","otis":"gary-s-hot-dogs"},"w":"rain"}
 13:14 | Nurse Kim tried to impress Hank with bagpipes. Hank left halfway through. | {"t":29976134,"at":"gary-s-hot-dogs","who":["nurse-kim","hank"],"k":"small","mv":{"doris":"steve-s-bakery","officer-dan":"gary-s-hot-dogs","nurse-kim":"gary-s-hot-dogs"},"w":"rain"}
 13:15 | Penny has decided to only walk in straight lines today. | {"t":29976135,"at":"the-courthouse","who":["penny"],"k":"small","mv":{"penny":"the-courthouse"},"w":"rain"}
+13:16 | Roxy yelled at the rain. It rained harder. | {"t":29976136,"at":"mo-s-garage","who":["roxy"],"k":"small","mv":{"doris":"lorraine-s-ice-cream","roxy":"mo-s-garage"},"w":"rain"}
