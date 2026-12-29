@@ -31,3 +31,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:29 | Earl dreamed about a corn dog. It dreamed back. | {"t":29975549,"who":["earl"],"k":"night","w":"fog"}
 03:30 | Coach Reggie fell asleep with the TV on. The TV is watching Coach Reggie now. | {"t":29975550,"who":["coach-reggie"],"k":"night","w":"fog"}
 03:31 | Marge and Small Steve had the same dream and will never find out. | {"t":29975551,"who":["marge"],"k":"night","w":"fog"}
+03:32 | Ferris can't sleep and has sorted every sock by how damp it looks. | {"t":29975552,"who":["ferris"],"k":"night","w":"fog"}
