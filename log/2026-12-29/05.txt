@@ -36,3 +36,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:34 | Earl ate fried rice on a bench and checked the time every ten seconds. | {"t":29975374,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 00:35 | Earl said "not yet" to The School and left. | {"t":29975375,"at":"the-school","who":["earl"],"k":"night","mv":{"earl":"the-school"},"w":"clear"}
 00:36 | Doris called Claude about a hot dog with no bun. It couldn't wait. | {"t":29975376,"who":["doris"],"k":"night","w":"clear"}
+00:37 | A stray dog looked at the moon for a long time. | {"t":29975377,"at":"willow-house","k":"night","w":"clear"}
