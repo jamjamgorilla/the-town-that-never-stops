@@ -34,3 +34,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:32 | Mo asked The Arcade for a refund on a good time. | {"t":29975732,"at":"the-arcade","who":["mo"],"k":"small","mv":{"mo":"the-arcade"},"w":"fog"}
 06:33 | Brenda spelled Pickles's name wrong on purpose. | {"t":29975733,"at":"the-arcade","who":["brenda","pickles"],"k":"small","mv":{"small-steve":"maple-house","brenda":"the-arcade","pickles":"the-arcade"},"w":"fog"}
 06:34 | Gary waved at a mannequin at The Diner and waited for an answer. | {"t":29975734,"at":"the-diner","who":["gary"],"k":"small","mv":{"gary":"the-diner"},"w":"fog"}
+06:35 | Agnes moved a chair at The School one inch. Much better. | {"t":29975735,"at":"the-school","who":["agnes"],"k":"small","mv":{"earl":"pine-house","otis":"maple-house","agnes":"the-school"},"w":"fog"}
