@@ -50,3 +50,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 14:48 | Nurse Kim sat on a bench and told the bench everything. | {"t":29976228,"at":"gary-s-hot-dogs","who":["nurse-kim"],"k":"small","mv":{"linda":"town-hall","theo":"suds-laundromat","nurse-kim":"gary-s-hot-dogs"},"w":"rain"}
 14:49 | Brenda ate egg salad and said it tasted like a Wednesday. | {"t":29976229,"at":"the-hospital","who":["brenda"],"k":"small","mv":{"wendell":"town-hall","otis":"mo-s-garage"},"w":"rain"}
 14:50 | Otis said "you only drop it once" to a full room at Mo's Garage. Silence. | {"t":29976230,"at":"mo-s-garage","who":["otis"],"k":"small","mv":{"priya":"the-park"},"w":"rain"}
+14:51 | Bucky flew a kite at Hank's Farm. The kite had other plans. | {"t":29976231,"at":"hank-s-farm","who":["bucky"],"k":"small","mv":{"priya":"the-fire-station","wendell":"suds-laundromat","bucky":"hank-s-farm"},"w":"rain"}
