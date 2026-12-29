@@ -57,3 +57,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 14:55 | Priya tried on glasses that aren't theirs and saw everything. | {"t":29976235,"at":"suds-laundromat","who":["priya"],"k":"small","mv":{"priya":"suds-laundromat","wendell":"the-fire-station"},"w":"rain"}
 14:56 | Dizzy and Bucky are sharing one umbrella and both are wet. | {"t":29976236,"at":"duck-pond","who":["dizzy","bucky"],"k":"small","mv":{"wendell":"the-park","gary":"mo-s-garage","dizzy":"duck-pond","bucky":"duck-pond"},"w":"rain"}
 14:57 | Hank jumped in a puddle. The puddle was deeper than expected. | {"t":29976237,"at":"the-park","who":["hank"],"k":"small","mv":{"moira":"lorraine-s-ice-cream","lorraine":"duck-pond","hank":"the-park"},"w":"rain"}
+14:58 | Mo did a very slow lap around Gary's Hot Dogs. | {"t":29976238,"at":"gary-s-hot-dogs","who":["mo"],"k":"small","mv":{"juniper":"the-fire-station","small-steve":"town-hall","mo":"gary-s-hot-dogs"},"w":"rain"}
