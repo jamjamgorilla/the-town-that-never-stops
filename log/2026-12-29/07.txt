@@ -36,3 +36,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:34 | Somebody whispering "no" came from Lorraine's Ice Cream. Then nothing. | {"t":29975494,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
 02:35 | Earl said "not yet" to The Fire Station and left. | {"t":29975495,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"rain"}
 02:36 | Every streetlight went off for one second. Then they came back. | {"t":29975496,"at":"hazel-house","k":"night","w":"rain"}
+02:37 | James can't sleep and has sorted every sock by how dizzy it looks. | {"t":29975497,"who":["james"],"k":"night","w":"rain"}
