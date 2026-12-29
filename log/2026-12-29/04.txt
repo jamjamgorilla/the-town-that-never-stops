@@ -9,3 +9,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:40 | Earl woke up at the best part: their own elbow finally ate the roof. | {"t":29975320,"who":["earl"],"k":"night","w":"clear"}
 23:45 | Earl wrote something down, looked at Gary's Hot Dogs, and crossed it out. | {"t":29975325,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"clear"}
 23:50 | Linda turned the pillow over to the cold side. Best moment of the week. | {"t":29975330,"who":["linda"],"k":"night","w":"clear"}
+23:55 | Officer Dan can't sleep and has reorganized every sock by important. | {"t":29975335,"who":["officer-dan"],"k":"night","w":"clear"}
