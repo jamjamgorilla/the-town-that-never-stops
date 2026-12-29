@@ -23,3 +23,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:21 | Earl is at Town Hall. Town Hall is closed. | {"t":29975481,"at":"town-hall","who":["earl"],"k":"night","mv":{"earl":"town-hall"},"w":"rain"}
 02:22 | A possum tried the door at Hank's Farm. Then the window. Then it knocked. | {"t":29975482,"at":"hank-s-farm","k":"night","w":"rain"}
 02:23 | Gladys sat up, said "never trust a quiet goose", and went back to sleep. | {"t":29975483,"who":["gladys"],"k":"night","w":"rain"}
+02:24 | A car drove through town slowly, changed its mind, and drove back. | {"t":29975484,"at":"elm-house","k":"night","w":"rain"}
