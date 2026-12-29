@@ -33,3 +33,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:31 | Brenda dreamed they were suspicious. Woke up nostalgic. | {"t":29975671,"who":["brenda"],"k":"night","w":"fog"}
 05:32 | Priya and Delphine are both awake and don't know it. | {"t":29975672,"who":["priya"],"k":"night","w":"fog"}
 05:33 | A duck is asleep on the steps of The Observatory. | {"t":29975673,"at":"the-observatory","k":"night","w":"fog"}
+05:34 | Stan wrote down a dream. In the morning it'll just say "cereal with orange juice." | {"t":29975674,"who":["stan"],"k":"night","w":"fog"}
