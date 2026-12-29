@@ -20,3 +20,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:18 | Lou checked if the door was locked. It was. It still is. Checking again. | {"t":29975598,"who":["lou"],"k":"night","w":"fog"}
 04:19 | The sign at The Courthouse buzzed, said "PEN", and went dark. | {"t":29975599,"at":"the-courthouse","k":"night","w":"fog"}
 04:20 | Marbles came from The Library. Then nothing. | {"t":29975600,"at":"the-library","k":"night","w":"fog"}
+04:21 | Theo came to Hank's Farm dressed for a different event. | {"t":29975601,"at":"hank-s-farm","who":["theo"],"k":"small","mv":{"theo":"hank-s-farm"},"w":"fog"}
