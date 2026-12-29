@@ -2,3 +2,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:00 | Rocco tipped Lorraine's Ice Cream in buttons. | {"t":29975700,"at":"lorraine-s-ice-cream","who":["rocco"],"k":"small","mv":{"rocco":"lorraine-s-ice-cream"},"w":"fog"}
 06:01 | Dizzy told Gladys "we need to talk", then forgot about what. | {"t":29975701,"at":"the-library","who":["dizzy","gladys"],"k":"small","mv":{"dizzy":"the-library","gladys":"the-library"},"w":"fog"}
 06:02 | Earl returned something to Mo's Garage that was never from Mo's Garage. | {"t":29975702,"at":"mo-s-garage","who":["earl"],"k":"small","mv":{"earl":"mo-s-garage"},"w":"fog"}
+06:03 | Gary made a sandcastle at Hank's Farm. There's no sand there. | {"t":29975703,"at":"hank-s-farm","who":["gary"],"k":"small","mv":{"gary":"hank-s-farm"},"w":"fog"}
