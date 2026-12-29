@@ -54,3 +54,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:52 | Claude is asleep with one eye open. The other one is the problem. | {"t":29975572,"who":["claude"],"k":"night","w":"fog"}
 03:53 | Earl opened a door at The Observatory that nobody has seen before. Closed it. | {"t":29975573,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"fog"}
 03:54 | Juniper woke up, checked the fridge, and went back to bed disappointed. | {"t":29975574,"who":["juniper"],"k":"night","w":"fog"}
+03:55 | Juniper tried counting sheep and got a crow. | {"t":29975575,"who":["juniper"],"k":"night","w":"fog"}
