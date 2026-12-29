@@ -50,3 +50,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","du
 11:48 | Lou rang the little bell at Town Hall and ran. | {"t":29976048,"at":"town-hall","who":["lou"],"k":"small","mv":{"priya":"mo-s-garage","dizzy":"mo-s-garage","lou":"town-hall"},"w":"rain"}
 11:49 | Mo returned something to Mo's Garage that was never from Mo's Garage. | {"t":29976049,"at":"mo-s-garage","who":["mo"],"k":"small","mv":{"mo":"mo-s-garage","james":"gary-s-hot-dogs"},"w":"rain"}
 11:50 | Theo is carrying one shoe. It isn't theirs. | {"t":29976050,"at":"mo-s-garage","who":["theo"],"k":"small","mv":{"walt":"suds-laundromat","juniper":"mo-s-garage","theo":"mo-s-garage"},"w":"rain"}
+11:51 | Pickles got banned from The Library, apologized, and got un-banned. | {"t":29976051,"at":"the-library","who":["pickles"],"k":"small","mv":{"walt":"the-hospital","gary":"town-hall","pickles":"the-library"},"w":"rain"}
