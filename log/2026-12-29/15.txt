@@ -42,3 +42,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","duc
 10:40 | Beatrix tripped over nothing and blamed Lorraine. | {"t":29975980,"at":"the-bank","who":["beatrix","lorraine"],"k":"small","mv":{"bucky":"town-hall","roxy":"gary-s-hot-dogs"},"w":"clear"}
 10:41 | Juniper bet Theo five bucks that a crow could read. Theo is five bucks richer. | {"t":29975981,"at":"the-school","who":["juniper","theo"],"k":"small","mv":{"dizzy":"the-bank","otis":"the-fire-station","theo":"the-school"},"w":"clear"}
 10:42 | Marge is trying to return fried rice without a receipt. | {"t":29975982,"at":"steve-s-bakery","who":["marge"],"k":"small","mv":{"mrs-crumb":"the-park","marge":"steve-s-bakery"},"w":"clear"}
+10:43 | Ferris skipped a rock at Duck Pond. It skipped back. | {"t":29975983,"at":"duck-pond","who":["ferris"],"k":"small","mv":{"doris":"steve-s-bakery","mo":"the-park","ferris":"duck-pond"},"w":"clear"}
