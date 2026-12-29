@@ -51,3 +51,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:49 | Mrs. Crumb ate a mystery sandwich in the dark at 100 percent speed. | {"t":29975569,"who":["mrs-crumb"],"k":"night","mv":{"bucky":"hazel-house"},"w":"fog"}
 03:50 | Ferris rolled over and is now fully off the bed. | {"t":29975570,"who":["ferris"],"k":"night","w":"fog"}
 03:51 | Every streetlight went off for one second. Then they came back. | {"t":29975571,"at":"willow-house","k":"night","w":"fog"}
+03:52 | Claude is asleep with one eye open. The other one is the problem. | {"t":29975572,"who":["claude"],"k":"night","w":"fog"}
