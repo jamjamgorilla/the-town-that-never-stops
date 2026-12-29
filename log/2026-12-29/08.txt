@@ -9,3 +9,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:07 | The moon came out over The Observatory for exactly one minute. | {"t":29975527,"at":"the-observatory","k":"night","w":"rain"}
 03:08 | Harold is snoring. Mo can hear it from across town. | {"t":29975528,"who":["harold"],"k":"night","w":"rain"}
 03:09 | Marge turned the pillow over to the cold side. Best moment of the week. | {"t":29975529,"who":["marge"],"k":"night","w":"rain"}
+03:10 | Earl is at Hank's Farm. Hank's Farm is closed. | {"t":29975530,"at":"hank-s-farm","who":["earl"],"k":"night","mv":{"earl":"hank-s-farm"},"w":"rain"}
