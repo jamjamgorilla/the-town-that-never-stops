@@ -13,3 +13,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:11 | Delphine told Brenda that the clock tower runs on soup. Brenda already knew. | {"t":29975411,"at":"the-courthouse","who":["delphine","brenda"],"k":"small","mv":{"delphine":"the-courthouse","brenda":"the-courthouse"},"w":"clear"}
 01:12 | Pickles is awake thinking about something they said in 2009. | {"t":29975412,"who":["pickles"],"k":"night","mv":{"earl":"the-diner"},"w":"clear"}
 01:13 | Linda thanked Hank for something somebody else did. Hank took it. | {"t":29975413,"at":"the-bank","who":["linda","hank"],"k":"small","mv":{"linda":"the-bank","hank":"the-bank"},"w":"clear"}
+01:14 | The clock at The Fire Station struck thirteen. Everyone let it. | {"t":29975414,"at":"the-fire-station","k":"night","w":"clear"}
