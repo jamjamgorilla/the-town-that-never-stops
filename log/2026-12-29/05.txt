@@ -10,3 +10,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:08 | Nurse Kim dreamed about Marge. In the dream, Marge owed them nine dollars. | {"t":29975348,"who":["nurse-kim"],"k":"night","w":"clear"}
 00:09 | Earl opened a door at The School that nobody has seen before. Closed it. | {"t":29975349,"at":"the-school","who":["earl"],"k":"night","mv":{"hank":"cedar-house","earl":"the-school"},"w":"clear"}
 00:10 | Juniper checked if the door was locked. It was. It still is. Checking again. | {"t":29975350,"who":["juniper"],"k":"night","w":"clear"}
+00:11 | Priya wrote down a dream. In the morning it'll just say "a bun with no hot dog." | {"t":29975351,"who":["priya"],"k":"night","w":"clear"}
