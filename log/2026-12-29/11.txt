@@ -5,3 +5,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:03 | Gary made a sandcastle at Hank's Farm. There's no sand there. | {"t":29975703,"at":"hank-s-farm","who":["gary"],"k":"small","mv":{"gary":"hank-s-farm"},"w":"fog"}
 06:04 | Walt asked The Fire Station for the wifi password and got a life story. | {"t":29975704,"at":"the-fire-station","who":["walt"],"k":"small","mv":{"walt":"the-fire-station"},"w":"fog"}
 06:05 | Rocco made Earl promise not to tell. Earl told Lorraine's Ice Cream. | {"t":29975705,"at":"lorraine-s-ice-cream","who":["rocco","earl"],"k":"small","mv":{"earl":"lorraine-s-ice-cream"},"w":"fog"}
+06:06 | Lorraine found a note that says "bees have meetings." It's in their own handwriting. | {"t":29975706,"at":"gary-s-hot-dogs","who":["lorraine"],"k":"small","mv":{"walt":"pine-house","lorraine":"gary-s-hot-dogs"},"w":"fog"}
