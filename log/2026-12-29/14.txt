@@ -20,3 +20,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","th
 09:18 | Dizzy asked Gary for help. Gary said "it's a long story." | {"t":29975898,"at":"gary-s-hot-dogs","who":["gary","dizzy"],"k":"small","mv":{"stan":"gary-s-hot-dogs","gladys":"the-hospital"},"w":"clear"}
 09:19 | Stan proposed a toast at Lorraine's Ice Cream, to toast. | {"t":29975899,"at":"lorraine-s-ice-cream","who":["stan"],"k":"small","mv":{"otis":"suds-laundromat","stan":"lorraine-s-ice-cream"},"w":"clear"}
 09:20 | Rocco took a picture of Mo's Garage. It's mostly thumb. | {"t":29975900,"at":"mo-s-garage","who":["rocco"],"k":"small","mv":{"harold":"the-diner","agnes":"the-fire-station"},"w":"clear"}
+09:21 | Beatrix beat Nurse Kim at rock paper scissors, nine to nothing. | {"t":29975901,"at":"the-park","who":["beatrix","nurse-kim"],"k":"small","mv":{"lou":"gary-s-hot-dogs","otis":"the-bank","nurse-kim":"the-park"},"w":"clear"}
