@@ -45,3 +45,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:43 | Earl said "not yet" to Suds Laundromat and left. | {"t":29975563,"at":"suds-laundromat","who":["earl"],"k":"night","mv":{"earl":"suds-laundromat"},"w":"fog"}
 03:44 | A chicken looked at the moon for a long time. | {"t":29975564,"at":"birch-house","k":"night","w":"fog"}
 03:45 | A possum tried the door at Gary's Hot Dogs. Then the window. Then it knocked. | {"t":29975565,"at":"gary-s-hot-dogs","k":"night","w":"fog"}
+03:46 | Harold dreamed that the inventor of stairs knew their password. | {"t":29975566,"who":["harold"],"k":"night","w":"fog"}
