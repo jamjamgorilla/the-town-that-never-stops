@@ -33,3 +33,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ob
 18:31 | Fern returned something to Mo's Garage that was never from Mo's Garage. | {"t":29976451,"at":"mo-s-garage","who":["fern"],"k":"small","mv":{"agnes":"steve-s-bakery","fern":"mo-s-garage"},"w":"clouds"}
 18:32 | Pickles laughed at something from last week. | {"t":29976452,"at":"suds-laundromat","who":["pickles"],"k":"small","mv":{"fern":"gary-s-hot-dogs"},"w":"clouds"}
 18:33 | Rocco gave Theo a compliment by accident. | {"t":29976453,"at":"the-park","who":["rocco","theo"],"k":"small","mv":{"priya":"gary-s-hot-dogs","rocco":"the-park","theo":"the-park"},"w":"clouds"}
+18:34 | Otis skipped a rock at Duck Pond. It skipped back. | {"t":29976454,"at":"duck-pond","who":["otis"],"k":"small","mv":{"dizzy":"lorraine-s-ice-cream","otis":"duck-pond"},"w":"clouds"}
