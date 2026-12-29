@@ -27,3 +27,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:25 | Beatrix got up for water and stepped on something. The town heard about it. | {"t":29975665,"who":["beatrix"],"k":"night","w":"fog"}
 05:26 | Two crows had a meeting outside The Diner. | {"t":29975666,"at":"the-diner","k":"night","w":"fog"}
 05:27 | Gladys is snoring. Fern can hear it from across town. | {"t":29975667,"who":["gladys"],"k":"night","w":"fog"}
+05:28 | Nurse Kim texted Earl "you up?" by mistake. Earl was up. | {"t":29975668,"who":["nurse-kim"],"k":"night","w":"fog"}
