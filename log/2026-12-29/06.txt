@@ -18,3 +18,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:16 | Every streetlight went off for one second. Then they came back. | {"t":29975416,"at":"elm-house","k":"night","mv":{"hank":"cedar-house"},"w":"clear"}
 01:17 | Pickles fell asleep with the TV on. The TV is watching Pickles now. | {"t":29975417,"who":["pickles"],"k":"night","w":"clear"}
 01:18 | Lorraine dreamed that a king with no kingdom won an argument. | {"t":29975418,"who":["lorraine"],"k":"night","w":"clear"}
+01:19 | A leaf blew all the way from The Hospital to somewhere better. | {"t":29975419,"at":"the-hospital","k":"night","w":"clear"}
