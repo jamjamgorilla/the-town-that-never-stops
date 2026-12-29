@@ -12,3 +12,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:10 | Beatrix dreamed that forty identical dogs wouldn't stop clapping. | {"t":29975470,"who":["beatrix"],"k":"night","w":"rain"}
 02:11 | The light at Duck Pond flickered twice. Nobody was there to see it. | {"t":29975471,"at":"duck-pond","k":"night","w":"rain"}
 02:12 | Earl opened a door at The Hospital that nobody has seen before. Closed it. | {"t":29975472,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"rain"}
+02:13 | Harold turned the pillow over to the cold side. Best moment of the week. | {"t":29975473,"who":["harold"],"k":"night","w":"rain"}
