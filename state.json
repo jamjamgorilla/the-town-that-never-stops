@@ -1,6 +1,6 @@
 {
-"clock": 29975393,
-"count": 65,
+"clock": 29975403,
+"count": 75,
 "people": {
 "gary": {
 "n": "Gary",
@@ -871,46 +871,6 @@
 "weather": "clear",
 "boss": "james",
 "news": [
-[
-"Agnes moved into town. Agnes is a night baker. So far: hums at the dough.",
-"walnut-house"
-],
-[
-"Rocco moved into town. Rocco trains pigeons. So far: the pigeons train back.",
-"hazel-house"
-],
-[
-"Penny moved into town. Penny counts change for fun. So far: is always one short.",
-"spruce-house"
-],
-[
-"Harold moved into town. Harold reviews benches. So far: gives everything four stars.",
-"walnut-house"
-],
-[
-"Delphine moved into town. Delphine paints tiny portraits of ducks. So far: the ducks don't pay.",
-"hazel-house"
-],
-[
-"Stan moved into town. Stan is a retired lifeguard. So far: still yells no running.",
-"spruce-house"
-],
-[
-"Moira moved into town. Moira writes mystery novels. So far: gives away the ending.",
-"walnut-house"
-],
-[
-"Bucky moved into town. Bucky digs holes. So far: fills most of them.",
-"hazel-house"
-],
-[
-"Lorraine moved into town. Lorraine drives the ice cream truck. So far: only at dawn.",
-"spruce-house"
-],
-[
-"Ferris moved into town. Ferris builds very small bridges. So far: nobody has crossed one.",
-"walnut-house"
-],
 [
 "Gladys moved into town. Gladys is a wrestling champion. So far: knits between rounds.",
 "cedar-house"

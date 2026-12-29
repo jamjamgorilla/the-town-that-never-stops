@@ -5,15 +5,16 @@ A little town that runs by itself, even when nobody's looking. **Every single th
 **[Watch the town](https://jamjamgorilla.github.io/the-town-that-never-stops/)**, or just scroll through the [commits](https://github.com/jamjamgorilla/the-town-that-never-stops/commits/main). They read like a diary.
 
 <!-- now -->
-**65** things have happened so far. **41** people, **27** places. Mayor: **James**.
+**75** things have happened so far. **41** people, **27** places. Mayor: **James**.
 
 ### Latest big news
 
-- **Dec 29, 12:45 AM** James moved into town. James is the mayor. So far: funny, and knows it.
-- **Dec 29, 12:50 AM** Lorraine's Ice Cream is brand new in town, and people are already lined up outside.
-- **Dec 29, 12:51 AM** The Observatory is brand new in town, and people are already lined up outside.
 - **Dec 29, 12:52 AM** Brenda moved into town. Brenda runs the soup club. So far: nobody has seen the soup.
 - **Dec 29, 12:53 AM** Chuck moved into town. Chuck sells ladders door to door. So far: is afraid of heights.
+- **Dec 29, 01:00 AM** Moira moved into town. Moira writes mystery novels. So far: gives away the ending.
+- **Dec 29, 01:01 AM** Bucky moved into town. Bucky digs holes. So far: fills most of them.
+- **Dec 29, 01:02 AM** Lorraine moved into town. Lorraine drives the ice cream truck. So far: only at dawn.
+- **Dec 29, 01:03 AM** Ferris moved into town. Ferris builds very small bridges. So far: nobody has crossed one.
 <!-- now -->
 
 ## How it works
