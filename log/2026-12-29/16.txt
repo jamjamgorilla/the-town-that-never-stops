@@ -42,3 +42,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","du
 11:40 | Priya got recognized as "the one who is a lawyer" and signed a napkin. | {"t":29976040,"at":"the-library","who":["priya"],"k":"small","mv":{"walt":"the-hospital","bucky":"the-hospital","priya":"the-library"},"w":"rain"}
 11:41 | Ferris wrote a strongly worded letter to a possum. | {"t":29976041,"at":"the-hospital","who":["ferris"],"k":"small","mv":{"doris":"town-hall"},"w":"rain"}
 11:42 | Roxy yelled at the rain. It rained harder. | {"t":29976042,"at":"the-school","who":["roxy"],"k":"small","mv":{"lou":"steve-s-bakery","roxy":"the-school"},"w":"rain"}
+11:43 | Officer Dan tripped over nothing and blamed Penny. | {"t":29976043,"at":"the-observatory","who":["officer-dan","penny"],"k":"small","mv":{"hank":"the-courthouse","bucky":"the-fire-station","officer-dan":"the-observatory","penny":"the-observatory"},"w":"rain"}
