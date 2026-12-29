@@ -42,3 +42,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:40 | Officer Dan just remembered they left a bun with no hot dog at The School. | {"t":29975620,"who":["officer-dan"],"k":"night","w":"fog"}
 04:41 | Lorraine dreamed that their third grade teacher was driving the bus. | {"t":29975621,"who":["lorraine"],"k":"night","w":"fog"}
 04:42 | Gary woke up at the best part: a horse in a suit finally owed them nine dollars. | {"t":29975622,"who":["gary"],"k":"night","w":"fog"}
+04:43 | The raccoon came back for the change. | {"t":29975623,"at":"the-fire-station","k":"raccoon","fx":"raccoon","w":"fog"}
