@@ -49,3 +49,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:47 | Delphine texted Theo "you up?" by mistake. Theo was up. | {"t":29975507,"who":["delphine"],"k":"night","w":"rain"}
 02:48 | The wind moved a chair outside The Arcade. It looks better there. | {"t":29975508,"at":"the-arcade","k":"night","mv":{"lorraine":"spruce-house"},"w":"rain"}
 02:49 | Earl is carrying a ladder away from The Hospital. They arrived without one. | {"t":29975509,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"rain"}
+02:50 | Quiet. Even the seagulls are asleep. | {"t":29975510,"at":"spruce-house","k":"night","w":"rain"}
