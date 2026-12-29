@@ -47,3 +47,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:45 | Somebody is playing pottery music far away. Nobody knows what that means. | {"t":29975625,"at":"spruce-house","k":"night","w":"fog"}
 04:46 | Small Steve is asleep with one eye open. The other one is the problem. | {"t":29975626,"who":["small-steve"],"k":"night","w":"fog"}
 04:47 | Lorraine tried counting sheep and got a possum. | {"t":29975627,"who":["lorraine"],"k":"night","w":"fog"}
+04:48 | A car drove through town slowly, changed its mind, and drove back. | {"t":29975628,"at":"maple-house","k":"night","w":"fog"}
