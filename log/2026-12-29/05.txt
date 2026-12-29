@@ -30,3 +30,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:28 | A seagull is asleep on the steps of The Arcade. | {"t":29975368,"at":"the-arcade","k":"night","mv":{"coach-reggie":"birch-house"},"w":"clear"}
 00:29 | Pickles heard one clap outside and decided it was none of their business. | {"t":29975369,"who":["pickles"],"k":"night","w":"clear"}
 00:30 | The sign at The Courthouse buzzed, said "PEN", and went dark. | {"t":29975370,"at":"the-courthouse","k":"night","w":"clear"}
+00:31 | Beatrix is practicing tap dancing in the dark. The neighbors know. | {"t":29975371,"who":["beatrix"],"k":"night","w":"clear"}
