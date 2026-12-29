@@ -50,3 +50,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","town-h
 15:48 | Linda got into a staring contest with a crow. The crow won. | {"t":29976288,"at":"lorraine-s-ice-cream","who":["linda"],"k":"small","mv":{"linda":"lorraine-s-ice-cream"},"w":"rain"}
 15:49 | Earl told Linda "we need to talk", then forgot about what. | {"t":29976289,"at":"the-observatory","who":["earl","linda"],"k":"small","mv":{"lou":"duck-pond","nurse-kim":"the-courthouse","linda":"the-observatory"},"w":"rain"}
 15:50 | Pickles asked Duck Pond how it was doing. It rippled. | {"t":29976290,"at":"duck-pond","who":["pickles"],"k":"small","mv":{"nurse-kim":"lorraine-s-ice-cream","hank":"suds-laundromat"},"w":"rain"}
+15:51 | Claude told Ferris that the pigeons work for somebody. Ferris already knew. | {"t":29976291,"at":"the-courthouse","who":["claude","ferris"],"k":"small","mv":{"rocco":"hank-s-farm","claude":"the-courthouse","ferris":"the-courthouse"},"w":"rain"}
