@@ -22,3 +22,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-ob
 16:20 | Marge and Agnes are sharing one umbrella and both are wet. | {"t":29976320,"at":"town-hall","who":["marge","agnes"],"k":"small","mv":{"wendell":"the-courthouse","priya":"the-park","marge":"town-hall"},"w":"rain"}
 16:21 | A goat followed Otis all the way to The School. | {"t":29976321,"at":"the-school","who":["otis"],"k":"small","mv":{"penny":"steve-s-bakery"},"w":"rain"}
 16:22 | Dizzy tipped Gary's Hot Dogs in buttons. | {"t":29976322,"at":"gary-s-hot-dogs","who":["dizzy"],"k":"small","mv":{"doris":"the-park","wendell":"lorraine-s-ice-cream","dizzy":"gary-s-hot-dogs"},"w":"rain"}
+16:23 | Pickles started a slow clap for Otis. It stayed slow. | {"t":29976323,"at":"duck-pond","who":["pickles","otis"],"k":"small","mv":{"dizzy":"hank-s-farm","james":"lorraine-s-ice-cream","otis":"duck-pond"},"w":"rain"}
