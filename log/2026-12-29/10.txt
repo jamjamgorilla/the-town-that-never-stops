@@ -16,3 +16,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:14 | The vending machine near Duck Pond hummed a song. | {"t":29975654,"at":"duck-pond","k":"night","w":"fog"}
 05:15 | Earl walked past The Courthouse, nodded at nothing, and kept going. | {"t":29975655,"at":"the-courthouse","who":["earl"],"k":"night","mv":{"earl":"the-courthouse"},"w":"fog"}
 05:16 | A cat tried the door at The Diner. Then the window. Then it knocked. | {"t":29975656,"at":"the-diner","k":"night","w":"fog"}
+05:17 | Earl ate ice cream in the rain on a bench and checked the time every ten seconds. | {"t":29975657,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"fog"}
