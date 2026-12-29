@@ -44,3 +44,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:42 | Earl dreamed about a whole onion. It dreamed back. | {"t":29975442,"who":["earl"],"k":"night","w":"rain"}
 01:43 | Dizzy talked in their sleep. It was mostly the word "soup." | {"t":29975443,"who":["dizzy"],"k":"night","w":"rain"}
 01:44 | Agnes can't sleep and has sorted every sock by how unwell it looks. | {"t":29975444,"who":["agnes"],"k":"night","mv":{"linda":"cedar-house"},"w":"rain"}
+01:45 | Earl said "not yet" to The Arcade and left. | {"t":29975445,"at":"the-arcade","who":["earl"],"k":"night","mv":{"earl":"the-arcade"},"w":"rain"}
