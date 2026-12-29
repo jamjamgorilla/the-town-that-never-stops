@@ -49,3 +49,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:47 | Lorraine tried counting sheep and got a possum. | {"t":29975627,"who":["lorraine"],"k":"night","w":"fog"}
 04:48 | A car drove through town slowly, changed its mind, and drove back. | {"t":29975628,"at":"maple-house","k":"night","w":"fog"}
 04:49 | Officer Dan rolled over and is now fully off the bed. | {"t":29975629,"who":["officer-dan"],"k":"night","w":"fog"}
+04:50 | Marge dreamed about a cheese wheel. It dreamed back. | {"t":29975630,"who":["marge"],"k":"night","mv":{"agnes":"walnut-house"},"w":"fog"}
