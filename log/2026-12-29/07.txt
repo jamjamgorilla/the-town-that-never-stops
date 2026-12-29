@@ -18,3 +18,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:16 | A shopping cart rolled past The Arcade on its own. | {"t":29975476,"at":"the-arcade","k":"night","w":"rain"}
 02:17 | Chuck got a splinter from a handshake. | {"t":29975477,"at":"the-observatory","who":["chuck"],"k":"small","mv":{"chuck":"the-observatory"},"w":"rain"}
 02:18 | Somebody left the door at Town Hall open. The stray dog is inside. | {"t":29975478,"at":"town-hall","k":"night","w":"rain"}
+02:19 | Nurse Kim set nine alarms and turned off all of them in advance. | {"t":29975479,"who":["nurse-kim"],"k":"night","mv":{"earl":"the-observatory","juniper":"willow-house"},"w":"rain"}
