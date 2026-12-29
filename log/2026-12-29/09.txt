@@ -57,3 +57,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:55 | Gary is winning an argument with Beatrix in the shower. | {"t":29975635,"who":["gary"],"k":"night","w":"fog"}
 04:56 | Small Steve dreamed about Moira. In the dream, Moira had their face. | {"t":29975636,"who":["small-steve"],"k":"night","w":"fog"}
 04:57 | Lorraine can't sleep and has sorted every sock by how electric it looks. | {"t":29975637,"who":["lorraine"],"k":"night","w":"fog"}
+04:58 | A leaf blew all the way from The Hospital to somewhere better. | {"t":29975638,"at":"the-hospital","k":"night","w":"fog"}
