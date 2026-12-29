@@ -52,3 +52,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:50 | Marge dreamed about a cheese wheel. It dreamed back. | {"t":29975630,"who":["marge"],"k":"night","mv":{"agnes":"walnut-house"},"w":"fog"}
 04:51 | Gladys ate nachos in the dark at 100 percent speed. | {"t":29975631,"who":["gladys"],"k":"night","w":"fog"}
 04:52 | Lorraine set nine alarms and turned off all of them in advance. | {"t":29975632,"who":["lorraine"],"k":"night","w":"fog"}
+04:53 | Somebody left the door at Lorraine's Ice Cream open. The goat is inside. | {"t":29975633,"at":"lorraine-s-ice-cream","k":"night","mv":{"wendell":"maple-house"},"w":"fog"}
