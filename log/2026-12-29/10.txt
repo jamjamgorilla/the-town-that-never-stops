@@ -8,3 +8,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:06 | Earl waved up at the roof of Gary's Hot Dogs. Something waved back. | {"t":29975646,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"fog"}
 05:07 | Earl is at Steve's Bakery. Steve's Bakery is closed. | {"t":29975647,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"fog"}
 05:08 | The light at The Hospital flickered twice. Nobody was there to see it. | {"t":29975648,"at":"the-hospital","k":"night","w":"fog"}
+05:09 | Beatrix is looking out the window at a frog. The frog is looking in. | {"t":29975649,"who":["beatrix"],"k":"night","w":"fog"}
