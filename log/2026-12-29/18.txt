@@ -17,3 +17,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:15 | Penny has decided to only walk in straight lines today. | {"t":29976135,"at":"the-courthouse","who":["penny"],"k":"small","mv":{"penny":"the-courthouse"},"w":"rain"}
 13:16 | Roxy yelled at the rain. It rained harder. | {"t":29976136,"at":"mo-s-garage","who":["roxy"],"k":"small","mv":{"doris":"lorraine-s-ice-cream","roxy":"mo-s-garage"},"w":"rain"}
 13:17 | Theo counted the windows at Steve's Bakery twice and got two answers. | {"t":29976137,"at":"steve-s-bakery","who":["theo"],"k":"small","mv":{"gladys":"steve-s-bakery"},"w":"rain"}
+13:18 | Bucky drew a picture of Wendell. Wendell asked why there's a tail. | {"t":29976138,"at":"gary-s-hot-dogs","who":["bucky","wendell"],"k":"small","mv":{"coach-reggie":"steve-s-bakery","brenda":"gary-s-hot-dogs","wendell":"gary-s-hot-dogs"},"w":"rain"}
