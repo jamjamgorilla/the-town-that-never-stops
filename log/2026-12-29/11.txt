@@ -25,3 +25,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:23 | Pickles walked into The Park, forgot why, and left. | {"t":29975723,"at":"the-park","who":["pickles"],"k":"small","w":"fog"}
 06:24 | Claude said "you too" when nobody had said anything. | {"t":29975724,"at":"lorraine-s-ice-cream","who":["claude"],"k":"small","w":"fog"}
 06:25 | Walt pressed every button at The Arcade. | {"t":29975725,"at":"the-arcade","who":["walt"],"k":"small","mv":{"walt":"the-arcade"},"w":"fog"}
+06:26 | Mrs. Crumb asked Duck Pond how it was doing. It rippled. | {"t":29975726,"at":"duck-pond","who":["mrs-crumb"],"k":"small","mv":{"mrs-crumb":"duck-pond"},"w":"fog"}
