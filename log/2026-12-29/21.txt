@@ -33,3 +33,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-ob
 16:31 | Gary made a sandcastle at Duck Pond. There's no sand there. | {"t":29976331,"at":"duck-pond","who":["gary"],"k":"small","mv":{"officer-dan":"the-hospital","mrs-crumb":"the-school"},"w":"rain"}
 16:32 | Nurse Kim sneezed so loud that The Park went quiet. | {"t":29976332,"at":"the-park","who":["nurse-kim"],"k":"small","mv":{"walt":"gary-s-hot-dogs","claude":"hank-s-farm"},"w":"rain"}
 16:33 | Fern sold Agnes a map of Gary's Hot Dogs. It's a drawing of a door. | {"t":29976333,"at":"gary-s-hot-dogs","who":["fern","agnes"],"k":"small","mv":{"coach-reggie":"the-hospital","mo":"the-fire-station","agnes":"gary-s-hot-dogs"},"w":"rain"}
+16:34 | Dizzy got recognized as "the one who plays the trumpet" and signed a napkin. | {"t":29976334,"at":"duck-pond","who":["dizzy"],"k":"small","mv":{"dizzy":"duck-pond","small-steve":"the-bank"},"w":"rain"}
