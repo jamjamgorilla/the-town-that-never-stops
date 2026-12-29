@@ -85,7 +85,7 @@ function addRow(e) {
 }
 
 // --- Playing ---
-let playing = 0;
+let playing = 0, pace = 1900;
 async function start(m) {
   const turn = ++playing; mode = m; $("live").setAttribute("aria-pressed", m === "live"); $("day").setAttribute("aria-pressed", m === "day");
   $("clock").textContent = "Finding the town..."; moments = [];
@@ -97,7 +97,8 @@ async function start(m) {
   late = 70; if (m === "live" && all.length && all[0].t > target) late = Date.now() / 6e4 - all[0].t;   // a brand new town: start at its first moment
   let k = 0;
   if (m === "live") { const due = all.filter(e => e.t <= target).length; while (k < due - 6) happen(all[k++], true); }
-  moments = all.slice(k); if (!follow || !moments.length) fit(); $("num").textContent = count.toLocaleString("en-US"); nextAt = 0;
+  moments = all.slice(k); pace = Math.max(300, Math.min(1900, 54e4 / (moments.length || 1)));   // a whole day takes about ten minutes
+  if (!follow || !moments.length) fit(); $("num").textContent = count.toLocaleString("en-US"); nextAt = 0;
 }
 async function more() {                // look for new commits
   if (mode !== "live") return; const turn = playing, last = moments.length ? moments[moments.length - 1].t : clock;
@@ -108,7 +109,7 @@ function play(now) {
   if (!moments.length || now < nextAt) return;
   const live = mode === "live", due = Date.now() / 6e4 - late, e = moments[0];
   if (live && e.t > due) return;
-  moments.shift(); happen(e); nextAt = now + (live ? 5200 : e.big ? 4200 : 1900);
+  moments.shift(); happen(e); nextAt = now + (live ? 5200 : e.big ? 4200 : pace);
   if (!moments.length && !live) start("live").catch(oops);
 }
 function oops(e) { console.warn(e); $("clock").textContent = "The town isn't answering. Trying again in a minute."; setTimeout(() => start("live").catch(oops), 6e4); }
