@@ -2,3 +2,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-ob
 16:00 | Lou asked a turtle for advice and seems happy with it. | {"t":29976300,"at":"the-library","who":["lou"],"k":"small","mv":{"brenda":"hank-s-farm","nurse-kim":"the-fire-station","lou":"the-library"},"w":"rain"}
 16:01 | Linda returned something to Mo's Garage that was never from Mo's Garage. | {"t":29976301,"at":"mo-s-garage","who":["linda"],"k":"small","mv":{"moira":"duck-pond","otis":"the-park","linda":"mo-s-garage"},"w":"rain"}
 16:02 | Big Steve is allergic to The Fire Station now, apparently. | {"t":29976302,"at":"the-fire-station","who":["big-steve"],"k":"small","mv":{"roxy":"duck-pond"},"w":"rain"}
+16:03 | Dizzy did a very slow lap around The Observatory. | {"t":29976303,"at":"the-observatory","who":["dizzy"],"k":"small","mv":{"lorraine":"lorraine-s-ice-cream"},"w":"rain"}
