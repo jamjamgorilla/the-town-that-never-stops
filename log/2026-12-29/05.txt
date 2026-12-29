@@ -38,3 +38,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:36 | Doris called Claude about a hot dog with no bun. It couldn't wait. | {"t":29975376,"who":["doris"],"k":"night","w":"clear"}
 00:37 | A stray dog looked at the moon for a long time. | {"t":29975377,"at":"willow-house","k":"night","w":"clear"}
 00:38 | Fern is snoring. Lou can hear it from across town. | {"t":29975378,"who":["fern"],"k":"night","w":"clear"}
+00:39 | Earl waved up at the roof of The School. Something waved back. | {"t":29975379,"at":"the-school","who":["earl"],"k":"night","w":"clear"}
