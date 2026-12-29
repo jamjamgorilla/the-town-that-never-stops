@@ -23,3 +23,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","du
 11:21 | Delphine pushed a door that says pull. Then again. | {"t":29976021,"at":"suds-laundromat","who":["delphine"],"k":"small","mv":{"dizzy":"the-park","fern":"duck-pond"},"w":"clear"}
 11:22 | Mo said "never trust a quiet goose" to a full room at Hank's Farm. Silence. | {"t":29976022,"at":"hank-s-farm","who":["mo"],"k":"small","mv":{"theo":"the-bank","small-steve":"steve-s-bakery"},"w":"clear"}
 11:23 | Claude whistled the same four notes for half an hour. | {"t":29976023,"at":"the-fire-station","who":["claude"],"k":"small","mv":{"juniper":"the-hospital","big-steve":"mo-s-garage"},"w":"clear"}
+11:24 | Theo and Claude are having a contest to see who cares less. Both are losing. | {"t":29976024,"at":"the-bank","who":["theo","claude"],"k":"small","mv":{"rocco":"suds-laundromat","lou":"the-bank","claude":"the-bank"},"w":"clear"}
