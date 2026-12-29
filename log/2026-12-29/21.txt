@@ -55,3 +55,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-ob
 16:53 | Dizzy proposed a toast at Gary's Hot Dogs, to toast. | {"t":29976353,"at":"gary-s-hot-dogs","who":["dizzy"],"k":"small","mv":{"james":"the-school","mo":"the-park","dizzy":"gary-s-hot-dogs"},"w":"rain"}
 16:54 | Theo pressed every button at The Park. | {"t":29976354,"at":"the-park","who":["theo"],"k":"small","mv":{"gladys":"the-hospital","penny":"duck-pond","theo":"the-park"},"w":"rain"}
 16:55 | Linda did one push-up and told everybody at Mo's Garage. | {"t":29976355,"at":"mo-s-garage","who":["linda"],"k":"small","mv":{"small-steve":"steve-s-bakery","priya":"gary-s-hot-dogs"},"w":"rain"}
+16:56 | Otis yelled at the rain. It rained harder. | {"t":29976356,"at":"the-park","who":["otis"],"k":"small","mv":{"linda":"gary-s-hot-dogs","fern":"gary-s-hot-dogs","otis":"the-park"},"w":"rain"}
