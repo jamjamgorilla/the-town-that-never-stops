@@ -226,7 +226,7 @@ Somebody left the door at {p} open. The {animal} is inside.
 {a} sat up, said {saying}, and went back to sleep.
 {a} is practicing {hobby} in the dark. The neighbors know.
 {a} is winning an argument with {b} in the shower.
-{a} can't sleep and has reorganized every sock by {feeling}.
+{a} can't sleep and has sorted every sock by how {feeling} it looks.
 {a} checked if the door was locked. It was. It still is. Checking again.
 {a} is looking out the window at a {animal}. The {animal} is looking in.
 {a} texted {b} "you up?" by mistake. {b} was up.

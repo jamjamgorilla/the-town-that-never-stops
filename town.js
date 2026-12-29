@@ -2,7 +2,7 @@
 "use strict";
 const REPO = "jamjamgorilla/the-town-that-never-stops", LOCAL = /^(localhost|127\.)/.test(location.hostname);
 const RAW = LOCAL ? "" : `https://raw.githubusercontent.com/${REPO}/main/`, ZONE = "America/New_York";
-const LATE = 70;                       // minutes behind: the town commits an hour at a time
+let late = 70;                       // minutes behind: the town commits an hour at a time
 const $ = id => document.getElementById(id), cv = $("c"), g = cv.getContext("2d");
 const still = matchMedia("(prefers-reduced-motion:reduce)").matches;
 for (const [id, p] of [["commits", "commits/main"], ["history", "tree/main/history"], ["people", "blob/main/town/people.txt"]]) $(id).href = `https://github.com/${REPO}/${p}`;
@@ -90,10 +90,11 @@ async function start(m) {
   const turn = ++playing; mode = m; $("live").setAttribute("aria-pressed", m === "live"); $("day").setAttribute("aria-pressed", m === "day");
   $("clock").textContent = "Finding the town..."; moments = [];
   await loadState();
-  const end = state.clock, target = m === "live" ? Math.min(end, Date.now() / 6e4 - LATE) : end, from = m === "live" ? Math.min(target, end) - 60 : end - 1440;
+  const end = state.clock, target = m === "live" ? Math.min(end, Date.now() / 6e4 - late) : end, from = m === "live" ? Math.min(target, end) - 60 : end - 1440;
   const hs = await loadHours(from, end, true); if (turn !== playing) return; if (!hs.length) throw Error("no log yet");
   $("log").textContent = ""; lastDay = ""; begin(hs[0]);
   const all = hs.flatMap(h => h.list);
+  late = 70; if (m === "live" && all.length && all[0].t > target) late = Date.now() / 6e4 - all[0].t;   // a brand new town: start at its first moment
   let k = 0;
   if (m === "live") { const due = all.filter(e => e.t <= target).length; while (k < due - 6) happen(all[k++], true); }
   moments = all.slice(k); if (!follow || !moments.length) fit(); $("num").textContent = count.toLocaleString("en-US"); nextAt = 0;
@@ -105,7 +106,7 @@ async function more() {                // look for new commits
 setInterval(more, 5 * 6e4);
 function play(now) {
   if (!moments.length || now < nextAt) return;
-  const live = mode === "live", due = Date.now() / 6e4 - LATE, e = moments[0];
+  const live = mode === "live", due = Date.now() / 6e4 - late, e = moments[0];
   if (live && e.t > due) return;
   moments.shift(); happen(e); nextAt = now + (live ? 5200 : e.big ? 4200 : 1900);
   if (!moments.length && !live) start("live").catch(oops);
