@@ -6,3 +6,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:25 | A shopping cart rolled past The Park on its own. | {"t":29975305,"at":"the-park","k":"night","w":"clear"}
 23:30 | Earl paid a goat in cash. | {"t":29975310,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 23:35 | The vending machine near Hank's Farm hummed a song. | {"t":29975315,"at":"hank-s-farm","k":"night","w":"clear"}
+23:40 | Earl woke up at the best part: their own elbow finally ate the roof. | {"t":29975320,"who":["earl"],"k":"night","w":"clear"}
