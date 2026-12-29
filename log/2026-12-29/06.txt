@@ -42,3 +42,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:40 | Harold rolled over and is now fully off the bed. | {"t":29975440,"who":["harold"],"k":"night","w":"rain"}
 01:41 | The sign at Lorraine's Ice Cream buzzed, said "PEN", and went dark. | {"t":29975441,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
 01:42 | Earl dreamed about a whole onion. It dreamed back. | {"t":29975442,"who":["earl"],"k":"night","w":"rain"}
+01:43 | Dizzy talked in their sleep. It was mostly the word "soup." | {"t":29975443,"who":["dizzy"],"k":"night","w":"rain"}
