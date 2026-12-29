@@ -29,3 +29,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:27 | Penny told a stranger "every door is a maybe" and walked off. | {"t":29975727,"at":"steve-s-bakery","who":["penny"],"k":"small","mv":{"small-steve":"maple-house"},"w":"fog"}
 06:28 | Juniper filled out a form at The Bank about losing a form. | {"t":29975728,"at":"the-bank","who":["juniper"],"k":"small","mv":{"juniper":"the-bank"},"w":"fog"}
 06:29 | Small Steve and Marge did the thing where you both step the same way. Six times. | {"t":29975729,"at":"lorraine-s-ice-cream","who":["small-steve","marge"],"k":"small","mv":{"small-steve":"lorraine-s-ice-cream","marge":"lorraine-s-ice-cream"},"w":"fog"}
+06:30 | Walt set a record at The Observatory. Nobody was keeping records. | {"t":29975730,"at":"the-observatory","who":["walt"],"k":"small","mv":{"walt":"the-observatory"},"w":"fog"}
