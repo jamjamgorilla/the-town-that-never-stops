@@ -1,6 +1,6 @@
 {
-"clock": 29975340,
-"count": 12,
+"clock": 29975384,
+"count": 56,
 "people": {
 "gary": {
 "n": "Gary",
@@ -202,7 +202,7 @@
 "job": "delivers mail",
 "trait": "reads the postcards",
 "home": "maple-house",
-"at": "maple-house",
+"at": "mo-s-garage",
 "money": 50,
 "has": [],
 "look": 878078,
@@ -293,7 +293,7 @@
 "job": "works nights",
 "trait": "nobody knows what he does",
 "home": "pine-house",
-"at": "gary-s-hot-dogs",
+"at": "pine-house",
 "money": 50,
 "has": [],
 "look": 584807,
@@ -493,40 +493,116 @@
 "src": "file"
 }
 },
-"friends": {},
+"friends": {
+"otis|priya": -1
+},
 "stories": [],
 "last": {},
 "past": [],
 "used": {
 "night": [
-48,
-38,
-29,
-3,
-17,
-57,
-49,
-32,
 14,
 46,
 39,
-6
+6,
+4,
+64,
+55,
+0,
+31,
+35,
+28,
+58,
+40,
+33,
+21,
+30,
+26,
+24,
+23,
+1,
+8,
+27,
+52,
+60,
+44,
+9,
+41,
+50,
+5,
+53,
+37,
+45,
+7,
+61,
+62,
+43,
+51,
+18,
+59,
+25,
+34,
+38,
+57,
+36
 ],
 "hobby": [
-1
+1,
+9
 ],
 "dwho": [
 1,
-6
+6,
+9,
+0
 ],
 "animal": [
-6
+8,
+3,
+4,
+11,
+13,
+2,
+12,
+5,
+9
 ],
 "dwhat": [
-5
+5,
+11,
+9,
+4
 ],
 "feeling": [
-9
+9,
+12,
+4,
+2
+],
+"food": [
+10,
+5,
+16,
+13,
+4,
+24,
+12
+],
+"small": [
+65,
+9,
+46,
+23
+],
+"sound": [
+9,
+3
+],
+"rumor": [
+6
+],
+"saying": [
+6
 ]
 },
 "mayor": null,
