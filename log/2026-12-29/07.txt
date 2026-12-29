@@ -31,3 +31,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:29 | Doris tried counting sheep and got a turtle. | {"t":29975489,"who":["doris"],"k":"night","w":"rain"}
 02:30 | Penny and Gladys are both awake and don't know it. | {"t":29975490,"who":["penny"],"k":"night","mv":{"doris":"pine-house"},"w":"rain"}
 02:31 | Tobias dreamed about gas station sushi. It dreamed back. | {"t":29975491,"who":["tobias"],"k":"night","mv":{"chuck":"spruce-house"},"w":"rain"}
+02:32 | Tobias dreamed they were calm. Woke up betrayed. | {"t":29975492,"who":["tobias"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"rain"}
