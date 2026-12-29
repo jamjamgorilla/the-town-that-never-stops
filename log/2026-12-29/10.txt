@@ -41,3 +41,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:39 | Linda heard somebody whispering "no" outside and decided it was none of their business. | {"t":29975679,"who":["linda"],"k":"night","w":"fog"}
 05:40 | Somebody is playing karate music far away. Nobody knows what that means. | {"t":29975680,"at":"pine-house","k":"night","w":"fog"}
 05:41 | Wendell is allergic to Suds Laundromat now, apparently. | {"t":29975681,"at":"suds-laundromat","who":["wendell"],"k":"small","mv":{"wendell":"suds-laundromat"},"w":"fog"}
+05:42 | Earl is carrying a ladder away from The Park. They arrived without one. | {"t":29975682,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"fog"}
