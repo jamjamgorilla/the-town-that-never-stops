@@ -51,3 +51,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ob
 18:49 | Dizzy applauded a squirrel for crossing the road. | {"t":29976469,"at":"lorraine-s-ice-cream","who":["dizzy"],"k":"small","mv":{"rocco":"steve-s-bakery","linda":"gary-s-hot-dogs"},"w":"clouds"}
 18:50 | Claude is trying to return spaghetti without a receipt. | {"t":29976470,"at":"the-hospital","who":["claude"],"k":"small","mv":{"lou":"steve-s-bakery","lorraine":"steve-s-bakery","claude":"the-hospital"},"w":"clouds"}
 18:51 | Brenda and Theo carried a couch past Steve's Bakery. Neither of them owns a couch. | {"t":29976471,"at":"steve-s-bakery","who":["brenda","theo"],"k":"small","mv":{"officer-dan":"steve-s-bakery"},"w":"clouds"}
+18:52 | Coach Reggie put way too much salt on a cheese wheel and ate it out of pride. | {"t":29976472,"at":"steve-s-bakery","who":["coach-reggie"],"k":"small","mv":{"hank":"steve-s-bakery","gladys":"steve-s-bakery"},"w":"clouds"}
