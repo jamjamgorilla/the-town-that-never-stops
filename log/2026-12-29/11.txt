@@ -14,3 +14,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:12 | Coach Reggie bought a snow globe at Gary's Hot Dogs. There was no plan. | {"t":29975712,"at":"gary-s-hot-dogs","who":["coach-reggie"],"k":"small","mv":{"rocco":"hazel-house","dizzy":"maple-house","coach-reggie":"gary-s-hot-dogs"},"w":"fog"}
 06:13 | Theo fell in at Duck Pond and said it was on purpose. | {"t":29975713,"at":"duck-pond","who":["theo"],"k":"small","mv":{"theo":"duck-pond"},"w":"fog"}
 06:14 | Chuck tried to high five a street sign. | {"t":29975714,"at":"the-fire-station","who":["chuck"],"k":"small","mv":{"gary":"birch-house","chuck":"the-fire-station"},"w":"fog"}
+06:15 | Officer Dan caught Earl talking to a goose about them. | {"t":29975715,"at":"hank-s-farm","who":["earl","officer-dan"],"k":"small","mv":{"lorraine":"spruce-house","earl":"hank-s-farm","officer-dan":"hank-s-farm"},"w":"fog"}
