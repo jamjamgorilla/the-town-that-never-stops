@@ -38,3 +38,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ob
 18:36 | Hank is wearing their shirt backwards. It's been hours. | {"t":29976456,"at":"suds-laundromat","who":["hank"],"k":"small","mv":{"walt":"lorraine-s-ice-cream"},"w":"clouds"}
 18:37 | Hank gave a long speech about being somebody who is a farmer. | {"t":29976457,"at":"suds-laundromat","who":["hank"],"k":"small","mv":{"priya":"lorraine-s-ice-cream","delphine":"gary-s-hot-dogs"},"w":"clouds"}
 18:38 | Beatrix sold Rocco a map of The School. It's a drawing of a door. | {"t":29976458,"at":"the-school","who":["beatrix","rocco"],"k":"small","mv":{"rocco":"the-school"},"w":"clouds"}
+18:39 | Delphine bet Brenda five bucks that a possum could read. Brenda is five bucks richer. | {"t":29976459,"at":"steve-s-bakery","who":["delphine","brenda"],"k":"small","mv":{"fern":"lorraine-s-ice-cream","otis":"gary-s-hot-dogs","delphine":"steve-s-bakery","brenda":"steve-s-bakery"},"w":"clouds"}
