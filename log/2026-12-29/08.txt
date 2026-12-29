@@ -5,3 +5,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:03 | Earl waved up at the roof of The Courthouse. Something waved back. | {"t":29975523,"at":"the-courthouse","who":["earl"],"k":"night","mv":{"earl":"the-courthouse"},"w":"rain"}
 03:04 | Earl walked past Mo's Garage, nodded at nothing, and kept going. | {"t":29975524,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"rain"}
 03:05 | A shopping cart rolled past The Observatory on its own. | {"t":29975525,"at":"the-observatory","k":"night","w":"rain"}
+03:06 | Mo is practicing bonsai in the dark. The neighbors know. | {"t":29975526,"who":["mo"],"k":"night","w":"rain"}
