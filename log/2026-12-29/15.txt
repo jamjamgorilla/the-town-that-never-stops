@@ -47,3 +47,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","duc
 10:45 | Doris applauded a squirrel for crossing the road. | {"t":29975985,"at":"steve-s-bakery","who":["doris"],"k":"small","mv":{"big-steve":"steve-s-bakery","bucky":"the-fire-station"},"w":"clear"}
 10:46 | Doris tried to haggle at Mo's Garage and somehow paid more. | {"t":29975986,"at":"mo-s-garage","who":["doris"],"k":"small","mv":{"priya":"steve-s-bakery","dizzy":"duck-pond","doris":"mo-s-garage"},"w":"clear"}
 10:47 | Lou fixed a wobbly table at Duck Pond with toast. | {"t":29975987,"at":"duck-pond","who":["lou"],"k":"small","mv":{"roxy":"the-hospital","big-steve":"the-park","lou":"duck-pond"},"w":"clear"}
+10:48 | Mo feels unstoppable and won't say why. | {"t":29975988,"at":"the-park","who":["mo"],"k":"small","mv":{"tobias":"gary-s-hot-dogs"},"w":"clear"}
