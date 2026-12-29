@@ -40,3 +40,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:38 | A leaf blew all the way from The Bank to somewhere better. | {"t":29975498,"at":"the-bank","k":"night","w":"rain"}
 02:39 | Ferris got up for water and stepped on something. The town heard about it. | {"t":29975499,"who":["ferris"],"k":"night","w":"rain"}
 02:40 | Theo heard a splash outside and decided it was none of their business. | {"t":29975500,"who":["theo"],"k":"night","w":"rain"}
+02:41 | Two geese had a meeting outside Town Hall. | {"t":29975501,"at":"town-hall","k":"night","w":"rain"}
