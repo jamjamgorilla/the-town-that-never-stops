@@ -2,3 +2,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:05 | Somebody is playing yoga music far away. Nobody knows what that means. | {"t":29975285,"at":"pine-house","k":"night","mv":{"earl":"town-hall"},"w":"clear"}
 23:10 | Claude is winning an argument with Mrs. Crumb in the shower. | {"t":29975290,"who":["claude"],"k":"night","w":"clear"}
 23:15 | Doris is having a dream where their third grade teacher runs The Diner. | {"t":29975295,"who":["doris"],"k":"night","w":"clear"}
+23:20 | Lou is awake thinking about something they said in 2009. | {"t":29975300,"who":["lou"],"k":"night","w":"clear"}
