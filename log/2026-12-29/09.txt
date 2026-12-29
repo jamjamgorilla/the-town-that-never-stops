@@ -3,3 +3,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:01 | Roxy is awake thinking about something they said in 2009. | {"t":29975581,"who":["roxy"],"k":"night","w":"fog"}
 04:02 | The wind moved a chair outside Steve's Bakery. It looks better there. | {"t":29975582,"at":"steve-s-bakery","k":"night","w":"fog"}
 04:03 | A long, slow creak came from under The Park. | {"t":29975583,"at":"the-park","k":"night","w":"fog"}
+04:04 | Earl walked past The Diner, nodded at nothing, and kept going. | {"t":29975584,"at":"the-diner","who":["earl"],"k":"night","mv":{"earl":"the-diner"},"w":"fog"}
