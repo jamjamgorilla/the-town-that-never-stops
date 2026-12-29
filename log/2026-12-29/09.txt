@@ -17,3 +17,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:15 | Roxy talked in their sleep. It was mostly the word "soup." | {"t":29975595,"who":["roxy"],"k":"night","w":"fog"}
 04:16 | Walt dreamed they were brave. Woke up proud. | {"t":29975596,"who":["walt"],"k":"night","w":"fog"}
 04:17 | Earl ate seven pancakes on a bench and checked the time every ten seconds. | {"t":29975597,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"fog"}
+04:18 | Lou checked if the door was locked. It was. It still is. Checking again. | {"t":29975598,"who":["lou"],"k":"night","w":"fog"}
