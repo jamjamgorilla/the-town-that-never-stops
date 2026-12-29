@@ -37,3 +37,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 14:35 | Doris held the door at Duck Pond for eleven people and is now stuck there. | {"t":29976215,"at":"duck-pond","who":["doris"],"k":"small","mv":{"officer-dan":"lorraine-s-ice-cream","nurse-kim":"town-hall","doris":"duck-pond"},"w":"rain"}
 14:36 | Tobias told Theo that the laundromat never closes because it can't. Theo already knew. | {"t":29976216,"at":"the-park","who":["tobias","theo"],"k":"small","mv":{"lorraine":"the-hospital","rocco":"suds-laundromat","theo":"the-park"},"w":"rain"}
 14:37 | Nurse Kim feels electric and won't say why. | {"t":29976217,"at":"town-hall","who":["nurse-kim"],"k":"small","mv":{"priya":"hank-s-farm","theo":"mo-s-garage"},"w":"rain"}
+14:38 | Roxy tripped over nothing and blamed Priya. | {"t":29976218,"at":"duck-pond","who":["roxy","priya"],"k":"small","mv":{"gladys":"suds-laundromat","theo":"the-park","priya":"duck-pond"},"w":"rain"}
