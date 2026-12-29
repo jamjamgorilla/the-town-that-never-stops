@@ -58,3 +58,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:56 | Small Steve dreamed about Moira. In the dream, Moira had their face. | {"t":29975636,"who":["small-steve"],"k":"night","w":"fog"}
 04:57 | Lorraine can't sleep and has sorted every sock by how electric it looks. | {"t":29975637,"who":["lorraine"],"k":"night","w":"fog"}
 04:58 | A leaf blew all the way from The Hospital to somewhere better. | {"t":29975638,"at":"the-hospital","k":"night","w":"fog"}
+04:59 | James dreamed that the laundromat never closes because it can't. | {"t":29975639,"who":["james"],"k":"night","w":"fog"}
