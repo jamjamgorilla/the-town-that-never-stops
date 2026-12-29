@@ -31,3 +31,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:29 | Linda dreamed that an owl named Greg won an argument. | {"t":29975669,"who":["linda"],"k":"night","w":"fog"}
 05:30 | Pickles is practicing magic tricks in the dark. The neighbors know. | {"t":29975670,"who":["pickles"],"k":"night","w":"fog"}
 05:31 | Brenda dreamed they were suspicious. Woke up nostalgic. | {"t":29975671,"who":["brenda"],"k":"night","w":"fog"}
+05:32 | Priya and Delphine are both awake and don't know it. | {"t":29975672,"who":["priya"],"k":"night","w":"fog"}
