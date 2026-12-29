@@ -4,3 +4,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:02 | Brenda is awake thinking about something they said in 2009. | {"t":29975462,"who":["brenda"],"k":"night","mv":{"mrs-crumb":"birch-house"},"w":"rain"}
 02:03 | Doris called Walt about a plain bagel. It couldn't wait. | {"t":29975463,"who":["doris"],"k":"night","w":"rain"}
 02:04 | Fog rolled in around Steve's Bakery, stayed a bit, and left without buying anything. | {"t":29975464,"at":"steve-s-bakery","k":"night","w":"rain"}
+02:05 | Penny wrote down a dream. In the morning it'll just say "soup." | {"t":29975465,"who":["penny"],"k":"night","w":"rain"}
