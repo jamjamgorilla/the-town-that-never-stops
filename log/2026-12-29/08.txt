@@ -15,3 +15,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:13 | Dizzy just remembered they left spaghetti at Hank's Farm. | {"t":29975533,"who":["dizzy"],"k":"night","w":"rain"}
 03:14 | Mo tripped over nothing and blamed Beatrix. | {"t":29975534,"at":"the-fire-station","who":["mo","beatrix"],"k":"small","mv":{"mo":"the-fire-station","beatrix":"the-fire-station"},"w":"rain"}
 03:15 | Claude sat up, said "a wet sock teaches twice", and went back to sleep. | {"t":29975535,"who":["claude"],"k":"night","w":"rain"}
+03:16 | Brenda had the same dream again: the moon ate the roof. | {"t":29975536,"who":["brenda"],"k":"night","mv":{"earl":"duck-pond"},"w":"rain"}
