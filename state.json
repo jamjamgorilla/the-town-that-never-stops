@@ -1,6 +1,6 @@
 {
-"clock": 29975384,
-"count": 56,
+"clock": 29975386,
+"count": 58,
 "people": {
 "gary": {
 "n": "Gary",
@@ -202,7 +202,7 @@
 "job": "delivers mail",
 "trait": "reads the postcards",
 "home": "maple-house",
-"at": "mo-s-garage",
+"at": "maple-house",
 "money": 50,
 "has": [],
 "look": 878078,
@@ -313,6 +313,19 @@
 "src": "file",
 "with": null,
 "since": 29975283
+},
+"james": {
+"n": "James",
+"job": "is the mayor",
+"trait": "funny, and knows it",
+"home": "birch-house",
+"at": "birch-house",
+"money": 50,
+"has": [],
+"look": 256347,
+"src": "file",
+"with": null,
+"since": 29975384
 }
 },
 "places": {
@@ -501,7 +514,6 @@
 "past": [],
 "used": {
 "night": [
-14,
 46,
 39,
 6,
@@ -544,7 +556,8 @@
 34,
 38,
 57,
-36
+36,
+49
 ],
 "hobby": [
 1,
@@ -605,7 +618,8 @@
 6
 ]
 },
-"mayor": null,
+"mayor": "james",
 "bands": 0,
-"weather": "clear"
+"weather": "clear",
+"boss": "james"
 }
