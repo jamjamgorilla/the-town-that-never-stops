@@ -5,11 +5,15 @@ A little town that runs by itself, even when nobody's looking. **Every single th
 **[Watch the town](https://jamjamgorilla.github.io/the-town-that-never-stops/)**, or just scroll through the [commits](https://github.com/jamjamgorilla/the-town-that-never-stops/commits/main). They read like a diary.
 
 <!-- now -->
-**58** things have happened so far. **25** people, **22** places. Mayor: **James**.
+**65** things have happened so far. **41** people, **27** places. Mayor: **James**.
 
 ### Latest big news
 
 - **Dec 29, 12:45 AM** James moved into town. James is the mayor. So far: funny, and knows it.
+- **Dec 29, 12:50 AM** Lorraine's Ice Cream is brand new in town, and people are already lined up outside.
+- **Dec 29, 12:51 AM** The Observatory is brand new in town, and people are already lined up outside.
+- **Dec 29, 12:52 AM** Brenda moved into town. Brenda runs the soup club. So far: nobody has seen the soup.
+- **Dec 29, 12:53 AM** Chuck moved into town. Chuck sells ladders door to door. So far: is afraid of heights.
 <!-- now -->
 
 ## How it works
