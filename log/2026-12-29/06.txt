@@ -31,3 +31,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:29 | Doris is sleepwalking near The Observatory. Very polite about it. | {"t":29975429,"at":"the-observatory","who":["doris"],"k":"night","mv":{"doris":"the-observatory"},"w":"rain"}
 01:30 | A squirrel tried the door at The Fire Station. Then the window. Then it knocked. | {"t":29975430,"at":"the-fire-station","k":"night","w":"rain"}
 01:31 | The moon came out over Steve's Bakery for exactly one minute. | {"t":29975431,"at":"steve-s-bakery","k":"night","w":"rain"}
+01:32 | Stan got up for water and stepped on something. The town heard about it. | {"t":29975432,"who":["stan"],"k":"night","w":"rain"}
