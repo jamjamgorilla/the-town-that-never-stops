@@ -16,3 +16,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:14 | Mo tripped over nothing and blamed Beatrix. | {"t":29975534,"at":"the-fire-station","who":["mo","beatrix"],"k":"small","mv":{"mo":"the-fire-station","beatrix":"the-fire-station"},"w":"rain"}
 03:15 | Claude sat up, said "a wet sock teaches twice", and went back to sleep. | {"t":29975535,"who":["claude"],"k":"night","w":"rain"}
 03:16 | Brenda had the same dream again: the moon ate the roof. | {"t":29975536,"who":["brenda"],"k":"night","mv":{"earl":"duck-pond"},"w":"rain"}
+03:17 | A goat walked down the middle of the road like it owns The Hospital. | {"t":29975537,"at":"the-hospital","k":"night","mv":{"beatrix":"pine-house"},"w":"rain"}
