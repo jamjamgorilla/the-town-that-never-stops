@@ -34,3 +34,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:32 | Stan got up for water and stepped on something. The town heard about it. | {"t":29975432,"who":["stan"],"k":"night","w":"rain"}
 01:33 | Mo and Theo are both awake and don't know it. | {"t":29975433,"who":["mo"],"k":"night","w":"rain"}
 01:34 | Earl is carrying a ladder away from Duck Pond. They arrived without one. | {"t":29975434,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"rain"}
+01:35 | Moira dreamed about Nurse Kim. In the dream, Nurse Kim was driving the bus. | {"t":29975435,"who":["moira"],"k":"night","w":"rain"}
