@@ -41,3 +41,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:39 | Two cats had a meeting outside The Hospital. | {"t":29975559,"at":"the-hospital","k":"night","mv":{"bucky":"hazel-house"},"w":"fog"}
 03:40 | Quiet. Even the pigeons are asleep. | {"t":29975560,"at":"willow-house","k":"night","w":"fog"}
 03:41 | Earl dreamed about James. In the dream, James was the mayor. | {"t":29975561,"who":["earl"],"k":"night","w":"fog"}
+03:42 | Bucky asked what's good at Steve's Bakery. Everybody looked at the floor. | {"t":29975562,"at":"steve-s-bakery","who":["bucky"],"k":"small","mv":{"bucky":"steve-s-bakery"},"w":"fog"}
