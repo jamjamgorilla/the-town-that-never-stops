@@ -14,3 +14,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:12 | Earl wrote something down, looked at Steve's Bakery, and crossed it out. | {"t":29975652,"at":"steve-s-bakery","who":["earl"],"k":"night","w":"fog"}
 05:13 | One clap came from The Park. Then nothing. | {"t":29975653,"at":"the-park","k":"night","w":"fog"}
 05:14 | The vending machine near Duck Pond hummed a song. | {"t":29975654,"at":"duck-pond","k":"night","w":"fog"}
+05:15 | Earl walked past The Courthouse, nodded at nothing, and kept going. | {"t":29975655,"at":"the-courthouse","who":["earl"],"k":"night","mv":{"earl":"the-courthouse"},"w":"fog"}
