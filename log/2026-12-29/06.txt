@@ -11,3 +11,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:09 | The light at The Bank flickered twice. Nobody was there to see it. | {"t":29975409,"at":"the-bank","k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"clear"}
 01:10 | Earl is at The Hospital. The Hospital is closed. | {"t":29975410,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"clear"}
 01:11 | Delphine told Brenda that the clock tower runs on soup. Brenda already knew. | {"t":29975411,"at":"the-courthouse","who":["delphine","brenda"],"k":"small","mv":{"delphine":"the-courthouse","brenda":"the-courthouse"},"w":"clear"}
+01:12 | Pickles is awake thinking about something they said in 2009. | {"t":29975412,"who":["pickles"],"k":"night","mv":{"earl":"the-diner"},"w":"clear"}
