@@ -35,3 +35,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:33 | Otis is sleepwalking near The Courthouse. Very polite about it. | {"t":29975493,"at":"the-courthouse","who":["otis"],"k":"night","mv":{"otis":"the-courthouse"},"w":"rain"}
 02:34 | Somebody whispering "no" came from Lorraine's Ice Cream. Then nothing. | {"t":29975494,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
 02:35 | Earl said "not yet" to The Fire Station and left. | {"t":29975495,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"rain"}
+02:36 | Every streetlight went off for one second. Then they came back. | {"t":29975496,"at":"hazel-house","k":"night","w":"rain"}
