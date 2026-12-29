@@ -56,3 +56,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:54 | Dizzy is telling people that the gym teacher can't swim. | {"t":29976174,"at":"steve-s-bakery","who":["dizzy"],"k":"small","mv":{"wendell":"steve-s-bakery","brenda":"gary-s-hot-dogs"},"w":"rain"}
 13:55 | Agnes bought Gladys a mystery sandwich. Gladys cried a little. | {"t":29976175,"at":"steve-s-bakery","who":["agnes","gladys"],"k":"small","fx":"heart","mv":{"brenda":"steve-s-bakery","rocco":"gary-s-hot-dogs"},"w":"rain"}
 13:56 | Pickles stared into Duck Pond's window, then realized people were inside. | {"t":29976176,"at":"duck-pond","who":["pickles"],"k":"small","mv":{"moira":"steve-s-bakery","pickles":"duck-pond"},"w":"rain"}
+13:57 | Stan borrowed ten bucks from Roxy and said the word "tomorrow." | {"t":29976177,"at":"gary-s-hot-dogs","who":["stan","roxy"],"k":"small","mv":{"roxy":"gary-s-hot-dogs"},"w":"rain"}
