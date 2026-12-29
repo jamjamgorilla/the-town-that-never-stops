@@ -25,3 +25,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","th
 09:23 | Gladys drew a picture of Roxy. Roxy asked why there's a tail. | {"t":29975903,"at":"the-hospital","who":["gladys","roxy"],"k":"small","mv":{"mrs-crumb":"the-courthouse","nurse-kim":"the-diner","roxy":"the-hospital"},"w":"clear"}
 09:24 | Tobias guessed Delphine's age and had to leave Mo's Garage. | {"t":29975904,"at":"mo-s-garage","who":["tobias","delphine"],"k":"small","mv":{"agnes":"the-courthouse","roxy":"mo-s-garage","tobias":"mo-s-garage"},"w":"clear"}
 09:25 | Lou asked Gary's Hot Dogs for a menu and read it like a novel. | {"t":29975905,"at":"gary-s-hot-dogs","who":["lou"],"k":"small","mv":{"roxy":"the-school","doris":"the-hospital"},"w":"clear"}
+09:26 | Linda fell in at Duck Pond and said it was on purpose. | {"t":29975906,"at":"duck-pond","who":["linda"],"k":"small","mv":{"wendell":"the-park","big-steve":"suds-laundromat","linda":"duck-pond"},"w":"clear"}
