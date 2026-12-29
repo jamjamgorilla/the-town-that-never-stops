@@ -49,3 +49,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:47 | Rocco set nine alarms and turned off all of them in advance. | {"t":29975567,"who":["rocco"],"k":"night","w":"fog"}
 03:48 | A raccoon broke into The Fire Station and left money on the counter. | {"t":29975568,"at":"the-fire-station","k":"raccoon","fx":"raccoon","w":"fog"}
 03:49 | Mrs. Crumb ate a mystery sandwich in the dark at 100 percent speed. | {"t":29975569,"who":["mrs-crumb"],"k":"night","mv":{"bucky":"hazel-house"},"w":"fog"}
+03:50 | Ferris rolled over and is now fully off the bed. | {"t":29975570,"who":["ferris"],"k":"night","w":"fog"}
