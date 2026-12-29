@@ -1,0 +1,24 @@
+# Every place in town. Add a line and they start building it. Delete a line and it gets knocked down.
+# Name | kind   (kinds: home, shop, food, fun, work, park, water)
+Town Hall | work
+The Diner | food
+The Park | park
+Maple House | home
+Gary's Hot Dogs | food
+The Bank | work
+Duck Pond | water
+Cedar House | home
+The Library | fun
+The Fire Station | work
+Steve's Bakery | food
+Birch House | home
+The Arcade | fun
+The Hospital | work
+The School | work
+Willow House | home
+Mo's Garage | shop
+The Courthouse | work
+Suds Laundromat | shop
+Pine House | home
+Hank's Farm | park
+Elm House | home

@@ -1,0 +1,26 @@
+# Everyone who lives here. Add a line and they move in within the hour. Delete a line and they move away.
+# Name | job | what they're like
+Gary | sells hot dogs | never learns
+Linda | runs the bank | keeps a list of everyone's mistakes
+Big Steve | firefighter | very small
+Small Steve | baker | enormous
+Doris | retired | knows everything about everyone
+Pickles | clown | extremely serious
+Officer Dan | police officer | scared of geese
+Marge | runs the diner | calls everybody hon
+Theo | paints things | nobody asked him to
+Nurse Kim | nurse | has seen too much
+Walt | fishes | lies about fish
+Juniper | runs the library | whispers even when shouting
+Coach Reggie | teaches gym | turns everything into a race
+Mo | fixes cars | also fixes things that aren't broken
+Priya | lawyer | has never lost, has never had a real case
+Otis | delivers mail | reads the postcards
+Beatrix | scientist | always 80 percent sure
+Lou | runs the arcade | undefeated at one game
+Mrs. Crumb | teacher | can hear gum
+Hank | farmer | names every vegetable
+Fern | grows flowers | holds grudges against weeds
+Dizzy | plays the trumpet | has not played the trumpet well
+Earl | works nights | nobody knows what he does
+Claude | is the town clerk | writes all of this down

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Town That Never Stops</title><meta name="description" content="A little town that runs by itself. Every moment in it is a real commit.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23126b45'/%3E%3Cpath d='M6 17L16 7l10 10v10H6z' fill='%23fff'/%3E%3Cpath d='M14 27v-7h4v7z' fill='%23126b45'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="town.css"></head><body>
+<canvas id="c" aria-label="The town, seen from above"></canvas>
+<header><h1>The Town That Never Stops</h1><p id="clock">Finding the town...</p></header>
+<div id="card" hidden></div>
+<section id="slip" aria-label="What's happening">
+  <div id="total"><b id="num">0</b><span>things have happened here.<br>Every one is a commit.</span></div>
+  <ol id="log"></ol>
+  <footer><a id="commits" target="_blank" rel="noopener">See the commits</a><a id="history" target="_blank" rel="noopener">Big news</a><a id="people" target="_blank" rel="noopener">Who lives here</a></footer>
+</section>
+<nav><button id="live" aria-pressed="true">Live</button><button id="day" aria-pressed="false">Replay the last day</button><button id="follow" aria-pressed="true">Follow the action</button></nav>
+<script src="town.js"></script></body></html>

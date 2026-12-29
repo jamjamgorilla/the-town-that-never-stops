@@ -1,0 +1,33 @@
+# Wakes up once an hour, plays out the town's last hour, and commits every moment of it.
+# To pause or slow the town down, change town/settings.json.
+name: The town
+on:
+  schedule:
+    - cron: "7 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["town/**"]
+permissions:
+  contents: write
+concurrency:
+  group: town
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: Live a little
+        run: |
+          for try in 1 2 3 4; do
+            python3 engine/town.py
+            git push origin HEAD:main && exit 0
+            echo "Somebody else changed the town. Trying again."
+            sleep 5
+            git fetch --depth=1 origin main && git reset --hard FETCH_HEAD
+          done
+          exit 1
