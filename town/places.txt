@@ -22,3 +22,8 @@ Suds Laundromat | shop
 Pine House | home
 Hank's Farm | park
 Elm House | home
+Spruce House | home
+Walnut House | home
+Hazel House | home
+Lorraine's Ice Cream | food
+The Observatory | fun

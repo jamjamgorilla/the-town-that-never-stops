@@ -21,7 +21,7 @@ ZONE = ZoneInfo("America/New_York")
 WHO = "The Town <the-town@example.invalid>"      # the town's own name, so its commits never count as a person's
 KINDS = ("home", "shop", "food", "fun", "work", "park", "water")
 MAX_CATCH_UP = 24 * 60                           # if GitHub sleeps longer than this, the town skips ahead
-MAX_PEOPLE, MAX_PLACES = 60, 60
+MAX_PEOPLE, MAX_PLACES = 70, 64
 SMALL = [(i, *r.split("|", 2)) for i, r in enumerate(W.SMALL.strip().splitlines())]
 NIGHT = list(enumerate(W.NIGHT.strip().splitlines()))
 slug = lambda s: re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-") or "x"
@@ -274,7 +274,7 @@ class Town:
                 v = dict(zip("abc", [m] + [i for i in free if i != m]))
             elif need == "leaver":
                 m = [i for i in free if s["people"][i]["src"] == "town" and not s["people"][i]["with"] and i != s["mayor"]]
-                if not m or len(s["people"]) < 36:
+                if not m or sum(q["src"] == "town" for q in s["people"].values()) < 10:
                     continue
                 v = {"a": m[0], "b": next(i for i in free if i != m[0]), "n": self.name(m[0])}
             elif need == "closer":
@@ -296,7 +296,7 @@ class Town:
                 have = {p["n"] for p in s["places"].values()}
                 left = [h + "|home" for h in W.HOUSES if h not in have] if homes * 5 < len(s["people"]) + 3 else []
                 kinds = {re.sub(r"^.*'s ", "", n) for n in have}
-                left = left or [x for x in W.SHOPS if x.split("|")[0] not in have and x.split("|")[0].replace("{n}'s ", "") not in kinds]
+                left = left or [x for x in W.SHOPS if "The " + x.split("|")[0] not in have and x.split("|")[0] not in have and x.split("|")[0].replace("{n}'s ", "") not in kinds]
                 if not left:
                     continue
                 v = {"a": free[0], "b": free[1]}

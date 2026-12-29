@@ -3,7 +3,8 @@
 const REPO = "jamjamgorilla/the-town-that-never-stops", LOCAL = /^(localhost|127\.)/.test(location.hostname);
 const RAW = LOCAL ? "" : `https://raw.githubusercontent.com/${REPO}/main/`, ZONE = "America/New_York";
 let late = 70;                       // minutes behind: the town commits an hour at a time
-const $ = id => document.getElementById(id), cv = $("c"), g = cv.getContext("2d");
+const $ = id => document.getElementById(id), cv = $("c");
+let g = cv.getContext("2d");
 const still = matchMedia("(prefers-reduced-motion:reduce)").matches;
 for (const [id, p] of [["commits", "commits/main"], ["history", "tree/main/history"], ["people", "blob/main/town/people.txt"]]) $(id).href = `https://github.com/${REPO}/${p}`;
 
@@ -117,7 +118,6 @@ function oops(e) { console.warn(e); $("clock").textContent = "The town isn't ans
 // --- Drawing ---
 const shade = (hex, f) => { const n = parseInt(hex.slice(1), 16), c = s => Math.max(0, Math.min(255, Math.round((n >> s & 255) * f))); return `rgb(${c(16)},${c(8)},${c(0)})`; };
 const poly = (pts, c) => { g.fillStyle = c; g.beginPath(); pts.forEach(([x, y], i) => i ? g.lineTo(x, y) : g.moveTo(x, y)); g.closePath(); g.fill(); };
-const WALL = ["#f3e2c0", "#e9b9a0", "#c9d8b6", "#b9cfe0", "#efd07a", "#e6a3a3", "#cbbbe0", "#f1efe6"], ROOF = ["#b5463a", "#4d6b8a", "#5d7f56", "#8a5a3c", "#6b4f7a", "#2f5d62"];
 let W, H, D, night = 0;
 function box(x, y, a, b, h, z = 0) {   // corners of a box on the ground, a and b are half sizes in lots
   const q = (dx, dy, up) => { const [sx, sy] = iso(x + dx, y + dy); return [sx, sy - z - up]; };
@@ -125,28 +125,6 @@ function box(x, y, a, b, h, z = 0) {   // corners of a box on the ground, a and 
 }
 const mix = (p, q, t) => [p[0] + (q[0] - p[0]) * t, p[1] + (q[1] - p[1]) * t];
 function pane(f, u0, u1, v0, v1, c) { const at = (u, v) => mix(mix(f[0], f[1], u), mix(f[3], f[2], u), v); poly([at(u0, v0), at(u1, v0), at(u1, v1), at(u0, v1)], c); }
-function tree(x, y, s, n) { const [sx, sy] = iso(x, y); g.fillStyle = "#6b4a30"; g.fillRect(sx - 2 * s, sy - 13 * s, 4 * s, 13 * s); for (const [dx, dy, r, c] of [[0, -24, 13, "#3f7d4a"], [-3, -28, 9, "#549a58"]]) { g.fillStyle = weather === "snow" ? shade("#e8f1f5", dy < -25 ? 1 : .82) : n % 3 === 1 ? shade("#d98a3a", c === "#549a58" ? 1.12 : .95) : c; g.beginPath(); g.arc(sx + dx * s, sy + dy * s, r * s, 0, 7); g.fill(); } }
-function building(p, now) {
-  const [x, y] = lot(p), n = p.look, wall = p.st === "burned" ? "#4a4441" : pick(WALL, n, 1), roof = p.st === "burned" ? "#2b2725" : pick(ROOF, n, 2), lit = (k) => p.st === "open" && night > .35 && hash(n + k, 5) < .62 ? "#ffd977" : night > .35 ? "#2b3550" : "#7fa9bf";
-  if (p.k === "park" || p.k === "water") {
-    if (p.k === "water") { const [sx, sy] = iso(x, y); g.fillStyle = "#c9b98b"; g.beginPath(); g.ellipse(sx, sy, 58, 30, 0, 0, 7); g.fill(); g.fillStyle = weather === "snow" ? "#cfe6ee" : "#3d8fb0"; g.beginPath(); g.ellipse(sx, sy, 52, 26, 0, 0, 7); g.fill(); g.strokeStyle = "#ffffff66"; g.lineWidth = 1.5; for (let i = 0; i < 2; i++) { const r = (now / 2600 + i / 2 + hash(n, 3)) % 1; g.globalAlpha = 1 - r; g.beginPath(); g.ellipse(sx - 14 + i * 26, sy + i * 6 - 3, 16 * r, 8 * r, 0, 0, 7); g.stroke(); } g.globalAlpha = 1; for (let i = 0; i < 2; i++) { const a = now / 5000 + i * 2.6 + n; const dx = sx + Math.cos(a) * 28, dy = sy + Math.sin(a) * 11; g.fillStyle = "#fff"; g.beginPath(); g.ellipse(dx, dy, 6, 4, 0, 0, 7); g.arc(dx + (Math.sin(a) < 0 ? 5 : -5), dy - 5, 3, 0, 7); g.fill(); } tree(x - .36, y - .3, .9, n); }
-    else { for (let i = 0; i < 6; i++) tree(x - .34 + hash(n, i) * .68, y - .36 + i * .1, .75 + hash(n, i + 20) * .5, n + i); const b = box(x + .05, y + .3, .13, .03, 5, 3); poly(b.L, "#8a5a3c"); poly(b.T, "#a9714d"); }
-    return 44;
-  }
-  if (p.st === "building") { const b = box(x, y, .3, .28, 34); poly(box(x, y, .32, .3, 4).T, "#b9ad97"); g.strokeStyle = "#c98a3a"; g.lineWidth = 2.5; for (const f of [b.L, b.R, b.T]) { g.beginPath(); f.forEach(([a, c], i) => i ? g.lineTo(a, c) : g.moveTo(a, c)); g.closePath(); g.stroke(); } return 44; }
-  const home = p.k === "home", work = p.k === "work", fun = p.k === "fun", a = home ? .25 : .31, bb = home ? .24 : .27, h = home ? 30 : work ? 58 + hash(n, 7) * 16 : fun ? 46 : 34, b = box(x, y, a, bb, h);
-  poly(b.L, wall); poly(b.R, shade(wall.startsWith("#") ? wall : "#aaaaaa", .78));
-  const floors = work ? 3 : home ? 1 : 1, cols = home ? 2 : 3;
-  for (let f = 0; f < floors; f++) for (let i = 0; i < cols; i++) { const v = (f + (work ? .35 : .45)) / floors, dv = (work ? .42 : .3) / floors; if (!(f === 0 && i === (cols >> 1) && !home)) pane(b.L, (i + .22) / cols, (i + .78) / cols, v, v + dv, lit(f * 9 + i)); pane(b.R, (i + .25) / cols, (i + .75) / cols, v, v + dv, lit(f * 9 + i + 50)); }
-  pane(b.L, home ? .42 : .4, home ? .58 : .6, 0, home ? .5 : .5 / floors, shade(roof.startsWith("#") ? roof : "#555555", .8));
-  let top = h;
-  if (home) { const q = b.q, e = .05, r1 = iso(x - a - e, y), r2 = iso(x + a + e, y), up = h + 24, lo = h - 2; const k = (dx, dy) => q(dx, dy, lo); poly([k(a, bb), k(a, -bb), [r2[0] - 4, r2[1] - up + 1]], shade(wall.startsWith("#") ? wall : "#aaaaaa", .78)); poly([k(-a - e, bb + e), k(a + e, bb + e), [r2[0], r2[1] - up], [r1[0], r1[1] - up]], weather === "snow" ? "#f2f7fa" : roof); top = up; }
-  else { poly(b.T, weather === "snow" ? "#eef5f8" : shade(wall.startsWith("#") ? wall : "#aaaaaa", 1.08)); const f = b.L;
-    if (work) { const [fx0, fy0] = b.q(0, 0, h); g.strokeStyle = "#555"; g.lineWidth = 2; g.beginPath(); g.moveTo(fx0, fy0); g.lineTo(fx0, fy0 - 26); g.stroke(); const w = Math.sin(now / 300 + n) * 2; poly([[fx0, fy0 - 26], [fx0 + 17, fy0 - 23 + w], [fx0 + 17, fy0 - 14 + w], [fx0, fy0 - 16]], roof); top = h + 26; }
-    else { const aw = p.k === "food" ? 6 : 1; for (let i = 0; i < aw; i++) { const l = mix(f[3], f[2], i / aw), r = mix(f[3], f[2], (i + 1) / aw); poly([[l[0], l[1] + h * .22], [r[0], r[1] + h * .22], [r[0] - 7, r[1] + h * .22 + 11], [l[0] - 7, l[1] + h * .22 + 11]], i % 2 ? "#fff" : roof); }
-      if (fun) { const s = box(x, y + .1, .2, .02, 15, h); poly(s.L, "#23262e"); for (let i = 0; i < 6; i++) { g.fillStyle = (Math.floor(now / 350) + i) % 3 ? "#ffd34d" : "#ff6a5a"; const m = mix(mix(s.L[0], s.L[1], (i + .5) / 6), mix(s.L[3], s.L[2], (i + .5) / 6), .5); g.beginPath(); g.arc(m[0], m[1], 2.4, 0, 7); g.fill(); } top = h + 15; } } }
-  return top;
-}
 function person(i, p, now) {
   const [sx, sy0] = iso(p.x, p.y), go = p.path.length > 0, sy = sy0 - (go ? Math.abs(Math.sin(now / 110 + p.look)) * 3 : Math.max(0, Math.sin(now / 900 + p.look)) * .8), s = i === "big-steve" ? .72 : i === "small-steve" ? 1.4 : .9 + hash(p.look, 3) * .25;
   g.fillStyle = "#0003"; g.beginPath(); g.ellipse(sx, sy0, 6 * s, 3 * s, 0, 0, 7); g.fill();
@@ -175,7 +153,10 @@ function effect(f, now) {
   if (f.k === "ufo") { const y = sy - 175 + Math.sin(a * 2) * 6; g.globalAlpha = .28 * fade; poly([[sx - 16, y], [sx + 16, y], [sx + 62, sy], [sx - 62, sy]], "#b6ffd0"); g.globalAlpha = fade; g.fillStyle = "#9fd8ea"; g.beginPath(); g.arc(sx, y - 7, 15, 3.14, 0); g.fill(); g.fillStyle = "#7c8794"; g.beginPath(); g.ellipse(sx, y - 3, 38, 11, 0, 0, 7); g.fill(); for (let i = -2; i < 3; i++) dot(sx + i * 13, y, 2.6, Math.floor(a * 4 + i) % 2 ? "#ffe066" : "#ff6a5a"); }
   g.globalAlpha = 1; return true;
 }
-function label(t, x, y) { g.font = "700 11px 'Trebuchet MS',sans-serif"; const w = g.measureText(t).width + 12; g.fillStyle = "#0f6440"; g.beginPath(); g.roundRect(x - w / 2, y, w, 17, 4); g.fill(); g.fillStyle = "#fff"; g.textAlign = "center"; g.fillText(t, x, y + 12.5); }
+function label(t, x, y) {            // signs stay readable without growing huge up close
+  const k = Math.max(1, cam.z / 1.15), h = 14 / k; g.font = `700 ${9.5 / k}px 'Trebuchet MS',sans-serif`; const w = g.measureText(t).width + 10 / k; y += 14 - h;
+  g.fillStyle = "#0f6440"; g.beginPath(); g.roundRect(x - w / 2, y, w, h, 3.5 / k); g.fill(); g.fillStyle = "#fff"; g.textAlign = "center"; g.fillText(t, x, y + 10.4 / k);
+}
 function speech(b, now) {
   const a = now - b.t, hold = 11e3; if (a > hold) return; const z = cam.z, [wx, wy] = iso(b.x, b.y), p = b.first && people[b.first], X = (p ? p.sx : wx) * z + W / 2 - cam.x * z + shiftX(), Y = ((p ? p.sy - 34 * p.s : wy - 100) - cam.y) * z + H / 2 + shiftY();
   g.globalAlpha = Math.min(1, a / 200, (hold - a) / 500); g.font = `${b.big ? 700 : 400} 16px "Trebuchet MS",sans-serif`;
@@ -188,7 +169,7 @@ const shiftX = () => W > 760 ? -170 : 0, shiftY = () => W > 760 ? 30 : -H * .18;
 function size() { D = Math.min(2, devicePixelRatio || 1); W = innerWidth; H = innerHeight; cv.width = W * D; cv.height = H * D; if (!cam.set) cam.z = W > 760 ? 1.15 : .85; }
 function fit() { cam.tx = cam.x = 0; cam.ty = cam.y = 0; }
 addEventListener("resize", size); size();
-let prev = 0, clockAt = 0;
+let prev = 0, clockAt = 0, keyOf = "", woods = [], lamps = [], cars = [];
 function frame(now) {
   requestAnimationFrame(frame); const dt = Math.min(.05, (now - prev) / 1000); prev = now; play(now);
   const m = clock ? clock : Date.now() / 6e4, hm = +timeOf(m, { hour: "2-digit", hourCycle: "h23" }) + (m % 60) / 60;
@@ -196,25 +177,38 @@ function frame(now) {
   if (now - clockAt > 500 && clock) { clockAt = now; $("clock").textContent = `${timeOf(clock, { weekday: "long", hour: "numeric", minute: "2-digit" })}, ${{ clear: night > .5 ? "clear night" : "sunny", clouds: "cloudy", rain: "raining", snow: "snowing", fog: "foggy" }[weather]}`; }
   const k = still ? 1 : 1 - Math.exp(-dt * 2.2); if (!drag) { cam.x += (cam.tx - cam.x) * k; cam.y += (cam.ty - cam.y) * k; }
   g.setTransform(D, 0, 0, D, 0, 0); const snow = weather === "snow", grey = weather !== "clear" && !snow;
-  g.fillStyle = snow ? "#dfeaf0" : grey ? "#7f9a72" : "#8fbc6c"; g.fillRect(0, 0, W, H);
+  { const l = g.createLinearGradient(0, 0, 0, H); l.addColorStop(0, grey || snow ? "#5f93a6" : "#2f9dbb"); l.addColorStop(1, grey || snow ? "#7fb0bd" : "#5cc3cf"); g.fillStyle = l; g.fillRect(0, 0, W, H); }
   g.translate(W / 2 + shiftX(), H / 2 + shiftY()); g.scale(cam.z, cam.z); g.translate(-cam.x, -cam.y);
   const ps = Object.entries(places), far = Math.max(2, ...ps.map(([, p]) => Math.max(...lot(p).map(Math.abs)))) + .5;
-  g.lineCap = "round"; for (const [w, c] of [[21, snow ? "#b9c6ce" : "#d8d3c4"], [16, snow ? "#8d99a3" : "#6a6d74"]]) { g.strokeStyle = c; g.lineWidth = w; g.beginPath(); for (let i = -far; i <= far; i++) { g.moveTo(...iso(i, -far)); g.lineTo(...iso(i, far)); g.moveTo(...iso(-far, i)); g.lineTo(...iso(far, i)); } g.stroke(); }
-  g.strokeStyle = "#f2e6a8"; g.lineWidth = 1.4; g.setLineDash([9, 11]); g.beginPath(); for (let i = -far; i <= far; i++) { g.moveTo(...iso(i, -far)); g.lineTo(...iso(i, far)); g.moveTo(...iso(-far, i)); g.lineTo(...iso(far, i)); } g.stroke(); g.setLineDash([]);
-  const items = [], used = new Set(ps.map(([, p]) => p.lot % LOTS.length));
-  LOTS.forEach(([x, y], i) => { if (!used.has(i) && Math.max(Math.abs(x), Math.abs(y)) < far + 2) for (let t = 0; t < 3; t++) if (hash(i, t) < .6) items.push([x + y - .25 + t * .2, () => tree(x - .28 + hash(i, t + 5) * .56, y - .25 + t * .2, .8 + hash(i, t + 9) * .5, i + t)]); });
+  const used = ps.map(([, p]) => p.lot % LOTS.length).sort((a, b) => a - b), has = new Set(used), isle = island(far, used);
+  sea(far, now); g.drawImage(isle.c, -isle.w / 2, -isle.h / 2, isle.w, isle.h);
+  if (keyOf !== isle.key) {                 // trees only move when the town grows
+    keyOf = isle.key; woods = []; lamps = []; cars = [];
+    LOTS.forEach(([x, y], i) => { if (!has.has(i) && Math.max(Math.abs(x), Math.abs(y)) < far) for (let t = 0; t < 5; t++) if (hash(i, t) < .62) woods.push([x - .3 + hash(i, t + 5) * .6, y - .32 + t * .15, .75 + hash(i, t + 9) * .4, i * 7 + t]); });
+    for (let i = 0; i < 260; i++) { const x = (hash(i, 51) - .5) * 2 * (far + 1.12), y = (hash(i, 52) - .5) * 2 * (far + 1.12), m = Math.max(Math.abs(x), Math.abs(y)); if (m > far + .22 && Math.abs(x) + Math.abs(y) < far * 1.75 + .9 && Math.sin(x * 2.1 + 1) + Math.cos(y * 1.7) + hash(i, 53) * 1.6 > .2 && Math.hypot(x - far - .98, y + far * .55) > .5) woods.push([x, y, .75 + hash(i, 54) * .5, i + 900]); }
+    for (let i = -far; i <= far; i++) for (let j = -far; j <= far; j++) if ((i + j + 40) % 2 < 1) lamps.push([i + .15, j + .15]);
+    for (let i = 0; i < 6; i++) { const w = 1 + Math.floor(hash(i, 61) * (2 * far - 1)), h = 1 + Math.floor(hash(i, 62) * (2 * far - 1)); cars.push({ w, h, x: -far + Math.floor(hash(i, 63) * (2 * far - w + 1)), y: -far + Math.floor(hash(i, 64) * (2 * far - h + 1)), v: .32 + hash(i, 65) * .22, o: hash(i, 66) * 9, c: ["#d8453b", "#f2b632", "#3f7fc4", "#f4f1e8", "#3c9a72", "#8a5bb0"][i] }); }
+  }
+  const items = [lighthouse(far, now)];
+  for (const [x, y, z, n] of woods) items.push([x + y, () => tree(x, y, z, n)]);
+  for (const [x, y] of lamps) items.push([x + y, () => lamp(x, y)]);
+  cars.forEach((c, i) => { if (night < .6 || i < 2) items.push(car(c, now)); });
   for (const [, p] of ps) { const [x, y] = lot(p); items.push([x + y, () => { p.top = building(p, now); }]); }
   for (const [i, p] of Object.entries(people)) {
     let move = dt * (p.path.length > 2 ? 1.5 : .9); while (move > 0 && p.path.length) { const [tx, ty] = p.path[0], d = Math.hypot(tx - p.x, ty - p.y); if (d <= move) { [p.x, p.y] = p.path.shift(); move -= d; } else { p.x += (tx - p.x) / d * move; p.y += (ty - p.y) / d * move; move = 0; } }
     p.in = !p.path.length && places[p.at] && places[p.at].k === "home" && (night > .5 || hash(p.look, 8) < .5); if (!p.in || (bubble && bubble.first === i && now - bubble.t < 11e3)) items.push([p.x + p.y, () => person(i, p, now)]);
   }
-  items.sort((a, b) => a[0] - b[0]).forEach(i => i[1]());
+  boat(far, now); items.sort((a, b) => a[0] - b[0]).forEach(i => i[1]());
   const cut = night * .5 + dark * .3; if (cut > .01) { g.save(); g.setTransform(D, 0, 0, D, 0, 0); g.globalCompositeOperation = "multiply"; g.fillStyle = `rgba(28,38,92,${Math.min(.86, cut * 1.25)})`; g.fillRect(0, 0, W, H); g.restore();
-    if (dark < .5) { g.globalCompositeOperation = "lighter"; for (const [, p] of ps) if (p.st === "open") { const [x, y] = lot(p), [sx, sy] = iso(x + .1, y + .42), r = p.k === "park" || p.k === "water" ? 34 : 62, gr = g.createRadialGradient(sx, sy, 0, sx, sy, r); gr.addColorStop(0, `rgba(255,196,96,${.42 * night})`); gr.addColorStop(1, "rgba(255,196,96,0)"); g.fillStyle = gr; g.fillRect(sx - r, sy - r, 2 * r, 2 * r); } g.globalCompositeOperation = "source-over"; } }
-  fx = fx.filter(f => effect(f, now)); if (cam.z > .55) for (const [, p] of ps) { const [sx, sy] = iso(...lot(p)); label(p.n, sx, sy - (p.top || 44) - 20 - (p.k === "home" ? 2 : 0)); }
+    if (dark < .5) { g.globalCompositeOperation = "lighter"; const glow = (sx, sy, r, a) => { const l = g.createRadialGradient(sx, sy, 0, sx, sy, r); l.addColorStop(0, `rgba(255,190,96,${a * night})`); l.addColorStop(1, "rgba(255,170,80,0)"); g.fillStyle = l; g.fillRect(sx - r, sy - r, 2 * r, 2 * r); };
+      for (const [x, y] of lamps) { const [sx, sy] = iso(x, y); glow(sx, sy - 30, 15, .9); g.save(); g.translate(sx, sy); g.scale(1, .5); glow(0, 0, 66, .42); g.restore(); }
+      for (const [, p] of ps) if (p.st === "open" && p.k !== "park" && p.k !== "water") { const [sx, sy] = iso(lot(p)[0] + .02, lot(p)[1] + .3); glow(sx - 12, sy - 14, 44, .3); } beam(far, now);
+      if (!still && weather === "clear") for (let i = 0; i < 26; i++) { const [sx, sy] = iso((hash(i, 71) - .5) * 2 * (far + 1) + Math.sin(now / 2300 + i) * .12, (hash(i, 72) - .5) * 2 * (far + 1)); glow(sx, sy - 14 + Math.sin(now / 900 + i * 2) * 7, 5, Math.max(0, Math.sin(now / 700 + i * 1.7))); } g.globalCompositeOperation = "source-over"; } }
+  if (!still && cut < .3 && !snow) for (let i = 0; i < 3; i++) { const [cx, cy] = [((now / 90 + i * 900) % 2700) - 1350, -330 + i * 270]; g.fillStyle = "rgba(20,50,70,.07)"; g.beginPath(); for (const [dx, dy, r] of [[0, 0, 95], [80, 14, 74], [-84, 12, 66]]) g.ellipse(cx + dx, cy + dy, r, r * .42, 0, 0, 7); g.fill(); }
+  fx = fx.filter(f => effect(f, now)); if (cam.z > .62) for (const [, p] of ps) { const [sx, sy] = iso(...lot(p)); label(p.n, sx, sy - Math.min(p.n === "Town Hall" ? 46 : 120, p.top || 44) - 19); }
   g.setTransform(D, 0, 0, D, 0, 0);
   if (weather === "rain" || snow) { g.strokeStyle = g.fillStyle = snow ? "#ffffffdd" : "#cfe4f199"; g.lineWidth = 1.2; g.beginPath(); for (let i = 0; i < 130; i++) { const s = snow ? 60 + hash(i, 2) * 50 : 620, x = (hash(i, 1) * W + (snow ? Math.sin(now / 900 + i) * 14 : -now * .06)) % W, y = (hash(i, 3) * H + (still ? 0 : now / 1000 * s)) % H; if (snow) { g.moveTo(x, y); g.arc(x, y, 1.6 + hash(i, 4) * 1.6, 0, 7); } else { g.moveTo(x, y); g.lineTo(x - 3, y + 14); } } snow ? g.fill() : g.stroke(); }
-  if (weather === "fog") { const f = g.createLinearGradient(0, 0, 0, H); const c = night > .5 ? "120,134,160" : "230,236,239"; f.addColorStop(0, `rgba(${c},.62)`); f.addColorStop(1, `rgba(${c},.16)`); g.fillStyle = f; g.fillRect(0, 0, W, H); }
+  if (weather === "fog") { const f = g.createLinearGradient(0, 0, 0, H); const c = night > .5 ? "120,134,160" : "230,236,239"; f.addColorStop(0, `rgba(${c},.42)`); f.addColorStop(1, `rgba(${c},.05)`); g.fillStyle = f; g.fillRect(0, 0, W, H); }
   if (bubble) speech(bubble, now);
 }
 
