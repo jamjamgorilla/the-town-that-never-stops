@@ -26,3 +26,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","th
 09:24 | Tobias guessed Delphine's age and had to leave Mo's Garage. | {"t":29975904,"at":"mo-s-garage","who":["tobias","delphine"],"k":"small","mv":{"agnes":"the-courthouse","roxy":"mo-s-garage","tobias":"mo-s-garage"},"w":"clear"}
 09:25 | Lou asked Gary's Hot Dogs for a menu and read it like a novel. | {"t":29975905,"at":"gary-s-hot-dogs","who":["lou"],"k":"small","mv":{"roxy":"the-school","doris":"the-hospital"},"w":"clear"}
 09:26 | Linda fell in at Duck Pond and said it was on purpose. | {"t":29975906,"at":"duck-pond","who":["linda"],"k":"small","mv":{"wendell":"the-park","big-steve":"suds-laundromat","linda":"duck-pond"},"w":"clear"}
+09:27 | Tobias asked to speak to whoever is in charge at The Fire Station. It was them. | {"t":29975907,"at":"the-fire-station","who":["tobias"],"k":"small","mv":{"nurse-kim":"the-courthouse","tobias":"the-fire-station"},"w":"clear"}
