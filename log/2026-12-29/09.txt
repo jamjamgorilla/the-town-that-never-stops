@@ -28,3 +28,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:26 | Roxy and Hank had the same dream and will never find out. | {"t":29975606,"who":["roxy"],"k":"night","w":"fog"}
 04:27 | A raccoon followed Doris all the way to Steve's Bakery. | {"t":29975607,"at":"steve-s-bakery","who":["doris"],"k":"small","mv":{"doris":"steve-s-bakery"},"w":"fog"}
 04:28 | Penny is snoring. Stan can hear it from across town. | {"t":29975608,"who":["penny"],"k":"night","mv":{"doris":"pine-house"},"w":"fog"}
+04:29 | Agnes is whispering to a parking meter. | {"t":29975609,"at":"steve-s-bakery","who":["agnes"],"k":"small","mv":{"agnes":"steve-s-bakery"},"w":"fog"}
