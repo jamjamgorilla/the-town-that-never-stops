@@ -1,0 +1,535 @@
+{
+"clock": 29975340,
+"count": 12,
+"people": {
+"gary": {
+"n": "Gary",
+"job": "sells hot dogs",
+"trait": "never learns",
+"home": "birch-house",
+"at": "birch-house",
+"money": 50,
+"has": [],
+"look": 638827,
+"src": "file",
+"with": null,
+"since": 29975283
+},
+"linda": {
+"n": "Linda",
+"job": "runs the bank",
+"trait": "keeps a list of everyone's mistakes",
+"home": "cedar-house",
+"at": "cedar-house",
+"money": 50,
+"has": [],
+"look": 707449,
+"src": "file",
+"with": null,
+"since": 29975283
+},
+"big-steve": {
+"n": "Big Steve",
+"job": "is a firefighter",
+"trait": "very small",
+"home": "elm-house",
+"at": "elm-house",
+"money": 50,
+"has": [],
+"look": 306014,
+"src": "file",
+"with": null,
+"since": 29975283
+},
+"small-steve": {
+"n": "Small Steve",
+"job": "is a baker",
+"trait": "enormous",
+"home": "maple-house",
+"at": "maple-house",
+"money": 50,
+"has": [],
+"look": 858887,
+"src": "file",
+"with": null,
+"since": 29975283
+},
+"doris": {
+"n": "Doris",
+"job": "is retired",
+"trait": "knows everything about everyone",
+"home": "pine-house",
+"at": "pine-house",
+"money": 50,
+"has": [],
+"look": 672143,
+"src": "file",
+"with": null,
+"since": 29975283
+},
+"pickles": {
+"n": "Pickles",
+"job": "is a clown",
+"trait": "extremely serious",
+"home": "willow-house",
+"at": "willow-house",
+"money": 50,
+"has": [],
+"look": 414261,
+"src": "file",
+"with": null,
+"since": 29975283
+},
+"officer-dan": {
+"n": "Officer Dan",
+"job": "is a police officer",
+"trait": "scared of geese",
+"home": "birch-house",
+"at": "birch-house",
+"money": 50,
+"has": [],
+"look": 417139,
+"src": "file",
+"with": null,
+"since": 29975283
+},
+"marge": {
+"n": "Marge",
+"job": "runs the diner",
+"trait": "calls everybody hon",
+"home": "cedar-house",
+"at": "cedar-house",
+"money": 50,
+"has": [],
+"look": 832697,
+"src": "file",
+"with": null,
+"since": 29975283
+},
+"theo": {
+"n": "Theo",
+"job": "paints things",
+"trait": "nobody asked him to",
+"home": "elm-house",
+"at": "elm-house",
+"money": 50,
+"has": [],
+"look": 316276,
+"src": "file",
+"with": null,
+"since": 29975283
+},
+"nurse-kim": {
+"n": "Nurse Kim",
+"job": "is a nurse",
+"trait": "has seen too much",
+"home": "maple-house",
+"at": "maple-house",
+"money": 50,
+"has": [],
+"look": 717870,
+"src": "file",
+"with": null,
+"since": 29975283
+},
+"walt": {
+"n": "Walt",
+"job": "fishes",
+"trait": "lies about fish",
+"home": "pine-house",
+"at": "pine-house",
+"money": 50,
+"has": [],
+"look": 111815,
+"src": "file",
+"with": null,
+"since": 29975283
+},
+"juniper": {
+"n": "Juniper",
+"job": "runs the library",
+"trait": "whispers even when shouting",
+"home": "willow-house",
+"at": "willow-house",
+"money": 50,
+"has": [],
+"look": 753085,
+"src": "file",
+"with": null,
+"since": 29975283
+},
+"coach-reggie": {
+"n": "Coach Reggie",
+"job": "teaches gym",
+"trait": "turns everything into a race",
+"home": "birch-house",
+"at": "birch-house",
+"money": 50,
+"has": [],
+"look": 142048,
+"src": "file",
+"with": null,
+"since": 29975283
+},
+"mo": {
+"n": "Mo",
+"job": "fixes cars",
+"trait": "also fixes things that aren't broken",
+"home": "cedar-house",
+"at": "cedar-house",
+"money": 50,
+"has": [],
+"look": 748229,
+"src": "file",
+"with": null,
+"since": 29975283
+},
+"priya": {
+"n": "Priya",
+"job": "is a lawyer",
+"trait": "has never lost, has never had a real case",
+"home": "elm-house",
+"at": "elm-house",
+"money": 50,
+"has": [],
+"look": 751257,
+"src": "file",
+"with": null,
+"since": 29975283
+},
+"otis": {
+"n": "Otis",
+"job": "delivers mail",
+"trait": "reads the postcards",
+"home": "maple-house",
+"at": "maple-house",
+"money": 50,
+"has": [],
+"look": 878078,
+"src": "file",
+"with": null,
+"since": 29975283
+},
+"beatrix": {
+"n": "Beatrix",
+"job": "is a scientist",
+"trait": "always 80 percent sure",
+"home": "pine-house",
+"at": "pine-house",
+"money": 50,
+"has": [],
+"look": 975828,
+"src": "file",
+"with": null,
+"since": 29975283
+},
+"lou": {
+"n": "Lou",
+"job": "runs the arcade",
+"trait": "undefeated at one game",
+"home": "willow-house",
+"at": "willow-house",
+"money": 50,
+"has": [],
+"look": 34164,
+"src": "file",
+"with": null,
+"since": 29975283
+},
+"mrs-crumb": {
+"n": "Mrs. Crumb",
+"job": "is a teacher",
+"trait": "can hear gum",
+"home": "birch-house",
+"at": "birch-house",
+"money": 50,
+"has": [],
+"look": 692784,
+"src": "file",
+"with": null,
+"since": 29975283
+},
+"hank": {
+"n": "Hank",
+"job": "is a farmer",
+"trait": "names every vegetable",
+"home": "cedar-house",
+"at": "cedar-house",
+"money": 50,
+"has": [],
+"look": 135289,
+"src": "file",
+"with": null,
+"since": 29975283
+},
+"fern": {
+"n": "Fern",
+"job": "grows flowers",
+"trait": "holds grudges against weeds",
+"home": "elm-house",
+"at": "elm-house",
+"money": 50,
+"has": [],
+"look": 440861,
+"src": "file",
+"with": null,
+"since": 29975283
+},
+"dizzy": {
+"n": "Dizzy",
+"job": "plays the trumpet",
+"trait": "has not played the trumpet well",
+"home": "maple-house",
+"at": "maple-house",
+"money": 50,
+"has": [],
+"look": 957642,
+"src": "file",
+"with": null,
+"since": 29975283
+},
+"earl": {
+"n": "Earl",
+"job": "works nights",
+"trait": "nobody knows what he does",
+"home": "pine-house",
+"at": "gary-s-hot-dogs",
+"money": 50,
+"has": [],
+"look": 584807,
+"src": "file",
+"with": null,
+"since": 29975283
+},
+"claude": {
+"n": "Claude",
+"job": "is the town clerk",
+"trait": "writes all of this down",
+"home": "willow-house",
+"at": "willow-house",
+"money": 50,
+"has": [],
+"look": 121908,
+"src": "file",
+"with": null,
+"since": 29975283
+}
+},
+"places": {
+"town-hall": {
+"n": "Town Hall",
+"k": "work",
+"lot": 0,
+"st": "open",
+"look": 753208,
+"src": "file"
+},
+"the-diner": {
+"n": "The Diner",
+"k": "food",
+"lot": 1,
+"st": "open",
+"look": 145343,
+"src": "file"
+},
+"the-park": {
+"n": "The Park",
+"k": "park",
+"lot": 2,
+"st": "open",
+"look": 899307,
+"src": "file"
+},
+"maple-house": {
+"n": "Maple House",
+"k": "home",
+"lot": 3,
+"st": "open",
+"look": 856861,
+"src": "file"
+},
+"gary-s-hot-dogs": {
+"n": "Gary's Hot Dogs",
+"k": "food",
+"lot": 4,
+"st": "open",
+"look": 442010,
+"src": "file"
+},
+"the-bank": {
+"n": "The Bank",
+"k": "work",
+"lot": 5,
+"st": "open",
+"look": 252164,
+"src": "file"
+},
+"duck-pond": {
+"n": "Duck Pond",
+"k": "water",
+"lot": 6,
+"st": "open",
+"look": 595431,
+"src": "file"
+},
+"cedar-house": {
+"n": "Cedar House",
+"k": "home",
+"lot": 7,
+"st": "open",
+"look": 326361,
+"src": "file"
+},
+"the-library": {
+"n": "The Library",
+"k": "fun",
+"lot": 8,
+"st": "open",
+"look": 212492,
+"src": "file"
+},
+"the-fire-station": {
+"n": "The Fire Station",
+"k": "work",
+"lot": 9,
+"st": "open",
+"look": 754083,
+"src": "file"
+},
+"steve-s-bakery": {
+"n": "Steve's Bakery",
+"k": "food",
+"lot": 10,
+"st": "open",
+"look": 594441,
+"src": "file"
+},
+"birch-house": {
+"n": "Birch House",
+"k": "home",
+"lot": 11,
+"st": "open",
+"look": 461784,
+"src": "file"
+},
+"the-arcade": {
+"n": "The Arcade",
+"k": "fun",
+"lot": 12,
+"st": "open",
+"look": 476527,
+"src": "file"
+},
+"the-hospital": {
+"n": "The Hospital",
+"k": "work",
+"lot": 13,
+"st": "open",
+"look": 344481,
+"src": "file"
+},
+"the-school": {
+"n": "The School",
+"k": "work",
+"lot": 14,
+"st": "open",
+"look": 459074,
+"src": "file"
+},
+"willow-house": {
+"n": "Willow House",
+"k": "home",
+"lot": 15,
+"st": "open",
+"look": 671651,
+"src": "file"
+},
+"mo-s-garage": {
+"n": "Mo's Garage",
+"k": "shop",
+"lot": 16,
+"st": "open",
+"look": 564426,
+"src": "file"
+},
+"the-courthouse": {
+"n": "The Courthouse",
+"k": "work",
+"lot": 17,
+"st": "open",
+"look": 551881,
+"src": "file"
+},
+"suds-laundromat": {
+"n": "Suds Laundromat",
+"k": "shop",
+"lot": 18,
+"st": "open",
+"look": 850224,
+"src": "file"
+},
+"pine-house": {
+"n": "Pine House",
+"k": "home",
+"lot": 19,
+"st": "open",
+"look": 219577,
+"src": "file"
+},
+"hank-s-farm": {
+"n": "Hank's Farm",
+"k": "park",
+"lot": 20,
+"st": "open",
+"look": 247464,
+"src": "file"
+},
+"elm-house": {
+"n": "Elm House",
+"k": "home",
+"lot": 21,
+"st": "open",
+"look": 717946,
+"src": "file"
+}
+},
+"friends": {},
+"stories": [],
+"last": {},
+"past": [],
+"used": {
+"night": [
+48,
+38,
+29,
+3,
+17,
+57,
+49,
+32,
+14,
+46,
+39,
+6
+],
+"hobby": [
+1
+],
+"dwho": [
+1,
+6
+],
+"animal": [
+6
+],
+"dwhat": [
+5
+],
+"feeling": [
+9
+]
+},
+"mayor": null,
+"bands": 0,
+"weather": "clear"
+}
