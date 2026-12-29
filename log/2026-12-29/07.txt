@@ -8,3 +8,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:06 | A frog is asleep on the steps of Duck Pond. | {"t":29975466,"at":"duck-pond","k":"night","w":"rain"}
 02:07 | A duck walked down the middle of the road like it owns Duck Pond. | {"t":29975467,"at":"duck-pond","k":"night","w":"rain"}
 02:08 | Dizzy dreamed that the gym teacher can't swim. | {"t":29975468,"who":["dizzy"],"k":"night","w":"rain"}
+02:09 | Gary had the same dream again: a librarian made of fog sold them a bridge. | {"t":29975469,"who":["gary"],"k":"night","w":"rain"}
