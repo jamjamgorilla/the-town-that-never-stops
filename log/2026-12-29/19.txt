@@ -10,3 +10,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 14:08 | James whistled the same four notes for half an hour. | {"t":29976188,"at":"the-hospital","who":["james"],"k":"small","mv":{"theo":"town-hall"},"w":"rain"}
 14:09 | Otis asked what's good at Gary's Hot Dogs. Everybody looked at the floor. | {"t":29976189,"at":"gary-s-hot-dogs","who":["otis"],"k":"small","mv":{"otis":"gary-s-hot-dogs","gary":"the-fire-station"},"w":"rain"}
 14:10 | Claude pushed a door that says pull. Then again. | {"t":29976190,"at":"steve-s-bakery","who":["claude"],"k":"small","mv":{"fern":"duck-pond","small-steve":"the-park"},"w":"rain"}
+14:11 | Harold caught a boot at Duck Pond. It fits. | {"t":29976191,"at":"duck-pond","who":["harold"],"k":"small","mv":{"james":"town-hall","walt":"the-park","harold":"duck-pond"},"w":"rain"}
