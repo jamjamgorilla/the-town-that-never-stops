@@ -36,3 +36,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ob
 18:34 | Otis skipped a rock at Duck Pond. It skipped back. | {"t":29976454,"at":"duck-pond","who":["otis"],"k":"small","mv":{"dizzy":"lorraine-s-ice-cream","otis":"duck-pond"},"w":"clouds"}
 18:35 | Juniper has decided to only walk in straight lines today. | {"t":29976455,"at":"the-bank","who":["juniper"],"k":"small","mv":{"penny":"lorraine-s-ice-cream","claude":"gary-s-hot-dogs","juniper":"the-bank"},"w":"clouds"}
 18:36 | Hank is wearing their shirt backwards. It's been hours. | {"t":29976456,"at":"suds-laundromat","who":["hank"],"k":"small","mv":{"walt":"lorraine-s-ice-cream"},"w":"clouds"}
+18:37 | Hank gave a long speech about being somebody who is a farmer. | {"t":29976457,"at":"suds-laundromat","who":["hank"],"k":"small","mv":{"priya":"lorraine-s-ice-cream","delphine":"gary-s-hot-dogs"},"w":"clouds"}
