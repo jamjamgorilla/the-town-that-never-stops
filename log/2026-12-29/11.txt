@@ -50,3 +50,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:48 | Mrs. Crumb beat Small Steve at rock paper scissors, nine to nothing. | {"t":29975748,"at":"duck-pond","who":["mrs-crumb","small-steve"],"k":"small","mv":{"small-steve":"duck-pond"},"w":"fog"}
 06:49 | Agnes gave directions to The School. They were for a different town. | {"t":29975749,"at":"the-school","who":["agnes"],"k":"small","w":"fog"}
 06:50 | Priya thanked Roxy for something somebody else did. Roxy took it. | {"t":29975750,"at":"the-school","who":["priya","roxy"],"k":"small","mv":{"juniper":"willow-house","marge":"cedar-house","priya":"the-school","roxy":"the-school"},"w":"fog"}
+06:51 | Linda gave Gary a compliment by accident. | {"t":29975751,"at":"hank-s-farm","who":["linda","gary"],"k":"small","mv":{"linda":"hank-s-farm","gary":"hank-s-farm"},"w":"fog"}
