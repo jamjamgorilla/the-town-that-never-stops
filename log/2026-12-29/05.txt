@@ -6,3 +6,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:04 | Otis dreamed that a very tall baby gave them a parade. | {"t":29975344,"who":["otis"],"k":"night","w":"clear"}
 00:05 | Coach Reggie dreamed about a mystery sandwich. It dreamed back. | {"t":29975345,"who":["coach-reggie"],"k":"night","w":"clear"}
 00:06 | Nurse Kim just remembered they left one single grape at The Hospital. | {"t":29975346,"who":["nurse-kim"],"k":"night","w":"clear"}
+00:07 | Hank got banned from The Library, apologized, and got un-banned. | {"t":29975347,"at":"the-library","who":["hank"],"k":"small","mv":{"hank":"the-library"},"w":"clear"}
