@@ -1,7 +1,7 @@
 """The Town That Never Stops: works out what happened in town, one moment at a time.
 
 Everything is plain code and dice. No AI runs here, and the town makes its own commits: one per moment, under its own name.
-    python engine/town.py            play up to now and commit (GitHub runs this every hour)
+    python engine/town.py            play up to now and commit (GitHub runs this every 10 minutes)
     python engine/town.py --print 40 print the next 40 moments, change nothing
 """
 import json

@@ -1,13 +1,13 @@
-# Wakes up once an hour, plays out the town's last hour, and commits every moment of it.
+# Wakes up every 10 minutes, plays out what happened since last time, and commits every moment of it.
 # To pause or slow the town down, change town/settings.json.
 name: The town
 on:
   schedule:
-    - cron: "7 * * * *"
+    - cron: "4,14,24,34,44,54 * * * *"   # GitHub sometimes skips one, the next one catches up
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["town/**"]
+    paths: ["town/**", ".github/workflows/town.yml"]
 permissions:
   contents: write
 concurrency:

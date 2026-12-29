@@ -2,7 +2,7 @@
 "use strict";
 const REPO = "jamjamgorilla/the-town-that-never-stops", LOCAL = /^(localhost|127\.)/.test(location.hostname);
 const RAW = LOCAL ? "" : `https://raw.githubusercontent.com/${REPO}/main/`, ZONE = "America/New_York";
-let late = 70;                       // minutes behind: the town commits an hour at a time
+let late = 70;                       // minutes behind: the town commits in batches, and GitHub sometimes skips a few
 const $ = id => document.getElementById(id), cv = $("c");
 let g = cv.getContext("2d");
 const still = matchMedia("(prefers-reduced-motion:reduce)").matches;
