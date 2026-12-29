@@ -2,3 +2,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","th
 09:00 | Lou set a record at The Library. Nobody was keeping records. | {"t":29975880,"at":"the-library","who":["lou"],"k":"small","mv":{"beatrix":"the-park","linda":"the-courthouse","lou":"the-library"},"w":"fog"}
 09:01 | Penny sneezed so loud that The Observatory went quiet. | {"t":29975881,"at":"the-observatory","who":["penny"],"k":"small","mv":{"earl":"pine-house","doris":"the-park","penny":"the-observatory"},"w":"fog"}
 09:02 | Gladys said "all ladders go down too" to a full room at Hank's Farm. Silence. | {"t":29975882,"at":"hank-s-farm","who":["gladys"],"k":"small","mv":{"mrs-crumb":"hank-s-farm","james":"the-bank"},"w":"fog"}
+09:03 | Harold told a stranger "a wet sock teaches twice" and walked off. | {"t":29975883,"at":"hank-s-farm","who":["harold"],"k":"small","mv":{"otis":"lorraine-s-ice-cream","harold":"hank-s-farm"},"w":"fog"}
