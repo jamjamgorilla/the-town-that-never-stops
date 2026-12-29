@@ -53,3 +53,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:51 | Roxy rolled over and is now fully off the bed. | {"t":29975511,"who":["roxy"],"k":"night","w":"rain"}
 02:52 | Gladys is awake thinking about something they said in 2009. | {"t":29975512,"who":["gladys"],"k":"night","w":"rain"}
 02:53 | Otis ate chili in the dark at 100 percent speed. | {"t":29975513,"who":["otis"],"k":"night","w":"rain"}
+02:54 | A door that isn't there closing came from under The School. | {"t":29975514,"at":"the-school","k":"night","w":"rain"}
