@@ -9,3 +9,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:07 | Claude asked what's good at Steve's Bakery. Everybody looked at the floor. | {"t":29976127,"at":"steve-s-bakery","who":["claude"],"k":"small","mv":{"brenda":"lorraine-s-ice-cream","mrs-crumb":"lorraine-s-ice-cream","claude":"steve-s-bakery"},"w":"rain"}
 13:08 | Pickles tried to pet a raccoon that turned out to be a hat. | {"t":29976128,"at":"the-school","who":["pickles"],"k":"small","mv":{"james":"gary-s-hot-dogs","penny":"steve-s-bakery","pickles":"the-school"},"w":"rain"}
 13:09 | Fern got recognized as "the one who grows flowers" and signed a napkin. | {"t":29976129,"at":"gary-s-hot-dogs","who":["fern"],"k":"small","mv":{"hank":"gary-s-hot-dogs"},"w":"rain"}
+13:10 | Wendell feels proud and won't say why. | {"t":29976130,"at":"hank-s-farm","who":["wendell"],"k":"small","mv":{"juniper":"lorraine-s-ice-cream","agnes":"lorraine-s-ice-cream","wendell":"hank-s-farm"},"w":"rain"}
