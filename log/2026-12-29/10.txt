@@ -50,3 +50,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:48 | A possum looked at the moon for a long time. | {"t":29975688,"at":"cedar-house","k":"night","w":"fog"}
 05:49 | Rocco turned the pillow over to the cold side. Best moment of the week. | {"t":29975689,"who":["rocco"],"k":"night","mv":{"bucky":"hazel-house"},"w":"fog"}
 05:50 | Beatrix is on a third plate of something at Steve's Bakery. Nobody knows what it is. | {"t":29975690,"at":"steve-s-bakery","who":["beatrix"],"k":"small","mv":{"wendell":"maple-house","beatrix":"steve-s-bakery"},"w":"fog"}
+05:51 | A shopping cart rolled past Town Hall on its own. | {"t":29975691,"at":"town-hall","k":"night","w":"fog"}
