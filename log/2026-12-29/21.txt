@@ -12,3 +12,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-ob
 16:10 | Lou gave a long speech about being somebody who runs the arcade. | {"t":29976310,"at":"duck-pond","who":["lou"],"k":"small","mv":{"lorraine":"mo-s-garage","otis":"steve-s-bakery"},"w":"rain"}
 16:11 | Otis got a splinter from a handshake. | {"t":29976311,"at":"steve-s-bakery","who":["otis"],"k":"small","mv":{"brenda":"the-hospital","wendell":"the-bank"},"w":"rain"}
 16:12 | Doris came to The Hospital dressed for a different event. | {"t":29976312,"at":"the-hospital","who":["doris"],"k":"small","mv":{"officer-dan":"the-bank"},"w":"rain"}
+16:13 | Earl asked Stan to describe The Hospital in one word. Stan used nine. | {"t":29976313,"at":"the-hospital","who":["earl","stan"],"k":"small","mv":{"gladys":"the-hospital","earl":"the-hospital","stan":"the-hospital"},"w":"rain"}
