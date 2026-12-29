@@ -8,3 +8,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","th
 09:06 | Lorraine got a phone call and just listened. For an hour. | {"t":29975886,"at":"gary-s-hot-dogs","who":["lorraine"],"k":"small","mv":{"lou":"the-fire-station","stan":"hank-s-farm"},"w":"fog"}
 09:07 | Stan lost a race against a paper bag. | {"t":29975887,"at":"lorraine-s-ice-cream","who":["stan"],"k":"small","mv":{"rocco":"mo-s-garage","officer-dan":"gary-s-hot-dogs","stan":"lorraine-s-ice-cream"},"w":"fog"}
 09:08 | Moira walked into Steve's Bakery, forgot why, and left. | {"t":29975888,"at":"steve-s-bakery","who":["moira"],"k":"small","mv":{"penny":"lorraine-s-ice-cream","officer-dan":"the-bank"},"w":"fog"}
+09:09 | Gladys is teaching Otis beatboxing. Otis is already better at it. | {"t":29975889,"at":"hank-s-farm","who":["gladys","otis"],"k":"small","mv":{"claude":"the-diner","moira":"gary-s-hot-dogs","otis":"hank-s-farm"},"w":"fog"}
