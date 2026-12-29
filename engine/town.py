@@ -131,13 +131,13 @@ class Town:
 
     def read_files(self):
         """Follows town/people.txt and town/places.txt. Returns news for lines somebody added or took out."""
-        news, places, people = [], lines("places.txt")[:MAX_PLACES], lines("people.txt")[:MAX_PEOPLE + 40]
+        news, places, people = self.s.setdefault("news", []), lines("places.txt")[:MAX_PLACES], lines("people.txt")[:MAX_PEOPLE + 40]
         first = not self.s["people"]
         want = {slug(p[0]) for p in places}
         for n, k, _ in places:
             if slug(n) not in self.s["places"]:
                 i = self.add_place(n, k, "file")
-                news += [] if first else [(f"{n} is brand new in town, and people are already lined up outside.", i)]
+                news += [] if first else [[f"{n} is brand new in town, and people are already lined up outside.", i]]
         for i in [k for k, p in self.s["places"].items() if p["src"] == "file" and k not in want]:
             if len(self.s["places"]) > 3:
                 n = self.s["places"][i]["n"]
@@ -147,7 +147,7 @@ class Town:
         for n, j, tr in people:
             if slug(n) not in self.s["people"]:
                 i = self.add_person(n, j, tr, "file")
-                news += [] if first else [(f"{n} moved into town. {n} {self.s['people'][i]['job']}. So far: {self.s['people'][i]['trait']}.", self.s["people"][i]["home"])]
+                news += [] if first else [[f"{n} moved into town. {n} {self.s['people'][i]['job']}. So far: {self.s['people'][i]['trait']}.", self.s["people"][i]["home"]]]
         boss = next((slug(n) for n, j, _ in people if re.search(r"\bmayor\b", j.lower())), None)
         self.s["boss"] = boss                      # a mayor written in people.txt can't be voted out
         self.s["mayor"] = boss or self.s["mayor"]
@@ -442,7 +442,8 @@ class Town:
         chance = (.0012 if night else .0045) * step
         room = sum((W.STORIES[x["k"]][0] == "night") == night for x in s["stories"]) < (1 if night else 7)
         if news:
-            text, at = news.pop(0)
+            text, at = news.pop(0)                 # waits in state.json, so nobody's welcome gets lost
+            at = at if at in s["places"] else self.place()
             out = (text, [], at, {"big": 1, "fx": "party"}, "news")
         elif due:
             out = self.story_step(min(due, key=lambda x: x["next"]))
