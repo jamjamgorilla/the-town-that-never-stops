@@ -12,3 +12,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 14:10 | Claude pushed a door that says pull. Then again. | {"t":29976190,"at":"steve-s-bakery","who":["claude"],"k":"small","mv":{"fern":"duck-pond","small-steve":"the-park"},"w":"rain"}
 14:11 | Harold caught a boot at Duck Pond. It fits. | {"t":29976191,"at":"duck-pond","who":["harold"],"k":"small","mv":{"james":"town-hall","walt":"the-park","harold":"duck-pond"},"w":"rain"}
 14:12 | Ferris told Big Steve a joke. Big Steve laughed before the ending. | {"t":29976192,"at":"duck-pond","who":["ferris","big-steve"],"k":"small","mv":{"bucky":"the-park","officer-dan":"lorraine-s-ice-cream","ferris":"duck-pond","big-steve":"duck-pond"},"w":"rain"}
+14:13 | Ferris and Hank did the thing where you both step the same way. Six times. | {"t":29976193,"at":"duck-pond","who":["ferris","hank"],"k":"small","mv":{"moira":"mo-s-garage","roxy":"town-hall","hank":"duck-pond"},"w":"rain"}
