@@ -38,3 +38,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:36 | A pigeon looked at the moon for a long time. | {"t":29975616,"at":"walnut-house","k":"night","w":"fog"}
 04:37 | A goose is asleep on the steps of The Diner. | {"t":29975617,"at":"the-diner","k":"night","w":"fog"}
 04:38 | The clock at The Arcade struck thirteen. Everyone let it. | {"t":29975618,"at":"the-arcade","k":"night","w":"fog"}
+04:39 | Two chickens had a meeting outside Town Hall. | {"t":29975619,"at":"town-hall","k":"night","w":"fog"}
