@@ -19,3 +19,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","th
 09:17 | Agnes feels important and won't say why. | {"t":29975897,"at":"the-courthouse","who":["agnes"],"k":"small","mv":{"otis":"the-bank","delphine":"mo-s-garage","agnes":"the-courthouse"},"w":"clear"}
 09:18 | Dizzy asked Gary for help. Gary said "it's a long story." | {"t":29975898,"at":"gary-s-hot-dogs","who":["gary","dizzy"],"k":"small","mv":{"stan":"gary-s-hot-dogs","gladys":"the-hospital"},"w":"clear"}
 09:19 | Stan proposed a toast at Lorraine's Ice Cream, to toast. | {"t":29975899,"at":"lorraine-s-ice-cream","who":["stan"],"k":"small","mv":{"otis":"suds-laundromat","stan":"lorraine-s-ice-cream"},"w":"clear"}
+09:20 | Rocco took a picture of Mo's Garage. It's mostly thumb. | {"t":29975900,"at":"mo-s-garage","who":["rocco"],"k":"small","mv":{"harold":"the-diner","agnes":"the-fire-station"},"w":"clear"}
