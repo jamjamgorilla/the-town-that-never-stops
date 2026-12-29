@@ -6,3 +6,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-ob
 16:04 | Harold asked what's good at Gary's Hot Dogs. Everybody looked at the floor. | {"t":29976304,"at":"gary-s-hot-dogs","who":["harold"],"k":"small","mv":{"lou":"steve-s-bakery","harold":"gary-s-hot-dogs"},"w":"rain"}
 16:05 | Lorraine started learning competitive napping. It is not going well. | {"t":29976305,"at":"lorraine-s-ice-cream","who":["lorraine"],"k":"small","mv":{"lou":"duck-pond","gladys":"the-park"},"w":"rain"}
 16:06 | Dizzy gave directions to The Observatory. They were for a different town. | {"t":29976306,"at":"the-observatory","who":["dizzy"],"k":"small","mv":{"claude":"town-hall","priya":"hank-s-farm"},"w":"rain"}
+16:07 | Linda read a whole sign at Mo's Garage out loud, slowly. | {"t":29976307,"at":"mo-s-garage","who":["linda"],"k":"small","mv":{"rocco":"the-bank","coach-reggie":"the-park"},"w":"rain"}
