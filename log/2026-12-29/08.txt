@@ -40,3 +40,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:38 | Earl is carrying a ladder away from The Hospital. They arrived without one. | {"t":29975558,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"fog"}
 03:39 | Two cats had a meeting outside The Hospital. | {"t":29975559,"at":"the-hospital","k":"night","mv":{"bucky":"hazel-house"},"w":"fog"}
 03:40 | Quiet. Even the pigeons are asleep. | {"t":29975560,"at":"willow-house","k":"night","w":"fog"}
+03:41 | Earl dreamed about James. In the dream, James was the mayor. | {"t":29975561,"who":["earl"],"k":"night","w":"fog"}
