@@ -32,3 +32,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","town-h
 15:30 | Penny counted the windows at Gary's Hot Dogs twice and got two answers. | {"t":29976270,"at":"gary-s-hot-dogs","who":["penny"],"k":"small","mv":{"linda":"hank-s-farm","lou":"town-hall"},"w":"rain"}
 15:31 | Brenda traded the canoe for a plain bagel. Worth it. | {"t":29976271,"at":"mo-s-garage","who":["brenda"],"k":"small","mv":{"priya":"the-school","brenda":"mo-s-garage"},"w":"rain"}
 15:32 | Tobias taught Harold a secret handshake. It takes four minutes. | {"t":29976272,"at":"town-hall","who":["tobias","harold"],"k":"small","fx":"heart","mv":{"juniper":"hank-s-farm","bucky":"steve-s-bakery","harold":"town-hall"},"w":"rain"}
+15:33 | Stan and Dizzy argued about whether cereal with orange juice counts as a meal. | {"t":29976273,"at":"the-observatory","who":["stan","dizzy"],"k":"small","mv":{"moira":"the-school","wendell":"the-hospital","dizzy":"the-observatory"},"w":"rain"}
