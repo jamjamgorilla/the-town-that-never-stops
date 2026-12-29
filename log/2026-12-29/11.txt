@@ -21,3 +21,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:19 | Chuck fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29975719,"at":"duck-pond","who":["chuck"],"k":"small","mv":{"coach-reggie":"birch-house","chuck":"duck-pond"},"w":"fog"}
 06:20 | Penny proposed a toast at Steve's Bakery, to toast. | {"t":29975720,"at":"steve-s-bakery","who":["penny"],"k":"small","mv":{"lou":"willow-house","penny":"steve-s-bakery"},"w":"fog"}
 06:21 | Big Steve sold Brenda a map of The School. It's a drawing of a door. | {"t":29975721,"at":"the-school","who":["big-steve","brenda"],"k":"small","mv":{"big-steve":"the-school","brenda":"the-school"},"w":"fog"}
+06:22 | Tobias tried to impress Mo with puppetry. Mo left halfway through. | {"t":29975722,"at":"duck-pond","who":["tobias","mo"],"k":"small","mv":{"tobias":"duck-pond","mo":"duck-pond"},"w":"fog"}
