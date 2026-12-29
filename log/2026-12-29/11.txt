@@ -23,3 +23,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:21 | Big Steve sold Brenda a map of The School. It's a drawing of a door. | {"t":29975721,"at":"the-school","who":["big-steve","brenda"],"k":"small","mv":{"big-steve":"the-school","brenda":"the-school"},"w":"fog"}
 06:22 | Tobias tried to impress Mo with puppetry. Mo left halfway through. | {"t":29975722,"at":"duck-pond","who":["tobias","mo"],"k":"small","mv":{"tobias":"duck-pond","mo":"duck-pond"},"w":"fog"}
 06:23 | Pickles walked into The Park, forgot why, and left. | {"t":29975723,"at":"the-park","who":["pickles"],"k":"small","w":"fog"}
+06:24 | Claude said "you too" when nobody had said anything. | {"t":29975724,"at":"lorraine-s-ice-cream","who":["claude"],"k":"small","w":"fog"}
