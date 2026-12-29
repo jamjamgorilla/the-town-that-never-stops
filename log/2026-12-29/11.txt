@@ -24,3 +24,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:22 | Tobias tried to impress Mo with puppetry. Mo left halfway through. | {"t":29975722,"at":"duck-pond","who":["tobias","mo"],"k":"small","mv":{"tobias":"duck-pond","mo":"duck-pond"},"w":"fog"}
 06:23 | Pickles walked into The Park, forgot why, and left. | {"t":29975723,"at":"the-park","who":["pickles"],"k":"small","w":"fog"}
 06:24 | Claude said "you too" when nobody had said anything. | {"t":29975724,"at":"lorraine-s-ice-cream","who":["claude"],"k":"small","w":"fog"}
+06:25 | Walt pressed every button at The Arcade. | {"t":29975725,"at":"the-arcade","who":["walt"],"k":"small","mv":{"walt":"the-arcade"},"w":"fog"}
