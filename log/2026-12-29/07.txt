@@ -16,3 +16,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:14 | Earl wrote something down, looked at The Bank, and crossed it out. | {"t":29975474,"at":"the-bank","who":["earl"],"k":"night","mv":{"earl":"the-bank"},"w":"rain"}
 02:15 | Earl ate toast on a bench and checked the time every ten seconds. | {"t":29975475,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 02:16 | A shopping cart rolled past The Arcade on its own. | {"t":29975476,"at":"the-arcade","k":"night","w":"rain"}
+02:17 | Chuck got a splinter from a handshake. | {"t":29975477,"at":"the-observatory","who":["chuck"],"k":"small","mv":{"chuck":"the-observatory"},"w":"rain"}
