@@ -4,3 +4,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ob
 18:02 | Brenda took the long way to The Bank and is proud of it. | {"t":29976422,"at":"the-bank","who":["brenda"],"k":"small","mv":{"fern":"gary-s-hot-dogs","brenda":"the-bank"},"w":"clouds"}
 18:03 | Gladys is still talking about the time the mayor did an impression of a road. | {"t":29976423,"at":"steve-s-bakery","who":["gladys"],"k":"small","mv":{"mrs-crumb":"steve-s-bakery","theo":"lorraine-s-ice-cream","gladys":"steve-s-bakery"},"w":"clouds"}
 18:04 | Claude had a picnic alone at Hank's Farm. A turtle made it two. | {"t":29976424,"at":"hank-s-farm","who":["claude"],"k":"small","mv":{"penny":"gary-s-hot-dogs","claude":"hank-s-farm"},"w":"clouds"}
+18:05 | Claude is carrying one shoe. It isn't theirs. | {"t":29976425,"at":"hank-s-farm","who":["claude"],"k":"small","mv":{"otis":"lorraine-s-ice-cream","doris":"lorraine-s-ice-cream"},"w":"clouds"}
