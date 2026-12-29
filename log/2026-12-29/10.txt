@@ -17,3 +17,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:15 | Earl walked past The Courthouse, nodded at nothing, and kept going. | {"t":29975655,"at":"the-courthouse","who":["earl"],"k":"night","mv":{"earl":"the-courthouse"},"w":"fog"}
 05:16 | A cat tried the door at The Diner. Then the window. Then it knocked. | {"t":29975656,"at":"the-diner","k":"night","w":"fog"}
 05:17 | Earl ate ice cream in the rain on a bench and checked the time every ten seconds. | {"t":29975657,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"fog"}
+05:18 | Lorraine sat up, said "if it squeaks, it's working", and went back to sleep. | {"t":29975658,"who":["lorraine"],"k":"night","mv":{"officer-dan":"birch-house"},"w":"fog"}
