@@ -54,3 +54,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:52 | Gladys is awake thinking about something they said in 2009. | {"t":29975512,"who":["gladys"],"k":"night","w":"rain"}
 02:53 | Otis ate chili in the dark at 100 percent speed. | {"t":29975513,"who":["otis"],"k":"night","w":"rain"}
 02:54 | A door that isn't there closing came from under The School. | {"t":29975514,"at":"the-school","k":"night","w":"rain"}
+02:55 | The vending machine near Duck Pond hummed a song. | {"t":29975515,"at":"duck-pond","k":"night","w":"rain"}
