@@ -45,3 +45,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:43 | Big Steve borrowed a pen from The Courthouse three years ago and brought it back today. | {"t":29976163,"at":"the-courthouse","who":["big-steve"],"k":"small","mv":{"penny":"steve-s-bakery","mrs-crumb":"steve-s-bakery","big-steve":"the-courthouse"},"w":"rain"}
 13:44 | Officer Dan gave Lou a nickname. Lou hates it. | {"t":29976164,"at":"gary-s-hot-dogs","who":["officer-dan","lou"],"k":"small","mv":{"wendell":"steve-s-bakery","coach-reggie":"lorraine-s-ice-cream","lou":"gary-s-hot-dogs"},"w":"rain"}
 13:45 | Walt and Rocco agreed on something, then checked if they were sick. | {"t":29976165,"at":"town-hall","who":["walt","rocco"],"k":"small","mv":{"fern":"gary-s-hot-dogs","rocco":"town-hall"},"w":"rain"}
+13:46 | Linda gave a long speech about being somebody who runs the bank. | {"t":29976166,"at":"the-hospital","who":["linda"],"k":"small","mv":{"linda":"the-hospital"},"w":"rain"}
