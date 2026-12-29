@@ -45,3 +45,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:43 | The raccoon came back for the change. | {"t":29975623,"at":"the-fire-station","k":"raccoon","fx":"raccoon","w":"fog"}
 04:44 | Claude fell asleep with the TV on. The TV is watching Claude now. | {"t":29975624,"who":["claude"],"k":"night","w":"fog"}
 04:45 | Somebody is playing pottery music far away. Nobody knows what that means. | {"t":29975625,"at":"spruce-house","k":"night","w":"fog"}
+04:46 | Small Steve is asleep with one eye open. The other one is the problem. | {"t":29975626,"who":["small-steve"],"k":"night","w":"fog"}
