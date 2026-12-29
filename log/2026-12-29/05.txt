@@ -19,3 +19,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:17 | Coach Reggie is sleepwalking near The Diner. Very polite about it. | {"t":29975357,"at":"the-diner","who":["coach-reggie"],"k":"night","mv":{"lou":"willow-house","coach-reggie":"the-diner"},"w":"clear"}
 00:18 | Mrs. Crumb talked in their sleep. It was mostly the word "soup." | {"t":29975358,"who":["mrs-crumb"],"k":"night","w":"clear"}
 00:19 | A crow got into the trash behind Town Hall. It has a system. | {"t":29975359,"at":"town-hall","k":"night","w":"clear"}
+00:20 | Juniper and Priya are both awake and don't know it. | {"t":29975360,"who":["juniper"],"k":"night","w":"clear"}
