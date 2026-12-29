@@ -47,3 +47,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:45 | A possum tried the door at Gary's Hot Dogs. Then the window. Then it knocked. | {"t":29975565,"at":"gary-s-hot-dogs","k":"night","w":"fog"}
 03:46 | Harold dreamed that the inventor of stairs knew their password. | {"t":29975566,"who":["harold"],"k":"night","w":"fog"}
 03:47 | Rocco set nine alarms and turned off all of them in advance. | {"t":29975567,"who":["rocco"],"k":"night","w":"fog"}
+03:48 | A raccoon broke into The Fire Station and left money on the counter. | {"t":29975568,"at":"the-fire-station","k":"raccoon","fx":"raccoon","w":"fog"}
