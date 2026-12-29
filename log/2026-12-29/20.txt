@@ -29,3 +29,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","town-h
 15:27 | Theo asked Hank's Farm for the wifi password and got a life story. | {"t":29976267,"at":"hank-s-farm","who":["theo"],"k":"small","mv":{"wendell":"the-park","mo":"town-hall"},"w":"rain"}
 15:28 | Hank borrowed ten bucks from Walt and said the word "tomorrow." | {"t":29976268,"at":"steve-s-bakery","who":["hank","walt"],"k":"small","mv":{"small-steve":"the-bank","agnes":"steve-s-bakery","walt":"steve-s-bakery"},"w":"rain"}
 15:29 | Agnes filled out a form at Town Hall about losing a form. | {"t":29976269,"at":"town-hall","who":["agnes"],"k":"small","mv":{"penny":"gary-s-hot-dogs","moira":"the-fire-station","agnes":"town-hall"},"w":"rain"}
+15:30 | Penny counted the windows at Gary's Hot Dogs twice and got two answers. | {"t":29976270,"at":"gary-s-hot-dogs","who":["penny"],"k":"small","mv":{"linda":"hank-s-farm","lou":"town-hall"},"w":"rain"}
