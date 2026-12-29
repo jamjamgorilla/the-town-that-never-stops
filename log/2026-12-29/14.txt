@@ -16,3 +16,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","th
 09:14 | Brenda has been walking behind Pickles for ten minutes and it's too late to say anything. | {"t":29975894,"at":"the-bank","who":["brenda","pickles"],"k":"small","mv":{"small-steve":"duck-pond","brenda":"the-bank","pickles":"the-bank"},"w":"fog"}
 09:15 | Ferris is telling people that the bakery uses store-bought bread. | {"t":29975895,"at":"the-hospital","who":["ferris"],"k":"small","mv":{"theo":"the-school","mo":"the-bank"},"w":"fog"}
 09:16 | Big Steve asked Gary's Hot Dogs for the wifi password and got a life story. | {"t":29975896,"at":"gary-s-hot-dogs","who":["big-steve"],"k":"small","mv":{"claude":"the-hospital","priya":"the-fire-station"},"w":"clear"}
+09:17 | Agnes feels important and won't say why. | {"t":29975897,"at":"the-courthouse","who":["agnes"],"k":"small","mv":{"otis":"the-bank","delphine":"mo-s-garage","agnes":"the-courthouse"},"w":"clear"}
