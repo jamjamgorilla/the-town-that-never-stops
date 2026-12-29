@@ -10,3 +10,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:08 | A shopping cart rolled past The Courthouse on its own. | {"t":29975588,"at":"the-courthouse","k":"night","w":"fog"}
 04:09 | Big Steve called Tobias about egg salad. It couldn't wait. | {"t":29975589,"who":["big-steve"],"k":"night","w":"fog"}
 04:10 | Earl wrote something down, looked at The Fire Station, and crossed it out. | {"t":29975590,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"fog"}
+04:11 | Hank heard distant accordion music outside and decided it was none of their business. | {"t":29975591,"who":["hank"],"k":"night","w":"fog"}
