@@ -24,3 +24,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:22 | A very small bell came from under The Bank. | {"t":29975662,"at":"the-bank","k":"night","mv":{"hank":"cedar-house"},"w":"fog"}
 05:23 | Earl paid a squirrel in cash. | {"t":29975663,"at":"pine-house","who":["earl"],"k":"night","w":"fog"}
 05:24 | Marge called Delphine about a hot dog with no bun. It couldn't wait. | {"t":29975664,"who":["marge"],"k":"night","w":"fog"}
+05:25 | Beatrix got up for water and stepped on something. The town heard about it. | {"t":29975665,"who":["beatrix"],"k":"night","w":"fog"}
