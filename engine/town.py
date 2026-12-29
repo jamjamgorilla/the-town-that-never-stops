@@ -148,6 +148,9 @@ class Town:
             if slug(n) not in self.s["people"]:
                 i = self.add_person(n, j, tr, "file")
                 news += [] if first else [(f"{n} moved into town. {n} {self.s['people'][i]['job']}. So far: {self.s['people'][i]['trait']}.", self.s["people"][i]["home"])]
+        boss = next((slug(n) for n, j, _ in people if re.search(r"\bmayor\b", j.lower())), None)
+        self.s["boss"] = boss                      # a mayor written in people.txt can't be voted out
+        self.s["mayor"] = boss or self.s["mayor"]
         for i in [k for k, p in self.s["people"].items() if p["src"] == "file" and k not in want]:
             if len(self.s["people"]) > 4:
                 n = self.name(i)
@@ -215,7 +218,7 @@ class Town:
             elif e == "marry":
                 self.s["people"][a]["with"], self.s["people"][b]["with"] = b, a
             elif e == "mayor":
-                self.s["mayor"] = v["w"]
+                self.s["mayor"] = self.s.get("boss") or v["w"]
             elif e == "new":
                 v["a"] = self.add_person(v["n"], v["job"], v["trait"], "town")
             elif e == "build":
@@ -247,7 +250,7 @@ class Town:
         for k in [only] if only else options:
             need, *rest = W.STORIES[k]
             v = {}
-            if need in ("leaver", "closer") and len(free) < 5:
+            if need in ("leaver", "closer") and len(free) < 5 or k == "election" and s.get("boss"):
                 continue
             if need in ("Walt", "Dizzy"):
                 if slug(need) not in free or len(free) < 2:
@@ -264,8 +267,13 @@ class Town:
                     continue
                 v = dict(zip("ab", max(m, key=lambda q: self.like(*q) + r.random() * 9)))
                 v["c"] = next(i for i in free if i not in v.values())
+            elif need == "mayor":
+                m = s["mayor"]
+                if m not in free or len(free) < 3:
+                    continue
+                v = dict(zip("abc", [m] + [i for i in free if i != m]))
             elif need == "leaver":
-                m = [i for i in free if s["people"][i]["src"] == "town" and not s["people"][i]["with"]]
+                m = [i for i in free if s["people"][i]["src"] == "town" and not s["people"][i]["with"] and i != s["mayor"]]
                 if not m or len(s["people"]) < 36:
                     continue
                 v = {"a": m[0], "b": next(i for i in free if i != m[0]), "n": self.name(m[0])}

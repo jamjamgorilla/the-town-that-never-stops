@@ -24,3 +24,4 @@ Fern | grows flowers | holds grudges against weeds
 Dizzy | plays the trumpet | has not played the trumpet well
 Earl | works nights | nobody knows what he does
 Claude | is the town clerk | writes all of this down
+James | is the mayor | funny, and knows it
