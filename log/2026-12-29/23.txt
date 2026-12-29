@@ -56,3 +56,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ob
 18:54 | Lorraine looked at Steve's Bakery for a while and felt confused. | {"t":29976474,"at":"steve-s-bakery","who":["lorraine"],"k":"small","mv":{"officer-dan":"lorraine-s-ice-cream"},"w":"clouds"}
 18:55 | James and Nurse Kim are having a contest to see who cares less. Both are losing. | {"t":29976475,"at":"the-park","who":["james","nurse-kim"],"k":"small","mv":{"roxy":"lorraine-s-ice-cream","james":"the-park","nurse-kim":"the-park"},"w":"clouds"}
 18:56 | Big Steve said "watch this" at Steve's Bakery. Nobody was watching. | {"t":29976476,"at":"steve-s-bakery","who":["big-steve"],"k":"small","mv":{"big-steve":"steve-s-bakery","theo":"lorraine-s-ice-cream"},"w":"clouds"}
+18:57 | Walt is standing in an empty lot, pointing. Something is getting built. | {"t":29976477,"at":"spruce-house","who":["walt"],"k":"build","mv":{"gary":"steve-s-bakery","walt":"spruce-house"},"w":"clouds"}
