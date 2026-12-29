@@ -22,3 +22,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:20 | Beatrix texted Earl "you up?" by mistake. Earl was up. | {"t":29975420,"who":["beatrix"],"k":"night","w":"clear"}
 01:21 | Stan just remembered they left cold pizza at The Park. | {"t":29975421,"who":["stan"],"k":"night","w":"clear"}
 01:22 | Earl shook hands with a crow. It looked official. | {"t":29975422,"at":"pine-house","who":["earl"],"k":"night","mv":{"brenda":"hazel-house","earl":"pine-house"},"w":"clear"}
+01:23 | Theo turned the pillow over to the cold side. Best moment of the week. | {"t":29975423,"who":["theo"],"k":"night","w":"rain"}
