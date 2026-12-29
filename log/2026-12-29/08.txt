@@ -23,3 +23,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:21 | Claude dreamed they were confused. Woke up important. | {"t":29975541,"who":["claude"],"k":"night","w":"rain"}
 03:22 | Earl ate leftover cake on a bench and checked the time every ten seconds. | {"t":29975542,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 03:23 | The sign at The Hospital buzzed, said "PEN", and went dark. | {"t":29975543,"at":"the-hospital","k":"night","w":"rain"}
+03:24 | Stan woke up at the best part: a talking sandwich finally asked for directions. | {"t":29975544,"who":["stan"],"k":"night","w":"rain"}
