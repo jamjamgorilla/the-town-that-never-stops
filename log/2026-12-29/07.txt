@@ -20,3 +20,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:18 | Somebody left the door at Town Hall open. The stray dog is inside. | {"t":29975478,"at":"town-hall","k":"night","w":"rain"}
 02:19 | Nurse Kim set nine alarms and turned off all of them in advance. | {"t":29975479,"who":["nurse-kim"],"k":"night","mv":{"earl":"the-observatory","juniper":"willow-house"},"w":"rain"}
 02:20 | The moon came out over Hank's Farm for exactly one minute. | {"t":29975480,"at":"hank-s-farm","k":"night","w":"rain"}
+02:21 | Earl is at Town Hall. Town Hall is closed. | {"t":29975481,"at":"town-hall","who":["earl"],"k":"night","mv":{"earl":"town-hall"},"w":"rain"}
