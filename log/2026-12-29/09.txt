@@ -55,3 +55,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:53 | Somebody left the door at Lorraine's Ice Cream open. The goat is inside. | {"t":29975633,"at":"lorraine-s-ice-cream","k":"night","mv":{"wendell":"maple-house"},"w":"fog"}
 04:54 | Every streetlight went off for one second. Then they came back. | {"t":29975634,"at":"maple-house","k":"night","w":"fog"}
 04:55 | Gary is winning an argument with Beatrix in the shower. | {"t":29975635,"who":["gary"],"k":"night","w":"fog"}
+04:56 | Small Steve dreamed about Moira. In the dream, Moira had their face. | {"t":29975636,"who":["small-steve"],"k":"night","w":"fog"}
