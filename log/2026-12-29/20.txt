@@ -2,3 +2,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","town-h
 15:00 | Chuck laughed at something from last week. | {"t":29976240,"at":"the-arcade","who":["chuck"],"k":"small","mv":{"gladys":"duck-pond","linda":"the-fire-station"},"w":"rain"}
 15:01 | Moira tried to high five a street sign. | {"t":29976241,"at":"the-bank","who":["moira"],"k":"small","mv":{"claude":"hank-s-farm","moira":"the-bank"},"w":"rain"}
 15:02 | Officer Dan asked Suds Laundromat if they had this in blue. It was a wall. | {"t":29976242,"at":"suds-laundromat","who":["officer-dan"],"k":"small","mv":{"priya":"the-bank","officer-dan":"suds-laundromat"},"w":"rain"}
+15:03 | Moira tipped Lorraine's Ice Cream in buttons. | {"t":29976243,"at":"lorraine-s-ice-cream","who":["moira"],"k":"small","mv":{"small-steve":"the-fire-station","moira":"lorraine-s-ice-cream"},"w":"rain"}
