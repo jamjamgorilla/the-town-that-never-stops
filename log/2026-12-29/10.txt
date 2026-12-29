@@ -57,3 +57,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:55 | Coach Reggie fell asleep with the TV on. The TV is watching Coach Reggie now. | {"t":29975695,"who":["coach-reggie"],"k":"night","w":"fog"}
 05:56 | Earl is at Town Hall. Town Hall is closed. | {"t":29975696,"at":"town-hall","who":["earl"],"k":"night","mv":{"earl":"town-hall"},"w":"fog"}
 05:57 | Earl is asleep with one eye open. The other one is the problem. | {"t":29975697,"who":["earl"],"k":"night","w":"fog"}
+05:58 | Roxy ate a burrito the size of a boot in the dark at 100 percent speed. | {"t":29975698,"who":["roxy"],"k":"night","w":"fog"}
