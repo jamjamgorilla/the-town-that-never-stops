@@ -20,3 +20,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:18 | Lorraine sat up, said "if it squeaks, it's working", and went back to sleep. | {"t":29975658,"who":["lorraine"],"k":"night","mv":{"officer-dan":"birch-house"},"w":"fog"}
 05:19 | Earl shook hands with a raccoon. It looked official. | {"t":29975659,"at":"pine-house","who":["earl"],"k":"night","w":"fog"}
 05:20 | Harold and Hank started a club. The only rule is "soup is just hot weather." | {"t":29975660,"at":"the-library","who":["harold","hank"],"k":"small","fx":"heart","mv":{"harold":"the-library","hank":"the-library"},"w":"fog"}
+05:21 | Bucky is sleepwalking near The Diner. Very polite about it. | {"t":29975661,"at":"the-diner","who":["bucky"],"k":"night","mv":{"harold":"walnut-house","bucky":"the-diner"},"w":"fog"}
