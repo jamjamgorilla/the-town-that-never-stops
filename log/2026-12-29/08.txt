@@ -35,3 +35,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:33 | Gary texted Chuck "you up?" by mistake. Chuck was up. | {"t":29975553,"who":["gary"],"k":"night","mv":{"otis":"maple-house"},"w":"fog"}
 03:34 | The clock at The Hospital struck thirteen. Everyone let it. | {"t":29975554,"at":"the-hospital","k":"night","w":"fog"}
 03:35 | Mrs. Crumb got up for water and stepped on something. The town heard about it. | {"t":29975555,"who":["mrs-crumb"],"k":"night","w":"fog"}
+03:36 | A car drove through town slowly, changed its mind, and drove back. | {"t":29975556,"at":"hazel-house","k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"fog"}
