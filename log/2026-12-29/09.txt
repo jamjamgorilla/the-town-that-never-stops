@@ -30,3 +30,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:28 | Penny is snoring. Stan can hear it from across town. | {"t":29975608,"who":["penny"],"k":"night","mv":{"doris":"pine-house"},"w":"fog"}
 04:29 | Agnes is whispering to a parking meter. | {"t":29975609,"at":"steve-s-bakery","who":["agnes"],"k":"small","mv":{"agnes":"steve-s-bakery"},"w":"fog"}
 04:30 | Roxy got up for water and stepped on something. The town heard about it. | {"t":29975610,"who":["roxy"],"k":"night","w":"fog"}
+04:31 | Officer Dan and Wendell agreed on something, then checked if they were sick. | {"t":29975611,"at":"the-fire-station","who":["officer-dan","wendell"],"k":"small","mv":{"theo":"elm-house","officer-dan":"the-fire-station","wendell":"the-fire-station"},"w":"fog"}
