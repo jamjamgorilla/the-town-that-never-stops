@@ -16,3 +16,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","du
 11:14 | Wendell is telling people that the town was built on a different town. | {"t":29976014,"at":"hank-s-farm","who":["wendell"],"k":"small","mv":{"linda":"the-bank","mo":"hank-s-farm","wendell":"hank-s-farm"},"w":"clear"}
 11:15 | Agnes and Doris agreed on something, then checked if they were sick. | {"t":29976015,"at":"hank-s-farm","who":["agnes","doris"],"k":"small","mv":{"fern":"mo-s-garage","harold":"town-hall","doris":"hank-s-farm"},"w":"clear"}
 11:16 | Tobias is going for the world record for lifting medium weights. | {"t":29976016,"at":"the-courthouse","who":["tobias"],"k":"record","mv":{"tobias":"the-courthouse","lou":"suds-laundromat"},"w":"clear"}
+11:17 | Roxy fell asleep at Hank's Farm and woke up with a raccoon on them. | {"t":29976017,"at":"hank-s-farm","who":["roxy"],"k":"small","mv":{"roxy":"hank-s-farm","otis":"the-courthouse"},"w":"clear"}
