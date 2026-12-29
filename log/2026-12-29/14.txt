@@ -34,3 +34,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","th
 09:32 | Doris flew a kite at Hank's Farm. The kite had other plans. | {"t":29975912,"at":"hank-s-farm","who":["doris"],"k":"small","mv":{"marge":"town-hall","doris":"hank-s-farm"},"w":"clear"}
 09:33 | James counted the windows at Hank's Farm twice and got two answers. | {"t":29975913,"at":"hank-s-farm","who":["james"],"k":"small","mv":{"walt":"hank-s-farm","james":"hank-s-farm"},"w":"clear"}
 09:34 | Mo fixed a wobbly table at The Bank with a bun with no hot dog. | {"t":29975914,"at":"the-bank","who":["mo"],"k":"small","mv":{"wendell":"the-diner","brenda":"steve-s-bakery"},"w":"clear"}
+09:35 | Mrs. Crumb and Hank are having a contest to see who cares less. Both are losing. | {"t":29975915,"at":"the-observatory","who":["mrs-crumb","hank"],"k":"small","mv":{"fern":"suds-laundromat","lou":"the-bank","mrs-crumb":"the-observatory","hank":"the-observatory"},"w":"clear"}
