@@ -15,3 +15,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:13 | Small Steve dreamed they were electric. Woke up suspicious. | {"t":29975353,"who":["small-steve"],"k":"night","w":"clear"}
 00:14 | Mo had the same dream again: a horse in a suit knew their password. | {"t":29975354,"who":["mo"],"k":"night","w":"clear"}
 00:15 | Fog rolled in around The Park, stayed a bit, and left without buying anything. | {"t":29975355,"at":"the-park","k":"night","w":"clear"}
+00:16 | Lou ate seven pancakes standing up. | {"t":29975356,"at":"duck-pond","who":["lou"],"k":"small","mv":{"lou":"duck-pond"},"w":"clear"}
