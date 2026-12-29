@@ -58,3 +58,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","du
 11:56 | Beatrix forgot an umbrella and is using cereal with orange juice. | {"t":29976056,"at":"duck-pond","who":["beatrix"],"k":"small","mv":{"lorraine":"the-fire-station","penny":"duck-pond"},"w":"rain"}
 11:57 | Rocco fixed a wobbly table at The Fire Station with waffles. | {"t":29976057,"at":"the-fire-station","who":["rocco"],"k":"small","mv":{"hank":"the-fire-station","wendell":"steve-s-bakery"},"w":"rain"}
 11:58 | Officer Dan applauded a goat for crossing the road. | {"t":29976058,"at":"the-park","who":["officer-dan"],"k":"small","mv":{"theo":"the-school","coach-reggie":"the-school"},"w":"rain"}
+11:59 | Fern made Claude promise not to tell. Claude told The Bank. | {"t":29976059,"at":"the-bank","who":["fern","claude"],"k":"small","mv":{"agnes":"the-fire-station","roxy":"town-hall","claude":"the-bank"},"w":"rain"}
