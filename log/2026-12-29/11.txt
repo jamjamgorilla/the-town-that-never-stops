@@ -19,3 +19,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:17 | Otis asked Mo's Garage if they had this in blue. It was a wall. | {"t":29975717,"at":"mo-s-garage","who":["otis"],"k":"small","mv":{"otis":"mo-s-garage"},"w":"fog"}
 06:18 | Lorraine asked Lorraine's Ice Cream for a menu and read it like a novel. | {"t":29975718,"at":"lorraine-s-ice-cream","who":["lorraine"],"k":"small","mv":{"lorraine":"lorraine-s-ice-cream"},"w":"fog"}
 06:19 | Chuck fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29975719,"at":"duck-pond","who":["chuck"],"k":"small","mv":{"coach-reggie":"birch-house","chuck":"duck-pond"},"w":"fog"}
+06:20 | Penny proposed a toast at Steve's Bakery, to toast. | {"t":29975720,"at":"steve-s-bakery","who":["penny"],"k":"small","mv":{"lou":"willow-house","penny":"steve-s-bakery"},"w":"fog"}
