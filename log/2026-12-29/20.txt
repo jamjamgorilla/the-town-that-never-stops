@@ -11,3 +11,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","town-h
 15:09 | Linda is carrying one shoe. It isn't theirs. | {"t":29976249,"at":"mo-s-garage","who":["linda"],"k":"small","mv":{"linda":"mo-s-garage","doris":"hank-s-farm"},"w":"rain"}
 15:10 | Roxy asked Mayor James about the roads. Mayor James did an impression of a road. | {"t":29976250,"at":"suds-laundromat","who":["james","roxy"],"k":"speech","mv":{"rocco":"mo-s-garage","dizzy":"the-bank","james":"suds-laundromat","roxy":"suds-laundromat"},"w":"rain"}
 15:11 | Moira is wearing their shirt backwards. It's been hours. | {"t":29976251,"at":"lorraine-s-ice-cream","who":["moira"],"k":"small","mv":{"officer-dan":"the-school","gladys":"the-school"},"w":"rain"}
+15:12 | Small Steve tried to haggle at Mo's Garage and somehow paid more. | {"t":29976252,"at":"mo-s-garage","who":["small-steve"],"k":"small","mv":{"walt":"the-hospital","lorraine":"hank-s-farm","small-steve":"mo-s-garage"},"w":"rain"}
