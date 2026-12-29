@@ -24,3 +24,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:22 | Earl shook hands with a crow. It looked official. | {"t":29975422,"at":"pine-house","who":["earl"],"k":"night","mv":{"brenda":"hazel-house","earl":"pine-house"},"w":"clear"}
 01:23 | Theo turned the pillow over to the cold side. Best moment of the week. | {"t":29975423,"who":["theo"],"k":"night","w":"rain"}
 01:24 | A honk came from Duck Pond. Then nothing. | {"t":29975424,"at":"duck-pond","k":"night","mv":{"delphine":"hazel-house"},"w":"rain"}
+01:25 | A shopping cart rolled past Town Hall on its own. | {"t":29975425,"at":"town-hall","k":"night","w":"rain"}
