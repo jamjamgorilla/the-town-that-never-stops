@@ -47,3 +47,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 14:45 | Big Steve ate one single grape standing up. | {"t":29976225,"at":"the-fire-station","who":["big-steve"],"k":"small","mv":{"theo":"lorraine-s-ice-cream","juniper":"hank-s-farm","big-steve":"the-fire-station"},"w":"rain"}
 14:46 | Big Steve had a picnic alone at Hank's Farm. A stray dog made it two. | {"t":29976226,"at":"hank-s-farm","who":["big-steve"],"k":"small","mv":{"linda":"the-bank","rocco":"duck-pond","big-steve":"hank-s-farm"},"w":"rain"}
 14:47 | Roxy fixed a wobbly table at Duck Pond with a corn dog. | {"t":29976227,"at":"duck-pond","who":["roxy"],"k":"small","mv":{"lorraine":"mo-s-garage"},"w":"rain"}
+14:48 | Nurse Kim sat on a bench and told the bench everything. | {"t":29976228,"at":"gary-s-hot-dogs","who":["nurse-kim"],"k":"small","mv":{"linda":"town-hall","theo":"suds-laundromat","nurse-kim":"gary-s-hot-dogs"},"w":"rain"}
