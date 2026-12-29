@@ -30,3 +30,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-ob
 16:28 | Linda and Walt did the thing where you both step the same way. Six times. | {"t":29976328,"at":"the-library","who":["linda","walt"],"k":"small","mv":{"brenda":"lorraine-s-ice-cream","linda":"the-library","walt":"the-library"},"w":"rain"}
 16:29 | Big Steve is still talking about the time the mayor did an impression of a road. | {"t":29976329,"at":"the-library","who":["big-steve"],"k":"small","mv":{"big-steve":"the-library","fern":"gary-s-hot-dogs"},"w":"rain"}
 16:30 | Agnes is whispering to a parking meter. | {"t":29976330,"at":"duck-pond","who":["agnes"],"k":"small","mv":{"rocco":"the-courthouse","agnes":"duck-pond"},"w":"rain"}
+16:31 | Gary made a sandcastle at Duck Pond. There's no sand there. | {"t":29976331,"at":"duck-pond","who":["gary"],"k":"small","mv":{"officer-dan":"the-hospital","mrs-crumb":"the-school"},"w":"rain"}
