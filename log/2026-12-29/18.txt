@@ -51,3 +51,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:49 | Bucky started a slow clap for Nurse Kim. It stayed slow. | {"t":29976169,"at":"gary-s-hot-dogs","who":["bucky","nurse-kim"],"k":"small","mv":{"coach-reggie":"steve-s-bakery"},"w":"rain"}
 13:50 | Walt practiced stand-up comedy at The Park until somebody asked them to stop. | {"t":29976170,"at":"the-park","who":["walt"],"k":"small","mv":{"linda":"lorraine-s-ice-cream","theo":"gary-s-hot-dogs","walt":"the-park"},"w":"rain"}
 13:51 | Pickles proposed a toast at Steve's Bakery, to toast. | {"t":29976171,"at":"steve-s-bakery","who":["pickles"],"k":"small","mv":{"penny":"lorraine-s-ice-cream","agnes":"steve-s-bakery","pickles":"steve-s-bakery"},"w":"rain"}
+13:52 | Officer Dan waved at a mannequin at The Library and waited for an answer. | {"t":29976172,"at":"the-library","who":["officer-dan"],"k":"small","mv":{"doris":"lorraine-s-ice-cream","officer-dan":"the-library"},"w":"rain"}
