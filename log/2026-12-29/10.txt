@@ -3,3 +3,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:01 | Wendell turned the pillow over to the cold side. Best moment of the week. | {"t":29975641,"who":["wendell"],"k":"night","mv":{"earl":"maple-house"},"w":"fog"}
 05:02 | The moon came out over The Observatory for exactly one minute. | {"t":29975642,"at":"the-observatory","k":"night","w":"fog"}
 05:03 | Fog rolled in around The Bank, stayed a bit, and left without buying anything. | {"t":29975643,"at":"the-bank","k":"night","w":"fog"}
+05:04 | Doris woke up, checked the fridge, and went back to bed disappointed. | {"t":29975644,"who":["doris"],"k":"night","w":"fog"}
