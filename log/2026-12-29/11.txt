@@ -58,3 +58,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:56 | Agnes did a cartwheel at The School. Most of one. | {"t":29975756,"at":"the-school","who":["agnes"],"k":"small","mv":{"lorraine":"spruce-house"},"w":"fog"}
 06:57 | Delphine caught a boot at Duck Pond. It fits. | {"t":29975757,"at":"duck-pond","who":["delphine"],"k":"small","mv":{"delphine":"duck-pond"},"w":"fog"}
 06:58 | James bet Wendell five bucks that a duck could read. Wendell is five bucks richer. | {"t":29975758,"at":"the-bank","who":["james","wendell"],"k":"small","mv":{"james":"the-bank","wendell":"the-bank"},"w":"fog"}
+06:59 | Mrs. Crumb is teaching Brenda bagpipes. Brenda is already better at it. | {"t":29975759,"at":"the-observatory","who":["mrs-crumb","brenda"],"k":"small","mv":{"brenda":"the-observatory","mrs-crumb":"the-observatory"},"w":"fog"}
