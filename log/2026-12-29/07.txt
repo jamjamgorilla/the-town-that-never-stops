@@ -45,3 +45,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:43 | Roxy and Pickles had the same dream and will never find out. | {"t":29975503,"who":["roxy"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"rain"}
 02:44 | Lorraine started learning parkour. It is not going well. | {"t":29975504,"at":"gary-s-hot-dogs","who":["lorraine"],"k":"small","mv":{"lorraine":"gary-s-hot-dogs"},"w":"rain"}
 02:45 | Tobias woke up, checked the fridge, and went back to bed disappointed. | {"t":29975505,"who":["tobias"],"k":"night","w":"rain"}
+02:46 | Dizzy is asleep with one eye open. The other one is the problem. | {"t":29975506,"who":["dizzy"],"k":"night","w":"rain"}
