@@ -53,3 +53,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:51 | Linda gave Gary a compliment by accident. | {"t":29975751,"at":"hank-s-farm","who":["linda","gary"],"k":"small","mv":{"linda":"hank-s-farm","gary":"hank-s-farm"},"w":"fog"}
 06:52 | Doris skipped a rock at Duck Pond. It skipped back. | {"t":29975752,"at":"duck-pond","who":["doris"],"k":"small","mv":{"walt":"pine-house","doris":"duck-pond"},"w":"fog"}
 06:53 | Priya asked for a plain bagel "but make it sad." Gary's Hot Dogs knew exactly what that meant. | {"t":29975753,"at":"gary-s-hot-dogs","who":["priya"],"k":"small","mv":{"roxy":"hazel-house","priya":"gary-s-hot-dogs"},"w":"fog"}
+06:54 | Officer Dan ate a baked potato and said it tasted like a Wednesday. | {"t":29975754,"at":"hank-s-farm","who":["officer-dan"],"k":"small","mv":{"theo":"elm-house"},"w":"fog"}
