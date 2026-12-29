@@ -48,3 +48,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:46 | Somebody left the door at The School open. The pigeon is inside. | {"t":29975686,"at":"the-school","k":"night","w":"fog"}
 05:47 | Pickles dreamed about one single grape. It dreamed back. | {"t":29975687,"who":["pickles"],"k":"night","w":"fog"}
 05:48 | A possum looked at the moon for a long time. | {"t":29975688,"at":"cedar-house","k":"night","w":"fog"}
+05:49 | Rocco turned the pillow over to the cold side. Best moment of the week. | {"t":29975689,"who":["rocco"],"k":"night","mv":{"bucky":"hazel-house"},"w":"fog"}
