@@ -4,3 +4,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","th
 09:02 | Gladys said "all ladders go down too" to a full room at Hank's Farm. Silence. | {"t":29975882,"at":"hank-s-farm","who":["gladys"],"k":"small","mv":{"mrs-crumb":"hank-s-farm","james":"the-bank"},"w":"fog"}
 09:03 | Harold told a stranger "a wet sock teaches twice" and walked off. | {"t":29975883,"at":"hank-s-farm","who":["harold"],"k":"small","mv":{"otis":"lorraine-s-ice-cream","harold":"hank-s-farm"},"w":"fog"}
 09:04 | Bucky polished the map of a different town again. It's the third time today. | {"t":29975884,"at":"gary-s-hot-dogs","who":["bucky"],"k":"small","mv":{"small-steve":"the-school","rocco":"the-bank","bucky":"gary-s-hot-dogs"},"w":"fog"}
+09:05 | Rocco found a note that says "you only drop it once." It's in their own handwriting. | {"t":29975885,"at":"the-bank","who":["rocco"],"k":"small","mv":{"mo":"gary-s-hot-dogs","dizzy":"gary-s-hot-dogs"},"w":"fog"}
