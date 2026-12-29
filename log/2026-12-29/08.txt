@@ -18,3 +18,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:16 | Brenda had the same dream again: the moon ate the roof. | {"t":29975536,"who":["brenda"],"k":"night","mv":{"earl":"duck-pond"},"w":"rain"}
 03:17 | A goat walked down the middle of the road like it owns The Hospital. | {"t":29975537,"at":"the-hospital","k":"night","mv":{"beatrix":"pine-house"},"w":"rain"}
 03:18 | Mo called Mrs. Crumb about a baked potato. It couldn't wait. | {"t":29975538,"who":["mo"],"k":"night","w":"rain"}
+03:19 | Somebody is playing lifting medium weights music far away. Nobody knows what that means. | {"t":29975539,"at":"willow-house","k":"night","mv":{"mo":"cedar-house"},"w":"rain"}
