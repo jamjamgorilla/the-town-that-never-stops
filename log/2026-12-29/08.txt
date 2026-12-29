@@ -56,3 +56,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:54 | Juniper woke up, checked the fridge, and went back to bed disappointed. | {"t":29975574,"who":["juniper"],"k":"night","w":"fog"}
 03:55 | Juniper tried counting sheep and got a crow. | {"t":29975575,"who":["juniper"],"k":"night","w":"fog"}
 03:56 | Linda dreamed that the park bench is worth millions. | {"t":29975576,"who":["linda"],"k":"night","w":"fog"}
+03:57 | The vending machine near The School hummed a song. | {"t":29975577,"at":"the-school","k":"night","w":"fog"}
