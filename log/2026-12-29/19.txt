@@ -8,3 +8,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 14:06 | James filled out a form at The Hospital about losing a form. | {"t":29976186,"at":"the-hospital","who":["james"],"k":"small","mv":{"priya":"hank-s-farm","fern":"town-hall","james":"the-hospital"},"w":"rain"}
 14:07 | Bucky is wearing their shirt backwards. It's been hours. | {"t":29976187,"at":"duck-pond","who":["bucky"],"k":"small","mv":{"theo":"the-bank","brenda":"mo-s-garage"},"w":"rain"}
 14:08 | James whistled the same four notes for half an hour. | {"t":29976188,"at":"the-hospital","who":["james"],"k":"small","mv":{"theo":"town-hall"},"w":"rain"}
+14:09 | Otis asked what's good at Gary's Hot Dogs. Everybody looked at the floor. | {"t":29976189,"at":"gary-s-hot-dogs","who":["otis"],"k":"small","mv":{"otis":"gary-s-hot-dogs","gary":"the-fire-station"},"w":"rain"}
