@@ -43,3 +43,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 14:41 | Rocco found a dollar outside The School and bragged about it. | {"t":29976221,"at":"the-school","who":["rocco"],"k":"small","mv":{"theo":"the-school","rocco":"the-school"},"w":"rain"}
 14:42 | Gladys got lost inside The Library. It is one room. | {"t":29976222,"at":"the-library","who":["gladys"],"k":"small","mv":{"mrs-crumb":"lorraine-s-ice-cream","officer-dan":"mo-s-garage","gladys":"the-library"},"w":"rain"}
 14:43 | Mrs. Crumb came to Lorraine's Ice Cream dressed for a different event. | {"t":29976223,"at":"lorraine-s-ice-cream","who":["mrs-crumb"],"k":"small","mv":{"mo":"duck-pond","linda":"mo-s-garage"},"w":"rain"}
+14:44 | Beatrix named a frog Moss. The frog did not agree to this. | {"t":29976224,"at":"the-observatory","who":["beatrix"],"k":"small","mv":{"bucky":"steve-s-bakery","agnes":"the-bank"},"w":"rain"}
