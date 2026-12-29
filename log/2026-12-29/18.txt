@@ -22,3 +22,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:20 | Juniper applauded a seagull for crossing the road. | {"t":29976140,"at":"hank-s-farm","who":["juniper"],"k":"small","mv":{"gary":"steve-s-bakery","juniper":"hank-s-farm"},"w":"rain"}
 13:21 | Lorraine fell asleep at Hank's Farm and woke up with a cat on them. | {"t":29976141,"at":"hank-s-farm","who":["lorraine"],"k":"small","mv":{"mo":"gary-s-hot-dogs","lorraine":"hank-s-farm"},"w":"rain"}
 13:22 | Agnes named a turtle Princess. The turtle did not agree to this. | {"t":29976142,"at":"suds-laundromat","who":["agnes"],"k":"small","mv":{"officer-dan":"lorraine-s-ice-cream","fern":"steve-s-bakery","agnes":"suds-laundromat"},"w":"rain"}
+13:23 | Linda and Doris are sharing one umbrella and both are wet. | {"t":29976143,"at":"lorraine-s-ice-cream","who":["linda","doris"],"k":"small","mv":{"moira":"steve-s-bakery","lou":"steve-s-bakery"},"w":"rain"}
