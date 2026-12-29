@@ -32,3 +32,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","th
 09:30 | Ferris borrowed a pen from The Fire Station three years ago and brought it back today. | {"t":29975910,"at":"the-fire-station","who":["ferris"],"k":"small","mv":{"linda":"lorraine-s-ice-cream","delphine":"town-hall","ferris":"the-fire-station"},"w":"clear"}
 09:31 | Chuck got into a staring contest with a goose. The goose won. | {"t":29975911,"at":"the-library","who":["chuck"],"k":"small","mv":{"hank":"gary-s-hot-dogs","gary":"the-park","chuck":"the-library"},"w":"clear"}
 09:32 | Doris flew a kite at Hank's Farm. The kite had other plans. | {"t":29975912,"at":"hank-s-farm","who":["doris"],"k":"small","mv":{"marge":"town-hall","doris":"hank-s-farm"},"w":"clear"}
+09:33 | James counted the windows at Hank's Farm twice and got two answers. | {"t":29975913,"at":"hank-s-farm","who":["james"],"k":"small","mv":{"walt":"hank-s-farm","james":"hank-s-farm"},"w":"clear"}
