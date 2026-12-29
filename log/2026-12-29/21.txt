@@ -46,3 +46,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-ob
 16:44 | Beatrix laughed at something from last week. | {"t":29976344,"at":"the-library","who":["beatrix"],"k":"small","mv":{"officer-dan":"the-hospital"},"w":"rain"}
 16:45 | Coach Reggie and Marge split leftover cake and it got awkward. | {"t":29976345,"at":"the-fire-station","who":["coach-reggie","marge"],"k":"small","mv":{"lorraine":"the-hospital","rocco":"the-school","coach-reggie":"the-fire-station","marge":"the-fire-station"},"w":"rain"}
 16:46 | James asked Gary's Hot Dogs for a menu and read it like a novel. | {"t":29976346,"at":"gary-s-hot-dogs","who":["james"],"k":"small","mv":{"james":"gary-s-hot-dogs"},"w":"rain"}
+16:47 | Coach Reggie traded the snow globe for gas station sushi. Worth it. | {"t":29976347,"at":"the-fire-station","who":["coach-reggie"],"k":"small","mv":{"claude":"the-courthouse","walt":"lorraine-s-ice-cream"},"w":"rain"}
