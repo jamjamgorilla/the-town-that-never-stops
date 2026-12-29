@@ -39,3 +39,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:37 | Tobias and Lou had the same dream and will never find out. | {"t":29975677,"who":["tobias"],"k":"night","w":"fog"}
 05:38 | Otis talked in their sleep. It was mostly the word "soup." | {"t":29975678,"who":["otis"],"k":"night","w":"fog"}
 05:39 | Linda heard somebody whispering "no" outside and decided it was none of their business. | {"t":29975679,"who":["linda"],"k":"night","w":"fog"}
+05:40 | Somebody is playing karate music far away. Nobody knows what that means. | {"t":29975680,"at":"pine-house","k":"night","w":"fog"}
