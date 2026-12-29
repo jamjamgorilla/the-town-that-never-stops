@@ -17,3 +17,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","th
 09:15 | Ferris is telling people that the bakery uses store-bought bread. | {"t":29975895,"at":"the-hospital","who":["ferris"],"k":"small","mv":{"theo":"the-school","mo":"the-bank"},"w":"fog"}
 09:16 | Big Steve asked Gary's Hot Dogs for the wifi password and got a life story. | {"t":29975896,"at":"gary-s-hot-dogs","who":["big-steve"],"k":"small","mv":{"claude":"the-hospital","priya":"the-fire-station"},"w":"clear"}
 09:17 | Agnes feels important and won't say why. | {"t":29975897,"at":"the-courthouse","who":["agnes"],"k":"small","mv":{"otis":"the-bank","delphine":"mo-s-garage","agnes":"the-courthouse"},"w":"clear"}
+09:18 | Dizzy asked Gary for help. Gary said "it's a long story." | {"t":29975898,"at":"gary-s-hot-dogs","who":["gary","dizzy"],"k":"small","mv":{"stan":"gary-s-hot-dogs","gladys":"the-hospital"},"w":"clear"}
