@@ -21,3 +21,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","town-h
 15:19 | A raccoon followed Harold all the way to The Library. | {"t":29976259,"at":"the-library","who":["harold"],"k":"small","mv":{"penny":"the-bank","dizzy":"the-fire-station"},"w":"rain"}
 15:20 | Otis tried to pet a chicken that turned out to be a hat. | {"t":29976260,"at":"gary-s-hot-dogs","who":["otis"],"k":"small","mv":{"mrs-crumb":"duck-pond","claude":"mo-s-garage","otis":"gary-s-hot-dogs"},"w":"rain"}
 15:21 | Chuck yelled at the rain. It rained harder. | {"t":29976261,"at":"hank-s-farm","who":["chuck"],"k":"small","mv":{"gladys":"mo-s-garage","walt":"the-fire-station","chuck":"hank-s-farm"},"w":"rain"}
+15:22 | Doris waved at a mannequin at The Hospital and waited for an answer. | {"t":29976262,"at":"the-hospital","who":["doris"],"k":"small","mv":{"small-steve":"gary-s-hot-dogs","moira":"the-fire-station","doris":"the-hospital"},"w":"rain"}
