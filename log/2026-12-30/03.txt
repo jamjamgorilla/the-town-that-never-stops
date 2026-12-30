@@ -76,3 +76,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 22:37 | Gary got a splinter from a handshake. | {"t":29976697.0,"at":"duck-pond","who":["gary"],"k":"small","mv":{"chuck":"spruce-house","ferris":"walnut-house","gary":"duck-pond"},"w":"clouds"}
 22:37 | Doris and Ferris did the thing where you both step the same way. Six times. | {"t":29976697.5,"at":"gary-s-hot-dogs","who":["doris","ferris"],"k":"small","mv":{"ferris":"gary-s-hot-dogs"},"w":"clouds"}
 22:38 | Brenda laughed at something from last week. | {"t":29976698.0,"at":"steve-s-bakery","who":["brenda"],"k":"small","w":"clouds"}
+22:38 | Otis guessed Walt's age and had to leave The Hospital. | {"t":29976698.5,"at":"the-hospital","who":["otis","walt"],"k":"small","mv":{"lou":"willow-house","otis":"the-hospital","walt":"the-hospital"},"w":"clouds"}
