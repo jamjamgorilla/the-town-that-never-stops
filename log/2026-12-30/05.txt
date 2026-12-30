@@ -103,3 +103,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:50 | Earl is at The Park. The Park is closed. | {"t":29976830.5,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"clouds"}
 00:51 | Hank dreamed that the library has a basement. | {"t":29976831.0,"who":["hank"],"k":"night","w":"clouds"}
 00:51 | The wind moved a chair outside Mo's Garage. It looks better there. | {"t":29976831.5,"at":"mo-s-garage","k":"night","w":"clouds"}
+00:52 | Ferris is practicing parkour in the dark. The neighbors know. | {"t":29976832.0,"who":["ferris"],"k":"night","w":"clouds"}
