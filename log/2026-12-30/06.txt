@@ -108,3 +108,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 01:53 | Harold ate a mystery sandwich in the dark at 100 percent speed. | {"t":29976893.0,"who":["harold"],"k":"night","w":"clouds"}
 01:53 | Ferris talked in their sleep. It was mostly the word "soup." | {"t":29976893.5,"who":["ferris"],"k":"night","w":"clouds"}
 01:54 | Hank set nine alarms and turned off all of them in advance. | {"t":29976894.0,"who":["hank"],"k":"night","w":"clouds"}
+01:54 | Wendell woke up at the best part: a king with no kingdom finally gave them a parade. | {"t":29976894.5,"who":["wendell"],"k":"night","w":"clouds"}
