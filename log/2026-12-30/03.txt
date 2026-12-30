@@ -118,3 +118,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 22:58 | Otis got lost inside The Arcade. It is one room. | {"t":29976718.0,"at":"the-arcade","who":["otis"],"k":"small","mv":{"otis":"the-arcade"},"w":"clouds"}
 22:58 | Penny fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29976718.5,"at":"duck-pond","who":["penny"],"k":"small","mv":{"penny":"duck-pond"},"w":"clouds"}
 22:59 | Nurse Kim parked across three spaces. Nurse Kim does not have a car. | {"t":29976719.0,"at":"the-school","who":["nurse-kim"],"k":"small","mv":{"nurse-kim":"the-school"},"w":"clouds"}
+22:59 | Beatrix started a slow clap for Lorraine. It stayed slow. | {"t":29976719.5,"at":"town-hall","who":["beatrix","lorraine"],"k":"small","mv":{"lorraine":"town-hall"},"w":"clouds"}
