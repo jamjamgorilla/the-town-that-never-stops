@@ -74,3 +74,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:36 | Officer Dan had the same dream again: a very tall baby had their face. | {"t":29976996.0,"who":["officer-dan"],"k":"night","w":"fog"}
 03:36 | Earl is at The Bank. The Bank is closed. | {"t":29976996.5,"at":"the-bank","who":["earl"],"k":"night","mv":{"earl":"the-bank"},"w":"fog"}
 03:37 | Lorraine is snoring. Doris can hear it from across town. | {"t":29976997.0,"who":["lorraine"],"k":"night","w":"fog"}
+03:37 | A raccoon tried the door at Suds Laundromat. Then the window. Then it knocked. | {"t":29976997.5,"at":"suds-laundromat","k":"night","w":"fog"}
