@@ -258,7 +258,7 @@ The moon came out over {p} for exactly one minute.
 # --- Stories: they play out over hours or days. Each step: shortest wait, longest wait (minutes), text, what changes ---
 # Changes: +N/-N friendship a-b, $aN money, fx=NAME, big, st=burned/open/closed, get/lose, marry, split, mayor, new, build, leave, mood words
 STORIES = {
-"statue": ["town",
+"lookalike": ["town",
   "0|0|Somebody put a statue outside {p} overnight. It looks a little like {a}.|big",
   "60|300|{a} says it's a coincidence and has started standing like that.|",
   "60|400|{b} looked closer. The statue is made of {food}.|",
