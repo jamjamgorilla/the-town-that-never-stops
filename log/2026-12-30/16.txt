@@ -116,3 +116,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","lorraine-
 11:57 | Gary is wearing two hats in case one gets tired. | {"t":29977497.0,"at":"gary-s-hot-dogs","who":["gary"],"k":"small","mv":{"officer-dan":"town-hall","hank":"lorraine-s-ice-cream","gary":"gary-s-hot-dogs"},"w":"clear"}
 11:57 | Beatrix yelled "I'm fine" from very far away. | {"t":29977497.5,"at":"the-hospital","who":["beatrix"],"k":"small","mv":{"juniper":"steve-s-bakery","coach-reggie":"hank-s-farm"},"w":"clear"}
 11:58 | Officer Dan asked for a mystery sandwich "but make it sad." Gary's Hot Dogs knew exactly what that meant. | {"t":29977498.0,"at":"gary-s-hot-dogs","who":["officer-dan"],"k":"small","mv":{"brenda":"hank-s-farm","officer-dan":"gary-s-hot-dogs"},"w":"clear"}
+11:58 | Otis told a crow to act natural. | {"t":29977498.5,"at":"town-hall","who":["otis"],"k":"small","mv":{"juniper":"duck-pond","james":"the-school"},"w":"clear"}
