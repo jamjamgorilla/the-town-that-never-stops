@@ -50,3 +50,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","gary-s
 13:24 | Juniper put a sign outside Gary's Hot Dogs that just says "soon." | {"t":29977584.0,"at":"gary-s-hot-dogs","who":["juniper"],"k":"small","mv":{"priya":"gary-s-hot-dogs"},"w":"clear"}
 13:24 | Linda bought fried rice for a goat. It wanted the receipt. | {"t":29977584.5,"at":"steve-s-bakery","who":["linda"],"k":"small","mv":{"small-steve":"steve-s-bakery"},"w":"clear"}
 13:25 | Earl is walking backwards so the day lasts longer. | {"t":29977585.0,"at":"the-observatory","who":["earl"],"k":"small","mv":{"earl":"the-observatory"},"w":"clear"}
+13:25 | Walt asked Dizzy for help. Dizzy said "I panicked." | {"t":29977585.5,"at":"lorraine-s-ice-cream","who":["dizzy","walt"],"k":"small","mv":{"coach-reggie":"gary-s-hot-dogs","walt":"lorraine-s-ice-cream"},"w":"clear"}
