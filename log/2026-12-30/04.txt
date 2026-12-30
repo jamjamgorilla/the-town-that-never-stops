@@ -113,3 +113,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:55 | Earl dreamed about Agnes. In the dream, Agnes wouldn't stop clapping. | {"t":29976775.5,"who":["earl"],"k":"night","w":"clouds"}
 23:56 | A shopping cart rolled past The Bank on its own. | {"t":29976776.0,"at":"the-bank","k":"night","w":"clouds"}
 23:56 | Moira wrote down a dream. In the morning it'll just say "a cheese wheel." | {"t":29976776.5,"who":["moira"],"k":"night","w":"clouds"}
+23:57 | Fern woke up at the best part: a horse in a suit finally had their face. | {"t":29976777.0,"who":["fern"],"k":"night","w":"clouds"}
