@@ -107,3 +107,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:52 | Two chickens had a meeting outside Lorraine's Ice Cream. | {"t":29977072.5,"at":"lorraine-s-ice-cream","k":"night","w":"fog"}
 04:53 | Fern dreamed about one single grape. It dreamed back. | {"t":29977073.0,"who":["fern"],"k":"night","w":"fog"}
 04:53 | A shopping cart rolled past Gary's Hot Dogs on its own. | {"t":29977073.5,"at":"gary-s-hot-dogs","k":"night","w":"fog"}
+04:54 | Fog rolled in around Town Hall, stayed a bit, and left without buying anything. | {"t":29977074.0,"at":"town-hall","k":"night","mv":{"moira":"walnut-house"},"w":"fog"}
