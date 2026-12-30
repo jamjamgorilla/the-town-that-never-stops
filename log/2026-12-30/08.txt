@@ -83,3 +83,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:40 | Somebody whispering "no" came from under Town Hall. | {"t":29977000.5,"at":"town-hall","k":"night","w":"fog"}
 03:41 | Earl shook hands with a crow. It looked official. | {"t":29977001.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"fog"}
 03:41 | James called Gladys about chili. It couldn't wait. | {"t":29977001.5,"who":["james"],"k":"night","w":"fog"}
+03:42 | The moon came out over The Observatory for exactly one minute. | {"t":29977002.0,"at":"the-observatory","k":"night","w":"fog"}
