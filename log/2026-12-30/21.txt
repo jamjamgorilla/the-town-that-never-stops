@@ -87,3 +87,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","m
 16:42 | Marge fell asleep at Hank's Farm and woke up with a crow on them. | {"t":29977782.5,"at":"hank-s-farm","who":["marge"],"k":"small","mv":{"otis":"the-bank","chuck":"the-hospital","marge":"hank-s-farm"},"w":"snow"}
 16:43 | Mrs. Crumb wrote a strongly worded letter to a squirrel. | {"t":29977783.0,"at":"suds-laundromat","who":["mrs-crumb"],"k":"small","mv":{"wendell":"the-school","chuck":"town-hall"},"w":"snow"}
 16:43 | Marge traded the rubber chicken for waffles. Worth it. | {"t":29977783.5,"at":"hank-s-farm","who":["marge"],"k":"small","mv":{"fern":"the-fire-station"},"w":"snow"}
+16:44 | Bucky did one push-up and told everybody at Lorraine's Ice Cream. | {"t":29977784.0,"at":"lorraine-s-ice-cream","who":["bucky"],"k":"small","mv":{"big-steve":"the-bank","bucky":"lorraine-s-ice-cream"},"w":"snow"}
