@@ -72,3 +72,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:35 | A possum walked down the middle of the road like it owns The Bank. | {"t":29976935.0,"at":"the-bank","k":"night","w":"fog"}
 02:35 | A frog is asleep on the steps of Mo's Garage. | {"t":29976935.5,"at":"mo-s-garage","k":"night","w":"fog"}
 02:36 | Officer Dan just remembered they left a plain bagel at The Hospital. | {"t":29976936.0,"who":["officer-dan"],"k":"night","w":"fog"}
+02:36 | Ferris is looking out the window at a goat. The goat is looking in. | {"t":29976936.5,"who":["ferris"],"k":"night","w":"fog"}
