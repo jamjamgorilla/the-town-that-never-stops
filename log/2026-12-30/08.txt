@@ -43,3 +43,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:20 | Earl paid a chicken in cash. | {"t":29976980.5,"at":"pine-house","who":["earl"],"k":"night","w":"fog"}
 03:21 | One clap came from Gary's Hot Dogs. Then nothing. | {"t":29976981.0,"at":"gary-s-hot-dogs","k":"night","w":"fog"}
 03:21 | The light at Hank's Farm flickered twice. Nobody was there to see it. | {"t":29976981.5,"at":"hank-s-farm","k":"night","w":"fog"}
+03:22 | Walt tried counting sheep and got a duck. | {"t":29976982.0,"who":["walt"],"k":"night","w":"fog"}
