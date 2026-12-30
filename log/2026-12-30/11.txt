@@ -85,3 +85,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:41 | Officer Dan and Ferris sat at Hank's Farm and said nothing. It was nice. | {"t":29977181.5,"at":"hank-s-farm","who":["officer-dan","ferris"],"k":"small","fx":"heart","mv":{"officer-dan":"hank-s-farm","ferris":"hank-s-farm"},"w":"fog"}
 06:42 | Claude asked to speak to whoever is in charge at The Bank. It was them. | {"t":29977182.0,"at":"the-bank","who":["claude"],"k":"small","mv":{"officer-dan":"birch-house","claude":"the-bank"},"w":"fog"}
 06:42 | Bucky asked Mo for help. Mo said "it was already like that." | {"t":29977182.5,"at":"lorraine-s-ice-cream","who":["mo","bucky"],"k":"small","mv":{"moira":"walnut-house","mo":"lorraine-s-ice-cream","bucky":"lorraine-s-ice-cream"},"w":"fog"}
+06:43 | Walt found a dollar outside The Arcade and bragged about it. | {"t":29977183.0,"at":"the-arcade","who":["walt"],"k":"small","w":"fog"}
