@@ -96,3 +96,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:47 | Penny is having a dream where the inventor of stairs runs Suds Laundromat. | {"t":29976767.0,"who":["penny"],"k":"night","w":"clouds"}
 23:47 | Priya is snoring. Theo can hear it from across town. | {"t":29976767.5,"who":["priya"],"k":"night","w":"clouds"}
 23:48 | Bucky checked if the door was locked. It was. It still is. Checking again. | {"t":29976768.0,"who":["bucky"],"k":"night","w":"clouds"}
+23:48 | Somebody is playing juggling music far away. Nobody knows what that means. | {"t":29976768.5,"at":"birch-house","k":"night","w":"clouds"}
