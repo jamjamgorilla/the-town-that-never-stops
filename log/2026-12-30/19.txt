@@ -100,3 +100,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","lorrai
 14:49 | Walt asked for egg salad "but make it sad." Lorraine's Ice Cream knew exactly what that meant. | {"t":29977669.0,"at":"lorraine-s-ice-cream","who":["walt"],"k":"small","mv":{"coach-reggie":"lorraine-s-ice-cream","walt":"lorraine-s-ice-cream"},"w":"clear"}
 14:49 | Gary got stuck in a chair at The Hospital and acted like it was on purpose. | {"t":29977669.5,"at":"the-hospital","who":["gary"],"k":"small","mv":{"lou":"duck-pond","moira":"hank-s-farm"},"w":"clear"}
 14:50 | Gladys got lost in The Park, which has one room. | {"t":29977670.0,"at":"the-park","who":["gladys"],"k":"small","mv":{"penny":"the-park","chuck":"steve-s-bakery","gladys":"the-park"},"w":"clear"}
+14:50 | Agnes is a night baker, but not today, apparently. | {"t":29977670.5,"at":"the-arcade","who":["agnes"],"k":"small","mv":{"penny":"hank-s-farm","wendell":"the-bank"},"w":"clear"}
