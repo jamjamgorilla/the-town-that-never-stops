@@ -97,3 +97,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:47 | Officer Dan got lost in The Arcade, which has one room. | {"t":29977187.5,"at":"the-arcade","who":["officer-dan"],"k":"small","mv":{"agnes":"walnut-house","penny":"spruce-house","officer-dan":"the-arcade"},"w":"fog"}
 06:48 | Linda and Penny raced to The Library. A cat beat both. | {"t":29977188.0,"at":"the-library","who":["linda","penny"],"k":"small","mv":{"gladys":"cedar-house","linda":"the-library","penny":"the-library"},"w":"fog"}
 06:48 | Stan whistled the same four notes for half an hour. | {"t":29977188.5,"at":"the-park","who":["stan"],"k":"small","w":"fog"}
+06:49 | Theo laughed at something from last week. | {"t":29977189.0,"at":"the-arcade","who":["theo"],"k":"small","w":"fog"}
