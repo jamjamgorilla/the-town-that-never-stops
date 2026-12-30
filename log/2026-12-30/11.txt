@@ -51,3 +51,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:24 | Ferris and Wendell did the thing where you both step the same way. Six times. | {"t":29977164.5,"at":"duck-pond","who":["ferris","wendell"],"k":"small","mv":{"wendell":"duck-pond"},"w":"fog"}
 06:25 | Harold practiced stand-up comedy at Steve's Bakery until somebody asked them to stop. | {"t":29977165.0,"at":"steve-s-bakery","who":["harold"],"k":"small","mv":{"penny":"spruce-house"},"w":"fog"}
 06:25 | James waved at a mannequin at Mo's Garage and waited for an answer. | {"t":29977165.5,"at":"mo-s-garage","who":["james"],"k":"small","mv":{"priya":"elm-house","james":"mo-s-garage"},"w":"fog"}
+06:26 | Moira has decided to only walk in straight lines today. | {"t":29977166.0,"at":"hank-s-farm","who":["moira"],"k":"small","mv":{"moira":"hank-s-farm"},"w":"fog"}
