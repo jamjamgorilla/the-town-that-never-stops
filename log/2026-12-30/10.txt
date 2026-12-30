@@ -61,3 +61,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:29 | One clap came from The School. Then nothing. | {"t":29977109.5,"at":"the-school","k":"night","w":"fog"}
 05:30 | Tobias and Chuck are both awake and don't know it. | {"t":29977110.0,"who":["tobias"],"k":"night","w":"fog"}
 05:30 | Agnes called Fern about chili. It couldn't wait. | {"t":29977110.5,"who":["agnes"],"k":"night","w":"fog"}
+05:31 | Coach Reggie checked if the door was locked. It was. It still is. Checking again. | {"t":29977111.0,"who":["coach-reggie"],"k":"night","w":"fog"}
