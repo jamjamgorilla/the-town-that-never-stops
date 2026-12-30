@@ -18,3 +18,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:08 | Gary is winning an argument with Stan in the shower. | {"t":29976788.0,"who":["gary"],"k":"night","w":"clouds"}
 00:08 | A frog is asleep on the steps of The Park. | {"t":29976788.5,"at":"the-park","k":"night","w":"clouds"}
 00:09 | Every streetlight went off for one second. Then they came back. | {"t":29976789.0,"at":"maple-house","k":"night","w":"clouds"}
+00:09 | Chuck read a whole sign at The Arcade out loud, slowly. | {"t":29976789.5,"at":"the-arcade","who":["chuck"],"k":"small","mv":{"chuck":"the-arcade"},"w":"clouds"}
