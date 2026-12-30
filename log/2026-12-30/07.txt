@@ -96,3 +96,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:47 | Earl sat up, said "the best time was 3:15", and went back to sleep. | {"t":29976947.0,"who":["earl"],"k":"night","mv":{"fern":"elm-house"},"w":"fog"}
 02:47 | Fern texted Marge "you up?" by mistake. Marge was up. | {"t":29976947.5,"who":["fern"],"k":"night","w":"fog"}
 02:48 | Wendell called Juniper about ice cream in the rain. It couldn't wait. | {"t":29976948.0,"who":["wendell"],"k":"night","w":"fog"}
+02:48 | The clock at Duck Pond struck thirteen. Everyone let it. | {"t":29976948.5,"at":"duck-pond","k":"night","w":"fog"}
