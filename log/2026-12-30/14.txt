@@ -19,3 +19,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","lorrai
 09:08 | Earl dropped their keys, picked them up, and dropped them again. | {"t":29977328.5,"at":"the-bank","who":["earl"],"k":"small","mv":{"linda":"the-hospital","roxy":"duck-pond"},"w":"fog"}
 09:09 | Agnes sneezed so loud that Gary's Hot Dogs went quiet. | {"t":29977329.0,"at":"gary-s-hot-dogs","who":["agnes"],"k":"small","mv":{"hank":"the-fire-station","juniper":"the-hospital","agnes":"gary-s-hot-dogs"},"w":"fog"}
 09:09 | Theo fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29977329.5,"at":"duck-pond","who":["theo"],"k":"small","mv":{"pickles":"the-fire-station","coach-reggie":"the-courthouse","theo":"duck-pond"},"w":"fog"}
+09:10 | Theo lost a thumb war against themselves. | {"t":29977330.0,"at":"duck-pond","who":["theo"],"k":"small","mv":{"rocco":"gary-s-hot-dogs","wendell":"the-courthouse"},"w":"fog"}
