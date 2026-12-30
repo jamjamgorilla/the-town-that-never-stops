@@ -85,3 +85,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:41 | Bucky woke up at the best part: the moon finally wouldn't stop clapping. | {"t":29977121.5,"who":["bucky"],"k":"night","w":"fog"}
 05:42 | A car drove through town slowly, changed its mind, and drove back. | {"t":29977122.0,"at":"spruce-house","k":"night","w":"fog"}
 05:42 | Earl paid a chicken in cash. | {"t":29977122.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"fog"}
+05:43 | Dizzy turned the pillow over to the cold side. Best moment of the week. | {"t":29977123.0,"who":["dizzy"],"k":"night","w":"fog"}
