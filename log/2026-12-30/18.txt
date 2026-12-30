@@ -58,3 +58,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","gary-s
 13:28 | Marge raced a squirrel up a tree at Hank's Farm and is still up there. | {"t":29977588.0,"at":"hank-s-farm","who":["marge"],"k":"small","mv":{"marge":"hank-s-farm"},"w":"clear"}
 13:28 | Agnes and Stan both think they invented a hot dog with no bun. | {"t":29977588.5,"at":"the-school","who":["agnes","stan"],"k":"small","mv":{"linda":"lorraine-s-ice-cream","bucky":"steve-s-bakery","agnes":"the-school","stan":"the-school"},"w":"clear"}
 13:29 | Wendell said "you too" when nobody had said anything. | {"t":29977589.0,"at":"duck-pond","who":["wendell"],"k":"small","mv":{"ferris":"gary-s-hot-dogs","big-steve":"lorraine-s-ice-cream"},"w":"clear"}
+13:29 | Dizzy sat across the border by accident. There will be talks. | {"t":29977589.5,"at":"suds-laundromat","who":["dizzy"],"k":"bench","mv":{"dizzy":"suds-laundromat"},"w":"clear"}
