@@ -32,3 +32,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 22:15 | Agnes and Moira agreed on something, then checked if they were sick. | {"t":29976675.0,"at":"the-observatory","who":["agnes","moira"],"k":"small","mv":{"ferris":"walnut-house","agnes":"the-observatory","moira":"the-observatory"},"w":"fog"}
 22:15 | Pickles beat Marge at rock paper scissors, nine to nothing. | {"t":29976675.5,"at":"the-hospital","who":["pickles","marge"],"k":"small","mv":{"brenda":"hazel-house","pickles":"the-hospital","marge":"the-hospital"},"w":"fog"}
 22:16 | Gladys gave directions to The Hospital. They were for a different town. | {"t":29976676.0,"at":"the-hospital","who":["gladys"],"k":"small","mv":{"gladys":"the-hospital"},"w":"fog"}
+22:16 | Lorraine is walking toast on a leash. Nobody has said anything yet. | {"t":29976676.5,"at":"steve-s-bakery","who":["lorraine"],"k":"small","mv":{"lorraine":"steve-s-bakery"},"w":"fog"}
