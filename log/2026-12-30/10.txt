@@ -106,3 +106,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:52 | Chuck can't sleep and has sorted every sock by how electric it looks. | {"t":29977132.0,"who":["chuck"],"k":"night","w":"fog"}
 05:52 | Wendell texted Doris "you up?" by mistake. Doris was up. | {"t":29977132.5,"who":["wendell"],"k":"night","w":"fog"}
 05:53 | Earl is carrying a ladder away from The Library. They arrived without one. | {"t":29977133.0,"at":"the-library","who":["earl"],"k":"night","mv":{"earl":"the-library"},"w":"fog"}
+05:53 | The sign at Steve's Bakery buzzed, said "PEN", and went dark. | {"t":29977133.5,"at":"steve-s-bakery","k":"night","w":"fog"}
