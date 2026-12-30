@@ -65,3 +65,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:31 | Rocco is awake thinking about something they said in 2009. | {"t":29976931.5,"who":["rocco"],"k":"night","w":"fog"}
 02:32 | Earl ate a whole onion on a bench and checked the time every ten seconds. | {"t":29976932.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"fog"}
 02:32 | Somebody is playing competitive napping music far away. Nobody knows what that means. | {"t":29976932.5,"at":"maple-house","k":"night","w":"fog"}
+02:33 | Tobias set nine alarms and turned off all of them in advance. | {"t":29976933.0,"who":["tobias"],"k":"night","w":"fog"}
