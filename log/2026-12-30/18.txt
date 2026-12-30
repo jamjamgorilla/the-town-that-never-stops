@@ -42,3 +42,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","gary-s
 13:20 | Wendell caught a boot at Duck Pond. It fits. | {"t":29977580.0,"at":"duck-pond","who":["wendell"],"k":"small","mv":{"james":"gary-s-hot-dogs","wendell":"duck-pond"},"w":"clear"}
 13:20 | Otis is walking one single grape on a leash. Nobody has said anything yet. | {"t":29977580.5,"at":"lorraine-s-ice-cream","who":["otis"],"k":"small","mv":{"big-steve":"steve-s-bakery"},"w":"clear"}
 13:21 | Marge dropped their keys, picked them up, and dropped them again. | {"t":29977581.0,"at":"gary-s-hot-dogs","who":["marge"],"k":"small","mv":{"priya":"gary-s-hot-dogs","marge":"gary-s-hot-dogs"},"w":"clear"}
+13:21 | Priya tried to pet a seagull that turned out to be a hat. | {"t":29977581.5,"at":"the-school","who":["priya"],"k":"small","mv":{"penny":"gary-s-hot-dogs","priya":"the-school"},"w":"clear"}
