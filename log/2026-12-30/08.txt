@@ -52,3 +52,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:25 | A turtle got into the trash behind Mo's Garage. It has a system. | {"t":29976985.0,"at":"mo-s-garage","k":"night","w":"fog"}
 03:25 | Earl said "not yet" to Steve's Bakery and left. | {"t":29976985.5,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"fog"}
 03:26 | Mrs. Crumb set nine alarms and turned off all of them in advance. | {"t":29976986.0,"who":["mrs-crumb"],"k":"night","mv":{"ferris":"walnut-house"},"w":"fog"}
+03:26 | The wind moved a chair outside Duck Pond. It looks better there. | {"t":29976986.5,"at":"duck-pond","k":"night","w":"fog"}
