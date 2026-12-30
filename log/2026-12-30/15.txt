@@ -2,3 +2,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-bank"
 10:00 | Nurse Kim is a nurse, but not today, apparently. | {"t":29977380.0,"at":"the-fire-station","who":["nurse-kim"],"k":"small","mv":{"ferris":"hank-s-farm","wendell":"the-hospital"},"w":"clear"}
 10:00 | Tobias feels sleepy and won't say why. | {"t":29977380.5,"at":"lorraine-s-ice-cream","who":["tobias"],"k":"small","mv":{"ferris":"the-hospital","otis":"town-hall"},"w":"clear"}
 10:01 | Roxy proposed a toast at Gary's Hot Dogs, to toast. | {"t":29977381.0,"at":"gary-s-hot-dogs","who":["roxy"],"k":"small","mv":{"linda":"duck-pond","nurse-kim":"the-park","roxy":"gary-s-hot-dogs"},"w":"clear"}
+10:01 | Officer Dan fixed a wobbly table at The Hospital with a hot dog with no bun. | {"t":29977381.5,"at":"the-hospital","who":["officer-dan"],"k":"small","mv":{"priya":"the-school","wendell":"suds-laundromat"},"w":"clear"}
