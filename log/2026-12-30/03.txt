@@ -80,3 +80,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 22:39 | Small Steve got recognized as "the one who is a baker" and signed a napkin. | {"t":29976699.0,"at":"the-park","who":["small-steve"],"k":"small","mv":{"otis":"maple-house","small-steve":"the-park"},"w":"clouds"}
 22:39 | Juniper found a dollar outside Steve's Bakery and bragged about it. | {"t":29976699.5,"at":"steve-s-bakery","who":["juniper"],"k":"small","mv":{"juniper":"steve-s-bakery"},"w":"clouds"}
 22:40 | Agnes skipped a rock at Duck Pond. It skipped back. | {"t":29976700.0,"at":"duck-pond","who":["agnes"],"k":"small","mv":{"juniper":"willow-house","agnes":"duck-pond"},"w":"clouds"}
+22:40 | Big Steve did one push-up and told everybody at Duck Pond. | {"t":29976700.5,"at":"duck-pond","who":["big-steve"],"k":"small","mv":{"big-steve":"duck-pond"},"w":"clouds"}
