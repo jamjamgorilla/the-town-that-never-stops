@@ -114,3 +114,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","lorraine-
 11:56 | Hank gave a long speech about being somebody who is a farmer. | {"t":29977496.0,"at":"the-hospital","who":["hank"],"k":"small","mv":{"big-steve":"steve-s-bakery"},"w":"clear"}
 11:56 | Claude bowed after sitting down at Suds Laundromat. | {"t":29977496.5,"at":"suds-laundromat","who":["claude"],"k":"small","mv":{"otis":"town-hall","juniper":"lorraine-s-ice-cream","claude":"suds-laundromat"},"w":"clear"}
 11:57 | Gary is wearing two hats in case one gets tired. | {"t":29977497.0,"at":"gary-s-hot-dogs","who":["gary"],"k":"small","mv":{"officer-dan":"town-hall","hank":"lorraine-s-ice-cream","gary":"gary-s-hot-dogs"},"w":"clear"}
+11:57 | Beatrix yelled "I'm fine" from very far away. | {"t":29977497.5,"at":"the-hospital","who":["beatrix"],"k":"small","mv":{"juniper":"steve-s-bakery","coach-reggie":"hank-s-farm"},"w":"clear"}
