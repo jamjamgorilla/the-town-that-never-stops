@@ -28,3 +28,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:13 | The clock at The School struck thirteen. Everyone let it. | {"t":29976733.0,"at":"the-school","k":"night","mv":{"linda":"cedar-house"},"w":"clouds"}
 23:13 | Fog rolled in around The School, stayed a bit, and left without buying anything. | {"t":29976733.5,"at":"the-school","k":"night","w":"clouds"}
 23:14 | Big Steve and Nurse Kim had the same dream and will never find out. | {"t":29976734.0,"who":["big-steve"],"k":"night","mv":{"agnes":"walnut-house"},"w":"clouds"}
+23:14 | Chuck got up for water and stepped on something. The town heard about it. | {"t":29976734.5,"who":["chuck"],"k":"night","w":"clouds"}
