@@ -113,3 +113,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","lorrai
 09:55 | Theo asked The Fire Station if it does birthdays. It does not matter what The Fire Station is. | {"t":29977375.5,"at":"the-fire-station","who":["theo"],"k":"small","mv":{"nurse-kim":"town-hall","juniper":"the-school"},"w":"clear"}
 09:56 | Chuck and Agnes are having a contest to see who cares less. Both are losing. | {"t":29977376.0,"at":"duck-pond","who":["chuck","agnes"],"k":"small","mv":{"wendell":"the-bank","linda":"the-bank","chuck":"duck-pond","agnes":"duck-pond"},"w":"clear"}
 09:56 | Chuck applauded a pigeon for crossing the road. | {"t":29977376.5,"at":"duck-pond","who":["chuck"],"k":"small","mv":{"juniper":"the-fire-station","moira":"gary-s-hot-dogs"},"w":"clear"}
+09:57 | Agnes raced a squirrel up a tree at The Park and is still up there. | {"t":29977377.0,"at":"the-park","who":["agnes"],"k":"small","mv":{"wendell":"town-hall","agnes":"the-park"},"w":"clear"}
