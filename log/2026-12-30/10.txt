@@ -81,3 +81,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:39 | Beatrix got up for water and stepped on something. The town heard about it. | {"t":29977119.5,"who":["beatrix"],"k":"night","w":"fog"}
 05:40 | Walt talked in their sleep. It was mostly the word "soup." | {"t":29977120.0,"who":["walt"],"k":"night","w":"fog"}
 05:40 | Quiet. Even the geese are asleep. | {"t":29977120.5,"at":"hazel-house","k":"night","w":"fog"}
+05:41 | Delphine rang the little bell at The Hospital and ran. | {"t":29977121.0,"at":"the-hospital","who":["delphine"],"k":"small","mv":{"delphine":"the-hospital"},"w":"fog"}
