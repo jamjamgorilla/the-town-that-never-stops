@@ -31,3 +31,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:14 | Small Steve whistled the same four notes for half an hour. | {"t":29976914.5,"at":"steve-s-bakery","who":["small-steve"],"k":"small","mv":{"small-steve":"steve-s-bakery"},"w":"fog"}
 02:15 | Marge drew Mrs. Crumb as a frog. Mrs. Crumb wants a copy. | {"t":29976915.0,"at":"duck-pond","who":["marge","mrs-crumb"],"k":"small","fx":"heart","mv":{"mrs-crumb":"duck-pond"},"w":"fog"}
 02:15 | Dizzy is walking backwards so the day lasts longer. | {"t":29976915.5,"at":"the-school","who":["dizzy"],"k":"small","w":"fog"}
+02:16 | Bucky turned the pillow over to the cold side. Best moment of the week. | {"t":29976916.0,"who":["bucky"],"k":"night","w":"fog"}
