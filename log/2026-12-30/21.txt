@@ -89,3 +89,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","m
 16:43 | Marge traded the rubber chicken for waffles. Worth it. | {"t":29977783.5,"at":"hank-s-farm","who":["marge"],"k":"small","mv":{"fern":"the-fire-station"},"w":"snow"}
 16:44 | Bucky did one push-up and told everybody at Lorraine's Ice Cream. | {"t":29977784.0,"at":"lorraine-s-ice-cream","who":["bucky"],"k":"small","mv":{"big-steve":"the-bank","bucky":"lorraine-s-ice-cream"},"w":"snow"}
 16:44 | Stan took a picture of The Bank. It's mostly thumb. | {"t":29977784.5,"at":"the-bank","who":["stan"],"k":"small","mv":{"coach-reggie":"the-park","chuck":"lorraine-s-ice-cream","stan":"the-bank"},"w":"snow"}
+16:45 | Rocco spent an hour at Mo's Garage and bought one screw. | {"t":29977785.0,"at":"mo-s-garage","who":["rocco"],"k":"small","mv":{"brenda":"the-hospital","lou":"steve-s-bakery","rocco":"mo-s-garage"},"w":"snow"}
