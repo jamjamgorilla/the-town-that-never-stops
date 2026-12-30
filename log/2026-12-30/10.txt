@@ -36,3 +36,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:17 | A turtle walked down the middle of the road like it owns Suds Laundromat. | {"t":29977097.0,"at":"suds-laundromat","k":"night","w":"fog"}
 05:17 | Earl is carrying a ladder away from Duck Pond. They arrived without one. | {"t":29977097.5,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"fog"}
 05:18 | Earl wrote something down, looked at The Courthouse, and crossed it out. | {"t":29977098.0,"at":"the-courthouse","who":["earl"],"k":"night","mv":{"earl":"the-courthouse"},"w":"fog"}
+05:18 | A door that isn't there closing came from under The Bank. | {"t":29977098.5,"at":"the-bank","k":"night","w":"fog"}
