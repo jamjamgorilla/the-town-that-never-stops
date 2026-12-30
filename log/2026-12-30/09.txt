@@ -73,3 +73,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:35 | Earl waved up at the roof of Duck Pond. Something waved back. | {"t":29977055.5,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"fog"}
 04:36 | Lou is awake thinking about something they said in 2009. | {"t":29977056.0,"who":["lou"],"k":"night","w":"fog"}
 04:36 | Big Steve made Beatrix promise not to tell. Beatrix told The Fire Station. | {"t":29977056.5,"at":"the-fire-station","who":["big-steve","beatrix"],"k":"small","mv":{"big-steve":"the-fire-station","beatrix":"the-fire-station"},"w":"fog"}
+04:37 | Claude rolled over and is now fully off the bed. | {"t":29977057.0,"who":["claude"],"k":"night","w":"fog"}
