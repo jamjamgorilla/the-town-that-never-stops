@@ -34,3 +34,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-bank"
 10:16 | Doris saved Chuck a seat at Steve's Bakery. | {"t":29977396.0,"at":"steve-s-bakery","who":["doris","chuck"],"k":"small","mv":{"pickles":"the-hospital","nurse-kim":"the-school","chuck":"steve-s-bakery"},"w":"clear"}
 10:16 | Harold asked to speak to whoever is in charge at The Bank. It was them. | {"t":29977396.5,"at":"the-bank","who":["harold"],"k":"small","mv":{"wendell":"lorraine-s-ice-cream","chuck":"suds-laundromat","harold":"the-bank"},"w":"clear"}
 10:17 | Penny told a frog to act natural. | {"t":29977397.0,"at":"the-fire-station","who":["penny"],"k":"small","mv":{"juniper":"hank-s-farm","linda":"town-hall","penny":"the-fire-station"},"w":"clear"}
+10:17 | Walt asked The Library for a refund on a good time. | {"t":29977397.5,"at":"the-library","who":["walt"],"k":"small","mv":{"linda":"gary-s-hot-dogs","otis":"the-hospital","walt":"the-library"},"w":"clear"}
