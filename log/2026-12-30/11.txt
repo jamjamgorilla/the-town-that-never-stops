@@ -35,3 +35,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:16 | Lorraine stood in the wrong line at Town Hall for forty minutes. | {"t":29977156.5,"at":"town-hall","who":["lorraine"],"k":"small","mv":{"lorraine":"town-hall"},"w":"fog"}
 06:17 | Rocco finished Small Steve's sentence. It was the wrong sentence. | {"t":29977157.0,"at":"the-courthouse","who":["rocco","small-steve"],"k":"small","mv":{"rocco":"the-courthouse","small-steve":"the-courthouse"},"w":"fog"}
 06:17 | Fern gave Big Steve a compliment by accident. | {"t":29977157.5,"at":"mo-s-garage","who":["fern","big-steve"],"k":"small","mv":{"rocco":"hazel-house","fern":"mo-s-garage","big-steve":"mo-s-garage"},"w":"fog"}
+06:18 | Coach Reggie is teaching Beatrix yoga. Beatrix is already better at it. | {"t":29977158.0,"at":"the-observatory","who":["coach-reggie","beatrix"],"k":"small","mv":{"coach-reggie":"the-observatory","beatrix":"the-observatory"},"w":"fog"}
