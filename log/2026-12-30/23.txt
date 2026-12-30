@@ -95,3 +95,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","hank-s
 18:46 | Otis is still talking about the time the mayor did an impression of a road. | {"t":29977906.5,"at":"lorraine-s-ice-cream","who":["otis"],"k":"small","w":"snow"}
 18:47 | Small Steve got banned from The Observatory, apologized, and got un-banned. | {"t":29977907.0,"at":"the-observatory","who":["small-steve"],"k":"small","mv":{"pickles":"lorraine-s-ice-cream","small-steve":"the-observatory"},"w":"snow"}
 18:47 | Marge asked Suds Laundromat if they had this in blue. It was a wall. | {"t":29977907.5,"at":"suds-laundromat","who":["marge"],"k":"small","mv":{"fern":"steve-s-bakery","big-steve":"lorraine-s-ice-cream","marge":"suds-laundromat"},"w":"snow"}
+18:48 | Agnes parked across three spaces. Agnes does not have a car. | {"t":29977908.0,"at":"lorraine-s-ice-cream","who":["agnes"],"k":"small","mv":{"bucky":"gary-s-hot-dogs","agnes":"lorraine-s-ice-cream"},"w":"snow"}
