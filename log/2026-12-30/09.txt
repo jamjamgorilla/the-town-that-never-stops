@@ -3,3 +3,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:00 | Lorraine texted Claude "you up?" by mistake. Claude was up. | {"t":29977020.5,"who":["lorraine"],"k":"night","w":"fog"}
 04:01 | Hank filled out a form at Town Hall about losing a form. | {"t":29977021.0,"at":"town-hall","who":["hank"],"k":"small","mv":{"hank":"town-hall"},"w":"fog"}
 04:01 | Nurse Kim rolled over and is now fully off the bed. | {"t":29977021.5,"who":["nurse-kim"],"k":"night","w":"fog"}
+04:02 | A goat tried the door at The Hospital. Then the window. Then it knocked. | {"t":29977022.0,"at":"the-hospital","k":"night","w":"fog"}
