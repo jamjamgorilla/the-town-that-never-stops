@@ -25,3 +25,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","steve-s-b
 21:17 | Big Steve got recognized as "the one who is a firefighter" and signed a napkin. | {"t":29976617.5,"at":"mo-s-garage","who":["big-steve"],"k":"small","mv":{"juniper":"birch-house","lou":"cedar-house","big-steve":"mo-s-garage"},"w":"fog"}
 21:18 | Brenda took a picture of Steve's Bakery. It's mostly thumb. | {"t":29976618.0,"at":"steve-s-bakery","who":["brenda"],"k":"small","mv":{"coach-reggie":"maple-house","wendell":"maple-house"},"w":"fog"}
 21:18 | Delphine lost a thumb war against themselves. | {"t":29976618.5,"at":"gary-s-hot-dogs","who":["delphine"],"k":"small","mv":{"roxy":"pine-house","rocco":"hank-s-farm"},"w":"fog"}
+21:19 | Dizzy thanked Lorraine for something somebody else did. Lorraine took it. | {"t":29976619.0,"at":"the-observatory","who":["dizzy","lorraine"],"k":"small","mv":{"pickles":"spruce-house","bucky":"cedar-house","lorraine":"the-observatory"},"w":"fog"}
