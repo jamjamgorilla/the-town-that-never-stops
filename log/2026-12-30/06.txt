@@ -55,3 +55,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 01:26 | Nurse Kim is sleepwalking near Town Hall. Very polite about it. | {"t":29976866.5,"at":"town-hall","who":["nurse-kim"],"k":"night","mv":{"officer-dan":"birch-house","nurse-kim":"town-hall"},"w":"clouds"}
 01:27 | Nurse Kim got up for water and stepped on something. The town heard about it. | {"t":29976867.0,"who":["nurse-kim"],"k":"night","w":"clouds"}
 01:27 | Earl paid a turtle in cash. | {"t":29976867.5,"at":"pine-house","who":["earl"],"k":"night","w":"clouds"}
+01:28 | A stray dog tried the door at Town Hall. Then the window. Then it knocked. | {"t":29976868.0,"at":"town-hall","k":"night","w":"clouds"}
