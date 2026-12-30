@@ -31,3 +31,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","gary-s
 13:14 | Claude bet James five bucks that a crow could read. James is five bucks richer. | {"t":29977574.5,"at":"duck-pond","who":["claude","james"],"k":"small","mv":{"juniper":"lorraine-s-ice-cream","rocco":"lorraine-s-ice-cream","james":"duck-pond"},"w":"clear"}
 13:15 | Earl held a tiny funeral for cereal with orange juice. | {"t":29977575.0,"at":"duck-pond","who":["earl"],"k":"small","mv":{"earl":"duck-pond"},"w":"clear"}
 13:15 | Wendell tried to high five a street sign. | {"t":29977575.5,"at":"hank-s-farm","who":["wendell"],"k":"small","mv":{"officer-dan":"steve-s-bakery","wendell":"hank-s-farm"},"w":"clear"}
+13:16 | Tobias feels nostalgic and won't say why. | {"t":29977576.0,"at":"gary-s-hot-dogs","who":["tobias"],"k":"small","mv":{"fern":"lorraine-s-ice-cream"},"w":"clear"}
