@@ -12,3 +12,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","hank-s
 18:05 | James said "all ladders go down too" to a full room at The Library. Silence. | {"t":29977865.0,"at":"the-library","who":["james"],"k":"small","mv":{"lou":"steve-s-bakery","james":"the-library"},"w":"snow"}
 18:05 | Claude returned something to Suds Laundromat that was never from Suds Laundromat. | {"t":29977865.5,"at":"suds-laundromat","who":["claude"],"k":"small","mv":{"juniper":"gary-s-hot-dogs","claude":"suds-laundromat"},"w":"snow"}
 18:06 | Moira slipped on the ice outside Steve's Bakery and turned it into a dance. | {"t":29977866.0,"at":"steve-s-bakery","who":["moira"],"k":"small","mv":{"rocco":"steve-s-bakery","brenda":"lorraine-s-ice-cream"},"w":"snow"}
+18:06 | Penny is walking backwards so the day lasts longer. | {"t":29977866.5,"at":"the-bank","who":["penny"],"k":"small","mv":{"rocco":"lorraine-s-ice-cream","penny":"the-bank"},"w":"snow"}
