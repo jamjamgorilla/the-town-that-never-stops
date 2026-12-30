@@ -32,3 +32,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-bank"
 10:15 | Bucky asked Duck Pond how it was doing. It rippled. | {"t":29977395.0,"at":"duck-pond","who":["bucky"],"k":"small","mv":{"officer-dan":"the-park","lou":"the-hospital"},"w":"clear"}
 10:15 | Harold put way too much salt on a corn dog and ate it out of pride. | {"t":29977395.5,"at":"gary-s-hot-dogs","who":["harold"],"k":"small","mv":{"juniper":"the-fire-station","agnes":"the-park","harold":"gary-s-hot-dogs"},"w":"clear"}
 10:16 | Doris saved Chuck a seat at Steve's Bakery. | {"t":29977396.0,"at":"steve-s-bakery","who":["doris","chuck"],"k":"small","mv":{"pickles":"the-hospital","nurse-kim":"the-school","chuck":"steve-s-bakery"},"w":"clear"}
+10:16 | Harold asked to speak to whoever is in charge at The Bank. It was them. | {"t":29977396.5,"at":"the-bank","who":["harold"],"k":"small","mv":{"wendell":"lorraine-s-ice-cream","chuck":"suds-laundromat","harold":"the-bank"},"w":"clear"}
