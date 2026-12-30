@@ -82,3 +82,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 15:40 | Small Steve found a map, followed it, and ended up at The Park again. | {"t":29977720.0,"at":"the-park","who":["small-steve"],"k":"small","mv":{"tobias":"the-fire-station","pickles":"the-school"},"w":"clear"}
 15:40 | Nurse Kim got banned from The Observatory, apologized, and got un-banned. | {"t":29977720.5,"at":"the-observatory","who":["nurse-kim"],"k":"small","mv":{"small-steve":"steve-s-bakery","nurse-kim":"the-observatory"},"w":"clear"}
 15:41 | Tobias tried to pet a goose that turned out to be a hat. | {"t":29977721.0,"at":"the-fire-station","who":["tobias"],"k":"small","mv":{"otis":"lorraine-s-ice-cream","rocco":"town-hall"},"w":"clear"}
+15:41 | Agnes is wearing two hats in case one gets tired. | {"t":29977721.5,"at":"the-courthouse","who":["agnes"],"k":"small","mv":{"big-steve":"lorraine-s-ice-cream","harold":"lorraine-s-ice-cream"},"w":"clear"}
