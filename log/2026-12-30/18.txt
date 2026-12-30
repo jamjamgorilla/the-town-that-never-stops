@@ -96,3 +96,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","gary-s
 13:47 | Fern took the long way to The Library and is proud of it. | {"t":29977607.0,"at":"the-library","who":["fern"],"k":"small","mv":{"pickles":"lorraine-s-ice-cream","hank":"gary-s-hot-dogs","fern":"the-library"},"w":"clear"}
 13:47 | There's a hole outside Town Hall. It wasn't there yesterday. | {"t":29977607.5,"at":"town-hall","k":"hole","w":"clear"}
 13:48 | Harold looked at Mo's Garage for a while and felt sleepy. | {"t":29977608.0,"at":"mo-s-garage","who":["harold"],"k":"small","mv":{"chuck":"gary-s-hot-dogs","priya":"steve-s-bakery","harold":"mo-s-garage"},"w":"clear"}
+13:48 | Lorraine held a tiny funeral for a baked potato. | {"t":29977608.5,"at":"gary-s-hot-dogs","who":["lorraine"],"k":"small","w":"clear"}
