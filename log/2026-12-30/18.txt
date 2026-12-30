@@ -41,3 +41,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","gary-s
 13:19 | Stan got a splinter from a handshake. | {"t":29977579.5,"at":"the-observatory","who":["stan"],"k":"small","mv":{"otis":"lorraine-s-ice-cream","agnes":"lorraine-s-ice-cream","stan":"the-observatory"},"w":"clear"}
 13:20 | Wendell caught a boot at Duck Pond. It fits. | {"t":29977580.0,"at":"duck-pond","who":["wendell"],"k":"small","mv":{"james":"gary-s-hot-dogs","wendell":"duck-pond"},"w":"clear"}
 13:20 | Otis is walking one single grape on a leash. Nobody has said anything yet. | {"t":29977580.5,"at":"lorraine-s-ice-cream","who":["otis"],"k":"small","mv":{"big-steve":"steve-s-bakery"},"w":"clear"}
+13:21 | Marge dropped their keys, picked them up, and dropped them again. | {"t":29977581.0,"at":"gary-s-hot-dogs","who":["marge"],"k":"small","mv":{"priya":"gary-s-hot-dogs","marge":"gary-s-hot-dogs"},"w":"clear"}
