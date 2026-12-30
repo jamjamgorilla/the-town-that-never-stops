@@ -23,3 +23,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","steve-s-
 20:21 | Hank and Mo started a club. The only rule is "rain is free." | {"t":29976561,"at":"the-observatory","who":["hank","mo"],"k":"small","fx":"heart","mv":{"rocco":"elm-house","wendell":"lorraine-s-ice-cream","hank":"the-observatory","mo":"the-observatory"},"w":"fog"}
 20:22 | Big Steve taught Small Steve a secret handshake. It takes four minutes. | {"t":29976562,"at":"lorraine-s-ice-cream","who":["big-steve","small-steve"],"k":"small","fx":"heart","mv":{"chuck":"the-observatory","mo":"elm-house","small-steve":"lorraine-s-ice-cream"},"w":"fog"}
 20:23 | Roxy lost a race against a paper bag. | {"t":29976563,"at":"the-park","who":["roxy"],"k":"small","mv":{"pickles":"pine-house","bucky":"the-park"},"w":"fog"}
+20:24 | Roxy bought soup for a possum. It wanted the receipt. | {"t":29976564,"at":"the-park","who":["roxy"],"k":"small","mv":{"mo":"the-library","chuck":"pine-house"},"w":"fog"}
