@@ -43,3 +43,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 22:20 | Bucky saved Moira a seat at The School. | {"t":29976680.5,"at":"the-school","who":["bucky","moira"],"k":"small","mv":{"gladys":"cedar-house","bucky":"the-school","moira":"the-school"},"w":"clouds"}
 22:21 | Gladys is carrying one shoe. It isn't theirs. | {"t":29976681.0,"at":"the-bank","who":["gladys"],"k":"small","mv":{"agnes":"walnut-house","gladys":"the-bank"},"w":"clouds"}
 22:21 | Delphine flew a kite at Hank's Farm. The kite had other plans. | {"t":29976681.5,"at":"hank-s-farm","who":["delphine"],"k":"small","mv":{"delphine":"hank-s-farm"},"w":"clouds"}
+22:22 | Lorraine started a slow clap for Moira. It stayed slow. | {"t":29976682.0,"at":"the-observatory","who":["lorraine","moira"],"k":"small","mv":{"lorraine":"the-observatory","moira":"the-observatory"},"w":"clouds"}
