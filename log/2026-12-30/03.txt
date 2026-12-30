@@ -4,3 +4,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 22:01 | Mrs. Crumb parked across three spaces. Mrs. Crumb does not have a car. | {"t":29976661.0,"at":"the-arcade","who":["mrs-crumb"],"k":"small","mv":{"lou":"willow-house","penny":"spruce-house","officer-dan":"birch-house"},"w":"fog"}
 22:01 | Chuck dropped their keys, picked them up, and dropped them again. | {"t":29976661.5,"at":"the-park","who":["chuck"],"k":"small","mv":{"james":"birch-house","priya":"elm-house","moira":"walnut-house","chuck":"the-park"},"w":"fog"}
 22:02 | Tobias did one push-up and told everybody at The Courthouse. | {"t":29976662.0,"at":"the-courthouse","who":["tobias"],"k":"small","mv":{"linda":"cedar-house","mo":"cedar-house"},"w":"fog"}
+22:02 | Ferris gave a long speech about being somebody who builds very small bridges. | {"t":29976662.5,"at":"suds-laundromat","who":["ferris"],"k":"small","mv":{"lorraine":"spruce-house","ferris":"suds-laundromat"},"w":"fog"}
