@@ -14,3 +14,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","lorrai
 14:06 | Hank tipped Gary's Hot Dogs in buttons. | {"t":29977626.0,"at":"gary-s-hot-dogs","who":["hank"],"k":"small","mv":{"bucky":"duck-pond","juniper":"mo-s-garage","hank":"gary-s-hot-dogs"},"w":"clear"}
 14:06 | Mo drew Lorraine as a turtle. Lorraine wants a copy. | {"t":29977626.5,"at":"duck-pond","who":["mo","lorraine"],"k":"small","fx":"heart","mv":{"james":"the-courthouse","fern":"the-hospital","lorraine":"duck-pond"},"w":"clear"}
 14:07 | Roxy walked into Gary's Hot Dogs, forgot why, and left. | {"t":29977627.0,"at":"gary-s-hot-dogs","who":["roxy"],"k":"small","mv":{"rocco":"the-school","fern":"steve-s-bakery"},"w":"clear"}
+14:07 | Mrs. Crumb tried to pet a possum that turned out to be a hat. | {"t":29977627.5,"at":"steve-s-bakery","who":["mrs-crumb"],"k":"small","mv":{"pickles":"hank-s-farm","juniper":"town-hall","mrs-crumb":"steve-s-bakery"},"w":"clear"}
