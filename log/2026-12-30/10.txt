@@ -87,3 +87,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:42 | Earl paid a chicken in cash. | {"t":29977122.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"fog"}
 05:43 | Dizzy turned the pillow over to the cold side. Best moment of the week. | {"t":29977123.0,"who":["dizzy"],"k":"night","w":"fog"}
 05:43 | A raccoon is asleep on the steps of Gary's Hot Dogs. | {"t":29977123.5,"at":"gary-s-hot-dogs","k":"night","w":"fog"}
+05:44 | Linda just remembered they left a burrito the size of a boot at The School. | {"t":29977124.0,"who":["linda"],"k":"night","w":"fog"}
