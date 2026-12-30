@@ -94,3 +94,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:46 | Walt gave a long speech about being somebody who fishes. | {"t":29977186.0,"at":"the-arcade","who":["walt"],"k":"small","mv":{"linda":"cedar-house"},"w":"fog"}
 06:46 | Roxy opened an umbrella indoors at Lorraine's Ice Cream. Everybody left. | {"t":29977186.5,"at":"lorraine-s-ice-cream","who":["roxy"],"k":"small","mv":{"roxy":"lorraine-s-ice-cream"},"w":"fog"}
 06:47 | Roxy entered the suspicious briefcase in a contest at Lorraine's Ice Cream. It came in third. | {"t":29977187.0,"at":"lorraine-s-ice-cream","who":["roxy"],"k":"small","w":"fog"}
+06:47 | Officer Dan got lost in The Arcade, which has one room. | {"t":29977187.5,"at":"the-arcade","who":["officer-dan"],"k":"small","mv":{"agnes":"walnut-house","penny":"spruce-house","officer-dan":"the-arcade"},"w":"fog"}
