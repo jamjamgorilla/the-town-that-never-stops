@@ -57,3 +57,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-bank"
 10:27 | Pickles and Bucky both think they invented a mystery sandwich. | {"t":29977407.5,"at":"the-arcade","who":["pickles","bucky"],"k":"small","mv":{"fern":"duck-pond","pickles":"the-arcade","bucky":"the-arcade"},"w":"clear"}
 10:28 | Agnes had a picnic alone at The Park. A cat made it two. | {"t":29977408.0,"at":"the-park","who":["agnes"],"k":"small","mv":{"priya":"the-school","small-steve":"hank-s-farm"},"w":"clear"}
 10:28 | Moira named the door Biscuit. | {"t":29977408.5,"at":"the-bank","who":["moira"],"k":"small","mv":{"officer-dan":"duck-pond","linda":"mo-s-garage","moira":"the-bank"},"w":"clear"}
+10:29 | Linda made a sandcastle at Steve's Bakery. There's no sand there. | {"t":29977409.0,"at":"steve-s-bakery","who":["linda"],"k":"small","mv":{"fern":"steve-s-bakery","otis":"mo-s-garage","linda":"steve-s-bakery"},"w":"clear"}
