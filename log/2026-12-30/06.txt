@@ -114,3 +114,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 01:56 | Otis dreamed that the mayor is two kids in a coat. | {"t":29976896.0,"who":["otis"],"k":"night","w":"clouds"}
 01:56 | Brenda is asleep with one eye open. The other one is the problem. | {"t":29976896.5,"who":["brenda"],"k":"night","w":"clouds"}
 01:57 | Fog rolled in around The Bank, stayed a bit, and left without buying anything. | {"t":29976897.0,"at":"the-bank","k":"night","w":"clouds"}
+01:57 | Earl walked past The Park, nodded at nothing, and kept going. | {"t":29976897.5,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"clouds"}
