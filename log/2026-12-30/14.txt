@@ -59,3 +59,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","lorrai
 09:28 | Mo found a map, followed it, and ended up at The Library again. | {"t":29977348.5,"at":"the-library","who":["mo"],"k":"small","mv":{"ferris":"the-bank","lou":"the-hospital"},"w":"clear"}
 09:29 | Ferris whistled the same four notes for half an hour. | {"t":29977349.0,"at":"steve-s-bakery","who":["ferris"],"k":"small","mv":{"ferris":"steve-s-bakery","otis":"hank-s-farm"},"w":"clear"}
 09:29 | Delphine lost a race against a paper bag. | {"t":29977349.5,"at":"town-hall","who":["delphine"],"k":"small","mv":{"moira":"suds-laundromat","lou":"duck-pond","delphine":"town-hall"},"w":"clear"}
+09:30 | Big Steve walked into The Arcade, forgot why, and left. | {"t":29977350.0,"at":"the-arcade","who":["big-steve"],"k":"small","mv":{"otis":"the-fire-station","moira":"the-park","big-steve":"the-arcade"},"w":"clear"}
