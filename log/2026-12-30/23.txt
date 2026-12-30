@@ -23,3 +23,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","hank-s
 18:10 | Gary brought a fog machine to Gary's Hot Dogs and won't explain. | {"t":29977870.5,"at":"gary-s-hot-dogs","who":["gary"],"k":"small","mv":{"agnes":"gary-s-hot-dogs","wendell":"gary-s-hot-dogs"},"w":"snow"}
 18:11 | Pickles and Walt agreed on something, then checked if they were sick. | {"t":29977871.0,"at":"lorraine-s-ice-cream","who":["pickles","walt"],"k":"small","mv":{"walt":"lorraine-s-ice-cream"},"w":"snow"}
 18:11 | Otis lost a thumb war against themselves. | {"t":29977871.5,"at":"lorraine-s-ice-cream","who":["otis"],"k":"small","mv":{"rocco":"gary-s-hot-dogs","tobias":"steve-s-bakery"},"w":"snow"}
+18:12 | Walt borrowed ten bucks from Claude and said the word "tomorrow." | {"t":29977872.0,"at":"lorraine-s-ice-cream","who":["walt","claude"],"k":"small","mv":{"theo":"lorraine-s-ice-cream","claude":"lorraine-s-ice-cream"},"w":"snow"}
