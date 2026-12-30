@@ -53,3 +53,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","steve-s-b
 21:31 | Dizzy pressed every button at The Observatory. | {"t":29976631.5,"at":"the-observatory","who":["dizzy"],"k":"small","mv":{"coach-reggie":"the-library","chuck":"hazel-house"},"w":"fog"}
 21:32 | Roxy and Stan are having a contest to see who cares less. Both are losing. | {"t":29976632.0,"at":"mo-s-garage","who":["roxy","stan"],"k":"small","mv":{"juniper":"elm-house","lorraine":"the-park","roxy":"mo-s-garage","stan":"mo-s-garage"},"w":"fog"}
 21:32 | Coach Reggie found a map, followed it, and ended up at The Library again. | {"t":29976632.5,"at":"the-library","who":["coach-reggie"],"k":"small","mv":{"pickles":"steve-s-bakery","lorraine":"maple-house"},"w":"fog"}
+21:33 | James is carrying one shoe. It isn't theirs. | {"t":29976633.0,"at":"gary-s-hot-dogs","who":["james"],"k":"small","mv":{"pickles":"hazel-house"},"w":"fog"}
