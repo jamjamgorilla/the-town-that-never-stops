@@ -28,3 +28,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:13 | Fog rolled in around The School, stayed a bit, and left without buying anything. | {"t":29976973.0,"at":"the-school","k":"night","w":"fog"}
 03:13 | The clock at The Library struck thirteen. Everyone let it. | {"t":29976973.5,"at":"the-library","k":"night","w":"fog"}
 03:14 | Mrs. Crumb dreamed they were suspicious. Woke up sleepy. | {"t":29976974.0,"who":["mrs-crumb"],"k":"night","w":"fog"}
+03:14 | Bucky is awake thinking about something they said in 2009. | {"t":29976974.5,"who":["bucky"],"k":"night","w":"fog"}
