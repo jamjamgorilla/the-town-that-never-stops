@@ -54,3 +54,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:26 | The sign at Gary's Hot Dogs buzzed, said "PEN", and went dark. | {"t":29977106.0,"at":"gary-s-hot-dogs","k":"night","w":"fog"}
 05:26 | A shopping cart rolled past The Fire Station on its own. | {"t":29977106.5,"at":"the-fire-station","k":"night","w":"fog"}
 05:27 | Chuck and Doris had the same dream and will never find out. | {"t":29977107.0,"who":["chuck"],"k":"night","w":"fog"}
+05:27 | A leaf blew all the way from The Fire Station to somewhere better. | {"t":29977107.5,"at":"the-fire-station","k":"night","w":"fog"}
