@@ -87,3 +87,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 01:42 | A tourist asked Marge if it's true that the mayor did an impression of a road. Marge charged them two bucks. | {"t":29976882.5,"at":"duck-pond","who":["marge"],"k":"small","w":"clouds"}
 01:43 | Tobias dreamed that a talking sandwich had their face. | {"t":29976883.0,"who":["tobias"],"k":"night","w":"clouds"}
 01:43 | Marge woke up, checked the fridge, and went back to bed disappointed. | {"t":29976883.5,"who":["marge"],"k":"night","w":"clouds"}
+01:44 | One clap came from The Observatory. Then nothing. | {"t":29976884.0,"at":"the-observatory","k":"night","w":"clouds"}
