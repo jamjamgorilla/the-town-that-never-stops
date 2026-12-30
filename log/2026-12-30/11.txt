@@ -44,3 +44,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:21 | Roxy got a splinter from a handshake. | {"t":29977161.0,"at":"the-observatory","who":["roxy"],"k":"small","mv":{"roxy":"the-observatory"},"w":"fog"}
 06:21 | Wendell moved a chair at The Fire Station one inch. Much better. | {"t":29977161.5,"at":"the-fire-station","who":["wendell"],"k":"small","mv":{"wendell":"the-fire-station"},"w":"fog"}
 06:22 | Ferris read a whole sign at Duck Pond out loud, slowly. | {"t":29977162.0,"at":"duck-pond","who":["ferris"],"k":"small","mv":{"small-steve":"maple-house"},"w":"fog"}
+06:22 | Pickles drew Lou as a goat. Lou wants a copy. | {"t":29977162.5,"at":"the-bank","who":["pickles","lou"],"k":"small","fx":"heart","mv":{"pickles":"the-bank","lou":"the-bank"},"w":"fog"}
