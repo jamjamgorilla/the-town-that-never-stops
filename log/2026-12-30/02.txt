@@ -39,3 +39,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","steve-s-b
 21:24 | Lorraine wrote a strong letter to a chicken. | {"t":29976624.5,"at":"the-library","who":["lorraine"],"k":"small","mv":{"bucky":"steve-s-bakery","big-steve":"gary-s-hot-dogs","lorraine":"the-library"},"w":"fog"}
 21:25 | Ferris tried to pay at Hank's Farm with a really good story. | {"t":29976625.0,"at":"hank-s-farm","who":["ferris"],"k":"small","mv":{"mo":"the-observatory","officer-dan":"elm-house"},"w":"fog"}
 21:25 | Gary walked into Steve's Bakery, forgot why, and left. | {"t":29976625.5,"at":"steve-s-bakery","who":["gary"],"k":"small","mv":{"lou":"the-observatory","brenda":"maple-house"},"w":"fog"}
+21:26 | Penny borrowed ten bucks from Priya and said the word "tomorrow." | {"t":29976626.0,"at":"the-hospital","who":["penny","priya"],"k":"small","mv":{"linda":"the-library","ferris":"gary-s-hot-dogs","priya":"the-hospital"},"w":"fog"}
