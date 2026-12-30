@@ -105,3 +105,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:51 | Agnes and Brenda are both awake and don't know it. | {"t":29977071.5,"who":["agnes"],"k":"night","w":"fog"}
 04:52 | Earl shook hands with a goose. It looked official. | {"t":29977072.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"fog"}
 04:52 | Two chickens had a meeting outside Lorraine's Ice Cream. | {"t":29977072.5,"at":"lorraine-s-ice-cream","k":"night","w":"fog"}
+04:53 | Fern dreamed about one single grape. It dreamed back. | {"t":29977073.0,"who":["fern"],"k":"night","w":"fog"}
