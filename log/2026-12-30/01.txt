@@ -32,3 +32,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","steve-s-
 20:30 | Fern made Wendell promise not to tell. Wendell told The Park. | {"t":29976570,"at":"the-park","who":["fern","wendell"],"k":"small","mv":{"bucky":"willow-house","juniper":"maple-house","wendell":"the-park"},"w":"fog"}
 20:31 | Dizzy waved at Stan. Stan was waving at somebody else. | {"t":29976571,"at":"the-bank","who":["dizzy","stan"],"k":"small","mv":{"juniper":"willow-house","penny":"the-library","stan":"the-bank"},"w":"fog"}
 20:32 | Rocco is telling people that the town was built on a different town. | {"t":29976572,"at":"steve-s-bakery","who":["rocco"],"k":"small","mv":{"mo":"hazel-house","roxy":"cedar-house","rocco":"steve-s-bakery"},"w":"fog"}
+20:33 | Dizzy got lost inside The Observatory. It is one room. | {"t":29976573,"at":"the-observatory","who":["dizzy"],"k":"small","mv":{"coach-reggie":"steve-s-bakery","mo":"cedar-house","dizzy":"the-observatory"},"w":"fog"}
