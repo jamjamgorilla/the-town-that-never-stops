@@ -54,3 +54,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:26 | Theo dreamed about Hank. In the dream, Hank taught them to fly, badly. | {"t":29976806.0,"who":["theo"],"k":"night","w":"clouds"}
 00:26 | A shopping cart rolled past The Arcade on its own. | {"t":29976806.5,"at":"the-arcade","k":"night","w":"clouds"}
 00:27 | Earl walked past Steve's Bakery, nodded at nothing, and kept going. | {"t":29976807.0,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"clouds"}
+00:27 | Quiet. Even the cats are asleep. | {"t":29976807.5,"at":"elm-house","k":"night","w":"clouds"}
