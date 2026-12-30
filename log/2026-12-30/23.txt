@@ -49,3 +49,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","hank-s
 18:23 | Marge held a tiny funeral for ice cream in the rain. | {"t":29977883.5,"at":"the-hospital","who":["marge"],"k":"small","mv":{"big-steve":"lorraine-s-ice-cream","lou":"lorraine-s-ice-cream","marge":"the-hospital"},"w":"snow"}
 18:24 | Stan is carrying one shoe. It isn't theirs. | {"t":29977884.0,"at":"the-park","who":["stan"],"k":"small","w":"snow"}
 18:24 | Penny and Officer Dan sat at The Hospital and said nothing. It was nice. | {"t":29977884.5,"at":"the-hospital","who":["penny","officer-dan"],"k":"small","fx":"heart","mv":{"chuck":"steve-s-bakery","oscar":"lorraine-s-ice-cream"},"w":"snow"}
+18:25 | Nurse Kim offered Mo forty bucks for the jar of buttons. Mo was offended. | {"t":29977885.0,"at":"suds-laundromat","who":["mo","nurse-kim"],"k":"small","mv":{"rocco":"gary-s-hot-dogs","nurse-kim":"suds-laundromat"},"w":"snow"}
