@@ -99,3 +99,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","hank-s
 18:48 | Wendell told a stranger "every door is a maybe" and walked off. | {"t":29977908.5,"at":"steve-s-bakery","who":["wendell"],"k":"small","mv":{"tobias":"gary-s-hot-dogs"},"w":"snow"}
 18:49 | Juniper said "you too" when nobody had said anything. | {"t":29977909.0,"at":"steve-s-bakery","who":["juniper"],"k":"small","mv":{"moira":"steve-s-bakery"},"w":"snow"}
 18:49 | Moira pushed a door that says pull. Then again. | {"t":29977909.5,"at":"steve-s-bakery","who":["moira"],"k":"small","mv":{"brenda":"lorraine-s-ice-cream"},"w":"snow"}
+18:50 | Priya showed Fern a jet ski. Fern was not ready. | {"t":29977910.0,"at":"gary-s-hot-dogs","who":["priya","fern"],"k":"small","mv":{"mrs-crumb":"gary-s-hot-dogs","harold":"gary-s-hot-dogs","fern":"gary-s-hot-dogs"},"w":"snow"}
