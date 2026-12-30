@@ -27,3 +27,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 22:12 | Brenda made Marge promise not to tell. Marge told Gary's Hot Dogs. | {"t":29976672.5,"at":"gary-s-hot-dogs","who":["brenda","marge"],"k":"small","mv":{"small-steve":"maple-house","marge":"gary-s-hot-dogs"},"w":"fog"}
 22:13 | Beatrix gave Mrs. Crumb a nickname. Mrs. Crumb hates it. | {"t":29976673.0,"at":"duck-pond","who":["beatrix","mrs-crumb"],"k":"small","mv":{"agnes":"walnut-house","beatrix":"duck-pond","mrs-crumb":"duck-pond"},"w":"fog"}
 22:13 | Brenda started learning bird calls. It is not going well. | {"t":29976673.5,"at":"the-fire-station","who":["brenda"],"k":"small","mv":{"brenda":"the-fire-station"},"w":"fog"}
+22:14 | Dizzy drew Nurse Kim as a stray dog. Nurse Kim wants a copy. | {"t":29976674.0,"at":"town-hall","who":["dizzy","nurse-kim"],"k":"small","fx":"heart","mv":{"officer-dan":"birch-house","nurse-kim":"town-hall"},"w":"fog"}
