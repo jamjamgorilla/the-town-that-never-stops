@@ -104,3 +104,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 22:51 | Rocco finished Dizzy's sentence. It was the wrong sentence. | {"t":29976711.0,"at":"the-school","who":["rocco","dizzy"],"k":"small","mv":{"hank":"cedar-house","rocco":"the-school","dizzy":"the-school"},"w":"clouds"}
 22:51 | Moira tried to haggle at Mo's Garage and somehow paid more. | {"t":29976711.5,"at":"mo-s-garage","who":["moira"],"k":"small","mv":{"moira":"mo-s-garage"},"w":"clouds"}
 22:52 | Moira got a phone call and just listened. For an hour. | {"t":29976712.0,"at":"duck-pond","who":["moira"],"k":"small","mv":{"moira":"duck-pond"},"w":"clouds"}
+22:52 | Marge held a tiny funeral for ice cream in the rain. | {"t":29976712.5,"at":"the-hospital","who":["marge"],"k":"small","mv":{"rocco":"hazel-house","moira":"walnut-house"},"w":"clouds"}
