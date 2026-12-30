@@ -25,3 +25,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:11 | Bucky got banned from The Arcade, apologized, and got un-banned. | {"t":29977151.5,"at":"the-arcade","who":["bucky"],"k":"small","mv":{"bucky":"the-arcade"},"w":"fog"}
 06:12 | Bucky and Penny are having a contest to see who cares less. Both are losing. | {"t":29977152.0,"at":"the-arcade","who":["bucky","penny"],"k":"small","mv":{"penny":"the-arcade"},"w":"fog"}
 06:12 | Pickles and Chuck split toast and it got awkward. | {"t":29977152.5,"at":"mo-s-garage","who":["pickles","chuck"],"k":"small","mv":{"pickles":"mo-s-garage","chuck":"mo-s-garage"},"w":"fog"}
+06:13 | Officer Dan keeps saying "long story short" and then telling all of it. | {"t":29977153.0,"at":"steve-s-bakery","who":["officer-dan"],"k":"small","mv":{"officer-dan":"steve-s-bakery"},"w":"fog"}
