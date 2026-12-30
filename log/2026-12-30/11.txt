@@ -110,3 +110,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:54 | Chuck and Earl agreed on something, then checked if they were sick. | {"t":29977194.0,"at":"the-arcade","who":["chuck","earl"],"k":"small","mv":{"chuck":"the-arcade","earl":"the-arcade"},"w":"fog"}
 06:54 | Doris bet Brenda five bucks that a pigeon could read. Brenda is five bucks richer. | {"t":29977194.5,"at":"the-park","who":["doris","brenda"],"k":"small","mv":{"small-steve":"maple-house"},"w":"fog"}
 06:55 | Penny got lost inside The Library. It is one room. | {"t":29977195.0,"at":"the-library","who":["penny"],"k":"small","mv":{"fern":"elm-house","penny":"the-library"},"w":"fog"}
+06:55 | Coach Reggie got a splinter from a handshake. | {"t":29977195.5,"at":"the-arcade","who":["coach-reggie"],"k":"small","mv":{"coach-reggie":"the-arcade"},"w":"fog"}
