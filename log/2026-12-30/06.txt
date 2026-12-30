@@ -50,3 +50,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 01:24 | The clock at The School struck thirteen. Everyone let it. | {"t":29976864.0,"at":"the-school","k":"night","w":"clouds"}
 01:24 | Marge fell asleep with the TV on. The TV is watching Marge now. | {"t":29976864.5,"who":["marge"],"k":"night","w":"clouds"}
 01:25 | Linda talked in their sleep. It was mostly the word "soup." | {"t":29976865.0,"who":["linda"],"k":"night","w":"clouds"}
+01:25 | Stan dreamed that the pond is deeper than it looks. | {"t":29976865.5,"who":["stan"],"k":"night","w":"clouds"}
