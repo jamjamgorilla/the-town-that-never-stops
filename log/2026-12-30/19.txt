@@ -69,3 +69,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","lorrai
 14:33 | Rocco asked Duck Pond how it was doing. It rippled. | {"t":29977653.5,"at":"duck-pond","who":["rocco"],"k":"small","mv":{"nurse-kim":"the-bank","lou":"steve-s-bakery","rocco":"duck-pond"},"w":"clear"}
 14:34 | Nurse Kim tried to haggle at Mo's Garage and somehow paid more. | {"t":29977654.0,"at":"mo-s-garage","who":["nurse-kim"],"k":"small","mv":{"juniper":"the-school","agnes":"steve-s-bakery","nurse-kim":"mo-s-garage"},"w":"clear"}
 14:34 | Officer Dan took a picture of Duck Pond. It's mostly thumb. | {"t":29977654.5,"at":"duck-pond","who":["officer-dan"],"k":"small","mv":{"moira":"the-school","otis":"the-fire-station"},"w":"clear"}
+14:35 | A duck followed Moira all the way to The Courthouse. | {"t":29977655.0,"at":"the-courthouse","who":["moira"],"k":"small","mv":{"fern":"lorraine-s-ice-cream","linda":"the-school","moira":"the-courthouse"},"w":"clear"}
