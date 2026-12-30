@@ -65,3 +65,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","gary-s
 13:31 | Juniper fell asleep at Hank's Farm and woke up with a pigeon on them. | {"t":29977591.5,"at":"hank-s-farm","who":["juniper"],"k":"small","mv":{"otis":"steve-s-bakery","lou":"steve-s-bakery","juniper":"hank-s-farm"},"w":"clear"}
 13:32 | Lou left the pogo stick at Suds Laundromat, ran back, and hugged it. | {"t":29977592.0,"at":"suds-laundromat","who":["lou"],"k":"small","mv":{"lou":"suds-laundromat"},"w":"clear"}
 13:32 | Agnes asked what's good at Lorraine's Ice Cream. Everybody looked at the floor. | {"t":29977592.5,"at":"lorraine-s-ice-cream","who":["agnes"],"k":"small","mv":{"small-steve":"gary-s-hot-dogs","nurse-kim":"lorraine-s-ice-cream","agnes":"lorraine-s-ice-cream"},"w":"clear"}
+13:33 | Ferris pressed every button at Gary's Hot Dogs. | {"t":29977593.0,"at":"gary-s-hot-dogs","who":["ferris"],"k":"small","mv":{"priya":"steve-s-bakery"},"w":"clear"}
