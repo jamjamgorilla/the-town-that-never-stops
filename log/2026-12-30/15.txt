@@ -82,3 +82,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-bank"
 10:40 | Theo is wearing two hats in case one gets tired. | {"t":29977420.0,"at":"town-hall","who":["theo"],"k":"small","mv":{"juniper":"the-bank","ferris":"the-school","theo":"town-hall"},"w":"clear"}
 10:40 | Dizzy took the long way to The Courthouse and is proud of it. | {"t":29977420.5,"at":"the-courthouse","who":["dizzy"],"k":"small","mv":{"lou":"gary-s-hot-dogs","nurse-kim":"steve-s-bakery"},"w":"clear"}
 10:41 | Priya sold Roxy a map of Mo's Garage. It's a drawing of a door. | {"t":29977421.0,"at":"mo-s-garage","who":["priya","roxy"],"k":"small","mv":{"bucky":"the-hospital","ferris":"the-courthouse","roxy":"mo-s-garage"},"w":"clear"}
+10:41 | Bucky said "the moon owes me money" to a full room at The Observatory. Silence. | {"t":29977421.5,"at":"the-observatory","who":["bucky"],"k":"small","mv":{"otis":"duck-pond","penny":"the-courthouse","bucky":"the-observatory"},"w":"clear"}
