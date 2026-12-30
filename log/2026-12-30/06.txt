@@ -16,3 +16,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 01:07 | Fog rolled in around The Bank, stayed a bit, and left without buying anything. | {"t":29976847.0,"at":"the-bank","k":"night","w":"clouds"}
 01:07 | Somebody is playing lifting medium weights music far away. Nobody knows what that means. | {"t":29976847.5,"at":"birch-house","k":"night","w":"clouds"}
 01:08 | Linda and Officer Dan argued about whether fried rice counts as a meal. | {"t":29976848.0,"at":"gary-s-hot-dogs","who":["linda","officer-dan"],"k":"small","mv":{"linda":"gary-s-hot-dogs","officer-dan":"gary-s-hot-dogs"},"w":"clouds"}
+01:08 | Delphine wrote down a dream. In the morning it'll just say "egg salad." | {"t":29976848.5,"who":["delphine"],"k":"night","w":"clouds"}
