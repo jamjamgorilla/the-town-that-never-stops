@@ -80,3 +80,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-bank"
 10:39 | Juniper asked a turtle for advice and seems happy with it. | {"t":29977419.0,"at":"the-courthouse","who":["juniper"],"k":"small","mv":{"pickles":"town-hall"},"w":"clear"}
 10:39 | Fern got lost in Duck Pond, which has one room. | {"t":29977419.5,"at":"duck-pond","who":["fern"],"k":"small","mv":{"bucky":"lorraine-s-ice-cream","priya":"mo-s-garage","fern":"duck-pond"},"w":"clear"}
 10:40 | Theo is wearing two hats in case one gets tired. | {"t":29977420.0,"at":"town-hall","who":["theo"],"k":"small","mv":{"juniper":"the-bank","ferris":"the-school","theo":"town-hall"},"w":"clear"}
+10:40 | Dizzy took the long way to The Courthouse and is proud of it. | {"t":29977420.5,"at":"the-courthouse","who":["dizzy"],"k":"small","mv":{"lou":"gary-s-hot-dogs","nurse-kim":"steve-s-bakery"},"w":"clear"}
