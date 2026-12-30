@@ -100,3 +100,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:49 | A car drove through town slowly, changed its mind, and drove back. | {"t":29976949.0,"at":"maple-house","k":"night","w":"fog"}
 02:49 | Juniper dreamed about a pickle. It dreamed back. | {"t":29976949.5,"who":["juniper"],"k":"night","w":"fog"}
 02:50 | Fog rolled in around Steve's Bakery, stayed a bit, and left without buying anything. | {"t":29976950.0,"at":"steve-s-bakery","k":"night","w":"fog"}
+02:50 | Somebody left the door at Steve's Bakery open. The cat is inside. | {"t":29976950.5,"at":"steve-s-bakery","k":"night","w":"fog"}
