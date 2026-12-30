@@ -41,3 +41,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","m
 16:19 | Dizzy got stuck in a chair at The Park and acted like it was on purpose. | {"t":29977759.5,"at":"the-park","who":["dizzy"],"k":"small","mv":{"nurse-kim":"the-bank","fern":"hank-s-farm"},"w":"snow"}
 16:20 | Coach Reggie caught a boot at Duck Pond. It fits. | {"t":29977760.0,"at":"duck-pond","who":["coach-reggie"],"k":"small","mv":{"chuck":"lorraine-s-ice-cream","tobias":"duck-pond","coach-reggie":"duck-pond"},"w":"snow"}
 16:20 | Penny laughed at something from last week. | {"t":29977760.5,"at":"hank-s-farm","who":["penny"],"k":"small","mv":{"juniper":"gary-s-hot-dogs","harold":"town-hall"},"w":"snow"}
+16:21 | Beatrix has decided to only walk in straight lines today. | {"t":29977761.0,"at":"the-bank","who":["beatrix"],"k":"small","mv":{"coach-reggie":"gary-s-hot-dogs","rocco":"the-hospital"},"w":"snow"}
