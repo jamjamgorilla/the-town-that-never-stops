@@ -24,3 +24,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:11 | Bucky rolled over and is now fully off the bed. | {"t":29976971.0,"who":["bucky"],"k":"night","w":"fog"}
 03:11 | A door that isn't there closing came from under Steve's Bakery. | {"t":29976971.5,"at":"steve-s-bakery","k":"night","w":"fog"}
 03:12 | Earl is carrying a ladder away from The Arcade. They arrived without one. | {"t":29976972.0,"at":"the-arcade","who":["earl"],"k":"night","mv":{"earl":"the-arcade"},"w":"fog"}
+03:12 | Coach Reggie is snoring. Priya can hear it from across town. | {"t":29976972.5,"who":["coach-reggie"],"k":"night","w":"fog"}
