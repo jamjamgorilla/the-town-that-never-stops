@@ -58,3 +58,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 22:28 | Small Steve started a slow clap at The Park. It never got faster. | {"t":29976688.0,"at":"the-park","who":["small-steve"],"k":"small","mv":{"small-steve":"the-park"},"w":"clouds"}
 22:28 | Chuck pressed every button at The Observatory. | {"t":29976688.5,"at":"the-observatory","who":["chuck"],"k":"small","w":"clouds"}
 22:29 | Harold is still talking about the time a raccoon in a tie paid The Fire Station back. | {"t":29976689.0,"at":"hank-s-farm","who":["harold"],"k":"small","mv":{"harold":"hank-s-farm"},"w":"clouds"}
+22:29 | Lorraine told a pigeon to act natural. | {"t":29976689.5,"at":"gary-s-hot-dogs","who":["lorraine"],"k":"small","mv":{"lou":"willow-house","lorraine":"gary-s-hot-dogs"},"w":"clouds"}
