@@ -47,3 +47,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:22 | Pickles drew Lou as a goat. Lou wants a copy. | {"t":29977162.5,"at":"the-bank","who":["pickles","lou"],"k":"small","fx":"heart","mv":{"pickles":"the-bank","lou":"the-bank"},"w":"fog"}
 06:23 | Chuck told Otis that the park bench is worth millions. Otis already knew. | {"t":29977163.0,"at":"lorraine-s-ice-cream","who":["chuck","otis"],"k":"small","mv":{"juniper":"willow-house","chuck":"lorraine-s-ice-cream","otis":"lorraine-s-ice-cream"},"w":"fog"}
 06:23 | Moira asked The School if it does birthdays. It does not matter what The School is. | {"t":29977163.5,"at":"the-school","who":["moira"],"k":"small","mv":{"moira":"the-school"},"w":"fog"}
+06:24 | Linda drew a picture of Roxy. Roxy asked why there's a tail. | {"t":29977164.0,"at":"duck-pond","who":["linda","roxy"],"k":"small","mv":{"lou":"willow-house","moira":"walnut-house","linda":"duck-pond","roxy":"duck-pond"},"w":"fog"}
