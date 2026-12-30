@@ -84,3 +84,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","lorraine-
 11:41 | Doris and Nurse Kim both think they invented nachos. | {"t":29977481.0,"at":"the-library","who":["doris","nurse-kim"],"k":"small","mv":{"penny":"lorraine-s-ice-cream","hank":"the-school","doris":"the-library","nurse-kim":"the-library"},"w":"clear"}
 11:41 | Small Steve said "you too" when nobody had said anything. | {"t":29977481.5,"at":"duck-pond","who":["small-steve"],"k":"small","mv":{"coach-reggie":"the-courthouse","small-steve":"duck-pond"},"w":"clear"}
 11:42 | Tobias tried to high five a street sign. | {"t":29977482.0,"at":"lorraine-s-ice-cream","who":["tobias"],"k":"small","mv":{"fern":"the-courthouse","hank":"the-park"},"w":"clear"}
+11:42 | Juniper found a map, followed it, and ended up at The Bank again. | {"t":29977482.5,"at":"the-bank","who":["juniper"],"k":"small","mv":{"moira":"the-park","rocco":"duck-pond"},"w":"clear"}
