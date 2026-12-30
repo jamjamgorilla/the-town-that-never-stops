@@ -96,3 +96,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","steve-s-b
 21:53 | Lorraine feels unstoppable and won't say why. | {"t":29976653.0,"at":"the-park","who":["lorraine"],"k":"small","mv":{"big-steve":"hazel-house","wendell":"maple-house"},"w":"fog"}
 21:53 | Harold got recognized as "the one who reviews benches" and signed a napkin. | {"t":29976653.5,"at":"suds-laundromat","who":["harold"],"k":"small","mv":{"fern":"hazel-house","nurse-kim":"birch-house"},"w":"fog"}
 21:54 | Penny named a frog Todd. The frog did not agree to this. | {"t":29976654.0,"at":"the-fire-station","who":["penny"],"k":"small","mv":{"small-steve":"the-observatory","penny":"the-fire-station"},"w":"fog"}
+21:54 | Linda lost a thumb war against themselves. | {"t":29976654.5,"at":"the-hospital","who":["linda"],"k":"small","mv":{"chuck":"maple-house","juniper":"cedar-house","linda":"the-hospital"},"w":"fog"}
