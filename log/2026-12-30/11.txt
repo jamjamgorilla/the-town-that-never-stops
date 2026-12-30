@@ -61,3 +61,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:29 | Wendell got recognized as "the one who collects fog" and signed a napkin. | {"t":29977169.5,"at":"duck-pond","who":["wendell"],"k":"small","mv":{"nurse-kim":"maple-house"},"w":"fog"}
 06:30 | Coach Reggie feels unwell and won't say why. | {"t":29977170.0,"at":"the-bank","who":["coach-reggie"],"k":"small","mv":{"coach-reggie":"the-bank"},"w":"fog"}
 06:30 | Linda has a new theory: Earl is actually three people. | {"t":29977170.5,"at":"duck-pond","who":["linda"],"k":"small","mv":{"lorraine":"spruce-house","brenda":"hazel-house"},"w":"fog"}
+06:31 | Penny did a very slow lap around The Park. | {"t":29977171.0,"at":"the-park","who":["penny"],"k":"small","mv":{"otis":"maple-house","roxy":"hazel-house","penny":"the-park"},"w":"fog"}
