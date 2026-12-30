@@ -36,3 +36,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:17 | A leaf blew all the way from Duck Pond to somewhere better. | {"t":29976737.0,"at":"duck-pond","k":"night","w":"clouds"}
 23:17 | Stan had the same dream again: a very tall baby gave them a parade. | {"t":29976737.5,"who":["stan"],"k":"night","w":"clouds"}
 23:18 | Brenda is practicing beatboxing in the dark. The neighbors know. | {"t":29976738.0,"who":["brenda"],"k":"night","w":"clouds"}
+23:18 | Penny sat up, said "bees have meetings", and went back to sleep. | {"t":29976738.5,"who":["penny"],"k":"night","w":"clouds"}
