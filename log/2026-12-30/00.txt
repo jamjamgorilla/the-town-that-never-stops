@@ -43,3 +43,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","gar
 19:41 | Dizzy told Juniper a joke. Juniper laughed before the ending. | {"t":29976521,"at":"the-arcade","who":["dizzy","juniper"],"k":"small","mv":{"gladys":"walnut-house","juniper":"the-arcade"},"w":"fog"}
 19:42 | Gary fell in at Duck Pond and said it was on purpose. | {"t":29976522,"at":"duck-pond","who":["gary"],"k":"small","mv":{"big-steve":"the-park","chuck":"willow-house","gary":"duck-pond"},"w":"fog"}
 19:43 | Theo and Officer Dan did the thing where you both step the same way. Six times. | {"t":29976523,"at":"the-arcade","who":["theo","officer-dan"],"k":"small","mv":{"chuck":"steve-s-bakery","theo":"the-arcade","officer-dan":"the-arcade"},"w":"fog"}
+19:44 | Marge set a record at The Arcade. Nobody was keeping records. | {"t":29976524,"at":"the-arcade","who":["marge"],"k":"small","mv":{"fern":"willow-house","rocco":"birch-house","marge":"the-arcade"},"w":"fog"}
