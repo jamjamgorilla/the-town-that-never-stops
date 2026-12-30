@@ -81,3 +81,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 01:39 | Lou checked if the door was locked. It was. It still is. Checking again. | {"t":29976879.5,"who":["lou"],"k":"night","w":"clouds"}
 01:40 | Penny sat up, said "all ladders go down too", and went back to sleep. | {"t":29976880.0,"who":["penny"],"k":"night","w":"clouds"}
 01:40 | Earl waved up at the roof of The Library. Something waved back. | {"t":29976880.5,"at":"the-library","who":["earl"],"k":"night","mv":{"earl":"the-library"},"w":"clouds"}
+01:41 | A leaf blew all the way from Steve's Bakery to somewhere better. | {"t":29976881.0,"at":"steve-s-bakery","k":"night","w":"clouds"}
