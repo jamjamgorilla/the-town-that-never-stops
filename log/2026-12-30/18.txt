@@ -12,3 +12,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","gary-s
 13:05 | Claude skipped a rock at Duck Pond. It skipped back. | {"t":29977565.0,"at":"duck-pond","who":["claude"],"k":"small","mv":{"priya":"steve-s-bakery","roxy":"lorraine-s-ice-cream","claude":"duck-pond"},"w":"clear"}
 13:05 | Agnes did one push-up and told everybody at Gary's Hot Dogs. | {"t":29977565.5,"at":"gary-s-hot-dogs","who":["agnes"],"k":"small","mv":{"agnes":"gary-s-hot-dogs"},"w":"clear"}
 13:06 | Rocco set a record at The Arcade. Nobody was keeping records. | {"t":29977566.0,"at":"the-arcade","who":["rocco"],"k":"small","mv":{"bucky":"steve-s-bakery","rocco":"the-arcade"},"w":"clear"}
+13:06 | Nurse Kim tipped Steve's Bakery in buttons. | {"t":29977566.5,"at":"steve-s-bakery","who":["nurse-kim"],"k":"small","mv":{"moira":"gary-s-hot-dogs","james":"gary-s-hot-dogs","nurse-kim":"steve-s-bakery"},"w":"clear"}
