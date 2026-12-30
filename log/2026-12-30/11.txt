@@ -27,3 +27,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:12 | Pickles and Chuck split toast and it got awkward. | {"t":29977152.5,"at":"mo-s-garage","who":["pickles","chuck"],"k":"small","mv":{"pickles":"mo-s-garage","chuck":"mo-s-garage"},"w":"fog"}
 06:13 | Officer Dan keeps saying "long story short" and then telling all of it. | {"t":29977153.0,"at":"steve-s-bakery","who":["officer-dan"],"k":"small","mv":{"officer-dan":"steve-s-bakery"},"w":"fog"}
 06:13 | Harold challenged Mrs. Crumb to a walk-off. Neither of them knows what that is. | {"t":29977153.5,"at":"steve-s-bakery","who":["harold","mrs-crumb"],"k":"small","mv":{"harold":"steve-s-bakery","mrs-crumb":"steve-s-bakery"},"w":"fog"}
+06:14 | Nurse Kim and Hank agreed to meet at The Arcade and waited on opposite sides of it. | {"t":29977154.0,"at":"the-arcade","who":["nurse-kim","hank"],"k":"small","mv":{"nurse-kim":"the-arcade","hank":"the-arcade"},"w":"fog"}
