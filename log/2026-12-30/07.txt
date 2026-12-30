@@ -103,3 +103,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:50 | Somebody left the door at Steve's Bakery open. The cat is inside. | {"t":29976950.5,"at":"steve-s-bakery","k":"night","w":"fog"}
 02:51 | Lou is asleep with one eye open. The other one is the problem. | {"t":29976951.0,"who":["lou"],"k":"night","w":"fog"}
 02:51 | Earl shook hands with a squirrel. It looked official. | {"t":29976951.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"fog"}
+02:52 | Gary woke up at the best part: forty identical dogs finally wouldn't stop clapping. | {"t":29976952.0,"who":["gary"],"k":"night","w":"fog"}
