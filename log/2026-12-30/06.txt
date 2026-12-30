@@ -58,3 +58,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 01:28 | A stray dog tried the door at Town Hall. Then the window. Then it knocked. | {"t":29976868.0,"at":"town-hall","k":"night","w":"clouds"}
 01:28 | Coach Reggie woke up at the best part: forty identical dogs finally was the mayor. | {"t":29976868.5,"who":["coach-reggie"],"k":"night","w":"clouds"}
 01:29 | Chuck set nine alarms and turned off all of them in advance. | {"t":29976869.0,"who":["chuck"],"k":"night","w":"clouds"}
+01:29 | Doris is awake thinking about something they said in 2009. | {"t":29976869.5,"who":["doris"],"k":"night","w":"clouds"}
