@@ -36,3 +36,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","steve-s-b
 21:23 | Mrs. Crumb and Harold raced to The Bank. A pigeon beat both. | {"t":29976623.0,"at":"the-bank","who":["mrs-crumb","harold"],"k":"small","mv":{"officer-dan":"the-observatory","linda":"the-park","harold":"the-bank"},"w":"fog"}
 21:23 | Gladys is wearing two hats in case one gets tired. | {"t":29976623.5,"at":"the-arcade","who":["gladys"],"k":"small","mv":{"big-steve":"maple-house"},"w":"fog"}
 21:24 | Agnes finished Marge's sentence. It was the wrong sentence. | {"t":29976624.0,"at":"hank-s-farm","who":["agnes","marge"],"k":"small","mv":{"pickles":"walnut-house","ferris":"hank-s-farm","agnes":"hank-s-farm","marge":"hank-s-farm"},"w":"fog"}
+21:24 | Lorraine wrote a strong letter to a chicken. | {"t":29976624.5,"at":"the-library","who":["lorraine"],"k":"small","mv":{"bucky":"steve-s-bakery","big-steve":"gary-s-hot-dogs","lorraine":"the-library"},"w":"fog"}
