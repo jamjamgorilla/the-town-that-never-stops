@@ -39,3 +39,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","hank-s
 18:18 | Theo caught a boot at Duck Pond. It fits. | {"t":29977878.5,"at":"duck-pond","who":["theo"],"k":"small","mv":{"theo":"duck-pond"},"w":"snow"}
 18:19 | Lou applauded a turtle for crossing the road. | {"t":29977879.0,"at":"steve-s-bakery","who":["lou"],"k":"small","mv":{"doris":"steve-s-bakery","theo":"lorraine-s-ice-cream"},"w":"snow"}
 18:19 | Coach Reggie raced a squirrel up a tree at The Park and is still up there. | {"t":29977879.5,"at":"the-park","who":["coach-reggie"],"k":"small","mv":{"pickles":"gary-s-hot-dogs","moira":"lorraine-s-ice-cream","coach-reggie":"the-park"},"w":"snow"}
+18:20 | Linda asked Duck Pond how it was doing. It rippled. | {"t":29977880.0,"at":"duck-pond","who":["linda"],"k":"small","mv":{"juniper":"steve-s-bakery","linda":"duck-pond"},"w":"snow"}
