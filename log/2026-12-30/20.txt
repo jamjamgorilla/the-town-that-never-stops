@@ -51,3 +51,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 15:24 | Pickles fell in at Duck Pond and said it was on purpose. | {"t":29977704.5,"at":"duck-pond","who":["pickles"],"k":"small","mv":{"coach-reggie":"the-bank","nurse-kim":"town-hall","pickles":"duck-pond"},"w":"clear"}
 15:25 | Roxy left the map of a different town at The Observatory, ran back, and hugged it. | {"t":29977705.0,"at":"the-observatory","who":["roxy"],"k":"small","mv":{"wendell":"the-hospital","juniper":"the-school"},"w":"clear"}
 15:25 | Small Steve named the accordion Gravy. | {"t":29977705.5,"at":"town-hall","who":["small-steve"],"k":"small","mv":{"nurse-kim":"steve-s-bakery","lou":"steve-s-bakery"},"w":"clear"}
+15:26 | Earl told Moira that the library has a basement. Moira already knew. | {"t":29977706.0,"at":"town-hall","who":["earl","moira"],"k":"small","mv":{"chuck":"steve-s-bakery","bucky":"the-school","moira":"town-hall"},"w":"clear"}
