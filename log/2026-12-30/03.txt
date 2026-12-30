@@ -61,3 +61,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 22:29 | Lorraine told a pigeon to act natural. | {"t":29976689.5,"at":"gary-s-hot-dogs","who":["lorraine"],"k":"small","mv":{"lou":"willow-house","lorraine":"gary-s-hot-dogs"},"w":"clouds"}
 22:30 | Otis put way too much salt on a corn dog and ate it out of pride. | {"t":29976690.0,"at":"lorraine-s-ice-cream","who":["otis"],"k":"small","mv":{"small-steve":"maple-house","otis":"lorraine-s-ice-cream"},"w":"clouds"}
 22:30 | Nurse Kim ordered spaghetti at Lorraine's Ice Cream and sent it back for being "too loud." | {"t":29976690.5,"at":"lorraine-s-ice-cream","who":["nurse-kim"],"k":"small","mv":{"juniper":"willow-house","otis":"maple-house","nurse-kim":"lorraine-s-ice-cream"},"w":"clouds"}
+22:31 | Agnes asked The Library if it does birthdays. It does not matter what The Library is. | {"t":29976691.0,"at":"the-library","who":["agnes"],"k":"small","mv":{"agnes":"the-library"},"w":"clouds"}
