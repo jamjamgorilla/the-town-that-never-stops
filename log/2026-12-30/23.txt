@@ -35,3 +35,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","hank-s
 18:16 | Bucky told Big Steve a joke. Big Steve laughed before the ending. | {"t":29977876.5,"at":"gary-s-hot-dogs","who":["bucky","big-steve"],"k":"small","mv":{"harold":"lorraine-s-ice-cream"},"w":"snow"}
 18:17 | James whistled the same four notes for half an hour. | {"t":29977877.0,"at":"the-library","who":["james"],"k":"small","mv":{"moira":"gary-s-hot-dogs"},"w":"snow"}
 18:17 | Fern did a very slow lap around The Observatory. | {"t":29977877.5,"at":"the-observatory","who":["fern"],"k":"small","mv":{"lou":"steve-s-bakery","fern":"the-observatory"},"w":"snow"}
+18:18 | Penny bought a melted sundae for a stray dog. It wanted the receipt. | {"t":29977878.0,"at":"the-hospital","who":["penny"],"k":"small","mv":{"rocco":"gary-s-hot-dogs","penny":"the-hospital"},"w":"snow"}
