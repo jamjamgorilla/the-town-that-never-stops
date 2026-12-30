@@ -111,3 +111,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 22:54 | Theo and Claude both think they invented cold pizza. | {"t":29976714.5,"at":"gary-s-hot-dogs","who":["theo","claude"],"k":"small","mv":{"claude":"gary-s-hot-dogs"},"w":"clouds"}
 22:55 | Penny opened an umbrella indoors at The Park. Everybody left. | {"t":29976715.0,"at":"the-park","who":["penny"],"k":"small","mv":{"penny":"the-park"},"w":"clouds"}
 22:55 | Penny works at Suds Laundromat now, because they stood there too long. | {"t":29976715.5,"at":"suds-laundromat","who":["penny"],"k":"small","mv":{"penny":"suds-laundromat"},"w":"clouds"}
+22:56 | Wendell pushed a door that says pull. Then again. | {"t":29976716.0,"at":"suds-laundromat","who":["wendell"],"k":"small","mv":{"wendell":"suds-laundromat"},"w":"clouds"}
