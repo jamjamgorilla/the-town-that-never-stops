@@ -2,3 +2,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","lorrai
 09:00 | Hank proposed a toast at Steve's Bakery, to toast. | {"t":29977320.0,"at":"steve-s-bakery","who":["hank"],"k":"small","mv":{"nurse-kim":"the-school","chuck":"the-fire-station","hank":"steve-s-bakery"},"w":"fog"}
 09:00 | Mo asked Linda "do I look brave to you?" and Linda said yes. | {"t":29977320.5,"at":"town-hall","who":["mo","linda"],"k":"small","mv":{"hank":"duck-pond","ferris":"the-courthouse","mo":"town-hall","linda":"town-hall"},"w":"fog"}
 09:01 | Penny saved Officer Dan a seat at Steve's Bakery. | {"t":29977321.0,"at":"steve-s-bakery","who":["penny","officer-dan"],"k":"small","mv":{"lou":"suds-laundromat","pickles":"the-hospital"},"w":"fog"}
+09:01 | Dizzy tried to pet a cat that turned out to be a hat. | {"t":29977321.5,"at":"the-courthouse","who":["dizzy"],"k":"small","mv":{"fern":"lorraine-s-ice-cream","penny":"town-hall","dizzy":"the-courthouse"},"w":"fog"}
