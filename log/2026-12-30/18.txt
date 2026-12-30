@@ -63,3 +63,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","gary-s
 13:30 | Harold told a raccoon to act natural. | {"t":29977590.5,"at":"the-park","who":["harold"],"k":"small","mv":{"fern":"steve-s-bakery","harold":"the-park"},"w":"clear"}
 13:31 | Roxy asked Lorraine's Ice Cream for the wifi password and got a life story. | {"t":29977591.0,"at":"lorraine-s-ice-cream","who":["roxy"],"k":"small","mv":{"chuck":"steve-s-bakery","pickles":"steve-s-bakery"},"w":"clear"}
 13:31 | Juniper fell asleep at Hank's Farm and woke up with a pigeon on them. | {"t":29977591.5,"at":"hank-s-farm","who":["juniper"],"k":"small","mv":{"otis":"steve-s-bakery","lou":"steve-s-bakery","juniper":"hank-s-farm"},"w":"clear"}
+13:32 | Lou left the pogo stick at Suds Laundromat, ran back, and hugged it. | {"t":29977592.0,"at":"suds-laundromat","who":["lou"],"k":"small","mv":{"lou":"suds-laundromat"},"w":"clear"}
