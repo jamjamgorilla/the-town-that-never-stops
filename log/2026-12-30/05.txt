@@ -109,3 +109,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:53 | Small Steve tried counting sheep and got a possum. | {"t":29976833.5,"who":["small-steve"],"k":"night","mv":{"priya":"elm-house"},"w":"clouds"}
 00:54 | Earl waved up at the roof of Town Hall. Something waved back. | {"t":29976834.0,"at":"town-hall","who":["earl"],"k":"night","mv":{"earl":"town-hall"},"w":"clouds"}
 00:54 | Mrs. Crumb and Coach Reggie had the same dream and will never find out. | {"t":29976834.5,"who":["mrs-crumb"],"k":"night","w":"clouds"}
+00:55 | A door that isn't there closing came from The Observatory. Then nothing. | {"t":29976835.0,"at":"the-observatory","k":"night","w":"clouds"}
