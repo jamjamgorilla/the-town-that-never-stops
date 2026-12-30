@@ -42,3 +42,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 01:20 | Earl is at The Hospital. The Hospital is closed. | {"t":29976860.0,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"clouds"}
 01:20 | The light at The Library flickered twice. Nobody was there to see it. | {"t":29976860.5,"at":"the-library","k":"night","w":"clouds"}
 01:21 | Bucky and Stan had the same dream and will never find out. | {"t":29976861.0,"who":["bucky"],"k":"night","w":"clouds"}
+01:21 | The wind moved a chair outside The Hospital. It looks better there. | {"t":29976861.5,"at":"the-hospital","k":"night","w":"clouds"}
