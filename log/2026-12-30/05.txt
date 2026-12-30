@@ -95,3 +95,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:46 | Agnes dreamed that a king with no kingdom ate the roof. | {"t":29976826.5,"who":["agnes"],"k":"night","w":"clouds"}
 00:47 | Marge pressed every button at Duck Pond. | {"t":29976827.0,"at":"duck-pond","who":["marge"],"k":"small","mv":{"marge":"duck-pond"},"w":"clouds"}
 00:47 | Small Steve and Lorraine are both awake and don't know it. | {"t":29976827.5,"who":["small-steve"],"k":"night","w":"clouds"}
+00:48 | Earl is carrying a ladder away from Duck Pond. They arrived without one. | {"t":29976828.0,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"clouds"}
