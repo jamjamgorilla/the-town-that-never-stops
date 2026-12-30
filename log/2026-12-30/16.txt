@@ -38,3 +38,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","lorraine-
 11:18 | Gladys did a cartwheel at Gary's Hot Dogs. Most of one. | {"t":29977458.0,"at":"gary-s-hot-dogs","who":["gladys"],"k":"small","mv":{"fern":"the-courthouse","chuck":"hank-s-farm","gladys":"gary-s-hot-dogs"},"w":"clear"}
 11:18 | Agnes is wearing two hats in case one gets tired. | {"t":29977458.5,"at":"duck-pond","who":["agnes"],"k":"small","mv":{"linda":"suds-laundromat","agnes":"duck-pond"},"w":"clear"}
 11:19 | Rocco made a sandcastle at Mo's Garage. There's no sand there. | {"t":29977459.0,"at":"mo-s-garage","who":["rocco"],"k":"small","mv":{"bucky":"duck-pond","priya":"hank-s-farm"},"w":"clear"}
+11:19 | Stan pressed every button at Town Hall. | {"t":29977459.5,"at":"town-hall","who":["stan"],"k":"small","mv":{"juniper":"the-hospital"},"w":"clear"}
