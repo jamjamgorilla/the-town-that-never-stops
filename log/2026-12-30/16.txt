@@ -2,3 +2,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","lorraine-
 11:00 | Roxy told a seagull to act natural. | {"t":29977440.0,"at":"steve-s-bakery","who":["roxy"],"k":"small","mv":{"priya":"the-hospital","pickles":"the-bank"},"w":"clear"}
 11:00 | Ferris sent a pickle to Mrs. Crumb's table at Steve's Bakery. With a note. The note says "eat it." | {"t":29977440.5,"at":"steve-s-bakery","who":["ferris","mrs-crumb"],"k":"small","mv":{"roxy":"the-fire-station","ferris":"steve-s-bakery","mrs-crumb":"steve-s-bakery"},"w":"clear"}
 11:01 | James said "you too" when nobody had said anything. | {"t":29977441.0,"at":"mo-s-garage","who":["james"],"k":"small","mv":{"penny":"duck-pond","wendell":"the-school"},"w":"clear"}
+11:01 | Big Steve spent an hour at Mo's Garage and bought one screw. | {"t":29977441.5,"at":"mo-s-garage","who":["big-steve"],"k":"small","mv":{"brenda":"the-bank","fern":"the-school","big-steve":"mo-s-garage"},"w":"clear"}
