@@ -56,3 +56,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:27 | Nurse Kim heard laughing, then coughing outside and decided it was none of their business. | {"t":29976747.0,"who":["nurse-kim"],"k":"night","w":"clouds"}
 23:27 | The light at The Park flickered twice. Nobody was there to see it. | {"t":29976747.5,"at":"the-park","k":"night","w":"clouds"}
 23:28 | Lou dreamed they were brave. Woke up dizzy. | {"t":29976748.0,"who":["lou"],"k":"night","w":"clouds"}
+23:28 | Gary turned the pillow over to the cold side. Best moment of the week. | {"t":29976748.5,"who":["gary"],"k":"night","w":"clouds"}
