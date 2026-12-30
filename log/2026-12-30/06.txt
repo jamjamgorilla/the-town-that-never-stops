@@ -67,3 +67,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 01:32 | A goat walked down the middle of the road like it owns Town Hall. | {"t":29976872.5,"at":"town-hall","k":"night","w":"clouds"}
 01:33 | The moon came out over Town Hall for exactly one minute. | {"t":29976873.0,"at":"town-hall","k":"night","w":"clouds"}
 01:33 | Earl shook hands with a cat. It looked official. | {"t":29976873.5,"at":"pine-house","who":["earl"],"k":"night","w":"clouds"}
+01:34 | Earl dreamed about Otis. In the dream, Otis was driving the bus. | {"t":29976874.0,"who":["earl"],"k":"night","w":"clouds"}
