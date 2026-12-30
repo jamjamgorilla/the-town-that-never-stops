@@ -36,3 +36,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:17 | Mrs. Crumb and Beatrix had the same dream and will never find out. | {"t":29977037.0,"who":["mrs-crumb"],"k":"night","w":"fog"}
 04:17 | A seagull walked down the middle of the road like it owns Gary's Hot Dogs. | {"t":29977037.5,"at":"gary-s-hot-dogs","k":"night","w":"fog"}
 04:18 | Somebody left the door at The Courthouse open. The pigeon is inside. | {"t":29977038.0,"at":"the-courthouse","k":"night","w":"fog"}
+04:18 | The vending machine near The Bank hummed a song. | {"t":29977038.5,"at":"the-bank","k":"night","w":"fog"}
