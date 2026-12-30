@@ -14,3 +14,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 22:06 | Bucky and Tobias argued about whether a burrito the size of a boot counts as a meal. | {"t":29976666.0,"at":"hank-s-farm","who":["bucky","tobias"],"k":"small","mv":{"tobias":"hank-s-farm"},"w":"fog"}
 22:06 | Chuck bought a birdcage with no bird at The Observatory. There was no plan. | {"t":29976666.5,"at":"the-observatory","who":["chuck"],"k":"small","mv":{"chuck":"the-observatory"},"w":"fog"}
 22:07 | Rocco works at Suds Laundromat now, because they stood there too long. | {"t":29976667.0,"at":"suds-laundromat","who":["rocco"],"k":"small","mv":{"bucky":"hazel-house","chuck":"spruce-house","rocco":"suds-laundromat"},"w":"fog"}
+22:07 | Harold wrote a strong letter to a turtle. | {"t":29976667.5,"at":"the-fire-station","who":["harold"],"k":"small","mv":{"harold":"the-fire-station"},"w":"fog"}
