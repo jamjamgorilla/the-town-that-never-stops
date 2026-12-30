@@ -103,3 +103,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-bank"
 10:50 | Walt asked to speak to whoever is in charge at The School. It was them. | {"t":29977430.5,"at":"the-school","who":["walt"],"k":"small","mv":{"moira":"hank-s-farm","chuck":"duck-pond","walt":"the-school"},"w":"clear"}
 10:51 | Gary moved a chair at The Park one inch. Much better. | {"t":29977431.0,"at":"the-park","who":["gary"],"k":"small","mv":{"chuck":"gary-s-hot-dogs","moira":"the-courthouse"},"w":"clear"}
 10:51 | Rocco drew Chuck as a raccoon. Chuck wants a copy. | {"t":29977431.5,"at":"the-fire-station","who":["rocco","chuck"],"k":"small","fx":"heart","mv":{"small-steve":"suds-laundromat","ferris":"town-hall","chuck":"the-fire-station"},"w":"clear"}
+10:52 | Roxy gave Otis a compliment by accident. | {"t":29977432.0,"at":"mo-s-garage","who":["roxy","otis"],"k":"small","mv":{"wendell":"the-bank","otis":"mo-s-garage"},"w":"clear"}
