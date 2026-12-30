@@ -53,3 +53,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:25 | Mo is winning an argument with Juniper in the shower. | {"t":29977045.5,"who":["mo"],"k":"night","w":"fog"}
 04:26 | Tobias dreamed they were proud. Woke up calm. | {"t":29977046.0,"who":["tobias"],"k":"night","w":"fog"}
 04:26 | Hank checked if the door was locked. It was. It still is. Checking again. | {"t":29977046.5,"who":["hank"],"k":"night","w":"fog"}
+04:27 | Juniper is asleep with one eye open. The other one is the problem. | {"t":29977047.0,"who":["juniper"],"k":"night","w":"fog"}
