@@ -13,3 +13,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:05 | Roxy has decided to only walk in straight lines today. | {"t":29976965.5,"at":"gary-s-hot-dogs","who":["roxy"],"k":"small","mv":{"roxy":"gary-s-hot-dogs"},"w":"fog"}
 03:06 | Earl is at The Arcade. The Arcade is closed. | {"t":29976966.0,"at":"the-arcade","who":["earl"],"k":"night","mv":{"earl":"the-arcade"},"w":"fog"}
 03:06 | Priya is practicing pottery in the dark. The neighbors know. | {"t":29976966.5,"who":["priya"],"k":"night","mv":{"roxy":"hazel-house"},"w":"fog"}
+03:07 | A shopping cart rolled past The School on its own. | {"t":29976967.0,"at":"the-school","k":"night","w":"fog"}
