@@ -88,3 +88,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:43 | Pickles talked in their sleep. It was mostly the word "soup." | {"t":29976763.0,"who":["pickles"],"k":"night","w":"clouds"}
 23:43 | Dizzy is winning an argument with Gladys in the shower. | {"t":29976763.5,"who":["dizzy"],"k":"night","w":"clouds"}
 23:44 | A long, slow creak came from under The Hospital. | {"t":29976764.0,"at":"the-hospital","k":"night","w":"clouds"}
+23:44 | The clock at Town Hall struck thirteen. Everyone let it. | {"t":29976764.5,"at":"town-hall","k":"night","w":"clouds"}
