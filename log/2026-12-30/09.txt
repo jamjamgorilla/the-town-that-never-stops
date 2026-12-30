@@ -62,3 +62,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:30 | Chuck talked in their sleep. It was mostly the word "soup." | {"t":29977050.0,"who":["chuck"],"k":"night","w":"fog"}
 04:30 | Coach Reggie turned the pillow over to the cold side. Best moment of the week. | {"t":29977050.5,"who":["coach-reggie"],"k":"night","w":"fog"}
 04:31 | Tobias is snoring. Lorraine can hear it from across town. | {"t":29977051.0,"who":["tobias"],"k":"night","mv":{"pickles":"willow-house"},"w":"fog"}
+04:31 | Moira tried counting sheep and got a turtle. | {"t":29977051.5,"who":["moira"],"k":"night","w":"fog"}
