@@ -42,3 +42,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-bank"
 10:20 | Stan is trying to return ice cream in the rain without a receipt. | {"t":29977400.0,"at":"town-hall","who":["stan"],"k":"small","mv":{"chuck":"the-school","priya":"the-school","stan":"town-hall"},"w":"clear"}
 10:20 | James sat on a bench and told the bench everything. | {"t":29977400.5,"at":"the-library","who":["james"],"k":"small","mv":{"bucky":"suds-laundromat","rocco":"duck-pond"},"w":"clear"}
 10:21 | Moira caught Lou talking to a goat about them. | {"t":29977401.0,"at":"the-hospital","who":["lou","moira"],"k":"small","mv":{"ferris":"suds-laundromat","small-steve":"the-bank","moira":"the-hospital"},"w":"clear"}
+10:21 | Small Steve got recognized as "the one who is a baker" and signed a napkin. | {"t":29977401.5,"at":"the-school","who":["small-steve"],"k":"small","mv":{"small-steve":"the-school","fern":"lorraine-s-ice-cream"},"w":"clear"}
