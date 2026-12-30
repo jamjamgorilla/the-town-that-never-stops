@@ -102,3 +102,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:50 | Claude is winning an argument with Roxy in the shower. | {"t":29977010.0,"who":["claude"],"k":"night","w":"fog"}
 03:50 | Gladys is looking out the window at a seagull. The seagull is looking in. | {"t":29977010.5,"who":["gladys"],"k":"night","w":"fog"}
 03:51 | Two ducks had a meeting outside Lorraine's Ice Cream. | {"t":29977011.0,"at":"lorraine-s-ice-cream","k":"night","w":"fog"}
+03:51 | Ferris ordered seven pancakes at Gary's Hot Dogs and sent it back for being "too loud." | {"t":29977011.5,"at":"gary-s-hot-dogs","who":["ferris"],"k":"small","mv":{"ferris":"gary-s-hot-dogs"},"w":"fog"}
