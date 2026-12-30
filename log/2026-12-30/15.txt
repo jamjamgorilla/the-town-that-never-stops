@@ -71,3 +71,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-bank"
 10:34 | Coach Reggie skipped a rock at Duck Pond. It skipped back. | {"t":29977414.5,"at":"duck-pond","who":["coach-reggie"],"k":"small","mv":{"bucky":"the-hospital","coach-reggie":"duck-pond"},"w":"clear"}
 10:35 | Fern is burying something at Hank's Farm and humming. | {"t":29977415.0,"at":"hank-s-farm","who":["fern"],"k":"small","mv":{"juniper":"the-courthouse","wendell":"the-bank","fern":"hank-s-farm"},"w":"clear"}
 10:35 | Tobias waved at a mannequin at The Bank and waited for an answer. | {"t":29977415.5,"at":"the-bank","who":["tobias"],"k":"small","mv":{"otis":"gary-s-hot-dogs","small-steve":"duck-pond"},"w":"clear"}
+10:36 | Priya told Dizzy a joke. Dizzy laughed before the ending. | {"t":29977416.0,"at":"the-school","who":["priya","dizzy"],"k":"small","mv":{"linda":"hank-s-farm","brenda":"the-bank","dizzy":"the-school"},"w":"clear"}
