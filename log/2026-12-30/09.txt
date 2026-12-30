@@ -76,3 +76,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:37 | Claude rolled over and is now fully off the bed. | {"t":29977057.0,"who":["claude"],"k":"night","w":"fog"}
 04:37 | Earl paid a squirrel in cash. | {"t":29977057.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"fog"}
 04:38 | The sign at Hank's Farm buzzed, said "PEN", and went dark. | {"t":29977058.0,"at":"hank-s-farm","k":"night","w":"fog"}
+04:38 | Moira heard a microwave finishing outside and decided it was none of their business. | {"t":29977058.5,"who":["moira"],"k":"night","mv":{"big-steve":"elm-house"},"w":"fog"}
