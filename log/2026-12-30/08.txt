@@ -47,3 +47,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:22 | Pickles and Marge are both awake and don't know it. | {"t":29976982.5,"who":["pickles"],"k":"night","w":"fog"}
 03:23 | Ferris is winning an argument with Beatrix in the shower. | {"t":29976983.0,"who":["ferris"],"k":"night","w":"fog"}
 03:23 | Ferris dreamed about a cheese wheel. It dreamed back. | {"t":29976983.5,"who":["ferris"],"k":"night","w":"fog"}
+03:24 | Earl ate soup on a bench and checked the time every ten seconds. | {"t":29976984.0,"at":"pine-house","who":["earl"],"k":"night","w":"fog"}
