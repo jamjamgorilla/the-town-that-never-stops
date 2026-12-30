@@ -80,3 +80,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 01:39 | Rocco and Beatrix are both awake and don't know it. | {"t":29976879.0,"who":["rocco"],"k":"night","w":"clouds"}
 01:39 | Lou checked if the door was locked. It was. It still is. Checking again. | {"t":29976879.5,"who":["lou"],"k":"night","w":"clouds"}
 01:40 | Penny sat up, said "all ladders go down too", and went back to sleep. | {"t":29976880.0,"who":["penny"],"k":"night","w":"clouds"}
+01:40 | Earl waved up at the roof of The Library. Something waved back. | {"t":29976880.5,"at":"the-library","who":["earl"],"k":"night","mv":{"earl":"the-library"},"w":"clouds"}
