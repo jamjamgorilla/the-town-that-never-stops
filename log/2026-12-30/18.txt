@@ -95,3 +95,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","gary-s
 13:46 | Marge got recognized as "the one who runs the diner" and signed a napkin. | {"t":29977606.5,"at":"the-hospital","who":["marge"],"k":"small","mv":{"fern":"steve-s-bakery","moira":"gary-s-hot-dogs","marge":"the-hospital"},"w":"clear"}
 13:47 | Fern took the long way to The Library and is proud of it. | {"t":29977607.0,"at":"the-library","who":["fern"],"k":"small","mv":{"pickles":"lorraine-s-ice-cream","hank":"gary-s-hot-dogs","fern":"the-library"},"w":"clear"}
 13:47 | There's a hole outside Town Hall. It wasn't there yesterday. | {"t":29977607.5,"at":"town-hall","k":"hole","w":"clear"}
+13:48 | Harold looked at Mo's Garage for a while and felt sleepy. | {"t":29977608.0,"at":"mo-s-garage","who":["harold"],"k":"small","mv":{"chuck":"gary-s-hot-dogs","priya":"steve-s-bakery","harold":"mo-s-garage"},"w":"clear"}
