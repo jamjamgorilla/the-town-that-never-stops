@@ -68,3 +68,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","lorrai
 14:33 | Officer Dan skipped a rock at Duck Pond. It skipped back. | {"t":29977653.0,"at":"duck-pond","who":["officer-dan"],"k":"small","mv":{"small-steve":"the-fire-station","brenda":"gary-s-hot-dogs","officer-dan":"duck-pond"},"w":"clear"}
 14:33 | Rocco asked Duck Pond how it was doing. It rippled. | {"t":29977653.5,"at":"duck-pond","who":["rocco"],"k":"small","mv":{"nurse-kim":"the-bank","lou":"steve-s-bakery","rocco":"duck-pond"},"w":"clear"}
 14:34 | Nurse Kim tried to haggle at Mo's Garage and somehow paid more. | {"t":29977654.0,"at":"mo-s-garage","who":["nurse-kim"],"k":"small","mv":{"juniper":"the-school","agnes":"steve-s-bakery","nurse-kim":"mo-s-garage"},"w":"clear"}
+14:34 | Officer Dan took a picture of Duck Pond. It's mostly thumb. | {"t":29977654.5,"at":"duck-pond","who":["officer-dan"],"k":"small","mv":{"moira":"the-school","otis":"the-fire-station"},"w":"clear"}
