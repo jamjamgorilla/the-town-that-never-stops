@@ -40,3 +40,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","steve-s-
 20:38 | Beatrix wrote a strongly worded letter to a cat. | {"t":29976578,"at":"the-school","who":["beatrix"],"k":"small","mv":{"coach-reggie":"the-arcade","hank":"walnut-house"},"w":"fog"}
 20:39 | Mrs. Crumb and Harold argued about whether egg salad counts as a meal. | {"t":29976579,"at":"hank-s-farm","who":["mrs-crumb","harold"],"k":"small","mv":{"hank":"lorraine-s-ice-cream","otis":"the-park","harold":"hank-s-farm"},"w":"fog"}
 20:40 | Lorraine put way too much salt on ice cream in the rain and ate it out of pride. | {"t":29976580,"at":"steve-s-bakery","who":["lorraine"],"k":"small","mv":{"hank":"gary-s-hot-dogs","coach-reggie":"spruce-house","lorraine":"steve-s-bakery"},"w":"fog"}
+20:41 | Dizzy sat on a bench and told the bench everything. | {"t":29976581,"at":"the-observatory","who":["dizzy"],"k":"small","mv":{"penny":"willow-house","linda":"walnut-house"},"w":"fog"}
