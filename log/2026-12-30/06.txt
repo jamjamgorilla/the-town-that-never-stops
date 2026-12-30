@@ -117,3 +117,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 01:57 | Earl walked past The Park, nodded at nothing, and kept going. | {"t":29976897.5,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"clouds"}
 01:58 | Nurse Kim dreamed they were nostalgic. Woke up betrayed. | {"t":29976898.0,"who":["nurse-kim"],"k":"night","w":"clouds"}
 01:58 | Nurse Kim is snoring. Rocco can hear it from across town. | {"t":29976898.5,"who":["nurse-kim"],"k":"night","w":"clouds"}
+01:59 | Earl said "not yet" to The Courthouse and left. | {"t":29976899.0,"at":"the-courthouse","who":["earl"],"k":"night","mv":{"earl":"the-courthouse"},"w":"clouds"}
