@@ -67,3 +67,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:32 | Moira checked if the door was locked. It was. It still is. Checking again. | {"t":29976812.5,"who":["moira"],"k":"night","w":"clouds"}
 00:33 | Bucky is winning an argument with Wendell in the shower. | {"t":29976813.0,"who":["bucky"],"k":"night","w":"clouds"}
 00:33 | Earl paid a duck in cash. | {"t":29976813.5,"at":"pine-house","who":["earl"],"k":"night","w":"clouds"}
+00:34 | Brenda woke up, checked the fridge, and went back to bed disappointed. | {"t":29976814.0,"who":["brenda"],"k":"night","w":"clouds"}
