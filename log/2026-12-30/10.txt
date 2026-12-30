@@ -34,3 +34,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:16 | Harold just remembered they left a hot dog with no bun at Suds Laundromat. | {"t":29977096.0,"who":["harold"],"k":"night","w":"fog"}
 05:16 | Ferris turned the pillow over to the cold side. Best moment of the week. | {"t":29977096.5,"who":["ferris"],"k":"night","w":"fog"}
 05:17 | A turtle walked down the middle of the road like it owns Suds Laundromat. | {"t":29977097.0,"at":"suds-laundromat","k":"night","w":"fog"}
+05:17 | Earl is carrying a ladder away from Duck Pond. They arrived without one. | {"t":29977097.5,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"fog"}
