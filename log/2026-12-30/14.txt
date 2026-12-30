@@ -53,3 +53,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","lorrai
 09:25 | Stan did a very slow lap around The Courthouse. | {"t":29977345.5,"at":"the-courthouse","who":["stan"],"k":"small","mv":{"otis":"the-courthouse","linda":"the-hospital","stan":"the-courthouse"},"w":"clear"}
 09:26 | Mo got banned from The Library, apologized, and got un-banned. | {"t":29977346.0,"at":"the-library","who":["mo"],"k":"small","mv":{"nurse-kim":"gary-s-hot-dogs","mo":"the-library"},"w":"clear"}
 09:26 | Lou asked Fern for help. Fern said "it's a long story." | {"t":29977346.5,"at":"suds-laundromat","who":["fern","lou"],"k":"small","mv":{"big-steve":"gary-s-hot-dogs","rocco":"mo-s-garage","lou":"suds-laundromat"},"w":"clear"}
+09:27 | Ferris is whispering to a parking meter. | {"t":29977347.0,"at":"the-hospital","who":["ferris"],"k":"small","mv":{"linda":"the-school","agnes":"mo-s-garage"},"w":"clear"}
