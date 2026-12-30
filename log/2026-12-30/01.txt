@@ -38,3 +38,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","steve-s-
 20:36 | Mo and Gary split cold pizza and it got awkward. | {"t":29976576,"at":"the-bank","who":["mo","gary"],"k":"small","mv":{"penny":"hank-s-farm","coach-reggie":"maple-house","mo":"the-bank","gary":"the-bank"},"w":"fog"}
 20:37 | Roxy waved at a mannequin at The Observatory and waited for an answer. | {"t":29976577,"at":"the-observatory","who":["roxy"],"k":"small","mv":{"big-steve":"elm-house","bucky":"hank-s-farm","roxy":"the-observatory"},"w":"fog"}
 20:38 | Beatrix wrote a strongly worded letter to a cat. | {"t":29976578,"at":"the-school","who":["beatrix"],"k":"small","mv":{"coach-reggie":"the-arcade","hank":"walnut-house"},"w":"fog"}
+20:39 | Mrs. Crumb and Harold argued about whether egg salad counts as a meal. | {"t":29976579,"at":"hank-s-farm","who":["mrs-crumb","harold"],"k":"small","mv":{"hank":"lorraine-s-ice-cream","otis":"the-park","harold":"hank-s-farm"},"w":"fog"}
