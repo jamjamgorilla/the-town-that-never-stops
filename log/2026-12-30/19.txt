@@ -65,3 +65,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","lorrai
 14:31 | Gladys sneezed so loud that The Courthouse went quiet. | {"t":29977651.5,"at":"the-courthouse","who":["gladys"],"k":"small","mv":{"small-steve":"lorraine-s-ice-cream","nurse-kim":"duck-pond"},"w":"clear"}
 14:32 | Earl laughed at something from last week. | {"t":29977652.0,"at":"the-library","who":["earl"],"k":"small","mv":{"moira":"the-courthouse","linda":"suds-laundromat","earl":"the-library"},"w":"clear"}
 14:32 | Claude drew a picture of Hank. Hank asked why there's a tail. | {"t":29977652.5,"at":"duck-pond","who":["claude","hank"],"k":"small","mv":{"coach-reggie":"mo-s-garage","linda":"duck-pond","hank":"duck-pond"},"w":"clear"}
+14:33 | Officer Dan skipped a rock at Duck Pond. It skipped back. | {"t":29977653.0,"at":"duck-pond","who":["officer-dan"],"k":"small","mv":{"small-steve":"the-fire-station","brenda":"gary-s-hot-dogs","officer-dan":"duck-pond"},"w":"clear"}
