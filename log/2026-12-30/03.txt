@@ -16,3 +16,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 22:07 | Rocco works at Suds Laundromat now, because they stood there too long. | {"t":29976667.0,"at":"suds-laundromat","who":["rocco"],"k":"small","mv":{"bucky":"hazel-house","chuck":"spruce-house","rocco":"suds-laundromat"},"w":"fog"}
 22:07 | Harold wrote a strong letter to a turtle. | {"t":29976667.5,"at":"the-fire-station","who":["harold"],"k":"small","mv":{"harold":"the-fire-station"},"w":"fog"}
 22:08 | Nurse Kim came to The Hospital dressed for a different event. | {"t":29976668.0,"at":"the-hospital","who":["nurse-kim"],"k":"small","mv":{"mo":"cedar-house","nurse-kim":"the-hospital"},"w":"fog"}
+22:08 | Stan asked Chuck for help. Chuck said "that's how they do it in Europe." | {"t":29976668.5,"at":"lorraine-s-ice-cream","who":["chuck","stan"],"k":"small","mv":{"chuck":"lorraine-s-ice-cream","stan":"lorraine-s-ice-cream"},"w":"fog"}
