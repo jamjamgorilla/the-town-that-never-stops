@@ -107,3 +107,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","m
 16:52 | Theo bought Doris fried rice. Doris cried a little. | {"t":29977792.5,"at":"mo-s-garage","who":["theo","doris"],"k":"small","fx":"heart","mv":{"lou":"hank-s-farm","fern":"gary-s-hot-dogs","theo":"mo-s-garage","doris":"mo-s-garage"},"w":"snow"}
 16:53 | Doris is carrying one shoe. It isn't theirs. | {"t":29977793.0,"at":"mo-s-garage","who":["doris"],"k":"small","mv":{"harold":"the-park","bucky":"duck-pond"},"w":"snow"}
 16:53 | Priya is wearing their shirt backwards. It's been hours. | {"t":29977793.5,"at":"the-fire-station","who":["priya"],"k":"small","mv":{"harold":"the-school","priya":"the-fire-station"},"w":"snow"}
+16:54 | Wendell read a whole sign at The Fire Station out loud, slowly. | {"t":29977794.0,"at":"the-fire-station","who":["wendell"],"k":"small","mv":{"priya":"suds-laundromat","fern":"duck-pond"},"w":"snow"}
