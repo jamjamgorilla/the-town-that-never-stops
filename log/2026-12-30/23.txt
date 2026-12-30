@@ -111,3 +111,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","hank-s
 18:54 | Theo told Stan "we need to talk", then forgot about what. | {"t":29977914.5,"at":"steve-s-bakery","who":["theo","stan"],"k":"small","mv":{"wendell":"steve-s-bakery","stan":"steve-s-bakery"},"w":"snow"}
 18:55 | Priya stared into Town Hall's window, then realized people were inside. | {"t":29977915.0,"at":"town-hall","who":["priya"],"k":"small","mv":{"pickles":"steve-s-bakery","priya":"town-hall"},"w":"snow"}
 18:55 | Dizzy bought one single grape for a seagull. It wanted the receipt. | {"t":29977915.5,"at":"the-hospital","who":["dizzy"],"k":"small","mv":{"theo":"gary-s-hot-dogs","dizzy":"the-hospital"},"w":"snow"}
+18:56 | Moira found a map, followed it, and ended up at Hank's Farm again. | {"t":29977916.0,"at":"hank-s-farm","who":["moira"],"k":"small","mv":{"mrs-crumb":"steve-s-bakery","theo":"steve-s-bakery","moira":"hank-s-farm"},"w":"snow"}
