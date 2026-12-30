@@ -35,3 +35,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:16 | A honk came from under The Bank. | {"t":29976916.5,"at":"the-bank","k":"night","w":"fog"}
 02:17 | Distant accordion music came from Hank's Farm. Then nothing. | {"t":29976917.0,"at":"hank-s-farm","k":"night","w":"fog"}
 02:17 | The sign at The Arcade buzzed, said "PEN", and went dark. | {"t":29976917.5,"at":"the-arcade","k":"night","w":"fog"}
+02:18 | Dizzy is sleepwalking near The Fire Station. Very polite about it. | {"t":29976918.0,"at":"the-fire-station","who":["dizzy"],"k":"night","mv":{"dizzy":"the-fire-station"},"w":"fog"}
