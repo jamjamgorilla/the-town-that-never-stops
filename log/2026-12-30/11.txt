@@ -10,3 +10,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:04 | Stan flew a kite at The Park. The kite had other plans. | {"t":29977144.0,"at":"the-park","who":["stan"],"k":"small","mv":{"stan":"the-park"},"w":"fog"}
 06:04 | James spelled Chuck's name wrong on purpose. | {"t":29977144.5,"at":"steve-s-bakery","who":["james","chuck"],"k":"small","mv":{"james":"steve-s-bakery","chuck":"steve-s-bakery"},"w":"fog"}
 06:05 | Tobias found a kazoo in a bush near Hank's Farm and kept it. | {"t":29977145.0,"at":"hank-s-farm","who":["tobias"],"k":"small","w":"fog"}
+06:05 | Beatrix gave directions to The Observatory. They were for a different town. | {"t":29977145.5,"at":"the-observatory","who":["beatrix"],"k":"small","mv":{"beatrix":"the-observatory"},"w":"fog"}
