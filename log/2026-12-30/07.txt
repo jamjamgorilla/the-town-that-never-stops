@@ -46,3 +46,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:22 | Brenda is asleep with one eye open. The other one is the problem. | {"t":29976922.0,"who":["brenda"],"k":"night","w":"fog"}
 02:22 | The light at Lorraine's Ice Cream flickered twice. Nobody was there to see it. | {"t":29976922.5,"at":"lorraine-s-ice-cream","k":"night","w":"fog"}
 02:23 | Somebody left the door at The Library open. The goose is inside. | {"t":29976923.0,"at":"the-library","k":"night","w":"fog"}
+02:23 | Priya is practicing puppetry in the dark. The neighbors know. | {"t":29976923.5,"who":["priya"],"k":"night","w":"fog"}
