@@ -118,3 +118,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","lorrai
 09:58 | Theo bought Gary a plain bagel. Gary cried a little. | {"t":29977378.0,"at":"the-park","who":["theo","gary"],"k":"small","fx":"heart","mv":{"roxy":"lorraine-s-ice-cream","brenda":"town-hall","theo":"the-park","gary":"the-park"},"w":"clear"}
 09:58 | Agnes started learning puppetry. It is not going well. | {"t":29977378.5,"at":"the-park","who":["agnes"],"k":"small","mv":{"hank":"the-courthouse","rocco":"steve-s-bakery"},"w":"clear"}
 09:59 | Walt is allergic to Duck Pond now, apparently. | {"t":29977379.0,"at":"duck-pond","who":["walt"],"k":"small","mv":{"penny":"steve-s-bakery","juniper":"gary-s-hot-dogs","walt":"duck-pond"},"w":"clear"}
+09:59 | Nurse Kim did a very slow lap around The Fire Station. | {"t":29977379.5,"at":"the-fire-station","who":["nurse-kim"],"k":"small","mv":{"priya":"the-courthouse","otis":"gary-s-hot-dogs","nurse-kim":"the-fire-station"},"w":"clear"}
