@@ -16,3 +16,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","lorrai
 14:07 | Roxy walked into Gary's Hot Dogs, forgot why, and left. | {"t":29977627.0,"at":"gary-s-hot-dogs","who":["roxy"],"k":"small","mv":{"rocco":"the-school","fern":"steve-s-bakery"},"w":"clear"}
 14:07 | Mrs. Crumb tried to pet a possum that turned out to be a hat. | {"t":29977627.5,"at":"steve-s-bakery","who":["mrs-crumb"],"k":"small","mv":{"pickles":"hank-s-farm","juniper":"town-hall","mrs-crumb":"steve-s-bakery"},"w":"clear"}
 14:08 | Lou pushed a door that says pull. Then again. | {"t":29977628.0,"at":"gary-s-hot-dogs","who":["lou"],"k":"small","mv":{"penny":"mo-s-garage","pickles":"town-hall"},"w":"clear"}
+14:08 | Coach Reggie did one push-up and told everybody at The Bank. | {"t":29977628.5,"at":"the-bank","who":["coach-reggie"],"k":"small","mv":{"brenda":"the-park","small-steve":"the-bank"},"w":"clear"}
