@@ -35,3 +35,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","lorrai
 09:16 | A stray dog followed Gary all the way to The Courthouse. | {"t":29977336.5,"at":"the-courthouse","who":["gary"],"k":"small","mv":{"otis":"gary-s-hot-dogs","ferris":"suds-laundromat","gary":"the-courthouse"},"w":"clear"}
 09:17 | Pickles laughed at something from last week. | {"t":29977337.0,"at":"town-hall","who":["pickles"],"k":"small","mv":{"fern":"suds-laundromat","nurse-kim":"steve-s-bakery"},"w":"clear"}
 09:17 | Penny pushed a door that says pull. Then again. | {"t":29977337.5,"at":"the-courthouse","who":["penny"],"k":"small","mv":{"fern":"the-school","bucky":"duck-pond","penny":"the-courthouse"},"w":"clear"}
+09:18 | Lorraine started a slow clap for Coach Reggie. It stayed slow. | {"t":29977338.0,"at":"gary-s-hot-dogs","who":["lorraine","coach-reggie"],"k":"small","mv":{"juniper":"hank-s-farm","roxy":"mo-s-garage","coach-reggie":"gary-s-hot-dogs"},"w":"clear"}
