@@ -106,3 +106,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:52 | Coach Reggie is sleepwalking near The Bank. Very polite about it. | {"t":29977012.0,"at":"the-bank","who":["coach-reggie"],"k":"night","mv":{"coach-reggie":"the-bank"},"w":"fog"}
 03:52 | Roxy wrote down a dream. In the morning it'll just say "waffles." | {"t":29977012.5,"who":["roxy"],"k":"night","mv":{"coach-reggie":"birch-house"},"w":"fog"}
 03:53 | Doris held the door at The Park for eleven people and is now stuck there. | {"t":29977013.0,"at":"the-park","who":["doris"],"k":"small","mv":{"doris":"the-park"},"w":"fog"}
+03:53 | A cat looked at the moon for a long time. | {"t":29977013.5,"at":"spruce-house","k":"night","w":"fog"}
