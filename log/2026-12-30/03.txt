@@ -117,3 +117,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 22:57 | Walt tried on glasses that aren't theirs and saw everything. | {"t":29976717.5,"at":"the-observatory","who":["walt"],"k":"small","mv":{"wendell":"maple-house","fern":"elm-house","moira":"walnut-house","walt":"the-observatory"},"w":"clouds"}
 22:58 | Otis got lost inside The Arcade. It is one room. | {"t":29976718.0,"at":"the-arcade","who":["otis"],"k":"small","mv":{"otis":"the-arcade"},"w":"clouds"}
 22:58 | Penny fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29976718.5,"at":"duck-pond","who":["penny"],"k":"small","mv":{"penny":"duck-pond"},"w":"clouds"}
+22:59 | Nurse Kim parked across three spaces. Nurse Kim does not have a car. | {"t":29976719.0,"at":"the-school","who":["nurse-kim"],"k":"small","mv":{"nurse-kim":"the-school"},"w":"clouds"}
