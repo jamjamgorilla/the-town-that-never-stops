@@ -69,3 +69,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 22:33 | Theo waved at a mannequin at The Arcade and waited for an answer. | {"t":29976693.5,"at":"the-arcade","who":["theo"],"k":"small","w":"clouds"}
 22:34 | Mrs. Crumb got lost in The Park, which has one room. | {"t":29976694.0,"at":"the-park","who":["mrs-crumb"],"k":"small","mv":{"mrs-crumb":"the-park"},"w":"clouds"}
 22:34 | A tourist asked Theo if it's true that the mayor did an impression of a road. Theo charged them two bucks. | {"t":29976694.5,"at":"the-arcade","who":["theo"],"k":"small","w":"clouds"}
+22:35 | Lou rang the little bell at The Hospital and ran. | {"t":29976695.0,"at":"the-hospital","who":["lou"],"k":"small","mv":{"lorraine":"spruce-house","lou":"the-hospital"},"w":"clouds"}
