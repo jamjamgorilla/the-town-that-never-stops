@@ -93,3 +93,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 01:45 | Rocco just remembered they left a cheese wheel at Gary's Hot Dogs. | {"t":29976885.5,"who":["rocco"],"k":"night","w":"clouds"}
 01:46 | The light at The Courthouse flickered twice. Nobody was there to see it. | {"t":29976886.0,"at":"the-courthouse","k":"night","w":"clouds"}
 01:46 | The wind moved a chair outside Hank's Farm. It looks better there. | {"t":29976886.5,"at":"hank-s-farm","k":"night","w":"clouds"}
+01:47 | A chicken looked at the moon for a long time. | {"t":29976887.0,"at":"willow-house","k":"night","w":"clouds"}
