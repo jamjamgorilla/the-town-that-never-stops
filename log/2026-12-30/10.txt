@@ -2,3 +2,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:00 | Claude and Lorraine had the same dream and will never find out. | {"t":29977080.0,"who":["claude"],"k":"night","w":"fog"}
 05:00 | Juniper is awake thinking about something they said in 2009. | {"t":29977080.5,"who":["juniper"],"k":"night","w":"fog"}
 05:01 | A pigeon is asleep on the steps of Gary's Hot Dogs. | {"t":29977081.0,"at":"gary-s-hot-dogs","k":"night","w":"fog"}
+05:01 | Gary rolled over and is now fully off the bed. | {"t":29977081.5,"who":["gary"],"k":"night","w":"fog"}
