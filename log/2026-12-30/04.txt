@@ -77,3 +77,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:37 | Mo is sleepwalking near Hank's Farm. Very polite about it. | {"t":29976757.5,"at":"hank-s-farm","who":["mo"],"k":"night","mv":{"mo":"hank-s-farm"},"w":"clouds"}
 23:38 | The wind moved a chair outside Town Hall. It looks better there. | {"t":29976758.0,"at":"town-hall","k":"night","w":"clouds"}
 23:38 | Dizzy dreamed that the moon was the mayor. | {"t":29976758.5,"who":["dizzy"],"k":"night","w":"clouds"}
+23:39 | Big Steve and Dizzy had the same dream and will never find out. | {"t":29976759.0,"who":["big-steve"],"k":"night","mv":{"mo":"cedar-house"},"w":"clouds"}
