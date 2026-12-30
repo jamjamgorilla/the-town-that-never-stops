@@ -18,3 +18,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:08 | Earl opened a door at The School that nobody has seen before. Closed it. | {"t":29976968.0,"at":"the-school","who":["earl"],"k":"night","mv":{"earl":"the-school"},"w":"fog"}
 03:08 | Every streetlight went off for one second. Then they came back. | {"t":29976968.5,"at":"willow-house","k":"night","w":"fog"}
 03:09 | James had the same dream again: a polite shark owed them nine dollars. | {"t":29976969.0,"who":["james"],"k":"night","w":"fog"}
+03:09 | Priya talked in their sleep. It was mostly the word "soup." | {"t":29976969.5,"who":["priya"],"k":"night","w":"fog"}
