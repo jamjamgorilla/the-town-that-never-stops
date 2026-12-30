@@ -98,3 +98,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","lorrai
 09:48 | Marge bought a beanbag at Mo's Garage. There was no plan. | {"t":29977368.0,"at":"mo-s-garage","who":["marge"],"k":"small","mv":{"hank":"mo-s-garage","lou":"town-hall","marge":"mo-s-garage"},"w":"clear"}
 09:48 | Gary sat on a bench and told the bench everything. | {"t":29977368.5,"at":"the-courthouse","who":["gary"],"k":"small","mv":{"hank":"the-school","linda":"gary-s-hot-dogs"},"w":"clear"}
 09:49 | Gladys wrote a strong letter to a possum. | {"t":29977369.0,"at":"the-observatory","who":["gladys"],"k":"small","mv":{"moira":"the-courthouse","james":"steve-s-bakery","gladys":"the-observatory"},"w":"clear"}
+09:49 | Bucky found a grandfather clock in a bush near Gary's Hot Dogs and kept it. | {"t":29977369.5,"at":"gary-s-hot-dogs","who":["bucky"],"k":"small","mv":{"lou":"the-park","priya":"duck-pond","bucky":"gary-s-hot-dogs"},"w":"clear"}
