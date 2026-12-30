@@ -96,3 +96,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:47 | Lorraine dreamed about Mo. In the dream, Mo taught them to fly, badly. | {"t":29977007.0,"who":["lorraine"],"k":"night","w":"fog"}
 03:47 | Earl paid a frog in cash. | {"t":29977007.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"fog"}
 03:48 | James dreamed about gas station sushi. It dreamed back. | {"t":29977008.0,"who":["james"],"k":"night","w":"fog"}
+03:48 | Gary and Coach Reggie are both awake and don't know it. | {"t":29977008.5,"who":["gary"],"k":"night","w":"fog"}
