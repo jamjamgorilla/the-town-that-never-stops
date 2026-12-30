@@ -92,3 +92,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:45 | Walt ate a corn dog in the dark at 100 percent speed. | {"t":29977005.0,"who":["walt"],"k":"night","w":"fog"}
 03:45 | Agnes talked in their sleep. It was mostly the word "soup." | {"t":29977005.5,"who":["agnes"],"k":"night","w":"fog"}
 03:46 | A long, slow creak came from Duck Pond. Then nothing. | {"t":29977006.0,"at":"duck-pond","k":"night","w":"fog"}
+03:46 | Earl is carrying a ladder away from Steve's Bakery. They arrived without one. | {"t":29977006.5,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"fog"}
