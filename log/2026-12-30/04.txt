@@ -102,3 +102,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:50 | A possum looked at the moon for a long time. | {"t":29976770.0,"at":"spruce-house","k":"night","w":"clouds"}
 23:50 | Earl said "not yet" to The Hospital and left. | {"t":29976770.5,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"clouds"}
 23:51 | James is awake thinking about something they said in 2009. | {"t":29976771.0,"who":["james"],"k":"night","w":"clouds"}
+23:51 | James named a turtle Sir. The turtle did not agree to this. | {"t":29976771.5,"at":"the-library","who":["james"],"k":"small","mv":{"james":"the-library"},"w":"clouds"}
