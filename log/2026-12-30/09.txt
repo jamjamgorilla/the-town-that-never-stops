@@ -109,3 +109,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:53 | A shopping cart rolled past Gary's Hot Dogs on its own. | {"t":29977073.5,"at":"gary-s-hot-dogs","k":"night","w":"fog"}
 04:54 | Fog rolled in around Town Hall, stayed a bit, and left without buying anything. | {"t":29977074.0,"at":"town-hall","k":"night","mv":{"moira":"walnut-house"},"w":"fog"}
 04:54 | Coach Reggie dreamed about Priya. In the dream, Priya had their face. | {"t":29977074.5,"who":["coach-reggie"],"k":"night","w":"fog"}
+04:55 | Earl walked past Lorraine's Ice Cream, nodded at nothing, and kept going. | {"t":29977075.0,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"fog"}
