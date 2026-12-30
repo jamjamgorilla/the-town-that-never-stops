@@ -19,3 +19,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","hank-s
 18:08 | Chuck pushed a door that says pull. Then again. | {"t":29977868.5,"at":"the-hospital","who":["chuck"],"k":"small","mv":{"priya":"steve-s-bakery","rocco":"gary-s-hot-dogs","chuck":"the-hospital"},"w":"snow"}
 18:09 | Lou asked Lorraine's Ice Cream if it does birthdays. It does not matter what Lorraine's Ice Cream is. | {"t":29977869.0,"at":"lorraine-s-ice-cream","who":["lou"],"k":"small","mv":{"rocco":"lorraine-s-ice-cream","penny":"steve-s-bakery"},"w":"snow"}
 18:09 | Mrs. Crumb bowed after sitting down at Steve's Bakery. | {"t":29977869.5,"at":"steve-s-bakery","who":["mrs-crumb"],"k":"small","mv":{"otis":"lorraine-s-ice-cream"},"w":"snow"}
+18:10 | Oscar drew Gary as a raccoon. Gary wants a copy. | {"t":29977870.0,"at":"gary-s-hot-dogs","who":["oscar","gary"],"k":"small","fx":"heart","mv":{"theo":"steve-s-bakery","gary":"gary-s-hot-dogs"},"w":"snow"}
