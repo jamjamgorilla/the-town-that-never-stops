@@ -116,3 +116,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:57 | The wind moved a chair outside The Observatory. It looks better there. | {"t":29977017.0,"at":"the-observatory","k":"night","w":"fog"}
 03:57 | A car drove through town slowly, changed its mind, and drove back. | {"t":29977017.5,"at":"birch-house","k":"night","w":"fog"}
 03:58 | Small Steve dreamed they were unstoppable. Woke up brave. | {"t":29977018.0,"who":["small-steve"],"k":"night","w":"fog"}
+03:58 | Priya checked if the door was locked. It was. It still is. Checking again. | {"t":29977018.5,"who":["priya"],"k":"night","w":"fog"}
