@@ -24,3 +24,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-bank"
 10:11 | Pickles stood in the wrong line at The Courthouse for forty minutes. | {"t":29977391.0,"at":"the-courthouse","who":["pickles"],"k":"small","mv":{"big-steve":"steve-s-bakery","fern":"mo-s-garage","pickles":"the-courthouse"},"w":"clear"}
 10:11 | Gary opened an umbrella indoors at The Park. Everybody left. | {"t":29977391.5,"at":"the-park","who":["gary"],"k":"small","mv":{"agnes":"the-park","fern":"the-courthouse"},"w":"clear"}
 10:12 | Officer Dan parked across three spaces. Officer Dan does not have a car. | {"t":29977392.0,"at":"lorraine-s-ice-cream","who":["officer-dan"],"k":"small","mv":{"officer-dan":"lorraine-s-ice-cream","bucky":"duck-pond"},"w":"clear"}
+10:12 | Chuck is grading everybody at Duck Pond. Highest so far: C plus. | {"t":29977392.5,"at":"duck-pond","who":["chuck"],"k":"small","mv":{"agnes":"hank-s-farm","small-steve":"the-fire-station"},"w":"clear"}
