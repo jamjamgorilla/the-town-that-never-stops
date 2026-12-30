@@ -52,3 +52,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","gary-s
 13:25 | Earl is walking backwards so the day lasts longer. | {"t":29977585.0,"at":"the-observatory","who":["earl"],"k":"small","mv":{"earl":"the-observatory"},"w":"clear"}
 13:25 | Walt asked Dizzy for help. Dizzy said "I panicked." | {"t":29977585.5,"at":"lorraine-s-ice-cream","who":["dizzy","walt"],"k":"small","mv":{"coach-reggie":"gary-s-hot-dogs","walt":"lorraine-s-ice-cream"},"w":"clear"}
 13:26 | Tobias and James are having a contest to see who cares less. Both are losing. | {"t":29977586.0,"at":"duck-pond","who":["tobias","james"],"k":"small","mv":{"tobias":"duck-pond","james":"duck-pond"},"w":"clear"}
+13:26 | Moira fixed a wobbly table at Gary's Hot Dogs with cold pizza. | {"t":29977586.5,"at":"gary-s-hot-dogs","who":["moira"],"k":"small","mv":{"james":"steve-s-bakery"},"w":"clear"}
