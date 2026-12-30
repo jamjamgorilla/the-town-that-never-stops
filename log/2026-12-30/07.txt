@@ -39,3 +39,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:18 | Big Steve woke up, checked the fridge, and went back to bed disappointed. | {"t":29976918.5,"who":["big-steve"],"k":"night","w":"fog"}
 02:19 | Brenda dreamed about a hot dog with no bun. It dreamed back. | {"t":29976919.0,"who":["brenda"],"k":"night","w":"fog"}
 02:19 | Hank woke up at the best part: the moon finally asked for directions. | {"t":29976919.5,"who":["hank"],"k":"night","w":"fog"}
+02:20 | Stan bet Priya five bucks that a squirrel could read. Priya is five bucks richer. | {"t":29976920.0,"at":"gary-s-hot-dogs","who":["stan","priya"],"k":"small","mv":{"priya":"gary-s-hot-dogs"},"w":"fog"}
