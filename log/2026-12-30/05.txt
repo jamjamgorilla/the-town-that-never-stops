@@ -80,3 +80,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:39 | The moon came out over The Fire Station for exactly one minute. | {"t":29976819.0,"at":"the-fire-station","k":"night","w":"clouds"}
 00:39 | The clock at The Bank struck thirteen. Everyone let it. | {"t":29976819.5,"at":"the-bank","k":"night","w":"clouds"}
 00:40 | Delphine got into a staring contest with a crow. The crow won. | {"t":29976820.0,"at":"the-hospital","who":["delphine"],"k":"small","w":"clouds"}
+00:40 | Somebody left the door at Gary's Hot Dogs open. The frog is inside. | {"t":29976820.5,"at":"gary-s-hot-dogs","k":"night","w":"clouds"}
