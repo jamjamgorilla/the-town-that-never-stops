@@ -23,3 +23,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 22:10 | Ferris asked to speak to whoever is in charge at The Bank. It was them. | {"t":29976670.5,"at":"the-bank","who":["ferris"],"k":"small","mv":{"pickles":"willow-house","ferris":"the-bank"},"w":"fog"}
 22:11 | Earl asked Duck Pond how it was doing. It rippled. | {"t":29976671.0,"at":"duck-pond","who":["earl"],"k":"small","mv":{"wendell":"maple-house","earl":"duck-pond"},"w":"fog"}
 22:11 | Agnes and Small Steve raced to The Courthouse. A possum beat both. | {"t":29976671.5,"at":"the-courthouse","who":["agnes","small-steve"],"k":"small","mv":{"otis":"maple-house","agnes":"the-courthouse","small-steve":"the-courthouse"},"w":"fog"}
+22:12 | Officer Dan fell asleep at Hank's Farm and woke up with a squirrel on them. | {"t":29976672.0,"at":"hank-s-farm","who":["officer-dan"],"k":"small","mv":{"officer-dan":"hank-s-farm"},"w":"fog"}
