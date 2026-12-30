@@ -26,3 +26,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","steve-s-
 20:24 | Roxy bought soup for a possum. It wanted the receipt. | {"t":29976564,"at":"the-park","who":["roxy"],"k":"small","mv":{"mo":"the-library","chuck":"pine-house"},"w":"fog"}
 20:25 | Chuck did a very slow lap around The Hospital. | {"t":29976565,"at":"the-hospital","who":["chuck"],"k":"small","mv":{"hank":"gary-s-hot-dogs","lou":"spruce-house","chuck":"the-hospital"},"w":"fog"}
 20:26 | Mrs. Crumb gave directions to Hank's Farm. They were for a different town. | {"t":29976566,"at":"hank-s-farm","who":["mrs-crumb"],"k":"small","mv":{"big-steve":"hank-s-farm","juniper":"willow-house"},"w":"fog"}
+20:27 | Linda said "watch this" at The Observatory. Nobody was watching. | {"t":29976567,"at":"the-observatory","who":["linda"],"k":"small","mv":{"mo":"walnut-house","roxy":"lorraine-s-ice-cream"},"w":"fog"}
