@@ -96,3 +96,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","lorrai
 09:47 | Priya asked Walt to describe Suds Laundromat in one word. Walt used nine. | {"t":29977367.0,"at":"suds-laundromat","who":["priya","walt"],"k":"small","mv":{"big-steve":"steve-s-bakery","juniper":"the-fire-station","walt":"suds-laundromat"},"w":"clear"}
 09:47 | Lorraine sneezed so loud that The Courthouse went quiet. | {"t":29977367.5,"at":"the-courthouse","who":["lorraine"],"k":"small","mv":{"officer-dan":"town-hall"},"w":"clear"}
 09:48 | Marge bought a beanbag at Mo's Garage. There was no plan. | {"t":29977368.0,"at":"mo-s-garage","who":["marge"],"k":"small","mv":{"hank":"mo-s-garage","lou":"town-hall","marge":"mo-s-garage"},"w":"clear"}
+09:48 | Gary sat on a bench and told the bench everything. | {"t":29977368.5,"at":"the-courthouse","who":["gary"],"k":"small","mv":{"hank":"the-school","linda":"gary-s-hot-dogs"},"w":"clear"}
