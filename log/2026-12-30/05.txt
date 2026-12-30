@@ -26,3 +26,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:12 | Coach Reggie is snoring. Chuck can hear it from across town. | {"t":29976792.0,"who":["coach-reggie"],"k":"night","w":"clouds"}
 00:12 | Fern and Brenda had the same dream and will never find out. | {"t":29976792.5,"who":["fern"],"k":"night","w":"clouds"}
 00:13 | Hank and Mo are both awake and don't know it. | {"t":29976793.0,"who":["hank"],"k":"night","w":"clouds"}
+00:13 | Fog rolled in around Lorraine's Ice Cream, stayed a bit, and left without buying anything. | {"t":29976793.5,"at":"lorraine-s-ice-cream","k":"night","w":"clouds"}
