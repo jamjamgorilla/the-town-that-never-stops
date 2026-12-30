@@ -105,3 +105,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:51 | Earl shook hands with a squirrel. It looked official. | {"t":29976951.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"fog"}
 02:52 | Gary woke up at the best part: forty identical dogs finally wouldn't stop clapping. | {"t":29976952.0,"who":["gary"],"k":"night","w":"fog"}
 02:52 | Quiet. Even the seagulls are asleep. | {"t":29976952.5,"at":"hazel-house","k":"night","w":"fog"}
+02:53 | Two stray dogs had a meeting outside The Arcade. | {"t":29976953.0,"at":"the-arcade","k":"night","w":"fog"}
