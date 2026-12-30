@@ -112,3 +112,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:55 | Hank tried counting sheep and got a possum. | {"t":29977015.0,"who":["hank"],"k":"night","w":"fog"}
 03:55 | A turtle got into the trash behind Lorraine's Ice Cream. It has a system. | {"t":29977015.5,"at":"lorraine-s-ice-cream","k":"night","w":"fog"}
 03:56 | Earl wrote something down, looked at The Courthouse, and crossed it out. | {"t":29977016.0,"at":"the-courthouse","who":["earl"],"k":"night","mv":{"earl":"the-courthouse"},"w":"fog"}
+03:56 | Earl waved up at the roof of Mo's Garage. Something waved back. | {"t":29977016.5,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"fog"}
