@@ -110,3 +110,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 01:54 | Hank set nine alarms and turned off all of them in advance. | {"t":29976894.0,"who":["hank"],"k":"night","w":"clouds"}
 01:54 | Wendell woke up at the best part: a king with no kingdom finally gave them a parade. | {"t":29976894.5,"who":["wendell"],"k":"night","w":"clouds"}
 01:55 | A goose tried the door at The Fire Station. Then the window. Then it knocked. | {"t":29976895.0,"at":"the-fire-station","k":"night","w":"clouds"}
+01:55 | Somebody left the door at The Park open. The seagull is inside. | {"t":29976895.5,"at":"the-park","k":"night","w":"clouds"}
