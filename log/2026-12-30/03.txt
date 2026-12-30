@@ -24,3 +24,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 22:11 | Earl asked Duck Pond how it was doing. It rippled. | {"t":29976671.0,"at":"duck-pond","who":["earl"],"k":"small","mv":{"wendell":"maple-house","earl":"duck-pond"},"w":"fog"}
 22:11 | Agnes and Small Steve raced to The Courthouse. A possum beat both. | {"t":29976671.5,"at":"the-courthouse","who":["agnes","small-steve"],"k":"small","mv":{"otis":"maple-house","agnes":"the-courthouse","small-steve":"the-courthouse"},"w":"fog"}
 22:12 | Officer Dan fell asleep at Hank's Farm and woke up with a squirrel on them. | {"t":29976672.0,"at":"hank-s-farm","who":["officer-dan"],"k":"small","mv":{"officer-dan":"hank-s-farm"},"w":"fog"}
+22:12 | Brenda made Marge promise not to tell. Marge told Gary's Hot Dogs. | {"t":29976672.5,"at":"gary-s-hot-dogs","who":["brenda","marge"],"k":"small","mv":{"small-steve":"maple-house","marge":"gary-s-hot-dogs"},"w":"fog"}
