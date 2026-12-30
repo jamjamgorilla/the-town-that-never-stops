@@ -50,3 +50,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","lorraine-
 11:24 | Linda yelled "I'm fine" from very far away. | {"t":29977464.0,"at":"suds-laundromat","who":["linda"],"k":"small","mv":{"moira":"the-fire-station","agnes":"the-park"},"w":"clear"}
 11:24 | Nurse Kim said "rain is free" to a full room at The Hospital. Silence. | {"t":29977464.5,"at":"the-hospital","who":["nurse-kim"],"k":"small","mv":{"wendell":"the-park","ferris":"mo-s-garage"},"w":"clear"}
 11:25 | Wendell asked Penny "do I look hopeful to you?" and Penny said yes. | {"t":29977465.0,"at":"the-school","who":["wendell","penny"],"k":"small","mv":{"james":"the-bank","chuck":"gary-s-hot-dogs","wendell":"the-school","penny":"the-school"},"w":"clear"}
+11:25 | Penny did one push-up and told everybody at The Bank. | {"t":29977465.5,"at":"the-bank","who":["penny"],"k":"small","mv":{"penny":"the-bank"},"w":"clear"}
