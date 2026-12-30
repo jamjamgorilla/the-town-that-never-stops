@@ -110,3 +110,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:54 | Quiet. Even the chickens are asleep. | {"t":29977014.0,"at":"maple-house","k":"night","w":"fog"}
 03:54 | Beatrix sat up, said "soup is just hot weather", and went back to sleep. | {"t":29977014.5,"who":["beatrix"],"k":"night","mv":{"ferris":"walnut-house"},"w":"fog"}
 03:55 | Hank tried counting sheep and got a possum. | {"t":29977015.0,"who":["hank"],"k":"night","w":"fog"}
+03:55 | A turtle got into the trash behind Lorraine's Ice Cream. It has a system. | {"t":29977015.5,"at":"lorraine-s-ice-cream","k":"night","w":"fog"}
