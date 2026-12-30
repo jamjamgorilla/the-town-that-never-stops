@@ -99,3 +99,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 15:48 | Dizzy pushed a door that says pull. Then again. | {"t":29977728.5,"at":"duck-pond","who":["dizzy"],"k":"small","mv":{"agnes":"mo-s-garage","harold":"the-fire-station"},"w":"clear"}
 15:49 | James works at Mo's Garage now, because they stood there too long. | {"t":29977729.0,"at":"mo-s-garage","who":["james"],"k":"small","mv":{"juniper":"the-fire-station","moira":"hank-s-farm","james":"mo-s-garage"},"w":"clear"}
 15:49 | Walt challenged Nurse Kim to a walk-off. Neither of them knows what that is. | {"t":29977729.5,"at":"suds-laundromat","who":["walt","nurse-kim"],"k":"small","mv":{"penny":"gary-s-hot-dogs","fern":"the-bank","walt":"suds-laundromat","nurse-kim":"suds-laundromat"},"w":"snow"}
+15:50 | Wendell is allergic to The Park now, apparently. | {"t":29977730.0,"at":"the-park","who":["wendell"],"k":"small","mv":{"tobias":"the-hospital"},"w":"snow"}
