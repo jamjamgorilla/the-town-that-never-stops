@@ -23,3 +23,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:10 | The vending machine near Mo's Garage hummed a song. | {"t":29976730.5,"at":"mo-s-garage","k":"night","w":"clouds"}
 23:11 | Marge dreamed that forty identical dogs sold them a bridge. | {"t":29976731.0,"who":["marge"],"k":"night","w":"clouds"}
 23:11 | Tobias is snoring. Claude can hear it from across town. | {"t":29976731.5,"who":["tobias"],"k":"night","mv":{"lorraine":"spruce-house"},"w":"clouds"}
+23:12 | Linda is sleepwalking near Gary's Hot Dogs. Very polite about it. | {"t":29976732.0,"at":"gary-s-hot-dogs","who":["linda"],"k":"night","mv":{"linda":"gary-s-hot-dogs"},"w":"clouds"}
