@@ -14,3 +14,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","steve-s-
 20:12 | Theo is allergic to The Fire Station now, apparently. | {"t":29976552,"at":"the-fire-station","who":["theo"],"k":"small","mv":{"agnes":"the-park","chuck":"spruce-house","theo":"the-fire-station"},"w":"fog"}
 20:13 | Priya whistled the same four notes for half an hour. | {"t":29976553,"at":"the-arcade","who":["priya"],"k":"small","mv":{"gladys":"lorraine-s-ice-cream","lou":"spruce-house","priya":"the-arcade"},"w":"fog"}
 20:14 | Agnes spent an hour at Mo's Garage and bought one screw. | {"t":29976554,"at":"mo-s-garage","who":["agnes"],"k":"small","mv":{"wendell":"pine-house","priya":"willow-house","agnes":"mo-s-garage"},"w":"fog"}
+20:15 | Mrs. Crumb flew a kite at Hank's Farm. The kite had other plans. | {"t":29976555,"at":"hank-s-farm","who":["mrs-crumb"],"k":"small","mv":{"ferris":"the-arcade","juniper":"cedar-house","mrs-crumb":"hank-s-farm"},"w":"fog"}
