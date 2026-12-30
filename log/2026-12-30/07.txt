@@ -109,3 +109,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:53 | Earl can't sleep and has sorted every sock by how hopeful it looks. | {"t":29976953.5,"who":["earl"],"k":"night","w":"fog"}
 02:54 | A chicken looked at the moon for a long time. | {"t":29976954.0,"at":"hazel-house","k":"night","w":"fog"}
 02:54 | Juniper turned the pillow over to the cold side. Best moment of the week. | {"t":29976954.5,"who":["juniper"],"k":"night","w":"fog"}
+02:55 | A raccoon got into the trash behind The Hospital. It has a system. | {"t":29976955.0,"at":"the-hospital","k":"night","w":"fog"}
