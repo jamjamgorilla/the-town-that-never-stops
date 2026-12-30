@@ -22,3 +22,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","m
 16:10 | Theo told Coach Reggie "we need to talk", then forgot about what. | {"t":29977750.0,"at":"duck-pond","who":["theo","coach-reggie"],"k":"small","mv":{"otis":"the-bank","moira":"mo-s-garage","coach-reggie":"duck-pond"},"w":"snow"}
 16:10 | Moira tried to high five a street sign. | {"t":29977750.5,"at":"mo-s-garage","who":["moira"],"k":"small","mv":{"otis":"hank-s-farm","fern":"gary-s-hot-dogs"},"w":"snow"}
 16:11 | Nurse Kim asked Gary's Hot Dogs for a menu and read it like a novel. | {"t":29977751.0,"at":"gary-s-hot-dogs","who":["nurse-kim"],"k":"small","mv":{"penny":"duck-pond","harold":"hank-s-farm","nurse-kim":"gary-s-hot-dogs"},"w":"snow"}
+16:11 | Penny keeps saying "long story short" and then telling all of it. | {"t":29977751.5,"at":"duck-pond","who":["penny"],"k":"small","mv":{"juniper":"the-courthouse","brenda":"town-hall"},"w":"snow"}
