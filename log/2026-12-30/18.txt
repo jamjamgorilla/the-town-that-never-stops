@@ -8,3 +8,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","gary-s
 13:03 | Tobias asked The Library for a refund on a good time. | {"t":29977563.0,"at":"the-library","who":["tobias"],"k":"small","mv":{"otis":"gary-s-hot-dogs","tobias":"the-library"},"w":"clear"}
 13:03 | Stan taught Mrs. Crumb a secret handshake. It takes four minutes. | {"t":29977563.5,"at":"town-hall","who":["stan","mrs-crumb"],"k":"small","fx":"heart","w":"clear"}
 13:04 | Walt ordered a melted sundae at Steve's Bakery and sent it back for being "too loud." | {"t":29977564.0,"at":"steve-s-bakery","who":["walt"],"k":"small","mv":{"bucky":"gary-s-hot-dogs","priya":"gary-s-hot-dogs","walt":"steve-s-bakery"},"w":"clear"}
+13:04 | Lorraine and Gary agreed on something, then checked if they were sick. | {"t":29977564.5,"at":"steve-s-bakery","who":["lorraine","gary"],"k":"small","mv":{"nurse-kim":"lorraine-s-ice-cream","agnes":"lorraine-s-ice-cream","gary":"steve-s-bakery"},"w":"clear"}
