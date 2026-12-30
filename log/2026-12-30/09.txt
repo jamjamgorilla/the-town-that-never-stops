@@ -56,3 +56,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:27 | Juniper is asleep with one eye open. The other one is the problem. | {"t":29977047.0,"who":["juniper"],"k":"night","w":"fog"}
 04:27 | Walt is still talking about the time the mayor did an impression of a road. | {"t":29977047.5,"at":"the-courthouse","who":["walt"],"k":"small","w":"fog"}
 04:28 | Pickles fell asleep at The Park and woke up with a duck on them. | {"t":29977048.0,"at":"the-park","who":["pickles"],"k":"small","mv":{"pickles":"the-park"},"w":"fog"}
+04:28 | Theo texted Doris "you up?" by mistake. Doris was up. | {"t":29977048.5,"who":["theo"],"k":"night","w":"fog"}
