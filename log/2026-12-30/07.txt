@@ -75,3 +75,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:36 | Ferris is looking out the window at a goat. The goat is looking in. | {"t":29976936.5,"who":["ferris"],"k":"night","w":"fog"}
 02:37 | Earl said "not yet" to The School and left. | {"t":29976937.0,"at":"the-school","who":["earl"],"k":"night","mv":{"earl":"the-school"},"w":"fog"}
 02:37 | Tobias fixed a wobbly table at Gary's Hot Dogs with a baked potato. | {"t":29976937.5,"at":"gary-s-hot-dogs","who":["tobias"],"k":"small","w":"fog"}
+02:38 | Small Steve fell asleep with the TV on. The TV is watching Small Steve now. | {"t":29976938.0,"who":["small-steve"],"k":"night","w":"fog"}
