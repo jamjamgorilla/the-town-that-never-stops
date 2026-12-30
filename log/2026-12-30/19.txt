@@ -95,3 +95,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","lorrai
 14:46 | Beatrix yelled "I'm fine" from very far away. | {"t":29977666.5,"at":"town-hall","who":["beatrix"],"k":"small","mv":{"big-steve":"town-hall","brenda":"the-courthouse"},"w":"clear"}
 14:47 | Coach Reggie is walking backwards so the day lasts longer. | {"t":29977667.0,"at":"the-bank","who":["coach-reggie"],"k":"small","mv":{"coach-reggie":"the-bank","otis":"hank-s-farm"},"w":"clear"}
 14:47 | Mo gave the metal detector to Agnes. Agnes said "oh" for a long time. | {"t":29977667.5,"at":"the-arcade","who":["mo","agnes"],"k":"small","fx":"heart","mv":{"bucky":"the-hospital","agnes":"the-arcade"},"w":"clear"}
+14:48 | Juniper is still talking about the time a raccoon in a tie paid The Fire Station back. | {"t":29977668.0,"at":"the-observatory","who":["juniper"],"k":"small","mv":{"juniper":"the-observatory","harold":"the-park"},"w":"clear"}
