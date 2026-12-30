@@ -21,3 +21,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-bank"
 10:09 | Walt set a record at The Observatory. Nobody was keeping records. | {"t":29977389.5,"at":"the-observatory","who":["walt"],"k":"small","mv":{"rocco":"town-hall","pickles":"the-park","walt":"the-observatory"},"w":"clear"}
 10:10 | Agnes has decided to only walk in straight lines today. | {"t":29977390.0,"at":"the-observatory","who":["agnes"],"k":"small","mv":{"priya":"mo-s-garage","agnes":"the-observatory"},"w":"clear"}
 10:10 | Delphine lost a thumb war against themselves. | {"t":29977390.5,"at":"town-hall","who":["delphine"],"k":"small","mv":{"agnes":"gary-s-hot-dogs","big-steve":"mo-s-garage"},"w":"clear"}
+10:11 | Pickles stood in the wrong line at The Courthouse for forty minutes. | {"t":29977391.0,"at":"the-courthouse","who":["pickles"],"k":"small","mv":{"big-steve":"steve-s-bakery","fern":"mo-s-garage","pickles":"the-courthouse"},"w":"clear"}
