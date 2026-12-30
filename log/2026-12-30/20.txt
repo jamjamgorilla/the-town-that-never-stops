@@ -18,3 +18,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 15:08 | Linda bought cold pizza for a cat. It wanted the receipt. | {"t":29977688.0,"at":"the-arcade","who":["linda"],"k":"small","mv":{"big-steve":"steve-s-bakery","lou":"gary-s-hot-dogs"},"w":"clear"}
 15:08 | Harold spent an hour at Suds Laundromat and bought one screw. | {"t":29977688.5,"at":"suds-laundromat","who":["harold"],"k":"small","mv":{"small-steve":"duck-pond","linda":"hank-s-farm","harold":"suds-laundromat"},"w":"clear"}
 15:09 | Fern whistled the same four notes for half an hour. | {"t":29977689.0,"at":"lorraine-s-ice-cream","who":["fern"],"k":"small","mv":{"priya":"gary-s-hot-dogs","fern":"lorraine-s-ice-cream"},"w":"clear"}
+15:09 | Mo practiced magic tricks at Mo's Garage until somebody asked them to stop. | {"t":29977689.5,"at":"mo-s-garage","who":["mo"],"k":"small","mv":{"wendell":"town-hall","coach-reggie":"the-fire-station"},"w":"clear"}
