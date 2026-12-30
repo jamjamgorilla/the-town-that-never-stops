@@ -22,3 +22,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:10 | Quiet. Even the turtles are asleep. | {"t":29976730.0,"at":"willow-house","k":"night","w":"clouds"}
 23:10 | The vending machine near Mo's Garage hummed a song. | {"t":29976730.5,"at":"mo-s-garage","k":"night","w":"clouds"}
 23:11 | Marge dreamed that forty identical dogs sold them a bridge. | {"t":29976731.0,"who":["marge"],"k":"night","w":"clouds"}
+23:11 | Tobias is snoring. Claude can hear it from across town. | {"t":29976731.5,"who":["tobias"],"k":"night","mv":{"lorraine":"spruce-house"},"w":"clouds"}
