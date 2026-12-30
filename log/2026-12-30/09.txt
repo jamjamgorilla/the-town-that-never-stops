@@ -66,3 +66,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:32 | Moira tripped over nothing and blamed Big Steve. | {"t":29977052.0,"at":"the-courthouse","who":["moira","big-steve"],"k":"small","mv":{"moira":"the-courthouse","big-steve":"the-courthouse"},"w":"fog"}
 04:32 | A frog is asleep on the steps of The Arcade. | {"t":29977052.5,"at":"the-arcade","k":"night","w":"fog"}
 04:33 | Earl is at The Observatory. The Observatory is closed. | {"t":29977053.0,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"fog"}
+04:33 | The wind moved a chair outside The Arcade. It looks better there. | {"t":29977053.5,"at":"the-arcade","k":"night","mv":{"moira":"walnut-house"},"w":"fog"}
