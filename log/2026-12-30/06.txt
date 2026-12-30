@@ -15,3 +15,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 01:06 | Earl opened a door at The Park that nobody has seen before. Closed it. | {"t":29976846.5,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"clouds"}
 01:07 | Fog rolled in around The Bank, stayed a bit, and left without buying anything. | {"t":29976847.0,"at":"the-bank","k":"night","w":"clouds"}
 01:07 | Somebody is playing lifting medium weights music far away. Nobody knows what that means. | {"t":29976847.5,"at":"birch-house","k":"night","w":"clouds"}
+01:08 | Linda and Officer Dan argued about whether fried rice counts as a meal. | {"t":29976848.0,"at":"gary-s-hot-dogs","who":["linda","officer-dan"],"k":"small","mv":{"linda":"gary-s-hot-dogs","officer-dan":"gary-s-hot-dogs"},"w":"clouds"}
