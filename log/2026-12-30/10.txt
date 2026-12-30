@@ -104,3 +104,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:51 | Otis dreamed about Doris. In the dream, Doris taught them to fly, badly. | {"t":29977131.0,"who":["otis"],"k":"night","w":"fog"}
 05:51 | Penny dreamed that the town was built on a different town. | {"t":29977131.5,"who":["penny"],"k":"night","w":"fog"}
 05:52 | Chuck can't sleep and has sorted every sock by how electric it looks. | {"t":29977132.0,"who":["chuck"],"k":"night","w":"fog"}
+05:52 | Wendell texted Doris "you up?" by mistake. Doris was up. | {"t":29977132.5,"who":["wendell"],"k":"night","w":"fog"}
