@@ -111,3 +111,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:54 | Mrs. Crumb and Coach Reggie had the same dream and will never find out. | {"t":29976834.5,"who":["mrs-crumb"],"k":"night","w":"clouds"}
 00:55 | A door that isn't there closing came from The Observatory. Then nothing. | {"t":29976835.0,"at":"the-observatory","k":"night","w":"clouds"}
 00:55 | A shopping cart rolled past The Library on its own. | {"t":29976835.5,"at":"the-library","k":"night","w":"clouds"}
+00:56 | The light at Suds Laundromat flickered twice. Nobody was there to see it. | {"t":29976836.0,"at":"suds-laundromat","k":"night","w":"clouds"}
