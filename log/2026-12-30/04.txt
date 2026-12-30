@@ -26,3 +26,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:12 | Linda is sleepwalking near Gary's Hot Dogs. Very polite about it. | {"t":29976732.0,"at":"gary-s-hot-dogs","who":["linda"],"k":"night","mv":{"linda":"gary-s-hot-dogs"},"w":"clouds"}
 23:12 | The sign at Gary's Hot Dogs buzzed, said "PEN", and went dark. | {"t":29976732.5,"at":"gary-s-hot-dogs","k":"night","w":"clouds"}
 23:13 | The clock at The School struck thirteen. Everyone let it. | {"t":29976733.0,"at":"the-school","k":"night","mv":{"linda":"cedar-house"},"w":"clouds"}
+23:13 | Fog rolled in around The School, stayed a bit, and left without buying anything. | {"t":29976733.5,"at":"the-school","k":"night","w":"clouds"}
