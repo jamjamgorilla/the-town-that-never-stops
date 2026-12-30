@@ -44,3 +44,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:21 | Earl opened a door at Hank's Farm that nobody has seen before. Closed it. | {"t":29977041.0,"at":"hank-s-farm","who":["earl"],"k":"night","mv":{"earl":"hank-s-farm"},"w":"fog"}
 04:21 | Laughing, then coughing came from The Bank. Then nothing. | {"t":29977041.5,"at":"the-bank","k":"night","w":"fog"}
 04:22 | Earl is carrying a ladder away from The Fire Station. They arrived without one. | {"t":29977042.0,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"fog"}
+04:22 | Roxy dreamed that an owl named Greg won an argument. | {"t":29977042.5,"who":["roxy"],"k":"night","w":"fog"}
