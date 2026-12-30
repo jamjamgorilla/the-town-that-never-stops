@@ -90,3 +90,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-bank"
 10:44 | Mrs. Crumb did one push-up and told everybody at Mo's Garage. | {"t":29977424.0,"at":"mo-s-garage","who":["mrs-crumb"],"k":"small","mv":{"roxy":"hank-s-farm","rocco":"the-fire-station"},"w":"clear"}
 10:44 | Harold is teaching Mo parkour. Mo is already better at it. | {"t":29977424.5,"at":"duck-pond","who":["harold","mo"],"k":"small","mv":{"wendell":"town-hall","small-steve":"the-school","mo":"duck-pond"},"w":"clear"}
 10:45 | Chuck tried to haggle at Suds Laundromat and somehow paid more. | {"t":29977425.0,"at":"suds-laundromat","who":["chuck"],"k":"small","mv":{"penny":"the-hospital","priya":"the-school","chuck":"suds-laundromat"},"w":"clear"}
+10:45 | Chuck got banned from The Library, apologized, and got un-banned. | {"t":29977425.5,"at":"the-library","who":["chuck"],"k":"small","mv":{"chuck":"the-library"},"w":"clear"}
