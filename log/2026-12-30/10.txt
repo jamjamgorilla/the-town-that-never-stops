@@ -79,3 +79,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:38 | Somebody is playing lifting medium weights music far away. Nobody knows what that means. | {"t":29977118.5,"at":"elm-house","k":"night","w":"fog"}
 05:39 | Coach Reggie tried counting sheep and got a duck. | {"t":29977119.0,"who":["coach-reggie"],"k":"night","mv":{"bucky":"hazel-house"},"w":"fog"}
 05:39 | Beatrix got up for water and stepped on something. The town heard about it. | {"t":29977119.5,"who":["beatrix"],"k":"night","w":"fog"}
+05:40 | Walt talked in their sleep. It was mostly the word "soup." | {"t":29977120.0,"who":["walt"],"k":"night","w":"fog"}
