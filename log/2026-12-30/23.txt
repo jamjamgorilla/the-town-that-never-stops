@@ -16,3 +16,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","hank-s
 18:07 | Brenda tried to pet a pigeon that turned out to be a hat. | {"t":29977867.0,"at":"lorraine-s-ice-cream","who":["brenda"],"k":"small","mv":{"otis":"gary-s-hot-dogs","lou":"lorraine-s-ice-cream"},"w":"snow"}
 18:07 | Moira took a picture of The Arcade. It's mostly thumb. | {"t":29977867.5,"at":"the-arcade","who":["moira"],"k":"small","mv":{"agnes":"gary-s-hot-dogs","moira":"the-arcade"},"w":"snow"}
 18:08 | Theo had a picnic alone at The Park. A goat made it two. | {"t":29977868.0,"at":"the-park","who":["theo"],"k":"small","mv":{"agnes":"lorraine-s-ice-cream","theo":"the-park"},"w":"snow"}
+18:08 | Chuck pushed a door that says pull. Then again. | {"t":29977868.5,"at":"the-hospital","who":["chuck"],"k":"small","mv":{"priya":"steve-s-bakery","rocco":"gary-s-hot-dogs","chuck":"the-hospital"},"w":"snow"}
