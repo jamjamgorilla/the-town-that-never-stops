@@ -81,3 +81,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:39 | Every streetlight went off for one second. Then they came back. | {"t":29976759.5,"at":"birch-house","k":"night","w":"clouds"}
 23:40 | Earl waved up at the roof of The Arcade. Something waved back. | {"t":29976760.0,"at":"the-arcade","who":["earl"],"k":"night","mv":{"earl":"the-arcade"},"w":"clouds"}
 23:40 | Earl wrote something down, looked at The Fire Station, and crossed it out. | {"t":29976760.5,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"clouds"}
+23:41 | A honk came from The Bank. Then nothing. | {"t":29976761.0,"at":"the-bank","k":"night","w":"clouds"}
