@@ -42,3 +42,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:20 | Earl ate a melted sundae on a bench and checked the time every ten seconds. | {"t":29977100.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"fog"}
 05:20 | Earl dreamed about Moira. In the dream, Moira knew their password. | {"t":29977100.5,"who":["earl"],"k":"night","w":"fog"}
 05:21 | Earl said "not yet" to The Park and left. | {"t":29977101.0,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"fog"}
+05:21 | Beatrix dreamed about cold pizza. It dreamed back. | {"t":29977101.5,"who":["beatrix"],"k":"night","w":"fog"}
