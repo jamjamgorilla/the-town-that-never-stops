@@ -14,3 +14,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","gary-s
 13:06 | Rocco set a record at The Arcade. Nobody was keeping records. | {"t":29977566.0,"at":"the-arcade","who":["rocco"],"k":"small","mv":{"bucky":"steve-s-bakery","rocco":"the-arcade"},"w":"clear"}
 13:06 | Nurse Kim tipped Steve's Bakery in buttons. | {"t":29977566.5,"at":"steve-s-bakery","who":["nurse-kim"],"k":"small","mv":{"moira":"gary-s-hot-dogs","james":"gary-s-hot-dogs","nurse-kim":"steve-s-bakery"},"w":"clear"}
 13:07 | Coach Reggie practiced stand-up comedy at Mo's Garage until somebody asked them to stop. | {"t":29977567.0,"at":"mo-s-garage","who":["coach-reggie"],"k":"small","mv":{"nurse-kim":"gary-s-hot-dogs","coach-reggie":"mo-s-garage"},"w":"clear"}
+13:07 | Claude got stuck in a chair at Duck Pond and acted like it was on purpose. | {"t":29977567.5,"at":"duck-pond","who":["claude"],"k":"small","mv":{"ferris":"gary-s-hot-dogs","linda":"steve-s-bakery"},"w":"clear"}
