@@ -111,3 +111,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","lorrai
 14:54 | James is wearing two hats in case one gets tired. | {"t":29977674.5,"at":"the-hospital","who":["james"],"k":"small","mv":{"moira":"suds-laundromat","pickles":"the-school"},"w":"clear"}
 14:55 | Marge is on a third plate of something at Steve's Bakery. Nobody knows what it is. | {"t":29977675.0,"at":"steve-s-bakery","who":["marge"],"k":"small","mv":{"officer-dan":"hank-s-farm","marge":"steve-s-bakery"},"w":"clear"}
 14:55 | Otis found a map, followed it, and ended up at Hank's Farm again. | {"t":29977675.5,"at":"hank-s-farm","who":["otis"],"k":"small","mv":{"moira":"the-hospital","james":"the-park"},"w":"clear"}
+14:56 | Doris is grading everybody at The Park. Highest so far: C plus. | {"t":29977676.0,"at":"the-park","who":["doris"],"k":"small","mv":{"penny":"town-hall","james":"mo-s-garage"},"w":"clear"}
