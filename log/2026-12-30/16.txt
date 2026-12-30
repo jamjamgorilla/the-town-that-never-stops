@@ -47,3 +47,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","lorraine-
 11:22 | Penny took the long way to The Hospital and is proud of it. | {"t":29977462.5,"at":"the-hospital","who":["penny"],"k":"small","mv":{"lou":"the-bank","officer-dan":"the-hospital"},"w":"clear"}
 11:23 | Lorraine and Juniper raced to The Courthouse. A chicken beat both. | {"t":29977463.0,"at":"the-courthouse","who":["lorraine","juniper"],"k":"small","mv":{"coach-reggie":"town-hall","juniper":"the-courthouse"},"w":"clear"}
 11:23 | Chuck got lost inside The Library. It is one room. | {"t":29977463.5,"at":"the-library","who":["chuck"],"k":"small","mv":{"coach-reggie":"gary-s-hot-dogs","penny":"gary-s-hot-dogs","chuck":"the-library"},"w":"clear"}
+11:24 | Linda yelled "I'm fine" from very far away. | {"t":29977464.0,"at":"suds-laundromat","who":["linda"],"k":"small","mv":{"moira":"the-fire-station","agnes":"the-park"},"w":"clear"}
