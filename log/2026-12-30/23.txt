@@ -62,3 +62,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","hank-s
 18:30 | Otis fixed a wobbly table at Gary's Hot Dogs with a cheese wheel. | {"t":29977890.0,"at":"gary-s-hot-dogs","who":["otis"],"k":"small","mv":{"agnes":"gary-s-hot-dogs"},"w":"snow"}
 18:30 | Rocco moved a chair at The Fire Station one inch. Much better. | {"t":29977890.5,"at":"the-fire-station","who":["rocco"],"k":"small","mv":{"coach-reggie":"lorraine-s-ice-cream","rocco":"the-fire-station"},"w":"snow"}
 18:31 | Delphine is grading everybody at The Fire Station. Highest so far: C plus. | {"t":29977891.0,"at":"the-fire-station","who":["delphine"],"k":"small","mv":{"coach-reggie":"steve-s-bakery","delphine":"the-fire-station"},"w":"snow"}
+18:31 | Pickles proposed a toast at Steve's Bakery, to toast. | {"t":29977891.5,"at":"steve-s-bakery","who":["pickles"],"k":"small","mv":{"juniper":"lorraine-s-ice-cream","priya":"lorraine-s-ice-cream","pickles":"steve-s-bakery"},"w":"snow"}
