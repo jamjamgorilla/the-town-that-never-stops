@@ -83,3 +83,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:40 | Somebody left the door at Gary's Hot Dogs open. The frog is inside. | {"t":29976820.5,"at":"gary-s-hot-dogs","k":"night","w":"clouds"}
 00:41 | Earl wrote something down, looked at The School, and crossed it out. | {"t":29976821.0,"at":"the-school","who":["earl"],"k":"night","mv":{"earl":"the-school"},"w":"clouds"}
 00:41 | Stan talked in their sleep. It was mostly the word "soup." | {"t":29976821.5,"who":["stan"],"k":"night","w":"clouds"}
+00:42 | Claude is looking out the window at a squirrel. The squirrel is looking in. | {"t":29976822.0,"who":["claude"],"k":"night","w":"clouds"}
