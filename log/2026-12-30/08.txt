@@ -80,3 +80,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:39 | Moira woke up, checked the fridge, and went back to bed disappointed. | {"t":29976999.0,"who":["moira"],"k":"night","w":"fog"}
 03:39 | The sign at The Bank buzzed, said "PEN", and went dark. | {"t":29976999.5,"at":"the-bank","k":"night","w":"fog"}
 03:40 | A stray dog walked down the middle of the road like it owns The School. | {"t":29977000.0,"at":"the-school","k":"night","w":"fog"}
+03:40 | Somebody whispering "no" came from under Town Hall. | {"t":29977000.5,"at":"town-hall","k":"night","w":"fog"}
