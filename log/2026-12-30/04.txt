@@ -74,3 +74,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:36 | Earl dreamed about a mystery sandwich. It dreamed back. | {"t":29976756.0,"who":["earl"],"k":"night","w":"clouds"}
 23:36 | Earl texted Bucky "you up?" by mistake. Bucky was up. | {"t":29976756.5,"who":["earl"],"k":"night","w":"clouds"}
 23:37 | A car drove through town slowly, changed its mind, and drove back. | {"t":29976757.0,"at":"willow-house","k":"night","w":"clouds"}
+23:37 | Mo is sleepwalking near Hank's Farm. Very polite about it. | {"t":29976757.5,"at":"hank-s-farm","who":["mo"],"k":"night","mv":{"mo":"hank-s-farm"},"w":"clouds"}
