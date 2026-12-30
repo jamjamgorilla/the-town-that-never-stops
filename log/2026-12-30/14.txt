@@ -51,3 +51,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","lorrai
 09:24 | Dizzy asked The School for the wifi password and got a life story. | {"t":29977344.5,"at":"the-school","who":["dizzy"],"k":"small","mv":{"priya":"suds-laundromat","penny":"duck-pond"},"w":"clear"}
 09:25 | Gladys is carrying one shoe. It isn't theirs. | {"t":29977345.0,"at":"the-park","who":["gladys"],"k":"small","mv":{"officer-dan":"mo-s-garage","fern":"suds-laundromat"},"w":"clear"}
 09:25 | Stan did a very slow lap around The Courthouse. | {"t":29977345.5,"at":"the-courthouse","who":["stan"],"k":"small","mv":{"otis":"the-courthouse","linda":"the-hospital","stan":"the-courthouse"},"w":"clear"}
+09:26 | Mo got banned from The Library, apologized, and got un-banned. | {"t":29977346.0,"at":"the-library","who":["mo"],"k":"small","mv":{"nurse-kim":"gary-s-hot-dogs","mo":"the-library"},"w":"clear"}
