@@ -17,3 +17,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-bank"
 10:07 | Mo told Fern a secret. Fern already told Mo that one. | {"t":29977387.5,"at":"steve-s-bakery","who":["mo","fern"],"k":"small","mv":{"bucky":"lorraine-s-ice-cream","priya":"the-courthouse","fern":"steve-s-bakery"},"w":"clear"}
 10:08 | Walt tried to impress Agnes with magic tricks. Agnes left halfway through. | {"t":29977388.0,"at":"duck-pond","who":["walt","agnes"],"k":"small","mv":{"ferris":"town-hall","priya":"the-hospital","agnes":"duck-pond"},"w":"clear"}
 10:08 | Hank looked at Hank's Farm for a while and felt damp. | {"t":29977388.5,"at":"hank-s-farm","who":["hank"],"k":"small","mv":{"hank":"hank-s-farm","roxy":"suds-laundromat"},"w":"clear"}
+10:09 | James got banned from The Library, apologized, and got un-banned. | {"t":29977389.0,"at":"the-library","who":["james"],"k":"small","mv":{"wendell":"mo-s-garage","priya":"town-hall","james":"the-library"},"w":"clear"}
