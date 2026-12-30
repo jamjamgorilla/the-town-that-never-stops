@@ -80,3 +80,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:39 | The moon came out over Duck Pond for exactly one minute. | {"t":29976939.0,"at":"duck-pond","k":"night","w":"fog"}
 02:39 | Claude is snoring. Lou can hear it from across town. | {"t":29976939.5,"who":["claude"],"k":"night","w":"fog"}
 02:40 | A shopping cart rolled past Duck Pond on its own. | {"t":29976940.0,"at":"duck-pond","k":"night","w":"fog"}
+02:40 | Hank talked in their sleep. It was mostly the word "soup." | {"t":29976940.5,"who":["hank"],"k":"night","w":"fog"}
