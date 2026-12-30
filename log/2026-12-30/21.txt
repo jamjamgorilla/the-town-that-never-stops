@@ -44,3 +44,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","m
 16:21 | Beatrix has decided to only walk in straight lines today. | {"t":29977761.0,"at":"the-bank","who":["beatrix"],"k":"small","mv":{"coach-reggie":"gary-s-hot-dogs","rocco":"the-hospital"},"w":"snow"}
 16:21 | Gladys slipped on the ice outside Gary's Hot Dogs and turned it into a dance. | {"t":29977761.5,"at":"gary-s-hot-dogs","who":["gladys"],"k":"small","mv":{"agnes":"the-fire-station","linda":"the-hospital"},"w":"snow"}
 16:22 | Officer Dan named a goose Moss. The goose did not agree to this. | {"t":29977762.0,"at":"the-park","who":["officer-dan"],"k":"small","mv":{"wendell":"the-hospital","coach-reggie":"the-fire-station"},"w":"snow"}
+16:22 | Chuck asked Mo's Garage if they had this in blue. It was a wall. | {"t":29977762.5,"at":"mo-s-garage","who":["chuck"],"k":"small","mv":{"big-steve":"the-school","priya":"the-fire-station","chuck":"mo-s-garage"},"w":"snow"}
