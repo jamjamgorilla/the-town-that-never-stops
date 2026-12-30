@@ -29,3 +29,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:13 | Penny heard a honk outside and decided it was none of their business. | {"t":29977033.5,"who":["penny"],"k":"night","w":"fog"}
 04:14 | Distant accordion music came from under The Observatory. | {"t":29977034.0,"at":"the-observatory","k":"night","w":"fog"}
 04:14 | Harold ate a baked potato in the dark at 100 percent speed. | {"t":29977034.5,"who":["harold"],"k":"night","mv":{"hank":"cedar-house"},"w":"fog"}
+04:15 | Claude is having a dream where a polite shark runs The Bank. | {"t":29977035.0,"who":["claude"],"k":"night","mv":{"roxy":"hazel-house"},"w":"fog"}
