@@ -20,3 +20,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 01:09 | Wendell texted Big Steve "you up?" by mistake. Big Steve was up. | {"t":29976849.0,"who":["wendell"],"k":"night","w":"clouds"}
 01:09 | A leaf blew all the way from Town Hall to somewhere better. | {"t":29976849.5,"at":"town-hall","k":"night","w":"clouds"}
 01:10 | Earl is winning an argument with Moira in the shower. | {"t":29976850.0,"who":["earl"],"k":"night","w":"clouds"}
+01:10 | The vending machine near Hank's Farm hummed a song. | {"t":29976850.5,"at":"hank-s-farm","k":"night","w":"clouds"}
