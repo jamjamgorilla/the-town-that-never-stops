@@ -17,3 +17,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","steve-s-
 20:15 | Mrs. Crumb flew a kite at Hank's Farm. The kite had other plans. | {"t":29976555,"at":"hank-s-farm","who":["mrs-crumb"],"k":"small","mv":{"ferris":"the-arcade","juniper":"cedar-house","mrs-crumb":"hank-s-farm"},"w":"fog"}
 20:16 | Lou applauded a chicken for crossing the road. | {"t":29976556,"at":"the-courthouse","who":["lou"],"k":"small","mv":{"linda":"pine-house","lou":"the-courthouse"},"w":"fog"}
 20:17 | Claude saved Stan a seat at Suds Laundromat. | {"t":29976557,"at":"suds-laundromat","who":["claude","stan"],"k":"small","mv":{"fern":"the-park","coach-reggie":"lorraine-s-ice-cream","stan":"suds-laundromat"},"w":"fog"}
+20:18 | Ferris read a whole sign at The Arcade out loud, slowly. | {"t":29976558,"at":"the-arcade","who":["ferris"],"k":"small","mv":{"wendell":"elm-house","lorraine":"hazel-house"},"w":"fog"}
