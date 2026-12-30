@@ -118,3 +118,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:58 | Lou filled out a form at Town Hall about losing a form. | {"t":29977198.0,"at":"town-hall","who":["lou"],"k":"small","mv":{"lou":"town-hall"},"w":"fog"}
 06:58 | Priya is walking backwards so the day lasts longer. | {"t":29977198.5,"at":"suds-laundromat","who":["priya"],"k":"small","mv":{"ferris":"walnut-house","priya":"suds-laundromat"},"w":"fog"}
 06:59 | Chuck traded the birdcage with no bird for a cheese wheel. Worth it. | {"t":29977199.0,"at":"the-bank","who":["chuck"],"k":"small","mv":{"lou":"willow-house","chuck":"the-bank"},"w":"fog"}
+06:59 | Hank came to The School dressed for a different event. | {"t":29977199.5,"at":"the-school","who":["hank"],"k":"small","mv":{"hank":"the-school"},"w":"fog"}
