@@ -108,3 +108,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 15:53 | Dizzy got a splinter from a handshake. | {"t":29977733.0,"at":"the-park","who":["dizzy"],"k":"small","mv":{"nurse-kim":"the-school","otis":"lorraine-s-ice-cream","dizzy":"the-park"},"w":"snow"}
 15:53 | Roxy brought a map of a different town to The Arcade and won't explain. | {"t":29977733.5,"at":"the-arcade","who":["roxy"],"k":"small","mv":{"lou":"gary-s-hot-dogs","otis":"the-fire-station"},"w":"snow"}
 15:54 | Roxy hit Officer Dan with a snowball and hid behind The Arcade. | {"t":29977734.0,"at":"the-arcade","who":["roxy","officer-dan"],"k":"small","mv":{"fern":"steve-s-bakery","officer-dan":"the-arcade"},"w":"snow"}
+15:54 | Harold is trying to sell snow. | {"t":29977734.5,"at":"the-school","who":["harold"],"k":"small","mv":{"tobias":"the-bank","moira":"steve-s-bakery","harold":"the-school"},"w":"snow"}
