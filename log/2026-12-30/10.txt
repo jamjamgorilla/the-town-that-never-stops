@@ -33,3 +33,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:15 | Fern woke up at the best part: their third grade teacher finally asked for directions. | {"t":29977095.5,"who":["fern"],"k":"night","w":"fog"}
 05:16 | Harold just remembered they left a hot dog with no bun at Suds Laundromat. | {"t":29977096.0,"who":["harold"],"k":"night","w":"fog"}
 05:16 | Ferris turned the pillow over to the cold side. Best moment of the week. | {"t":29977096.5,"who":["ferris"],"k":"night","w":"fog"}
+05:17 | A turtle walked down the middle of the road like it owns Suds Laundromat. | {"t":29977097.0,"at":"suds-laundromat","k":"night","w":"fog"}
