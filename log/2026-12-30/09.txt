@@ -112,3 +112,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:55 | Earl walked past Lorraine's Ice Cream, nodded at nothing, and kept going. | {"t":29977075.0,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"fog"}
 04:55 | Beatrix woke up, checked the fridge, and went back to bed disappointed. | {"t":29977075.5,"who":["beatrix"],"k":"night","w":"fog"}
 04:56 | Beatrix is snoring. Big Steve can hear it from across town. | {"t":29977076.0,"who":["beatrix"],"k":"night","w":"fog"}
+04:56 | Earl opened a door at The Observatory that nobody has seen before. Closed it. | {"t":29977076.5,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"fog"}
