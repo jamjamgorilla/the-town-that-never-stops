@@ -54,3 +54,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:26 | Earl is at Gary's Hot Dogs. Gary's Hot Dogs is closed. | {"t":29976746.0,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"clouds"}
 23:26 | Gary dreamed that the bakery uses store-bought bread. | {"t":29976746.5,"who":["gary"],"k":"night","w":"clouds"}
 23:27 | Nurse Kim heard laughing, then coughing outside and decided it was none of their business. | {"t":29976747.0,"who":["nurse-kim"],"k":"night","w":"clouds"}
+23:27 | The light at The Park flickered twice. Nobody was there to see it. | {"t":29976747.5,"at":"the-park","k":"night","w":"clouds"}
