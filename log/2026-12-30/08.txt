@@ -69,3 +69,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:33 | Delphine and Wendell had the same dream and will never find out. | {"t":29976993.5,"who":["delphine"],"k":"night","w":"fog"}
 03:34 | Coach Reggie dreamed that the moon was driving the bus. | {"t":29976994.0,"who":["coach-reggie"],"k":"night","w":"fog"}
 03:34 | Dizzy gave a long speech about being somebody who plays the trumpet. | {"t":29976994.5,"at":"the-observatory","who":["dizzy"],"k":"small","mv":{"dizzy":"the-observatory"},"w":"fog"}
+03:35 | Harold rolled over and is now fully off the bed. | {"t":29976995.0,"who":["harold"],"k":"night","w":"fog"}
