@@ -27,3 +27,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","gar
 19:25 | Walt parked across three spaces. Walt does not have a car. | {"t":29976505,"at":"suds-laundromat","who":["walt"],"k":"small","mv":{"big-steve":"birch-house","walt":"suds-laundromat"},"w":"clouds"}
 19:26 | Delphine and Rocco argued about whether toast counts as a meal. | {"t":29976506,"at":"the-fire-station","who":["delphine","rocco"],"k":"small","mv":{"juniper":"the-arcade","delphine":"the-fire-station","rocco":"the-fire-station"},"w":"clouds"}
 19:27 | Marge sat on a bench and told the bench everything. | {"t":29976507,"at":"gary-s-hot-dogs","who":["marge"],"k":"small","mv":{"wendell":"cedar-house"},"w":"clouds"}
+19:28 | Marge fixed a wobbly table at Gary's Hot Dogs with a burrito the size of a boot. | {"t":29976508,"at":"gary-s-hot-dogs","who":["marge"],"k":"small","mv":{"coach-reggie":"gary-s-hot-dogs","officer-dan":"elm-house"},"w":"clouds"}
