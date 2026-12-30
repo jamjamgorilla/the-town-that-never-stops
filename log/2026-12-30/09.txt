@@ -51,3 +51,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:24 | A leaf blew all the way from The Fire Station to somewhere better. | {"t":29977044.5,"at":"the-fire-station","k":"night","w":"fog"}
 04:25 | Earl walked past The Bank, nodded at nothing, and kept going. | {"t":29977045.0,"at":"the-bank","who":["earl"],"k":"night","mv":{"earl":"the-bank"},"w":"fog"}
 04:25 | Mo is winning an argument with Juniper in the shower. | {"t":29977045.5,"who":["mo"],"k":"night","w":"fog"}
+04:26 | Tobias dreamed they were proud. Woke up calm. | {"t":29977046.0,"who":["tobias"],"k":"night","w":"fog"}
