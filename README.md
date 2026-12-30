@@ -5,16 +5,16 @@ A little town that runs by itself, even when nobody's looking. **Every single th
 **[Watch the town](https://jamjamgorilla.github.io/the-town-that-never-stops/)**, or just scroll through the [commits](https://github.com/jamjamgorilla/the-town-that-never-stops/commits/main). They read like a diary.
 
 <!-- now -->
-**2,134** things have happened so far. **41** people, **28** places. Mayor: **James**.
+**3,074** things have happened so far. **41** people, **28** places. Mayor: **James**.
 
 ### Latest big news
 
-- **Dec 29, 10:26 AM** The fire at The Diner is out. So is The Diner.
-- **Dec 29, 03:40 PM** The speech is over. Nothing got fixed and everybody feels great.
-- **Dec 29, 06:40 PM** Mayor James officially opened a door at The Observatory. It was already open.
 - **Dec 29, 06:53 PM** Pickles checked the cameras at The Fire Station. The raccoon was wearing a tie.
 - **Dec 29, 07:45 PM** The fire did not show up to court. Stan won by default and got $40.
 - **Dec 29, 08:50 PM** The goose now runs The Arcade.
+- **Dec 30, 06:00 AM** The bench outside Suds Laundromat is now two countries. You need a passport.
+- **Dec 30, 10:03 AM** The statue at Walnut House looks like Gladys. Gladys is acting very normal about it.
+- **Dec 30, 10:46 AM** Tobias broke the world record. The record office says that isn't a record.
 <!-- now -->
 
 ## How it works
