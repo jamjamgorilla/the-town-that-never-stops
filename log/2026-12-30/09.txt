@@ -81,3 +81,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:39 | Gladys is practicing chess in the dark. The neighbors know. | {"t":29977059.5,"who":["gladys"],"k":"night","w":"fog"}
 04:40 | Ferris bowed after sitting down at The Library. | {"t":29977060.0,"at":"the-library","who":["ferris"],"k":"small","mv":{"ferris":"the-library"},"w":"fog"}
 04:40 | Earl said "not yet" to Gary's Hot Dogs and left. | {"t":29977060.5,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"fog"}
+04:41 | Agnes had the same dream again: forty identical dogs owed them nine dollars. | {"t":29977061.0,"who":["agnes"],"k":"night","w":"fog"}
