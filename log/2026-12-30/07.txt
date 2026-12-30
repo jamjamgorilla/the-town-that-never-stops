@@ -19,3 +19,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:08 | Earl paid a raccoon in cash. | {"t":29976908.5,"at":"pine-house","who":["earl"],"k":"night","w":"clouds"}
 02:09 | Otis texted Penny "you up?" by mistake. Penny was up. | {"t":29976909.0,"who":["otis"],"k":"night","w":"clouds"}
 02:09 | A car drove through town slowly, changed its mind, and drove back. | {"t":29976909.5,"at":"hazel-house","k":"night","w":"fog"}
+02:10 | Earl shook hands with a duck. It looked official. | {"t":29976910.0,"at":"pine-house","who":["earl"],"k":"night","w":"fog"}
