@@ -6,3 +6,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:02 | Bucky set nine alarms and turned off all of them in advance. | {"t":29976962.0,"who":["bucky"],"k":"night","w":"fog"}
 03:02 | A goat tried the door at The Arcade. Then the window. Then it knocked. | {"t":29976962.5,"at":"the-arcade","k":"night","w":"fog"}
 03:03 | A pigeon is asleep on the steps of Gary's Hot Dogs. | {"t":29976963.0,"at":"gary-s-hot-dogs","k":"night","w":"fog"}
+03:03 | Nurse Kim heard a thud outside and decided it was none of their business. | {"t":29976963.5,"who":["nurse-kim"],"k":"night","w":"fog"}
