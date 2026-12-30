@@ -20,3 +20,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:09 | Harold is practicing magic tricks in the dark. The neighbors know. | {"t":29977089.0,"who":["harold"],"k":"night","w":"fog"}
 05:09 | Roxy set nine alarms and turned off all of them in advance. | {"t":29977089.5,"who":["roxy"],"k":"night","w":"fog"}
 05:10 | Big Steve tried counting sheep and got a crow. | {"t":29977090.0,"who":["big-steve"],"k":"night","w":"fog"}
+05:10 | The vending machine near Gary's Hot Dogs hummed a song. | {"t":29977090.5,"at":"gary-s-hot-dogs","k":"night","w":"fog"}
