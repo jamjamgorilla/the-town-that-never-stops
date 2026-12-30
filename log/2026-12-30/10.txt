@@ -118,3 +118,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:58 | A shopping cart rolled past The Bank on its own. | {"t":29977138.0,"at":"the-bank","k":"night","w":"fog"}
 05:58 | Rocco fell asleep with the TV on. The TV is watching Rocco now. | {"t":29977138.5,"who":["rocco"],"k":"night","w":"fog"}
 05:59 | Gary sat up, said "you only drop it once", and went back to sleep. | {"t":29977139.0,"who":["gary"],"k":"night","w":"fog"}
+05:59 | A leaf blew all the way from Duck Pond to somewhere better. | {"t":29977139.5,"at":"duck-pond","k":"night","w":"fog"}
