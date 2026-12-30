@@ -66,3 +66,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-bank"
 10:32 | Officer Dan got a phone call and just listened. For an hour. | {"t":29977412.0,"at":"duck-pond","who":["officer-dan"],"k":"small","mv":{"james":"hank-s-farm","chuck":"town-hall"},"w":"clear"}
 10:32 | Harold caught a boot at Duck Pond. It fits. | {"t":29977412.5,"at":"duck-pond","who":["harold"],"k":"small","mv":{"bucky":"town-hall","chuck":"the-fire-station","harold":"duck-pond"},"w":"clear"}
 10:33 | Marge did a cartwheel at The Observatory. Most of one. | {"t":29977413.0,"at":"the-observatory","who":["marge"],"k":"small","mv":{"juniper":"mo-s-garage","ferris":"the-bank"},"w":"clear"}
+10:33 | Gladys wrote a strong letter to a duck. | {"t":29977413.5,"at":"the-fire-station","who":["gladys"],"k":"small","mv":{"wendell":"duck-pond","nurse-kim":"mo-s-garage","gladys":"the-fire-station"},"w":"clear"}
