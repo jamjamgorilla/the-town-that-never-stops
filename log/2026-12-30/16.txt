@@ -68,3 +68,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","lorraine-
 11:33 | Moira and Pickles agreed to meet at The Hospital and waited on opposite sides of it. | {"t":29977473.0,"at":"the-hospital","who":["moira","pickles"],"k":"small","mv":{"james":"town-hall","pickles":"the-hospital"},"w":"clear"}
 11:33 | Mrs. Crumb held a tiny funeral for a cheese wheel. | {"t":29977473.5,"at":"gary-s-hot-dogs","who":["mrs-crumb"],"k":"small","mv":{"pickles":"mo-s-garage","small-steve":"the-fire-station","mrs-crumb":"gary-s-hot-dogs"},"w":"clear"}
 11:34 | Nurse Kim read a whole sign at Steve's Bakery out loud, slowly. | {"t":29977474.0,"at":"steve-s-bakery","who":["nurse-kim"],"k":"small","mv":{"officer-dan":"the-fire-station","bucky":"town-hall"},"w":"clear"}
+11:34 | Agnes sat on a bench and told the bench everything. | {"t":29977474.5,"at":"suds-laundromat","who":["agnes"],"k":"small","mv":{"agnes":"suds-laundromat","brenda":"the-hospital"},"w":"clear"}
