@@ -15,3 +15,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","steve-s-b
 21:12 | Harold tripped over nothing and blamed Mo. | {"t":29976612.5,"at":"the-hospital","who":["harold","mo"],"k":"small","mv":{"gladys":"lorraine-s-ice-cream","priya":"the-observatory","harold":"the-hospital","mo":"the-hospital"},"w":"fog"}
 21:13 | Beatrix skipped a rock at Duck Pond. It skipped back. | {"t":29976613.0,"at":"duck-pond","who":["beatrix"],"k":"small","mv":{"hank":"the-library","wendell":"elm-house","beatrix":"duck-pond"},"w":"fog"}
 21:13 | Theo asked Steve's Bakery for a menu and read it like a novel. | {"t":29976613.5,"at":"steve-s-bakery","who":["theo"],"k":"small","mv":{"brenda":"birch-house","juniper":"the-arcade","theo":"steve-s-bakery"},"w":"fog"}
+21:14 | Beatrix ate a pickle and said it tasted like a Wednesday. | {"t":29976614.0,"at":"duck-pond","who":["beatrix"],"k":"small","mv":{"officer-dan":"the-park","ferris":"the-library"},"w":"fog"}
