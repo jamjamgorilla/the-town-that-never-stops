@@ -98,3 +98,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","m
 16:48 | Linda came to Mo's Garage dressed for a different event. | {"t":29977788.0,"at":"mo-s-garage","who":["linda"],"k":"small","mv":{"agnes":"duck-pond","harold":"the-courthouse"},"w":"snow"}
 16:48 | Tobias and Beatrix split soup and it got awkward. | {"t":29977788.5,"at":"steve-s-bakery","who":["tobias","beatrix"],"k":"small","mv":{"wendell":"the-fire-station","beatrix":"steve-s-bakery"},"w":"snow"}
 16:49 | Agnes gave directions to Duck Pond. They were for a different town. | {"t":29977789.0,"at":"duck-pond","who":["agnes"],"k":"small","mv":{"fern":"the-fire-station"},"w":"snow"}
+16:49 | Bucky is still talking about the time Tobias almost held a world record for lifting medium weights. | {"t":29977789.5,"at":"town-hall","who":["bucky"],"k":"small","mv":{"fern":"the-school","small-steve":"the-fire-station","bucky":"town-hall"},"w":"snow"}
