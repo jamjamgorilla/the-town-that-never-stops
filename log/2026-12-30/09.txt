@@ -6,3 +6,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:02 | A goat tried the door at The Hospital. Then the window. Then it knocked. | {"t":29977022.0,"at":"the-hospital","k":"night","w":"fog"}
 04:02 | The light at Hank's Farm flickered twice. Nobody was there to see it. | {"t":29977022.5,"at":"hank-s-farm","k":"night","w":"fog"}
 04:03 | Juniper is practicing bird calls in the dark. The neighbors know. | {"t":29977023.0,"who":["juniper"],"k":"night","w":"fog"}
+04:03 | Walt is awake thinking about something they said in 2009. | {"t":29977023.5,"who":["walt"],"k":"night","w":"fog"}
