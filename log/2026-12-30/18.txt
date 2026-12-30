@@ -78,3 +78,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","gary-s
 13:38 | Theo gave directions to The Fire Station. They were for a different town. | {"t":29977598.0,"at":"the-fire-station","who":["theo"],"k":"small","mv":{"linda":"steve-s-bakery","theo":"the-fire-station"},"w":"clear"}
 13:38 | Rocco thanked Marge for something somebody else did. Marge took it. | {"t":29977598.5,"at":"lorraine-s-ice-cream","who":["rocco","marge"],"k":"small","mv":{"james":"lorraine-s-ice-cream","ferris":"lorraine-s-ice-cream","marge":"lorraine-s-ice-cream"},"w":"clear"}
 13:39 | Walt parked across three spaces. Walt does not have a car. | {"t":29977599.0,"at":"lorraine-s-ice-cream","who":["walt"],"k":"small","mv":{"otis":"lorraine-s-ice-cream"},"w":"clear"}
+13:39 | Tobias is wearing their shirt backwards. It's been hours. | {"t":29977599.5,"at":"the-park","who":["tobias"],"k":"small","mv":{"james":"gary-s-hot-dogs"},"w":"clear"}
