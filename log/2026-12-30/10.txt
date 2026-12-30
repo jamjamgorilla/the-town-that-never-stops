@@ -77,3 +77,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:37 | Earl opened a door at The Fire Station that nobody has seen before. Closed it. | {"t":29977117.5,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"fog"}
 05:38 | The vending machine near The Arcade hummed a song. | {"t":29977118.0,"at":"the-arcade","k":"night","mv":{"james":"birch-house"},"w":"fog"}
 05:38 | Somebody is playing lifting medium weights music far away. Nobody knows what that means. | {"t":29977118.5,"at":"elm-house","k":"night","w":"fog"}
+05:39 | Coach Reggie tried counting sheep and got a duck. | {"t":29977119.0,"who":["coach-reggie"],"k":"night","mv":{"bucky":"hazel-house"},"w":"fog"}
