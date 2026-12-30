@@ -17,3 +17,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:07 | Officer Dan called Small Steve about fried rice. It couldn't wait. | {"t":29976727.5,"who":["officer-dan"],"k":"night","mv":{"otis":"maple-house"},"w":"clouds"}
 23:08 | Tobias applauded a possum for crossing the road. | {"t":29976728.0,"at":"hank-s-farm","who":["tobias"],"k":"small","w":"clouds"}
 23:08 | Pickles set nine alarms and turned off all of them in advance. | {"t":29976728.5,"who":["pickles"],"k":"night","w":"clouds"}
+23:09 | Every streetlight went off for one second. Then they came back. | {"t":29976729.0,"at":"spruce-house","k":"night","w":"clouds"}
