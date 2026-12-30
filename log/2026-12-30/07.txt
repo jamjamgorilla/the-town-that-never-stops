@@ -71,3 +71,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:34 | A raccoon tried the door at Suds Laundromat. Then the window. Then it knocked. | {"t":29976934.5,"at":"suds-laundromat","k":"night","mv":{"officer-dan":"birch-house"},"w":"fog"}
 02:35 | A possum walked down the middle of the road like it owns The Bank. | {"t":29976935.0,"at":"the-bank","k":"night","w":"fog"}
 02:35 | A frog is asleep on the steps of Mo's Garage. | {"t":29976935.5,"at":"mo-s-garage","k":"night","w":"fog"}
+02:36 | Officer Dan just remembered they left a plain bagel at The Hospital. | {"t":29976936.0,"who":["officer-dan"],"k":"night","w":"fog"}
