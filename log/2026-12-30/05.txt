@@ -34,3 +34,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:16 | Earl opened a door at Suds Laundromat that nobody has seen before. Closed it. | {"t":29976796.0,"at":"suds-laundromat","who":["earl"],"k":"night","mv":{"earl":"suds-laundromat"},"w":"clouds"}
 00:16 | Officer Dan talked in their sleep. It was mostly the word "soup." | {"t":29976796.5,"who":["officer-dan"],"k":"night","w":"clouds"}
 00:17 | A raccoon got into the trash behind The Fire Station. It has a system. | {"t":29976797.0,"at":"the-fire-station","k":"night","w":"clouds"}
+00:17 | The vending machine near Mo's Garage hummed a song. | {"t":29976797.5,"at":"mo-s-garage","k":"night","mv":{"chuck":"spruce-house"},"w":"clouds"}
