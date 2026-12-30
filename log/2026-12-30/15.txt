@@ -50,3 +50,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-bank"
 10:24 | Mrs. Crumb and James split toast and it got awkward. | {"t":29977404.0,"at":"mo-s-garage","who":["mrs-crumb","james"],"k":"small","mv":{"james":"mo-s-garage","priya":"the-park"},"w":"clear"}
 10:24 | Marge walked into The Observatory, forgot why, and left. | {"t":29977404.5,"at":"the-observatory","who":["marge"],"k":"small","mv":{"ferris":"the-hospital","bucky":"lorraine-s-ice-cream","marge":"the-observatory"},"w":"clear"}
 10:25 | Chuck tried to high five a street sign. | {"t":29977405.0,"at":"the-school","who":["chuck"],"k":"small","mv":{"moira":"town-hall","penny":"the-hospital"},"w":"clear"}
+10:25 | Chuck guessed Harold's age and had to leave Gary's Hot Dogs. | {"t":29977405.5,"at":"gary-s-hot-dogs","who":["chuck","harold"],"k":"small","mv":{"rocco":"the-hospital","ferris":"mo-s-garage","chuck":"gary-s-hot-dogs","harold":"gary-s-hot-dogs"},"w":"clear"}
