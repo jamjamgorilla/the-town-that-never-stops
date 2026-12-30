@@ -9,3 +9,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:03 | Earl paid a possum in cash. | {"t":29977083.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"fog"}
 05:04 | Gary feels damp and won't say why. | {"t":29977084.0,"at":"lorraine-s-ice-cream","who":["gary"],"k":"small","mv":{"coach-reggie":"birch-house"},"w":"fog"}
 05:04 | A car drove through town slowly, changed its mind, and drove back. | {"t":29977084.5,"at":"spruce-house","k":"night","w":"fog"}
+05:05 | Otis texted Wendell "you up?" by mistake. Wendell was up. | {"t":29977085.0,"who":["otis"],"k":"night","w":"fog"}
