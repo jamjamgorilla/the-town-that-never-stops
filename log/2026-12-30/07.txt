@@ -54,3 +54,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:26 | Theo and Lou had the same dream and will never find out. | {"t":29976926.0,"who":["theo"],"k":"night","w":"fog"}
 02:26 | Mrs. Crumb dreamed that the pigeons work for somebody. | {"t":29976926.5,"who":["mrs-crumb"],"k":"night","w":"fog"}
 02:27 | Earl walked past Lorraine's Ice Cream, nodded at nothing, and kept going. | {"t":29976927.0,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"fog"}
+02:27 | Officer Dan wrote a strong letter to a seagull. | {"t":29976927.5,"at":"the-park","who":["officer-dan"],"k":"small","mv":{"officer-dan":"the-park"},"w":"fog"}
