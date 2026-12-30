@@ -34,3 +34,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:16 | James spent an hour at Suds Laundromat and bought one screw. | {"t":29976736.0,"at":"suds-laundromat","who":["james"],"k":"small","mv":{"james":"suds-laundromat"},"w":"clouds"}
 23:16 | Gary talked in their sleep. It was mostly the word "soup." | {"t":29976736.5,"who":["gary"],"k":"night","w":"clouds"}
 23:17 | A leaf blew all the way from Duck Pond to somewhere better. | {"t":29976737.0,"at":"duck-pond","k":"night","w":"clouds"}
+23:17 | Stan had the same dream again: a very tall baby gave them a parade. | {"t":29976737.5,"who":["stan"],"k":"night","w":"clouds"}
