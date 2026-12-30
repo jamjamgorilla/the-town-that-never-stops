@@ -38,3 +38,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 15:18 | Stan skipped a rock at Duck Pond. It skipped back. | {"t":29977698.0,"at":"duck-pond","who":["stan"],"k":"small","mv":{"fern":"the-park","agnes":"the-hospital","stan":"duck-pond"},"w":"clear"}
 15:18 | James and Delphine carried a couch past The Library. Neither of them owns a couch. | {"t":29977698.5,"at":"the-library","who":["james","delphine"],"k":"small","mv":{"moira":"the-park","rocco":"mo-s-garage","james":"the-library","delphine":"the-library"},"w":"clear"}
 15:19 | Penny came to The Observatory dressed for a different event. | {"t":29977699.0,"at":"the-observatory","who":["penny"],"k":"small","mv":{"harold":"hank-s-farm","big-steve":"the-hospital"},"w":"clear"}
+15:19 | Walt sneezed so loud that Duck Pond went quiet. | {"t":29977699.5,"at":"duck-pond","who":["walt"],"k":"small","mv":{"penny":"the-bank","nurse-kim":"steve-s-bakery","walt":"duck-pond"},"w":"clear"}
