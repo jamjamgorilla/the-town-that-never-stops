@@ -114,3 +114,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:56 | A shopping cart rolled past The Bank on its own. | {"t":29976776.0,"at":"the-bank","k":"night","w":"clouds"}
 23:56 | Moira wrote down a dream. In the morning it'll just say "a cheese wheel." | {"t":29976776.5,"who":["moira"],"k":"night","w":"clouds"}
 23:57 | Fern woke up at the best part: a horse in a suit finally had their face. | {"t":29976777.0,"who":["fern"],"k":"night","w":"clouds"}
+23:57 | Earl ate cereal with orange juice on a bench and checked the time every ten seconds. | {"t":29976777.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clouds"}
