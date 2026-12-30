@@ -68,3 +68,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:33 | Earl is at The Observatory. The Observatory is closed. | {"t":29977053.0,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"fog"}
 04:33 | The wind moved a chair outside The Arcade. It looks better there. | {"t":29977053.5,"at":"the-arcade","k":"night","mv":{"moira":"walnut-house"},"w":"fog"}
 04:34 | The moon came out over The Hospital for exactly one minute. | {"t":29977054.0,"at":"the-hospital","k":"night","w":"fog"}
+04:34 | A car drove through town slowly, changed its mind, and drove back. | {"t":29977054.5,"at":"cedar-house","k":"night","w":"fog"}
