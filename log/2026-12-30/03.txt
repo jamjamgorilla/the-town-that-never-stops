@@ -93,3 +93,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 22:45 | Walt asked Gary's Hot Dogs for a menu and read it like a novel. | {"t":29976705.5,"at":"gary-s-hot-dogs","who":["walt"],"k":"small","mv":{"big-steve":"elm-house","walt":"gary-s-hot-dogs"},"w":"clouds"}
 22:46 | Gary gave a long speech about being somebody who sells hot dogs. | {"t":29976706.0,"at":"lorraine-s-ice-cream","who":["gary"],"k":"small","mv":{"gary":"lorraine-s-ice-cream"},"w":"clouds"}
 22:46 | Nurse Kim returned something to Mo's Garage that was never from Mo's Garage. | {"t":29976706.5,"at":"mo-s-garage","who":["nurse-kim"],"k":"small","mv":{"lorraine":"spruce-house","brenda":"hazel-house","nurse-kim":"mo-s-garage"},"w":"clouds"}
+22:47 | Nurse Kim caught Ferris talking to a goat about them. | {"t":29976707.0,"at":"the-hospital","who":["ferris","nurse-kim"],"k":"small","mv":{"wendell":"maple-house","ferris":"the-hospital","nurse-kim":"the-hospital"},"w":"clouds"}
