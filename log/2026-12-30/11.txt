@@ -93,3 +93,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:45 | Linda asked Gary's Hot Dogs for a menu and read it like a novel. | {"t":29977185.5,"at":"gary-s-hot-dogs","who":["linda"],"k":"small","mv":{"linda":"gary-s-hot-dogs"},"w":"fog"}
 06:46 | Walt gave a long speech about being somebody who fishes. | {"t":29977186.0,"at":"the-arcade","who":["walt"],"k":"small","mv":{"linda":"cedar-house"},"w":"fog"}
 06:46 | Roxy opened an umbrella indoors at Lorraine's Ice Cream. Everybody left. | {"t":29977186.5,"at":"lorraine-s-ice-cream","who":["roxy"],"k":"small","mv":{"roxy":"lorraine-s-ice-cream"},"w":"fog"}
+06:47 | Roxy entered the suspicious briefcase in a contest at Lorraine's Ice Cream. It came in third. | {"t":29977187.0,"at":"lorraine-s-ice-cream","who":["roxy"],"k":"small","w":"fog"}
