@@ -184,6 +184,28 @@ E|any|{a} crossed the street to avoid {b}. {b} also crossed the street. -1
 E|any|{a} wrote "{b} stinks" in the dust at {p}. -3
 E|any|{a} and {b} are having a loud conversation through {name2}. -1
 E|any|{a} and {b} made eye contact at {p}. A {animal} left the area. -1
+1|any|{a} is walking {food} on a leash. Nobody has said anything yet.
+1|any|{a} started a slow clap at {p}. It never got faster.
+1|any|{a} got lost in {p}, which has one room.
+1|any|{a} wrote a strong letter to a {animal}.
+1|any|{a} held a tiny funeral for {food}.
+1|any|{a} tried to pay at {p} with a really good story.
+1|any|{a} bowed after sitting down at {p}.
+1|any|{a} asked {p} if it does birthdays. It does not matter what {p} is.
+1|any|{a} lost a thumb war against themselves.
+1|any|{a} is walking backwards so the day lasts longer.
+1|any|{a} told a {animal} to act natural.
+1|any|{a} found a map, followed it, and ended up at {p} again.
+1|any|{a} put a sign outside {p} that just says "soon".
+1|any|{a} practiced their signature on a napkin and then autographed {p}.
+1|any|{a} yelled "I'm fine" from very far away.
+1|any|{a} is wearing two hats in case one gets tired.
+2|any|{a} challenged {b} to a walk-off. Neither of them knows what that is. +2
+2|any|{a} and {b} high fived and missed. They are both pretending it was planned. +2
+2|any|{a} told {b} a secret. {b} already told {a} that one. -1
+2|any|{a} and {b} agreed to meet at {p} and waited on opposite sides of it. -1
+2|any|{a} drew {b} as a {animal}. {b} wants a copy. +4
+2|any|{a} finished {b}'s sentence. It was the wrong sentence. -2
 """
 
 NIGHT = """
