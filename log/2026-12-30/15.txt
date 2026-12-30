@@ -106,3 +106,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-bank"
 10:52 | Roxy gave Otis a compliment by accident. | {"t":29977432.0,"at":"mo-s-garage","who":["roxy","otis"],"k":"small","mv":{"wendell":"the-bank","otis":"mo-s-garage"},"w":"clear"}
 10:52 | Chuck sat on a bench and told the bench everything. | {"t":29977432.5,"at":"the-fire-station","who":["chuck"],"k":"small","mv":{"moira":"hank-s-farm","bucky":"steve-s-bakery"},"w":"clear"}
 10:53 | Roxy counted the windows at Gary's Hot Dogs twice and got two answers. | {"t":29977433.0,"at":"gary-s-hot-dogs","who":["roxy"],"k":"small","mv":{"rocco":"lorraine-s-ice-cream","nurse-kim":"duck-pond","roxy":"gary-s-hot-dogs"},"w":"clear"}
+10:53 | Moira held a tiny funeral for spaghetti. | {"t":29977433.5,"at":"the-school","who":["moira"],"k":"small","mv":{"penny":"mo-s-garage","moira":"the-school"},"w":"clear"}
