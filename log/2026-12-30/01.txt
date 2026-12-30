@@ -54,3 +54,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","steve-s-
 20:52 | Priya did a cartwheel at Gary's Hot Dogs. Most of one. | {"t":29976592,"at":"gary-s-hot-dogs","who":["priya"],"k":"small","mv":{"juniper":"cedar-house","ferris":"the-observatory"},"w":"fog"}
 20:53 | Linda named a goose Susan. The goose did not agree to this. | {"t":29976593,"at":"steve-s-bakery","who":["linda"],"k":"small","mv":{"linda":"steve-s-bakery","big-steve":"birch-house"},"w":"fog"}
 20:54 | Earl asked Chuck "do I look important to you?" and Chuck said yes. | {"t":29976594,"at":"town-hall","who":["earl","chuck"],"k":"small","mv":{"juniper":"lorraine-s-ice-cream","big-steve":"hank-s-farm","chuck":"town-hall"},"w":"fog"}
+20:55 | Penny made a sandcastle at The Hospital. There's no sand there. | {"t":29976595,"at":"the-hospital","who":["penny"],"k":"small","mv":{"roxy":"birch-house","hank":"spruce-house","penny":"the-hospital"},"w":"fog"}
