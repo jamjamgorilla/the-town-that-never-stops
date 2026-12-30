@@ -2,3 +2,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","gary-s
 13:00 | Moira did a very slow lap around Gary's Hot Dogs. | {"t":29977560.0,"at":"gary-s-hot-dogs","who":["moira"],"k":"small","w":"clear"}
 13:00 | Fern asked what's good at Lorraine's Ice Cream. Everybody looked at the floor. | {"t":29977560.5,"at":"lorraine-s-ice-cream","who":["fern"],"k":"small","mv":{"moira":"lorraine-s-ice-cream","fern":"lorraine-s-ice-cream"},"w":"clear"}
 13:01 | Gladys caught Juniper talking to a turtle about them. | {"t":29977561.0,"at":"steve-s-bakery","who":["juniper","gladys"],"k":"small","mv":{"agnes":"steve-s-bakery","bucky":"steve-s-bakery","juniper":"steve-s-bakery","gladys":"steve-s-bakery"},"w":"clear"}
+13:01 | Claude yelled "I'm fine" from very far away. | {"t":29977561.5,"at":"hank-s-farm","who":["claude"],"k":"small","mv":{"big-steve":"gary-s-hot-dogs","fern":"gary-s-hot-dogs"},"w":"clear"}
