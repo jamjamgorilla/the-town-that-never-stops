@@ -3,3 +3,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:00 | Pickles is awake thinking about something they said in 2009. | {"t":29976900.5,"who":["pickles"],"k":"night","w":"clouds"}
 02:01 | Earl is carrying a ladder away from The Observatory. They arrived without one. | {"t":29976901.0,"at":"the-observatory","who":["earl"],"k":"night","mv":{"james":"birch-house","earl":"the-observatory"},"w":"clouds"}
 02:01 | Agnes rolled over and is now fully off the bed. | {"t":29976901.5,"who":["agnes"],"k":"night","w":"clouds"}
+02:02 | A shopping cart rolled past Mo's Garage on its own. | {"t":29976902.0,"at":"mo-s-garage","k":"night","w":"clouds"}
