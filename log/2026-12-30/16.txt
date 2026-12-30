@@ -74,3 +74,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","lorraine-
 11:36 | Roxy held the door at The Fire Station for eleven people and is now stuck there. | {"t":29977476.0,"at":"the-fire-station","who":["roxy"],"k":"small","mv":{"roxy":"the-fire-station","james":"steve-s-bakery"},"w":"clear"}
 11:36 | Harold tried on glasses that aren't theirs and saw everything. | {"t":29977476.5,"at":"gary-s-hot-dogs","who":["harold"],"k":"small","mv":{"wendell":"the-courthouse","james":"the-park","harold":"gary-s-hot-dogs"},"w":"clear"}
 11:37 | Doris is walking backwards so the day lasts longer. | {"t":29977477.0,"at":"steve-s-bakery","who":["doris"],"k":"small","mv":{"juniper":"the-fire-station","lou":"mo-s-garage"},"w":"clear"}
+11:37 | Linda ate ice cream in the rain standing up. | {"t":29977477.5,"at":"lorraine-s-ice-cream","who":["linda"],"k":"small","mv":{"priya":"duck-pond","chuck":"duck-pond"},"w":"clear"}
