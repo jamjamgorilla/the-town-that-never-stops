@@ -99,3 +99,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:48 | Somebody is playing juggling music far away. Nobody knows what that means. | {"t":29976768.5,"at":"birch-house","k":"night","w":"clouds"}
 23:49 | A seagull tried the door at Suds Laundromat. Then the window. Then it knocked. | {"t":29976769.0,"at":"suds-laundromat","k":"night","mv":{"lou":"willow-house"},"w":"clouds"}
 23:49 | Otis can't sleep and has sorted every sock by how hungry it looks. | {"t":29976769.5,"who":["otis"],"k":"night","w":"clouds"}
+23:50 | A possum looked at the moon for a long time. | {"t":29976770.0,"at":"spruce-house","k":"night","w":"clouds"}
