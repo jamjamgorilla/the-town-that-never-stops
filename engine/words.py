@@ -258,6 +258,23 @@ The moon came out over {p} for exactly one minute.
 # --- Stories: they play out over hours or days. Each step: shortest wait, longest wait (minutes), text, what changes ---
 # Changes: +N/-N friendship a-b, $aN money, fx=NAME, big, st=burned/open/closed, get/lose, marry, split, mayor, new, build, leave, mood words
 STORIES = {
+"statue": ["town",
+  "0|0|Somebody put a statue outside {p} overnight. It looks a little like {a}.|big",
+  "60|300|{a} says it's a coincidence and has started standing like that.|",
+  "60|400|{b} looked closer. The statue is made of {food}.|",
+  "100|600|A {animal} ate the statue's arm. {a} is taking it personally.|",
+  "100|600|The statue is gone. {a} still stands outside {p} sometimes, holding the pose.|big"],
+"hole": ["town",
+  "0|0|There's a hole outside {p}. It wasn't there yesterday.|",
+  "30|200|{a} dropped a coin in the hole and is still waiting for the sound.|",
+  "60|400|{b} yelled hello into the hole. The hole said it was busy.|big",
+  "100|600|{a} put a very small fence around the hole. The hole seems happy.|",
+  "100|700|The hole closed up. {b} left flowers.|big"],
+"recordtry": ["pair",
+  "0|0|{a} and {b} are trying to break the world record for standing at {p}.|+3",
+  "60|300|{b} sat down for a second. {a} is pretending not to have seen it.|",
+  "60|300|A {animal} has been standing at {p} longer than both of them.|",
+  "60|400|The {animal} broke the record. {a} and {b} carried it around on their shoulders.|+10 big fx=party"],
 "law": ["mayor",
   "0|0|Mayor {a} passed a new law: no {hobby} before noon.|at=Town Hall big",
   "30|200|{b} was caught {hobby} at 11:58.|",
