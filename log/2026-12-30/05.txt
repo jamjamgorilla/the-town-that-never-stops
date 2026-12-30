@@ -86,3 +86,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:42 | Claude is looking out the window at a squirrel. The squirrel is looking in. | {"t":29976822.0,"who":["claude"],"k":"night","w":"clouds"}
 00:42 | The vending machine near The Observatory hummed a song. | {"t":29976822.5,"at":"the-observatory","k":"night","w":"clouds"}
 00:43 | Somebody is playing bagpipes music far away. Nobody knows what that means. | {"t":29976823.0,"at":"birch-house","k":"night","w":"clouds"}
+00:43 | A leaf blew all the way from Duck Pond to somewhere better. | {"t":29976823.5,"at":"duck-pond","k":"night","w":"clouds"}
