@@ -92,3 +92,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","hank-s
 18:45 | Stan gave a long speech about being somebody who is a retired lifeguard. | {"t":29977905.0,"at":"the-park","who":["stan"],"k":"small","mv":{"stan":"the-park"},"w":"snow"}
 18:45 | Harold drew Mrs. Crumb as a goose. Mrs. Crumb wants a copy. | {"t":29977905.5,"at":"lorraine-s-ice-cream","who":["harold","mrs-crumb"],"k":"small","fx":"heart","mv":{"mrs-crumb":"lorraine-s-ice-cream","wendell":"steve-s-bakery"},"w":"snow"}
 18:46 | Pickles laughed at something from last week. | {"t":29977906.0,"at":"the-school","who":["pickles"],"k":"small","mv":{"otis":"lorraine-s-ice-cream","tobias":"steve-s-bakery","pickles":"the-school"},"w":"snow"}
+18:46 | Otis is still talking about the time the mayor did an impression of a road. | {"t":29977906.5,"at":"lorraine-s-ice-cream","who":["otis"],"k":"small","w":"snow"}
