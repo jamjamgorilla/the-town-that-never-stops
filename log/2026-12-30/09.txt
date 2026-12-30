@@ -59,3 +59,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:28 | Theo texted Doris "you up?" by mistake. Doris was up. | {"t":29977048.5,"who":["theo"],"k":"night","w":"fog"}
 04:29 | Walt is sleepwalking near The Park. Very polite about it. | {"t":29977049.0,"at":"the-park","who":["walt"],"k":"night","mv":{"walt":"the-park"},"w":"fog"}
 04:29 | A possum tried the door at Mo's Garage. Then the window. Then it knocked. | {"t":29977049.5,"at":"mo-s-garage","k":"night","w":"fog"}
+04:30 | Chuck talked in their sleep. It was mostly the word "soup." | {"t":29977050.0,"who":["chuck"],"k":"night","w":"fog"}
