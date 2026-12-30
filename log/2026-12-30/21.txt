@@ -53,3 +53,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","m
 16:25 | Ferris rang the little bell at The Fire Station and ran. | {"t":29977765.5,"at":"the-fire-station","who":["ferris"],"k":"small","mv":{"wendell":"the-bank","tobias":"the-park","ferris":"the-fire-station"},"w":"snow"}
 16:26 | Tobias asked The Park for the wifi password and got a life story. | {"t":29977766.0,"at":"the-park","who":["tobias"],"k":"small","mv":{"agnes":"the-fire-station"},"w":"snow"}
 16:26 | Lorraine told Beatrix a secret. Beatrix already told Lorraine that one. | {"t":29977766.5,"at":"the-school","who":["lorraine","beatrix"],"k":"small","mv":{"coach-reggie":"the-hospital","harold":"the-hospital","beatrix":"the-school"},"w":"snow"}
+16:27 | Stan lost a race against a paper bag. | {"t":29977767.0,"at":"the-library","who":["stan"],"k":"small","mv":{"linda":"the-fire-station","rocco":"the-park"},"w":"snow"}
