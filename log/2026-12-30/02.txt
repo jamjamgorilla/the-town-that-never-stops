@@ -34,3 +34,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","steve-s-b
 21:22 | Big Steve started a slow clap at The Park. It never got faster. | {"t":29976622.0,"at":"the-park","who":["big-steve"],"k":"small","mv":{"mo":"the-arcade","gladys":"the-arcade"},"w":"fog"}
 21:22 | Marge asked Ferris to describe The Library in one word. Ferris used nine. | {"t":29976622.5,"at":"the-library","who":["marge","ferris"],"k":"small","mv":{"otis":"hank-s-farm","juniper":"pine-house","marge":"the-library","ferris":"the-library"},"w":"fog"}
 21:23 | Mrs. Crumb and Harold raced to The Bank. A pigeon beat both. | {"t":29976623.0,"at":"the-bank","who":["mrs-crumb","harold"],"k":"small","mv":{"officer-dan":"the-observatory","linda":"the-park","harold":"the-bank"},"w":"fog"}
+21:23 | Gladys is wearing two hats in case one gets tired. | {"t":29976623.5,"at":"the-arcade","who":["gladys"],"k":"small","mv":{"big-steve":"maple-house"},"w":"fog"}
