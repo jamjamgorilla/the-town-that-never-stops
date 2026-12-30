@@ -107,3 +107,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:52 | The vending machine near Town Hall hummed a song. | {"t":29976772.5,"at":"town-hall","k":"night","w":"clouds"}
 23:53 | Ferris dreamed they were proud. Woke up suspicious. | {"t":29976773.0,"who":["ferris"],"k":"night","w":"clouds"}
 23:53 | Rocco turned the pillow over to the cold side. Best moment of the week. | {"t":29976773.5,"who":["rocco"],"k":"night","w":"clouds"}
+23:54 | Lou ate chili in the dark at 100 percent speed. | {"t":29976774.0,"who":["lou"],"k":"night","w":"clouds"}
