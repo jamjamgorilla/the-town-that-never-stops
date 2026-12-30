@@ -36,3 +36,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:17 | Earl shook hands with a frog. It looked official. | {"t":29976977.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"fog"}
 03:17 | Ferris and Walt raced to The Courthouse. A seagull beat both. | {"t":29976977.5,"at":"the-courthouse","who":["ferris","walt"],"k":"small","mv":{"ferris":"the-courthouse","walt":"the-courthouse"},"w":"fog"}
 03:18 | A cat looked at the moon for a long time. | {"t":29976978.0,"at":"cedar-house","k":"night","w":"fog"}
+03:18 | Juniper is asleep with one eye open. The other one is the problem. | {"t":29976978.5,"who":["juniper"],"k":"night","w":"fog"}
