@@ -28,3 +28,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:13 | Officer Dan keeps saying "long story short" and then telling all of it. | {"t":29977153.0,"at":"steve-s-bakery","who":["officer-dan"],"k":"small","mv":{"officer-dan":"steve-s-bakery"},"w":"fog"}
 06:13 | Harold challenged Mrs. Crumb to a walk-off. Neither of them knows what that is. | {"t":29977153.5,"at":"steve-s-bakery","who":["harold","mrs-crumb"],"k":"small","mv":{"harold":"steve-s-bakery","mrs-crumb":"steve-s-bakery"},"w":"fog"}
 06:14 | Nurse Kim and Hank agreed to meet at The Arcade and waited on opposite sides of it. | {"t":29977154.0,"at":"the-arcade","who":["nurse-kim","hank"],"k":"small","mv":{"nurse-kim":"the-arcade","hank":"the-arcade"},"w":"fog"}
+06:14 | Stan lost the cardboard robot somewhere near The Park. | {"t":29977154.5,"at":"the-park","who":["stan"],"k":"small","mv":{"bucky":"hazel-house"},"w":"fog"}
