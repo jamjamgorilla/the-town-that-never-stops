@@ -116,3 +116,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:57 | Somebody left the door at Steve's Bakery open. The frog is inside. | {"t":29977137.0,"at":"steve-s-bakery","k":"night","w":"fog"}
 05:57 | Fog rolled in around The Fire Station, stayed a bit, and left without buying anything. | {"t":29977137.5,"at":"the-fire-station","k":"night","w":"fog"}
 05:58 | A shopping cart rolled past The Bank on its own. | {"t":29977138.0,"at":"the-bank","k":"night","w":"fog"}
+05:58 | Rocco fell asleep with the TV on. The TV is watching Rocco now. | {"t":29977138.5,"who":["rocco"],"k":"night","w":"fog"}
