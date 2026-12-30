@@ -41,3 +41,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","lorrai
 09:19 | Dizzy applauded a seagull for crossing the road. | {"t":29977339.5,"at":"the-school","who":["dizzy"],"k":"small","mv":{"small-steve":"duck-pond","big-steve":"steve-s-bakery","dizzy":"the-school"},"w":"clear"}
 09:20 | Bucky is walking backwards so the day lasts longer. | {"t":29977340.0,"at":"duck-pond","who":["bucky"],"k":"small","mv":{"ferris":"duck-pond","agnes":"the-fire-station"},"w":"clear"}
 09:20 | Pickles finished Linda's sentence. It was the wrong sentence. | {"t":29977340.5,"at":"mo-s-garage","who":["pickles","linda"],"k":"small","mv":{"penny":"lorraine-s-ice-cream","lou":"mo-s-garage","pickles":"mo-s-garage","linda":"mo-s-garage"},"w":"clear"}
+09:21 | Stan got a phone call and just listened. For an hour. | {"t":29977341.0,"at":"steve-s-bakery","who":["stan"],"k":"small","mv":{"penny":"mo-s-garage","chuck":"suds-laundromat"},"w":"clear"}
