@@ -60,3 +60,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","gary-s
 13:29 | Wendell said "you too" when nobody had said anything. | {"t":29977589.0,"at":"duck-pond","who":["wendell"],"k":"small","mv":{"ferris":"gary-s-hot-dogs","big-steve":"lorraine-s-ice-cream"},"w":"clear"}
 13:29 | Dizzy sat across the border by accident. There will be talks. | {"t":29977589.5,"at":"suds-laundromat","who":["dizzy"],"k":"bench","mv":{"dizzy":"suds-laundromat"},"w":"clear"}
 13:30 | Moira is burying something at The Park and humming. | {"t":29977590.0,"at":"the-park","who":["moira"],"k":"small","mv":{"brenda":"lorraine-s-ice-cream","nurse-kim":"gary-s-hot-dogs","moira":"the-park"},"w":"clear"}
+13:30 | Harold told a raccoon to act natural. | {"t":29977590.5,"at":"the-park","who":["harold"],"k":"small","mv":{"fern":"steve-s-bakery","harold":"the-park"},"w":"clear"}
