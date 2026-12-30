@@ -45,3 +45,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:21 | The light at Hank's Farm flickered twice. Nobody was there to see it. | {"t":29976981.5,"at":"hank-s-farm","k":"night","w":"fog"}
 03:22 | Walt tried counting sheep and got a duck. | {"t":29976982.0,"who":["walt"],"k":"night","w":"fog"}
 03:22 | Pickles and Marge are both awake and don't know it. | {"t":29976982.5,"who":["pickles"],"k":"night","w":"fog"}
+03:23 | Ferris is winning an argument with Beatrix in the shower. | {"t":29976983.0,"who":["ferris"],"k":"night","w":"fog"}
