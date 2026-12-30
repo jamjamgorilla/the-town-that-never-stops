@@ -114,3 +114,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:56 | Earl waved up at the roof of Mo's Garage. Something waved back. | {"t":29976956.0,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"fog"}
 02:56 | Earl wrote something down, looked at Hank's Farm, and crossed it out. | {"t":29976956.5,"at":"hank-s-farm","who":["earl"],"k":"night","mv":{"earl":"hank-s-farm"},"w":"fog"}
 02:57 | Stan got up for water and stepped on something. The town heard about it. | {"t":29976957.0,"who":["stan"],"k":"night","w":"fog"}
+02:57 | Nurse Kim woke up, checked the fridge, and went back to bed disappointed. | {"t":29976957.5,"who":["nurse-kim"],"k":"night","w":"fog"}
