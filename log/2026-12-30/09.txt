@@ -40,3 +40,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:19 | Tobias raced a squirrel up a tree at Hank's Farm and is still up there. | {"t":29977039.0,"at":"hank-s-farm","who":["tobias"],"k":"small","mv":{"penny":"spruce-house","tobias":"hank-s-farm"},"w":"fog"}
 04:19 | Lorraine dreamed about a pickle. It dreamed back. | {"t":29977039.5,"who":["lorraine"],"k":"night","w":"fog"}
 04:20 | Wendell can't sleep and has sorted every sock by how nostalgic it looks. | {"t":29977040.0,"who":["wendell"],"k":"night","w":"fog"}
+04:20 | A cat looked at the moon for a long time. | {"t":29977040.5,"at":"elm-house","k":"night","w":"fog"}
