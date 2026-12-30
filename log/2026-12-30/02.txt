@@ -58,3 +58,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","steve-s-b
 21:34 | Big Steve is on a third plate of something at Steve's Bakery. Nobody knows what it is. | {"t":29976634.0,"at":"steve-s-bakery","who":["big-steve"],"k":"small","mv":{"lorraine":"lorraine-s-ice-cream","big-steve":"steve-s-bakery"},"w":"fog"}
 21:34 | Roxy is walking gas station sushi on a leash. Nobody has said anything yet. | {"t":29976634.5,"at":"mo-s-garage","who":["roxy"],"k":"small","mv":{"ferris":"the-observatory","rocco":"walnut-house"},"w":"fog"}
 21:35 | Chuck said "you too" when nobody had said anything. | {"t":29976635.0,"at":"town-hall","who":["chuck"],"k":"small","mv":{"mo":"gary-s-hot-dogs","otis":"hazel-house","chuck":"town-hall"},"w":"fog"}
+21:35 | Dizzy is wearing their shirt backwards. It's been hours. | {"t":29976635.5,"at":"town-hall","who":["dizzy"],"k":"small","mv":{"hank":"gary-s-hot-dogs","small-steve":"the-park","dizzy":"town-hall"},"w":"fog"}
