@@ -56,3 +56,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","hank-s
 18:27 | Beatrix and Brenda agreed to meet at Steve's Bakery and waited on opposite sides of it. | {"t":29977887.0,"at":"steve-s-bakery","who":["beatrix","brenda"],"k":"small","mv":{"big-steve":"steve-s-bakery","wendell":"lorraine-s-ice-cream"},"w":"snow"}
 18:27 | Gladys drew a picture of Penny. Penny asked why there's a tail. | {"t":29977887.5,"at":"lorraine-s-ice-cream","who":["gladys","penny"],"k":"small","mv":{"penny":"lorraine-s-ice-cream","bucky":"gary-s-hot-dogs"},"w":"snow"}
 18:28 | Nurse Kim is whispering to a parking meter. | {"t":29977888.0,"at":"suds-laundromat","who":["nurse-kim"],"k":"small","mv":{"fern":"gary-s-hot-dogs","penny":"steve-s-bakery"},"w":"snow"}
+18:28 | Lorraine keeps saying "long story short" and then telling all of it. | {"t":29977888.5,"at":"the-hospital","who":["lorraine"],"k":"small","mv":{"lorraine":"the-hospital"},"w":"snow"}
