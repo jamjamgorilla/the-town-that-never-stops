@@ -87,3 +87,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:42 | Claude is having a dream where their own elbow runs The Arcade. | {"t":29977002.5,"who":["claude"],"k":"night","w":"fog"}
 03:43 | Somebody left the door at Lorraine's Ice Cream open. The pigeon is inside. | {"t":29977003.0,"at":"lorraine-s-ice-cream","k":"night","w":"fog"}
 03:43 | Pickles can't sleep and has sorted every sock by how unwell it looks. | {"t":29977003.5,"who":["pickles"],"k":"night","w":"fog"}
+03:44 | Bucky woke up at the best part: a king with no kingdom finally asked for directions. | {"t":29977004.0,"who":["bucky"],"k":"night","w":"fog"}
