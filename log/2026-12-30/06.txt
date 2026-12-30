@@ -23,3 +23,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 01:10 | The vending machine near Hank's Farm hummed a song. | {"t":29976850.5,"at":"hank-s-farm","k":"night","w":"clouds"}
 01:11 | Mo checked if the door was locked. It was. It still is. Checking again. | {"t":29976851.0,"who":["mo"],"k":"night","w":"clouds"}
 01:11 | Claude can't sleep and has sorted every sock by how calm it looks. | {"t":29976851.5,"who":["claude"],"k":"night","w":"clouds"}
+01:12 | Every streetlight went off for one second. Then they came back. | {"t":29976852.0,"at":"birch-house","k":"night","w":"clouds"}
