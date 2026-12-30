@@ -60,3 +60,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","steve-s-b
 21:35 | Chuck said "you too" when nobody had said anything. | {"t":29976635.0,"at":"town-hall","who":["chuck"],"k":"small","mv":{"mo":"gary-s-hot-dogs","otis":"hazel-house","chuck":"town-hall"},"w":"fog"}
 21:35 | Dizzy is wearing their shirt backwards. It's been hours. | {"t":29976635.5,"at":"town-hall","who":["dizzy"],"k":"small","mv":{"hank":"gary-s-hot-dogs","small-steve":"the-park","dizzy":"town-hall"},"w":"fog"}
 21:36 | Hank taught Agnes a secret handshake. It takes four minutes. | {"t":29976636.0,"at":"the-library","who":["hank","agnes"],"k":"small","fx":"heart","mv":{"linda":"the-park","penny":"willow-house","hank":"the-library","agnes":"the-library"},"w":"fog"}
+21:36 | Marge fell in at Duck Pond and said it was on purpose. | {"t":29976636.5,"at":"duck-pond","who":["marge"],"k":"small","mv":{"otis":"spruce-house","big-steve":"gary-s-hot-dogs","marge":"duck-pond"},"w":"fog"}
