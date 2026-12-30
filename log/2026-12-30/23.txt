@@ -106,3 +106,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","hank-s
 18:52 | Fern fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29977912.0,"at":"duck-pond","who":["fern"],"k":"small","mv":{"pickles":"gary-s-hot-dogs","fern":"duck-pond"},"w":"snow"}
 18:52 | Otis saved Delphine a seat at Lorraine's Ice Cream. | {"t":29977912.5,"at":"lorraine-s-ice-cream","who":["otis","delphine"],"k":"small","mv":{"mrs-crumb":"gary-s-hot-dogs","penny":"lorraine-s-ice-cream","delphine":"lorraine-s-ice-cream"},"w":"snow"}
 18:53 | Chuck spent an hour at Suds Laundromat and bought one screw. | {"t":29977913.0,"at":"suds-laundromat","who":["chuck"],"k":"small","mv":{"chuck":"suds-laundromat"},"w":"snow"}
+18:53 | Earl said "watch this" at Duck Pond. Nobody was watching. | {"t":29977913.5,"at":"duck-pond","who":["earl"],"k":"small","mv":{"wendell":"gary-s-hot-dogs","moira":"lorraine-s-ice-cream"},"w":"snow"}
