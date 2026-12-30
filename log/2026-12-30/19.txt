@@ -41,3 +41,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","lorrai
 14:19 | Harold parked across three spaces. Harold does not have a car. | {"t":29977639.5,"at":"mo-s-garage","who":["harold"],"k":"small","mv":{"agnes":"mo-s-garage","coach-reggie":"suds-laundromat"},"w":"clear"}
 14:20 | Earl named a seagull Tiny. The seagull did not agree to this. | {"t":29977640.0,"at":"gary-s-hot-dogs","who":["earl"],"k":"small","mv":{"officer-dan":"mo-s-garage","james":"duck-pond"},"w":"clear"}
 14:20 | Priya has a new theory: the mayor is two kids in a coat. | {"t":29977640.5,"at":"the-courthouse","who":["priya"],"k":"small","mv":{"penny":"hank-s-farm","linda":"the-fire-station"},"w":"clear"}
+14:21 | Doris saved Small Steve a seat at Mo's Garage. | {"t":29977641.0,"at":"mo-s-garage","who":["doris","small-steve"],"k":"small","mv":{"rocco":"suds-laundromat","nurse-kim":"the-hospital","small-steve":"mo-s-garage"},"w":"clear"}
