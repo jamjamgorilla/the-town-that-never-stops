@@ -99,3 +99,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:48 | Gary and Coach Reggie are both awake and don't know it. | {"t":29977008.5,"who":["gary"],"k":"night","w":"fog"}
 03:49 | Otis turned the pillow over to the cold side. Best moment of the week. | {"t":29977009.0,"who":["otis"],"k":"night","w":"fog"}
 03:49 | Earl ate a hot dog with no bun on a bench and checked the time every ten seconds. | {"t":29977009.5,"at":"pine-house","who":["earl"],"k":"night","w":"fog"}
+03:50 | Claude is winning an argument with Roxy in the shower. | {"t":29977010.0,"who":["claude"],"k":"night","w":"fog"}
