@@ -88,3 +88,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:43 | Mo is winning an argument with Nurse Kim in the shower. | {"t":29976943.0,"who":["mo"],"k":"night","w":"fog"}
 02:43 | Lorraine and Earl are both awake and don't know it. | {"t":29976943.5,"who":["lorraine"],"k":"night","w":"fog"}
 02:44 | The wind moved a chair outside The Arcade. It looks better there. | {"t":29976944.0,"at":"the-arcade","k":"night","w":"fog"}
+02:44 | Theo rolled over and is now fully off the bed. | {"t":29976944.5,"who":["theo"],"k":"night","mv":{"mo":"cedar-house"},"w":"fog"}
