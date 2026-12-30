@@ -73,3 +73,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 15:35 | Hank asked Suds Laundromat if they had this in blue. It was a wall. | {"t":29977715.5,"at":"suds-laundromat","who":["hank"],"k":"small","mv":{"linda":"suds-laundromat","moira":"hank-s-farm","hank":"suds-laundromat"},"w":"clear"}
 15:36 | Harold is walking backwards so the day lasts longer. | {"t":29977716.0,"at":"steve-s-bakery","who":["harold"],"k":"small","mv":{"wendell":"gary-s-hot-dogs","chuck":"town-hall"},"w":"clear"}
 15:36 | Gary applauded a crow for crossing the road. | {"t":29977716.5,"at":"the-fire-station","who":["gary"],"k":"small","mv":{"priya":"gary-s-hot-dogs","lou":"hank-s-farm"},"w":"clear"}
+15:37 | Rocco and Chuck agreed to meet at The Fire Station and waited on opposite sides of it. | {"t":29977717.0,"at":"the-fire-station","who":["rocco","chuck"],"k":"small","mv":{"bucky":"steve-s-bakery","rocco":"the-fire-station","chuck":"the-fire-station"},"w":"clear"}
