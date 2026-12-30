@@ -17,3 +17,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:07 | Juniper set nine alarms and turned off all of them in advance. | {"t":29976787.5,"who":["juniper"],"k":"night","w":"clouds"}
 00:08 | Gary is winning an argument with Stan in the shower. | {"t":29976788.0,"who":["gary"],"k":"night","w":"clouds"}
 00:08 | A frog is asleep on the steps of The Park. | {"t":29976788.5,"at":"the-park","k":"night","w":"clouds"}
+00:09 | Every streetlight went off for one second. Then they came back. | {"t":29976789.0,"at":"maple-house","k":"night","w":"clouds"}
