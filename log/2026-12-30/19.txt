@@ -103,3 +103,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","lorrai
 14:50 | Agnes is a night baker, but not today, apparently. | {"t":29977670.5,"at":"the-arcade","who":["agnes"],"k":"small","mv":{"penny":"hank-s-farm","wendell":"the-bank"},"w":"clear"}
 14:51 | Hank ate chili standing up. | {"t":29977671.0,"at":"duck-pond","who":["hank"],"k":"small","mv":{"moira":"the-hospital","agnes":"gary-s-hot-dogs"},"w":"clear"}
 14:51 | Small Steve said "you too" when nobody had said anything. | {"t":29977671.5,"at":"the-park","who":["small-steve"],"k":"small","mv":{"brenda":"the-hospital","fern":"the-courthouse"},"w":"clear"}
+14:52 | Dizzy opened an umbrella indoors at The Park. Everybody left. | {"t":29977672.0,"at":"the-park","who":["dizzy"],"k":"small","mv":{"james":"the-bank","priya":"gary-s-hot-dogs","dizzy":"the-park"},"w":"clear"}
