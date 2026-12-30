@@ -111,3 +111,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 15:54 | Harold is trying to sell snow. | {"t":29977734.5,"at":"the-school","who":["harold"],"k":"small","mv":{"tobias":"the-bank","moira":"steve-s-bakery","harold":"the-school"},"w":"snow"}
 15:55 | Lou lost the pogo stick somewhere near Gary's Hot Dogs. | {"t":29977735.0,"at":"gary-s-hot-dogs","who":["lou"],"k":"small","mv":{"linda":"the-courthouse","coach-reggie":"gary-s-hot-dogs"},"w":"snow"}
 15:55 | James said "you too" when nobody had said anything. | {"t":29977735.5,"at":"mo-s-garage","who":["james"],"k":"small","mv":{"priya":"hank-s-farm","wendell":"the-bank"},"w":"snow"}
+15:56 | Doris put way too much salt on a baked potato and ate it out of pride. | {"t":29977736.0,"at":"gary-s-hot-dogs","who":["doris"],"k":"small","mv":{"chuck":"the-hospital","harold":"hank-s-farm","doris":"gary-s-hot-dogs"},"w":"snow"}
