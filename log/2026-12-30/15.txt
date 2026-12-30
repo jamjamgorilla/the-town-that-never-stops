@@ -112,3 +112,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-bank"
 10:55 | Juniper runs the library, but not today, apparently. | {"t":29977435.0,"at":"the-fire-station","who":["juniper"],"k":"small","mv":{"agnes":"the-courthouse","fern":"lorraine-s-ice-cream","juniper":"the-fire-station"},"w":"clear"}
 10:55 | Doris got recognized as "the one who is retired" and signed a napkin. | {"t":29977435.5,"at":"steve-s-bakery","who":["doris"],"k":"small","mv":{"coach-reggie":"the-courthouse"},"w":"clear"}
 10:56 | Mo asked Mrs. Crumb to hold the jar of buttons for "one second." It's been an hour. | {"t":29977436.0,"at":"mo-s-garage","who":["mo","mrs-crumb"],"k":"small","mv":{"bucky":"the-hospital","ferris":"suds-laundromat","mo":"mo-s-garage"},"w":"clear"}
+10:56 | Linda asked The Bank for the wifi password and got a life story. | {"t":29977436.5,"at":"the-bank","who":["linda"],"k":"small","mv":{"agnes":"duck-pond","penny":"the-school"},"w":"clear"}
