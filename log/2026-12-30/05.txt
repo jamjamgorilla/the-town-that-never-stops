@@ -93,3 +93,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:45 | Big Steve heard marbles outside and decided it was none of their business. | {"t":29976825.5,"who":["big-steve"],"k":"night","w":"clouds"}
 00:46 | Gary got up for water and stepped on something. The town heard about it. | {"t":29976826.0,"who":["gary"],"k":"night","w":"clouds"}
 00:46 | Agnes dreamed that a king with no kingdom ate the roof. | {"t":29976826.5,"who":["agnes"],"k":"night","w":"clouds"}
+00:47 | Marge pressed every button at Duck Pond. | {"t":29976827.0,"at":"duck-pond","who":["marge"],"k":"small","mv":{"marge":"duck-pond"},"w":"clouds"}
