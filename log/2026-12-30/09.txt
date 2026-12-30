@@ -85,3 +85,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:41 | Earl called Lorraine about egg salad. It couldn't wait. | {"t":29977061.5,"who":["earl"],"k":"night","w":"fog"}
 04:42 | Priya ate spaghetti in the dark at 100 percent speed. | {"t":29977062.0,"who":["priya"],"k":"night","mv":{"ferris":"walnut-house"},"w":"fog"}
 04:42 | A thud came from under The Hospital. | {"t":29977062.5,"at":"the-hospital","k":"night","w":"fog"}
+04:43 | A raccoon walked down the middle of the road like it owns The Hospital. | {"t":29977063.0,"at":"the-hospital","k":"night","w":"fog"}
