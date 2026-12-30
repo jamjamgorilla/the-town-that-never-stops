@@ -25,3 +25,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","lorrai
 09:11 | Coach Reggie borrowed ten bucks from Juniper and said the word "tomorrow." | {"t":29977331.5,"at":"the-bank","who":["coach-reggie","juniper"],"k":"small","mv":{"fern":"the-bank","juniper":"the-bank"},"w":"fog"}
 09:12 | Mo bought a metal detector at The Arcade. There was no plan. | {"t":29977332.0,"at":"the-arcade","who":["mo"],"k":"small","mv":{"otis":"town-hall","mo":"the-arcade"},"w":"clear"}
 09:12 | Mo pressed every button at The Arcade. | {"t":29977332.5,"at":"the-arcade","who":["mo"],"k":"small","mv":{"bucky":"gary-s-hot-dogs"},"w":"clear"}
+09:13 | Theo returned something to Mo's Garage that was never from Mo's Garage. | {"t":29977333.0,"at":"mo-s-garage","who":["theo"],"k":"small","mv":{"roxy":"lorraine-s-ice-cream","moira":"suds-laundromat","theo":"mo-s-garage"},"w":"clear"}
