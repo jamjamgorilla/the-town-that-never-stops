@@ -64,3 +64,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","lorrai
 14:31 | Beatrix ate seven pancakes and said it tasted like a Wednesday. | {"t":29977651.0,"at":"the-park","who":["beatrix"],"k":"small","mv":{"bucky":"gary-s-hot-dogs","juniper":"steve-s-bakery","beatrix":"the-park"},"w":"clear"}
 14:31 | Gladys sneezed so loud that The Courthouse went quiet. | {"t":29977651.5,"at":"the-courthouse","who":["gladys"],"k":"small","mv":{"small-steve":"lorraine-s-ice-cream","nurse-kim":"duck-pond"},"w":"clear"}
 14:32 | Earl laughed at something from last week. | {"t":29977652.0,"at":"the-library","who":["earl"],"k":"small","mv":{"moira":"the-courthouse","linda":"suds-laundromat","earl":"the-library"},"w":"clear"}
+14:32 | Claude drew a picture of Hank. Hank asked why there's a tail. | {"t":29977652.5,"at":"duck-pond","who":["claude","hank"],"k":"small","mv":{"coach-reggie":"mo-s-garage","linda":"duck-pond","hank":"duck-pond"},"w":"clear"}
