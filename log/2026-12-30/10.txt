@@ -22,3 +22,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:10 | Big Steve tried counting sheep and got a crow. | {"t":29977090.0,"who":["big-steve"],"k":"night","w":"fog"}
 05:10 | The vending machine near Gary's Hot Dogs hummed a song. | {"t":29977090.5,"at":"gary-s-hot-dogs","k":"night","w":"fog"}
 05:11 | Dizzy ate gas station sushi in the dark at 100 percent speed. | {"t":29977091.0,"who":["dizzy"],"k":"night","w":"fog"}
+05:11 | Theo had the same dream again: a king with no kingdom gave them a parade. | {"t":29977091.5,"who":["theo"],"k":"night","w":"fog"}
