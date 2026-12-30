@@ -9,3 +9,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:03 | Earl wrote something down, looked at The Hospital, and crossed it out. | {"t":29976723.5,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"clouds"}
 23:04 | The light at Duck Pond flickered twice. Nobody was there to see it. | {"t":29976724.0,"at":"duck-pond","k":"night","mv":{"penny":"spruce-house"},"w":"clouds"}
 23:04 | The wind moved a chair outside The Fire Station. It looks better there. | {"t":29976724.5,"at":"the-fire-station","k":"night","w":"clouds"}
+23:05 | Ferris woke up, checked the fridge, and went back to bed disappointed. | {"t":29976725.0,"who":["ferris"],"k":"night","w":"clouds"}
