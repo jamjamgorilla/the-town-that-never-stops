@@ -10,3 +10,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:04 | Gary feels damp and won't say why. | {"t":29977084.0,"at":"lorraine-s-ice-cream","who":["gary"],"k":"small","mv":{"coach-reggie":"birch-house"},"w":"fog"}
 05:04 | A car drove through town slowly, changed its mind, and drove back. | {"t":29977084.5,"at":"spruce-house","k":"night","w":"fog"}
 05:05 | Otis texted Wendell "you up?" by mistake. Wendell was up. | {"t":29977085.0,"who":["otis"],"k":"night","w":"fog"}
+05:05 | A duck tried the door at Duck Pond. Then the window. Then it knocked. | {"t":29977085.5,"at":"duck-pond","k":"night","w":"fog"}
