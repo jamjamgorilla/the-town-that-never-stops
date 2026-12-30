@@ -104,3 +104,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","m
 16:51 | Rocco said "watch this" at Mo's Garage. Nobody was watching. | {"t":29977791.0,"at":"mo-s-garage","who":["rocco"],"k":"small","mv":{"bucky":"the-hospital","chuck":"the-school"},"w":"snow"}
 16:51 | Bucky told a stranger "bees have meetings" and walked off. | {"t":29977791.5,"at":"the-hospital","who":["bucky"],"k":"small","mv":{"pickles":"the-hospital","chuck":"gary-s-hot-dogs"},"w":"snow"}
 16:52 | Marge asked Lorraine to hold the beanbag for "one second." It's been an hour. | {"t":29977792.0,"at":"hank-s-farm","who":["marge","lorraine"],"k":"small","mv":{"priya":"the-school","lorraine":"hank-s-farm"},"w":"snow"}
+16:52 | Theo bought Doris fried rice. Doris cried a little. | {"t":29977792.5,"at":"mo-s-garage","who":["theo","doris"],"k":"small","fx":"heart","mv":{"lou":"hank-s-farm","fern":"gary-s-hot-dogs","theo":"mo-s-garage","doris":"mo-s-garage"},"w":"snow"}
