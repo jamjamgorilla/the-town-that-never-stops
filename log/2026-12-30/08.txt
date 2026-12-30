@@ -66,3 +66,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:32 | Earl walked past Steve's Bakery, nodded at nothing, and kept going. | {"t":29976992.0,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"fog"}
 03:32 | Coach Reggie just remembered they left a bun with no hot dog at The Fire Station. | {"t":29976992.5,"who":["coach-reggie"],"k":"night","w":"fog"}
 03:33 | Every streetlight went off for one second. Then they came back. | {"t":29976993.0,"at":"birch-house","k":"night","w":"fog"}
+03:33 | Delphine and Wendell had the same dream and will never find out. | {"t":29976993.5,"who":["delphine"],"k":"night","w":"fog"}
