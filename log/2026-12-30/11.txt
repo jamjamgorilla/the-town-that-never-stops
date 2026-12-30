@@ -105,3 +105,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:51 | Small Steve is carrying one shoe. It isn't theirs. | {"t":29977191.5,"at":"the-observatory","who":["small-steve"],"k":"small","mv":{"small-steve":"the-observatory"},"w":"fog"}
 06:52 | Brenda is burying something at The Park and humming. | {"t":29977192.0,"at":"the-park","who":["brenda"],"k":"small","mv":{"lorraine":"spruce-house","brenda":"the-park"},"w":"fog"}
 06:52 | Beatrix is teaching Walt beatboxing. Walt is already better at it. | {"t":29977192.5,"at":"the-library","who":["beatrix","walt"],"k":"small","mv":{"walt":"the-library"},"w":"fog"}
+06:53 | Hank is whispering to a parking meter. | {"t":29977193.0,"at":"steve-s-bakery","who":["hank"],"k":"small","mv":{"hank":"steve-s-bakery"},"w":"fog"}
