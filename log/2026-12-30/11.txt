@@ -5,3 +5,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:01 | Beatrix caught a boot at Duck Pond. It fits. | {"t":29977141.5,"at":"duck-pond","who":["beatrix"],"k":"small","mv":{"beatrix":"duck-pond"},"w":"fog"}
 06:02 | Gladys told Gary a joke. Gary laughed before the ending. | {"t":29977142.0,"at":"the-school","who":["gladys","gary"],"k":"small","mv":{"gladys":"the-school","gary":"the-school"},"w":"fog"}
 06:02 | Mo held a tiny funeral for a pickle. | {"t":29977142.5,"at":"the-library","who":["mo"],"k":"small","mv":{"big-steve":"elm-house","mo":"the-library"},"w":"fog"}
+06:03 | Gary and Earl both think they invented nachos. | {"t":29977143.0,"at":"the-school","who":["gary","earl"],"k":"small","mv":{"rocco":"hazel-house","earl":"the-school"},"w":"fog"}
