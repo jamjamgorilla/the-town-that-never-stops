@@ -16,3 +16,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:07 | Penny started learning tap dancing. It is not going well. | {"t":29977027.0,"at":"the-bank","who":["penny"],"k":"small","mv":{"penny":"the-bank"},"w":"fog"}
 04:07 | A raccoon is asleep on the steps of Lorraine's Ice Cream. | {"t":29977027.5,"at":"lorraine-s-ice-cream","k":"night","w":"fog"}
 04:08 | Fog rolled in around The Bank, stayed a bit, and left without buying anything. | {"t":29977028.0,"at":"the-bank","k":"night","w":"fog"}
+04:08 | Earl shook hands with a squirrel. It looked official. | {"t":29977028.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"fog"}
