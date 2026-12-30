@@ -49,3 +49,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 22:23 | Claude told Stan that the clock tower runs on soup. Stan already knew. | {"t":29976683.5,"at":"town-hall","who":["claude","stan"],"k":"small","mv":{"stan":"town-hall"},"w":"clouds"}
 22:24 | Small Steve stared into Suds Laundromat's window, then realized people were inside. | {"t":29976684.0,"at":"suds-laundromat","who":["small-steve"],"k":"small","mv":{"moira":"walnut-house","small-steve":"suds-laundromat"},"w":"clouds"}
 22:24 | Lorraine filled out a form at The Courthouse about losing a form. | {"t":29976684.5,"at":"the-courthouse","who":["lorraine"],"k":"small","mv":{"lorraine":"the-courthouse"},"w":"clouds"}
+22:25 | Dizzy got into a staring contest with a crow. The crow won. | {"t":29976685.0,"at":"town-hall","who":["dizzy"],"k":"small","mv":{"gladys":"cedar-house","bucky":"hazel-house"},"w":"clouds"}
