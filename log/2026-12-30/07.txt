@@ -7,3 +7,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:02 | Two stray dogs had a meeting outside Suds Laundromat. | {"t":29976902.5,"at":"suds-laundromat","k":"night","w":"clouds"}
 02:03 | A cat is asleep on the steps of The Park. | {"t":29976903.0,"at":"the-park","k":"night","mv":{"otis":"maple-house"},"w":"clouds"}
 02:03 | Tobias got up for water and stepped on something. The town heard about it. | {"t":29976903.5,"who":["tobias"],"k":"night","w":"clouds"}
+02:04 | Theo wrote down a dream. In the morning it'll just say "a burrito the size of a boot." | {"t":29976904.0,"who":["theo"],"k":"night","w":"clouds"}
