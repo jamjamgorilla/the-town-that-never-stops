@@ -65,3 +65,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:31 | A goose walked down the middle of the road like it owns Mo's Garage. | {"t":29976811.5,"at":"mo-s-garage","k":"night","mv":{"fern":"elm-house"},"w":"clouds"}
 00:32 | Tobias fell asleep with the TV on. The TV is watching Tobias now. | {"t":29976812.0,"who":["tobias"],"k":"night","w":"clouds"}
 00:32 | Moira checked if the door was locked. It was. It still is. Checking again. | {"t":29976812.5,"who":["moira"],"k":"night","w":"clouds"}
+00:33 | Bucky is winning an argument with Wendell in the shower. | {"t":29976813.0,"who":["bucky"],"k":"night","w":"clouds"}
