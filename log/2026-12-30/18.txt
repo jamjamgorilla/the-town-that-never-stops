@@ -24,3 +24,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","gary-s
 13:11 | James laughed at something from last week. | {"t":29977571.0,"at":"the-library","who":["james"],"k":"small","mv":{"james":"the-library"},"w":"clear"}
 13:11 | Delphine asked The Observatory if it does birthdays. It does not matter what The Observatory is. | {"t":29977571.5,"at":"the-observatory","who":["delphine"],"k":"small","mv":{"brenda":"gary-s-hot-dogs","delphine":"the-observatory"},"w":"clear"}
 13:12 | Big Steve beat Marge at rock paper scissors, nine to nothing. | {"t":29977572.0,"at":"steve-s-bakery","who":["big-steve","marge"],"k":"small","mv":{"marge":"steve-s-bakery"},"w":"clear"}
+13:12 | Beatrix had a picnic alone at The Park. A squirrel made it two. | {"t":29977572.5,"at":"the-park","who":["beatrix"],"k":"small","mv":{"ferris":"steve-s-bakery","moira":"lorraine-s-ice-cream","beatrix":"the-park"},"w":"clear"}
