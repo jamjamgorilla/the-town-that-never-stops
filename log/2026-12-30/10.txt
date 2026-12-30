@@ -72,3 +72,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:35 | Chuck is asleep with one eye open. The other one is the problem. | {"t":29977115.0,"who":["chuck"],"k":"night","w":"fog"}
 05:35 | Otis is winning an argument with Pickles in the shower. | {"t":29977115.5,"who":["otis"],"k":"night","w":"fog"}
 05:36 | The wind moved a chair outside The Park. It looks better there. | {"t":29977116.0,"at":"the-park","k":"night","w":"fog"}
+05:36 | Coach Reggie is practicing juggling in the dark. The neighbors know. | {"t":29977116.5,"who":["coach-reggie"],"k":"night","w":"fog"}
