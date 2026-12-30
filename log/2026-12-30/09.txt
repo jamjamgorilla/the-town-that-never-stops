@@ -12,3 +12,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:05 | Every streetlight went off for one second. Then they came back. | {"t":29977025.0,"at":"willow-house","k":"night","w":"fog"}
 04:05 | Marge set nine alarms and turned off all of them in advance. | {"t":29977025.5,"who":["marge"],"k":"night","w":"fog"}
 04:06 | James is snoring. Marge can hear it from across town. | {"t":29977026.0,"who":["james"],"k":"night","w":"fog"}
+04:06 | Earl is at The School. The School is closed. | {"t":29977026.5,"at":"the-school","who":["earl"],"k":"night","mv":{"earl":"the-school"},"w":"fog"}
