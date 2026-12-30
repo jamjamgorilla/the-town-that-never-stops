@@ -28,3 +28,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","hank-s
 18:13 | Fern is still talking about the time a goose ran The Arcade. | {"t":29977873.0,"at":"gary-s-hot-dogs","who":["fern"],"k":"small","mv":{"rocco":"steve-s-bakery","penny":"lorraine-s-ice-cream"},"w":"snow"}
 18:13 | Chuck is wearing two hats in case one gets tired. | {"t":29977873.5,"at":"the-hospital","who":["chuck"],"k":"small","mv":{"harold":"steve-s-bakery"},"w":"snow"}
 18:14 | Theo said "you too" when nobody had said anything. | {"t":29977874.0,"at":"lorraine-s-ice-cream","who":["theo"],"k":"small","mv":{"fern":"lorraine-s-ice-cream"},"w":"snow"}
+18:14 | Claude got stuck in a chair at The Hospital and acted like it was on purpose. | {"t":29977874.5,"at":"the-hospital","who":["claude"],"k":"small","mv":{"chuck":"lorraine-s-ice-cream","mrs-crumb":"gary-s-hot-dogs","claude":"the-hospital"},"w":"snow"}
