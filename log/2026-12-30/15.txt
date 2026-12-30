@@ -19,3 +19,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-bank"
 10:08 | Hank looked at Hank's Farm for a while and felt damp. | {"t":29977388.5,"at":"hank-s-farm","who":["hank"],"k":"small","mv":{"hank":"hank-s-farm","roxy":"suds-laundromat"},"w":"clear"}
 10:09 | James got banned from The Library, apologized, and got un-banned. | {"t":29977389.0,"at":"the-library","who":["james"],"k":"small","mv":{"wendell":"mo-s-garage","priya":"town-hall","james":"the-library"},"w":"clear"}
 10:09 | Walt set a record at The Observatory. Nobody was keeping records. | {"t":29977389.5,"at":"the-observatory","who":["walt"],"k":"small","mv":{"rocco":"town-hall","pickles":"the-park","walt":"the-observatory"},"w":"clear"}
+10:10 | Agnes has decided to only walk in straight lines today. | {"t":29977390.0,"at":"the-observatory","who":["agnes"],"k":"small","mv":{"priya":"mo-s-garage","agnes":"the-observatory"},"w":"clear"}
