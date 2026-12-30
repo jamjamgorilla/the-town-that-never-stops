@@ -63,3 +63,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","lorrai
 09:30 | Linda rang the little bell at The School and ran. | {"t":29977350.5,"at":"the-school","who":["linda"],"k":"small","mv":{"fern":"the-school","agnes":"the-fire-station"},"w":"clear"}
 09:31 | Dizzy spent an hour at Suds Laundromat and bought one screw. | {"t":29977351.0,"at":"suds-laundromat","who":["dizzy"],"k":"small","mv":{"pickles":"town-hall","otis":"gary-s-hot-dogs","dizzy":"suds-laundromat"},"w":"clear"}
 09:31 | Earl got into a staring contest with a goose. The goose won. | {"t":29977351.5,"at":"the-bank","who":["earl"],"k":"small","mv":{"officer-dan":"mo-s-garage","juniper":"mo-s-garage"},"w":"clear"}
+09:32 | Hank guessed Doris's age and had to leave Steve's Bakery. | {"t":29977352.0,"at":"steve-s-bakery","who":["hank","doris"],"k":"small","mv":{"chuck":"lorraine-s-ice-cream","ferris":"the-fire-station","doris":"steve-s-bakery"},"w":"clear"}
