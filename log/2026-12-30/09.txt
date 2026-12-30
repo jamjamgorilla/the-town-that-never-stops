@@ -102,3 +102,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:50 | A cat looked at the moon for a long time. | {"t":29977070.0,"at":"maple-house","k":"night","w":"fog"}
 04:50 | Officer Dan just remembered they left ice cream in the rain at Duck Pond. | {"t":29977070.5,"who":["officer-dan"],"k":"night","w":"fog"}
 04:51 | Every streetlight went off for one second. Then they came back. | {"t":29977071.0,"at":"willow-house","k":"night","w":"fog"}
+04:51 | Agnes and Brenda are both awake and don't know it. | {"t":29977071.5,"who":["agnes"],"k":"night","w":"fog"}
