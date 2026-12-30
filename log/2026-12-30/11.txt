@@ -87,3 +87,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:42 | Bucky asked Mo for help. Mo said "it was already like that." | {"t":29977182.5,"at":"lorraine-s-ice-cream","who":["mo","bucky"],"k":"small","mv":{"moira":"walnut-house","mo":"lorraine-s-ice-cream","bucky":"lorraine-s-ice-cream"},"w":"fog"}
 06:43 | Walt found a dollar outside The Arcade and bragged about it. | {"t":29977183.0,"at":"the-arcade","who":["walt"],"k":"small","w":"fog"}
 06:43 | Doris wrote a strong letter to a squirrel. | {"t":29977183.5,"at":"the-park","who":["doris"],"k":"small","w":"fog"}
+06:44 | Gladys is telling people that somebody is hiding a pony. | {"t":29977184.0,"at":"the-observatory","who":["gladys"],"k":"small","mv":{"chuck":"spruce-house","gladys":"the-observatory"},"w":"fog"}
