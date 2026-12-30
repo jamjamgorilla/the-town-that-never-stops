@@ -73,3 +73,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-bank"
 10:35 | Tobias waved at a mannequin at The Bank and waited for an answer. | {"t":29977415.5,"at":"the-bank","who":["tobias"],"k":"small","mv":{"otis":"gary-s-hot-dogs","small-steve":"duck-pond"},"w":"clear"}
 10:36 | Priya told Dizzy a joke. Dizzy laughed before the ending. | {"t":29977416.0,"at":"the-school","who":["priya","dizzy"],"k":"small","mv":{"linda":"hank-s-farm","brenda":"the-bank","dizzy":"the-school"},"w":"clear"}
 10:36 | Lorraine tipped Gary's Hot Dogs in buttons. | {"t":29977416.5,"at":"gary-s-hot-dogs","who":["lorraine"],"k":"small","mv":{"moira":"the-school","rocco":"lorraine-s-ice-cream"},"w":"clear"}
+10:37 | Pickles and Claude argued about whether soup counts as a meal. | {"t":29977417.0,"at":"duck-pond","who":["pickles","claude"],"k":"small","mv":{"chuck":"the-hospital","moira":"the-park","claude":"duck-pond"},"w":"clear"}
