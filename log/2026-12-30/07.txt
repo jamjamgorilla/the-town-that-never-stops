@@ -92,3 +92,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:45 | James is having a dream where an owl named Greg runs The Hospital. | {"t":29976945.0,"who":["james"],"k":"night","w":"fog"}
 02:45 | A leaf blew all the way from The Hospital to somewhere better. | {"t":29976945.5,"at":"the-hospital","k":"night","w":"fog"}
 02:46 | Earl is carrying a ladder away from Suds Laundromat. They arrived without one. | {"t":29976946.0,"at":"suds-laundromat","who":["earl"],"k":"night","mv":{"earl":"suds-laundromat"},"w":"fog"}
+02:46 | Fern thanked Theo for something somebody else did. Theo took it. | {"t":29976946.5,"at":"the-school","who":["fern","theo"],"k":"small","mv":{"fern":"the-school","theo":"the-school"},"w":"fog"}
