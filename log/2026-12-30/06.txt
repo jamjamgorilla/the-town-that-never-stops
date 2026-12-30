@@ -30,3 +30,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 01:14 | Agnes is snoring. Bucky can hear it from across town. | {"t":29976854.0,"who":["agnes"],"k":"night","w":"clouds"}
 01:14 | Earl said "not yet" to Lorraine's Ice Cream and left. | {"t":29976854.5,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"clouds"}
 01:15 | Roxy sat up, said "a wet sock teaches twice", and went back to sleep. | {"t":29976855.0,"who":["roxy"],"k":"night","w":"clouds"}
+01:15 | Nurse Kim is practicing knitting in the dark. The neighbors know. | {"t":29976855.5,"who":["nurse-kim"],"k":"night","w":"clouds"}
