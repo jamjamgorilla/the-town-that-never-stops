@@ -75,3 +75,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 01:36 | Dizzy rolled over and is now fully off the bed. | {"t":29976876.5,"who":["dizzy"],"k":"night","w":"clouds"}
 01:37 | Nurse Kim is a nurse, but not today, apparently. | {"t":29976877.0,"at":"the-observatory","who":["nurse-kim"],"k":"small","mv":{"nurse-kim":"the-observatory"},"w":"clouds"}
 01:37 | Earl opened a door at Mo's Garage that nobody has seen before. Closed it. | {"t":29976877.5,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"clouds"}
+01:38 | A squirrel is asleep on the steps of Hank's Farm. | {"t":29976878.0,"at":"hank-s-farm","k":"night","w":"clouds"}
