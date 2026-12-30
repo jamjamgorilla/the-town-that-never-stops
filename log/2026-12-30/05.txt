@@ -13,3 +13,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:05 | Earl wrote something down, looked at Gary's Hot Dogs, and crossed it out. | {"t":29976785.5,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"clouds"}
 00:06 | Juniper is looking out the window at a duck. The duck is looking in. | {"t":29976786.0,"who":["juniper"],"k":"night","w":"clouds"}
 00:06 | Gary sat up, said "never trust a quiet goose", and went back to sleep. | {"t":29976786.5,"who":["gary"],"k":"night","w":"clouds"}
+00:07 | A leaf blew all the way from The Observatory to somewhere better. | {"t":29976787.0,"at":"the-observatory","k":"night","w":"clouds"}
