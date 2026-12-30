@@ -98,3 +98,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","hank-s
 18:48 | Agnes parked across three spaces. Agnes does not have a car. | {"t":29977908.0,"at":"lorraine-s-ice-cream","who":["agnes"],"k":"small","mv":{"bucky":"gary-s-hot-dogs","agnes":"lorraine-s-ice-cream"},"w":"snow"}
 18:48 | Wendell told a stranger "every door is a maybe" and walked off. | {"t":29977908.5,"at":"steve-s-bakery","who":["wendell"],"k":"small","mv":{"tobias":"gary-s-hot-dogs"},"w":"snow"}
 18:49 | Juniper said "you too" when nobody had said anything. | {"t":29977909.0,"at":"steve-s-bakery","who":["juniper"],"k":"small","mv":{"moira":"steve-s-bakery"},"w":"snow"}
+18:49 | Moira pushed a door that says pull. Then again. | {"t":29977909.5,"at":"steve-s-bakery","who":["moira"],"k":"small","mv":{"brenda":"lorraine-s-ice-cream"},"w":"snow"}
