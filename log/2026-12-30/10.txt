@@ -51,3 +51,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:24 | Fog rolled in around Town Hall, stayed a bit, and left without buying anything. | {"t":29977104.5,"at":"town-hall","k":"night","w":"fog"}
 05:25 | Harold dreamed they were hopeful. Woke up hungry. | {"t":29977105.0,"who":["harold"],"k":"night","w":"fog"}
 05:25 | Beatrix rolled over and is now fully off the bed. | {"t":29977105.5,"who":["beatrix"],"k":"night","w":"fog"}
+05:26 | The sign at Gary's Hot Dogs buzzed, said "PEN", and went dark. | {"t":29977106.0,"at":"gary-s-hot-dogs","k":"night","w":"fog"}
