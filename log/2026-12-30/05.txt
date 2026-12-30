@@ -106,3 +106,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:52 | Ferris is practicing parkour in the dark. The neighbors know. | {"t":29976832.0,"who":["ferris"],"k":"night","w":"clouds"}
 00:52 | A turtle is asleep on the steps of The Arcade. | {"t":29976832.5,"at":"the-arcade","k":"night","w":"clouds"}
 00:53 | Earl ate a whole onion on a bench and checked the time every ten seconds. | {"t":29976833.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clouds"}
+00:53 | Small Steve tried counting sheep and got a possum. | {"t":29976833.5,"who":["small-steve"],"k":"night","mv":{"priya":"elm-house"},"w":"clouds"}
