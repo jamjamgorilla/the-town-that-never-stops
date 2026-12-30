@@ -91,3 +91,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:44 | Moira dreamed that their own elbow was the mayor. | {"t":29977124.5,"who":["moira"],"k":"night","w":"fog"}
 05:45 | A crow walked down the middle of the road like it owns The Courthouse. | {"t":29977125.0,"at":"the-courthouse","k":"night","w":"fog"}
 05:45 | Nurse Kim ate a bun with no hot dog in the dark at 100 percent speed. | {"t":29977125.5,"who":["nurse-kim"],"k":"night","w":"fog"}
+05:46 | A turtle got into the trash behind The Courthouse. It has a system. | {"t":29977126.0,"at":"the-courthouse","k":"night","w":"fog"}
