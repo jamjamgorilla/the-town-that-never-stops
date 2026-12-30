@@ -32,3 +32,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:15 | Claude is having a dream where a polite shark runs The Bank. | {"t":29977035.0,"who":["claude"],"k":"night","mv":{"roxy":"hazel-house"},"w":"fog"}
 04:15 | Earl ate nachos on a bench and checked the time every ten seconds. | {"t":29977035.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"fog"}
 04:16 | Gladys called Small Steve about a whole onion. It couldn't wait. | {"t":29977036.0,"who":["gladys"],"k":"night","w":"fog"}
+04:16 | Rocco is looking out the window at a goose. The goose is looking in. | {"t":29977036.5,"who":["rocco"],"k":"night","w":"fog"}
