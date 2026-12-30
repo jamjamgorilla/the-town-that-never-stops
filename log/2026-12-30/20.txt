@@ -70,3 +70,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 15:34 | Priya caught Earl talking to a goat about them. | {"t":29977714.0,"at":"town-hall","who":["earl","priya"],"k":"small","mv":{"priya":"town-hall","chuck":"hank-s-farm"},"w":"clear"}
 15:34 | Dizzy took the long way to Duck Pond and is proud of it. | {"t":29977714.5,"at":"duck-pond","who":["dizzy"],"k":"small","mv":{"otis":"hank-s-farm","pickles":"hank-s-farm"},"w":"clear"}
 15:35 | Chuck told James "we need to talk", then forgot about what. | {"t":29977715.0,"at":"hank-s-farm","who":["chuck","james"],"k":"small","mv":{"rocco":"hank-s-farm","james":"hank-s-farm"},"w":"clear"}
+15:35 | Hank asked Suds Laundromat if they had this in blue. It was a wall. | {"t":29977715.5,"at":"suds-laundromat","who":["hank"],"k":"small","mv":{"linda":"suds-laundromat","moira":"hank-s-farm","hank":"suds-laundromat"},"w":"clear"}
