@@ -99,3 +99,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","gary-s
 13:48 | Lorraine held a tiny funeral for a baked potato. | {"t":29977608.5,"at":"gary-s-hot-dogs","who":["lorraine"],"k":"small","w":"clear"}
 13:49 | Theo yelled "I'm fine" from very far away. | {"t":29977609.0,"at":"the-fire-station","who":["theo"],"k":"small","mv":{"otis":"gary-s-hot-dogs"},"w":"clear"}
 13:49 | Beatrix gave a long speech about being somebody who is a scientist. | {"t":29977609.5,"at":"the-observatory","who":["beatrix"],"k":"small","mv":{"coach-reggie":"gary-s-hot-dogs","beatrix":"the-observatory"},"w":"clear"}
+13:50 | Small Steve taught Officer Dan a secret handshake. It takes four minutes. | {"t":29977610.0,"at":"mo-s-garage","who":["small-steve","officer-dan"],"k":"small","fx":"heart","mv":{"officer-dan":"mo-s-garage"},"w":"clear"}
