@@ -49,3 +49,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:23 | A stray dog looked at the moon for a long time. | {"t":29976743.5,"at":"willow-house","k":"night","w":"clouds"}
 23:24 | A squirrel got into the trash behind Steve's Bakery. It has a system. | {"t":29976744.0,"at":"steve-s-bakery","k":"night","w":"clouds"}
 23:24 | Somebody is playing stand-up comedy music far away. Nobody knows what that means. | {"t":29976744.5,"at":"spruce-house","k":"night","w":"clouds"}
+23:25 | Somebody left the door at The Library open. The goat is inside. | {"t":29976745.0,"at":"the-library","k":"night","w":"clouds"}
