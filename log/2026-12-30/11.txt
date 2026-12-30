@@ -77,3 +77,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:37 | Ferris ate waffles and said it tasted like a Wednesday. | {"t":29977177.5,"at":"mo-s-garage","who":["ferris"],"k":"small","mv":{"officer-dan":"birch-house","coach-reggie":"birch-house","ferris":"mo-s-garage"},"w":"fog"}
 06:38 | Theo pressed every button at The Arcade. | {"t":29977178.0,"at":"the-arcade","who":["theo"],"k":"small","mv":{"penny":"spruce-house"},"w":"fog"}
 06:38 | Gladys got into a staring contest with a duck. The duck won. | {"t":29977178.5,"at":"the-library","who":["gladys"],"k":"small","mv":{"nurse-kim":"maple-house","gladys":"the-library"},"w":"fog"}
+06:39 | James is walking gas station sushi on a leash. Nobody has said anything yet. | {"t":29977179.0,"at":"the-park","who":["james"],"k":"small","mv":{"james":"the-park"},"w":"fog"}
