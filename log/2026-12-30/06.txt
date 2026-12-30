@@ -34,3 +34,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 01:16 | Priya and Officer Dan did the thing where you both step the same way. Six times. | {"t":29976856.0,"at":"the-courthouse","who":["priya","officer-dan"],"k":"small","mv":{"priya":"the-courthouse","officer-dan":"the-courthouse"},"w":"clouds"}
 01:16 | A frog got into the trash behind The School. It has a system. | {"t":29976856.5,"at":"the-school","k":"night","w":"clouds"}
 01:17 | Juniper woke up, checked the fridge, and went back to bed disappointed. | {"t":29976857.0,"who":["juniper"],"k":"night","w":"clouds"}
+01:17 | Earl walked past The Fire Station, nodded at nothing, and kept going. | {"t":29976857.5,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"clouds"}
