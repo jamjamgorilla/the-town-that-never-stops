@@ -98,3 +98,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:48 | Earl is carrying a ladder away from Duck Pond. They arrived without one. | {"t":29976828.0,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"clouds"}
 00:48 | A stray dog got into the trash behind Suds Laundromat. It has a system. | {"t":29976828.5,"at":"suds-laundromat","k":"night","w":"clouds"}
 00:49 | Pickles sneezed so loud that Steve's Bakery went quiet. | {"t":29976829.0,"at":"steve-s-bakery","who":["pickles"],"k":"small","mv":{"pickles":"steve-s-bakery"},"w":"clouds"}
+00:49 | Officer Dan is snoring. Earl can hear it from across town. | {"t":29976829.5,"who":["officer-dan"],"k":"night","w":"clouds"}
