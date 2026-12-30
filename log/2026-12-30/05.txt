@@ -10,3 +10,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:04 | Pickles dreamed that an owl named Greg won an argument. | {"t":29976784.0,"who":["pickles"],"k":"night","w":"clouds"}
 00:04 | Theo is asleep with one eye open. The other one is the problem. | {"t":29976784.5,"who":["theo"],"k":"night","w":"clouds"}
 00:05 | Earl is at Lorraine's Ice Cream. Lorraine's Ice Cream is closed. | {"t":29976785.0,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"clouds"}
+00:05 | Earl wrote something down, looked at Gary's Hot Dogs, and crossed it out. | {"t":29976785.5,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"clouds"}
