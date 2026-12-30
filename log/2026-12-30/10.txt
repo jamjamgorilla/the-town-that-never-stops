@@ -45,3 +45,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:21 | Beatrix dreamed about cold pizza. It dreamed back. | {"t":29977101.5,"who":["beatrix"],"k":"night","w":"fog"}
 05:22 | Harold is snoring. Pickles can hear it from across town. | {"t":29977102.0,"who":["harold"],"k":"night","w":"fog"}
 05:22 | The light at Duck Pond flickered twice. Nobody was there to see it. | {"t":29977102.5,"at":"duck-pond","k":"night","w":"fog"}
+05:23 | Officer Dan fell asleep with the TV on. The TV is watching Officer Dan now. | {"t":29977103.0,"who":["officer-dan"],"k":"night","w":"fog"}
