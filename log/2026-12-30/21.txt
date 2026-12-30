@@ -79,3 +79,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","m
 16:38 | Otis pressed every button at Lorraine's Ice Cream. | {"t":29977778.5,"at":"lorraine-s-ice-cream","who":["otis"],"k":"small","mv":{"otis":"lorraine-s-ice-cream","fern":"the-bank"},"w":"snow"}
 16:39 | Nurse Kim pushed a door that says pull. Then again. | {"t":29977779.0,"at":"the-courthouse","who":["nurse-kim"],"k":"small","mv":{"juniper":"duck-pond"},"w":"snow"}
 16:39 | Ferris asked The Library for a refund on a good time. | {"t":29977779.5,"at":"the-library","who":["ferris"],"k":"small","mv":{"nurse-kim":"lorraine-s-ice-cream","lou":"lorraine-s-ice-cream","ferris":"the-library"},"w":"snow"}
+16:40 | Coach Reggie got banned from The Observatory, apologized, and got un-banned. | {"t":29977780.0,"at":"the-observatory","who":["coach-reggie"],"k":"small","mv":{"bucky":"the-bank","harold":"the-hospital","coach-reggie":"the-observatory"},"w":"snow"}
