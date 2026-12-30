@@ -52,3 +52,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","lorraine-
 11:25 | Wendell asked Penny "do I look hopeful to you?" and Penny said yes. | {"t":29977465.0,"at":"the-school","who":["wendell","penny"],"k":"small","mv":{"james":"the-bank","chuck":"gary-s-hot-dogs","wendell":"the-school","penny":"the-school"},"w":"clear"}
 11:25 | Penny did one push-up and told everybody at The Bank. | {"t":29977465.5,"at":"the-bank","who":["penny"],"k":"small","mv":{"penny":"the-bank"},"w":"clear"}
 11:26 | Walt guessed Delphine's age and had to leave The School. | {"t":29977466.0,"at":"the-school","who":["walt","delphine"],"k":"small","mv":{"juniper":"suds-laundromat","otis":"the-bank","delphine":"the-school"},"w":"clear"}
+11:26 | Dizzy is wearing their shirt backwards. It's been hours. | {"t":29977466.5,"at":"mo-s-garage","who":["dizzy"],"k":"small","mv":{"fern":"the-hospital","moira":"the-bank"},"w":"clear"}
