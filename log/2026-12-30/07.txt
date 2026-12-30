@@ -50,3 +50,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:24 | Beatrix tried counting sheep and got a chicken. | {"t":29976924.0,"who":["beatrix"],"k":"night","mv":{"small-steve":"maple-house"},"w":"fog"}
 02:24 | Fog rolled in around The Observatory, stayed a bit, and left without buying anything. | {"t":29976924.5,"at":"the-observatory","k":"night","w":"fog"}
 02:25 | Pickles checked if the door was locked. It was. It still is. Checking again. | {"t":29976925.0,"who":["pickles"],"k":"night","w":"fog"}
+02:25 | Earl waved up at the roof of Hank's Farm. Something waved back. | {"t":29976925.5,"at":"hank-s-farm","who":["earl"],"k":"night","mv":{"earl":"hank-s-farm"},"w":"fog"}
