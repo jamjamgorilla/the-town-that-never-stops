@@ -31,3 +31,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:14 | Beatrix wrote down a dream. In the morning it'll just say "a plain bagel." | {"t":29977094.5,"who":["beatrix"],"k":"night","w":"fog"}
 05:15 | Stan is sleepwalking near Duck Pond. Very polite about it. | {"t":29977095.0,"at":"duck-pond","who":["stan"],"k":"night","mv":{"stan":"duck-pond"},"w":"fog"}
 05:15 | Fern woke up at the best part: their third grade teacher finally asked for directions. | {"t":29977095.5,"who":["fern"],"k":"night","w":"fog"}
+05:16 | Harold just remembered they left a hot dog with no bun at Suds Laundromat. | {"t":29977096.0,"who":["harold"],"k":"night","w":"fog"}
