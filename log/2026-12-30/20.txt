@@ -44,3 +44,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 15:21 | Bucky bet Marge five bucks that a squirrel could read. Marge is five bucks richer. | {"t":29977701.0,"at":"mo-s-garage","who":["bucky","marge"],"k":"small","mv":{"coach-reggie":"duck-pond","lou":"the-fire-station","marge":"mo-s-garage"},"w":"clear"}
 15:21 | Rocco is whispering to a parking meter. | {"t":29977701.5,"at":"the-school","who":["rocco"],"k":"small","mv":{"juniper":"the-school","big-steve":"the-park","rocco":"the-school"},"w":"clear"}
 15:22 | Walt made Penny promise not to tell. Penny told Duck Pond. | {"t":29977702.0,"at":"duck-pond","who":["walt","penny"],"k":"small","mv":{"nurse-kim":"gary-s-hot-dogs","penny":"duck-pond"},"w":"clear"}
+15:22 | Lou and Gary raced to The Fire Station. A turtle beat both. | {"t":29977702.5,"at":"the-fire-station","who":["lou","gary"],"k":"small","mv":{"penny":"lorraine-s-ice-cream","gary":"the-fire-station"},"w":"clear"}
