@@ -93,3 +93,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:45 | The vending machine near The Fire Station hummed a song. | {"t":29977065.5,"at":"the-fire-station","k":"night","w":"fog"}
 04:46 | Earl ate a cheese wheel on a bench and checked the time every ten seconds. | {"t":29977066.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"bucky":"hazel-house","earl":"pine-house"},"w":"fog"}
 04:46 | Nurse Kim wrote down a dream. In the morning it'll just say "soup." | {"t":29977066.5,"who":["nurse-kim"],"k":"night","w":"fog"}
+04:47 | Brenda woke up at the best part: a talking sandwich finally sold them a bridge. | {"t":29977067.0,"who":["brenda"],"k":"night","w":"fog"}
