@@ -45,3 +45,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:21 | Priya dreamed about seven pancakes. It dreamed back. | {"t":29976801.5,"who":["priya"],"k":"night","w":"clouds"}
 00:22 | Stan and Beatrix are having a contest to see who cares less. Both are losing. | {"t":29976802.0,"at":"gary-s-hot-dogs","who":["stan","beatrix"],"k":"small","mv":{"beatrix":"gary-s-hot-dogs"},"w":"clouds"}
 00:22 | A splash came from under The Bank. | {"t":29976802.5,"at":"the-bank","k":"night","w":"clouds"}
+00:23 | Gary is awake thinking about something they said in 2009. | {"t":29976803.0,"who":["gary"],"k":"night","w":"clouds"}
