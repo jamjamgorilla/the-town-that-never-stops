@@ -16,3 +16,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:07 | A shopping cart rolled past The School on its own. | {"t":29976967.0,"at":"the-school","k":"night","w":"fog"}
 03:07 | James dreamed that the laundromat never closes because it can't. | {"t":29976967.5,"who":["james"],"k":"night","w":"fog"}
 03:08 | Earl opened a door at The School that nobody has seen before. Closed it. | {"t":29976968.0,"at":"the-school","who":["earl"],"k":"night","mv":{"earl":"the-school"},"w":"fog"}
+03:08 | Every streetlight went off for one second. Then they came back. | {"t":29976968.5,"at":"willow-house","k":"night","w":"fog"}
