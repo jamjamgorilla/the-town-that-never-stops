@@ -24,6 +24,16 @@ A little town that runs by itself, even when nobody's looking. **Every single th
 - There's no AI in it while it runs. It's plain Python and dice. People have friends, enemies, money and junk they carry around, and stories that go on for days.
 - The website reads the log and plays it back, about an hour behind.
 
+## Just for fun
+
+This is a silly little art project, not spam, and it's not trying to break any records or slow anything down.
+
+- The commits are made by **The Town**, not a person, so they don't fill up anybody's activity graph.
+- It only runs for a few seconds at a time, stays in its own repo, and never touches anyone else's.
+- Every commit is a real moment in the story. There are no empty ones.
+
+If it's ever a problem for GitHub, open an issue and we'll slow it down or pause it.
+
 ## Change the town
 
 - [`town/people.txt`](town/people.txt): add a line and somebody moves in. Delete a line and they leave.
