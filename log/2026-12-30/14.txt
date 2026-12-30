@@ -16,3 +16,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","lorrai
 09:07 | Bucky and Chuck agreed on something, then checked if they were sick. | {"t":29977327.0,"at":"the-school","who":["bucky","chuck"],"k":"small","mv":{"coach-reggie":"hank-s-farm","james":"steve-s-bakery"},"w":"fog"}
 09:07 | Lorraine told Brenda "we need to talk", then forgot about what. | {"t":29977327.5,"at":"gary-s-hot-dogs","who":["lorraine","brenda"],"k":"small","mv":{"brenda":"gary-s-hot-dogs","small-steve":"mo-s-garage"},"w":"fog"}
 09:08 | Coach Reggie is on a third plate of something at Steve's Bakery. Nobody knows what it is. | {"t":29977328.0,"at":"steve-s-bakery","who":["coach-reggie"],"k":"small","mv":{"juniper":"steve-s-bakery","coach-reggie":"steve-s-bakery"},"w":"fog"}
+09:08 | Earl dropped their keys, picked them up, and dropped them again. | {"t":29977328.5,"at":"the-bank","who":["earl"],"k":"small","mv":{"linda":"the-hospital","roxy":"duck-pond"},"w":"fog"}
