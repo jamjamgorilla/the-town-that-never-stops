@@ -58,3 +58,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","hank-s
 18:28 | Nurse Kim is whispering to a parking meter. | {"t":29977888.0,"at":"suds-laundromat","who":["nurse-kim"],"k":"small","mv":{"fern":"gary-s-hot-dogs","penny":"steve-s-bakery"},"w":"snow"}
 18:28 | Lorraine keeps saying "long story short" and then telling all of it. | {"t":29977888.5,"at":"the-hospital","who":["lorraine"],"k":"small","mv":{"lorraine":"the-hospital"},"w":"snow"}
 18:29 | Bucky caught Lou talking to a duck about them. | {"t":29977889.0,"at":"lorraine-s-ice-cream","who":["lou","bucky"],"k":"small","mv":{"nurse-kim":"lorraine-s-ice-cream","bucky":"lorraine-s-ice-cream"},"w":"snow"}
+18:29 | Roxy beat Bucky at rock paper scissors, nine to nothing. | {"t":29977889.5,"at":"the-observatory","who":["roxy","bucky"],"k":"small","mv":{"linda":"gary-s-hot-dogs","bucky":"the-observatory"},"w":"snow"}
