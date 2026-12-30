@@ -47,3 +47,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:22 | The light at Duck Pond flickered twice. Nobody was there to see it. | {"t":29977102.5,"at":"duck-pond","k":"night","w":"fog"}
 05:23 | Officer Dan fell asleep with the TV on. The TV is watching Officer Dan now. | {"t":29977103.0,"who":["officer-dan"],"k":"night","w":"fog"}
 05:23 | Harold is looking out the window at a cat. The cat is looking in. | {"t":29977103.5,"who":["harold"],"k":"night","w":"fog"}
+05:24 | A squirrel looked at the moon for a long time. | {"t":29977104.0,"at":"elm-house","k":"night","w":"fog"}
