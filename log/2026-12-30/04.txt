@@ -110,3 +110,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:54 | Lou ate chili in the dark at 100 percent speed. | {"t":29976774.0,"who":["lou"],"k":"night","w":"clouds"}
 23:54 | Doris woke up, checked the fridge, and went back to bed disappointed. | {"t":29976774.5,"who":["doris"],"k":"night","w":"clouds"}
 23:55 | The light at The Park flickered twice. Nobody was there to see it. | {"t":29976775.0,"at":"the-park","k":"night","w":"clouds"}
+23:55 | Earl dreamed about Agnes. In the dream, Agnes wouldn't stop clapping. | {"t":29976775.5,"who":["earl"],"k":"night","w":"clouds"}
