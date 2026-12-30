@@ -97,3 +97,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 01:47 | Theo heard a long, slow creak outside and decided it was none of their business. | {"t":29976887.5,"who":["theo"],"k":"night","w":"clouds"}
 01:48 | Walt gave James a compliment by accident. | {"t":29976888.0,"at":"the-observatory","who":["walt","james"],"k":"small","mv":{"priya":"elm-house","james":"the-observatory"},"w":"clouds"}
 01:48 | The clock at Gary's Hot Dogs struck thirteen. Everyone let it. | {"t":29976888.5,"at":"gary-s-hot-dogs","k":"night","w":"clouds"}
+01:49 | Earl is at Steve's Bakery. Steve's Bakery is closed. | {"t":29976889.0,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"clouds"}
