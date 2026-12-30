@@ -103,3 +103,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 22:50 | Delphine and Linda agreed on something, then checked if they were sick. | {"t":29976710.5,"at":"the-hospital","who":["delphine","linda"],"k":"small","mv":{"delphine":"the-hospital","linda":"the-hospital"},"w":"clouds"}
 22:51 | Rocco finished Dizzy's sentence. It was the wrong sentence. | {"t":29976711.0,"at":"the-school","who":["rocco","dizzy"],"k":"small","mv":{"hank":"cedar-house","rocco":"the-school","dizzy":"the-school"},"w":"clouds"}
 22:51 | Moira tried to haggle at Mo's Garage and somehow paid more. | {"t":29976711.5,"at":"mo-s-garage","who":["moira"],"k":"small","mv":{"moira":"mo-s-garage"},"w":"clouds"}
+22:52 | Moira got a phone call and just listened. For an hour. | {"t":29976712.0,"at":"duck-pond","who":["moira"],"k":"small","mv":{"moira":"duck-pond"},"w":"clouds"}
