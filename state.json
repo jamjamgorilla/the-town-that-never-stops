@@ -1,13 +1,13 @@
 {
-"clock": 29976612,
-"count": 1284,
+"clock": 29976617.0,
+"count": 1294,
 "people": {
 "gary": {
 "n": "Gary",
 "job": "sells hot dogs",
 "trait": "never learns",
 "home": "birch-house",
-"at": "the-bank",
+"at": "steve-s-bakery",
 "money": 50,
 "has": [],
 "look": 638827,
@@ -20,7 +20,7 @@
 "job": "runs the bank",
 "trait": "keeps a list of everyone's mistakes",
 "home": "cedar-house",
-"at": "lorraine-s-ice-cream",
+"at": "town-hall",
 "money": 45,
 "has": [],
 "look": 707449,
@@ -46,8 +46,8 @@
 "job": "is a baker",
 "trait": "enormous",
 "home": "maple-house",
-"at": "hazel-house",
-"money": 36,
+"at": "the-park",
+"money": 41,
 "has": [],
 "look": 858887,
 "src": "file",
@@ -85,7 +85,7 @@
 "job": "is a police officer",
 "trait": "scared of geese",
 "home": "birch-house",
-"at": "the-hospital",
+"at": "the-park",
 "money": 42,
 "has": [
 "a box labeled DO NOT"
@@ -115,7 +115,7 @@
 "job": "paints things",
 "trait": "nobody asked him to",
 "home": "elm-house",
-"at": "the-hospital",
+"at": "steve-s-bakery",
 "money": 45,
 "has": [],
 "look": 316276,
@@ -154,7 +154,7 @@
 "job": "runs the library",
 "trait": "whispers even when shouting",
 "home": "willow-house",
-"at": "cedar-house",
+"at": "hank-s-farm",
 "money": 50,
 "has": [],
 "look": 753085,
@@ -182,7 +182,7 @@
 "job": "fixes cars",
 "trait": "also fixes things that aren't broken",
 "home": "cedar-house",
-"at": "the-library",
+"at": "the-hospital",
 "money": 42,
 "has": [
 "a jar of buttons"
@@ -197,7 +197,7 @@
 "job": "is a lawyer",
 "trait": "has never lost, has never had a real case",
 "home": "elm-house",
-"at": "gary-s-hot-dogs",
+"at": "elm-house",
 "money": 40,
 "has": [],
 "look": 751257,
@@ -223,7 +223,7 @@
 "job": "is a scientist",
 "trait": "always 80 percent sure",
 "home": "pine-house",
-"at": "the-bank",
+"at": "duck-pond",
 "money": 65,
 "has": [],
 "look": 975828,
@@ -251,7 +251,7 @@
 "job": "is a teacher",
 "trait": "can hear gum",
 "home": "birch-house",
-"at": "hank-s-farm",
+"at": "town-hall",
 "money": 52,
 "has": [],
 "look": 692784,
@@ -264,7 +264,7 @@
 "job": "is a farmer",
 "trait": "names every vegetable",
 "home": "cedar-house",
-"at": "gary-s-hot-dogs",
+"at": "the-library",
 "money": 60,
 "has": [],
 "look": 135289,
@@ -277,7 +277,7 @@
 "job": "grows flowers",
 "trait": "holds grudges against weeds",
 "home": "elm-house",
-"at": "the-park",
+"at": "hazel-house",
 "money": 55,
 "has": [],
 "look": 440861,
@@ -342,7 +342,7 @@
 "job": "runs the soup club",
 "trait": "nobody has seen the soup",
 "home": "hazel-house",
-"at": "hank-s-farm",
+"at": "steve-s-bakery",
 "money": 50,
 "has": [],
 "look": 309108,
@@ -368,7 +368,7 @@
 "job": "is a night baker",
 "trait": "hums at the dough",
 "home": "walnut-house",
-"at": "mo-s-garage",
+"at": "birch-house",
 "money": 42,
 "has": [],
 "look": 914947,
@@ -381,7 +381,7 @@
 "job": "trains pigeons",
 "trait": "the pigeons train back",
 "home": "hazel-house",
-"at": "the-library",
+"at": "the-park",
 "money": 40,
 "has": [],
 "look": 727004,
@@ -407,7 +407,7 @@
 "job": "reviews benches",
 "trait": "gives everything four stars",
 "home": "walnut-house",
-"at": "steve-s-bakery",
+"at": "the-hospital",
 "money": 50,
 "has": [],
 "look": 139332,
@@ -489,7 +489,7 @@
 "job": "builds very small bridges",
 "trait": "nobody has crossed one",
 "home": "walnut-house",
-"at": "pine-house",
+"at": "hank-s-farm",
 "money": 45,
 "has": [],
 "look": 342990,
@@ -541,7 +541,7 @@
 "job": "collects fog",
 "trait": "the jars look empty",
 "home": "maple-house",
-"at": "the-park",
+"at": "elm-house",
 "money": 47,
 "has": [],
 "look": 632601,
@@ -985,7 +985,8 @@
 "earl|mo": -3,
 "nurse-kim|small-steve": -3,
 "coach-reggie|dizzy": 1,
-"agnes|bucky": -2
+"agnes|bucky": -2,
+"linda|mrs-crumb": 2
 },
 "stories": [
 {
@@ -1144,7 +1145,6 @@
 34
 ],
 "hobby": [
-11,
 16,
 17,
 6,
@@ -1156,7 +1156,8 @@
 12,
 1,
 3,
-15
+15,
+13
 ],
 "dwho": [
 2,
@@ -1169,7 +1170,6 @@
 5
 ],
 "animal": [
-10,
 11,
 7,
 2,
@@ -1177,7 +1177,8 @@
 0,
 8,
 5,
-3
+3,
+12
 ],
 "dwhat": [
 7,
@@ -1202,8 +1203,6 @@
 14
 ],
 "food": [
-5,
-24,
 21,
 11,
 25,
@@ -1218,19 +1217,11 @@
 23,
 13,
 10,
-8
+8,
+3,
+12
 ],
 "small": [
-120,
-28,
-61,
-71,
-110,
-50,
-18,
-31,
-33,
-138,
 39,
 20,
 125,
@@ -1280,7 +1271,17 @@
 38,
 147,
 142,
-53
+53,
+0,
+73,
+56,
+109,
+60,
+16,
+72,
+32,
+34,
+141
 ],
 "sound": [
 5,
