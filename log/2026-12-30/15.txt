@@ -61,3 +61,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-bank"
 10:29 | Juniper asked for leftover cake "but make it sad." Gary's Hot Dogs knew exactly what that meant. | {"t":29977409.5,"at":"gary-s-hot-dogs","who":["juniper"],"k":"small","mv":{"penny":"the-park","juniper":"gary-s-hot-dogs"},"w":"clear"}
 10:30 | Coach Reggie is walking backwards so the day lasts longer. | {"t":29977410.0,"at":"the-park","who":["coach-reggie"],"k":"small","mv":{"hank":"hank-s-farm"},"w":"clear"}
 10:30 | Pickles ate waffles standing up. | {"t":29977410.5,"at":"duck-pond","who":["pickles"],"k":"small","mv":{"roxy":"the-school","pickles":"duck-pond"},"w":"clear"}
+10:31 | Marge and Earl carried a couch past The Observatory. Neither of them owns a couch. | {"t":29977411.0,"at":"the-observatory","who":["marge","earl"],"k":"small","mv":{"rocco":"the-hospital","coach-reggie":"the-courthouse","earl":"the-observatory"},"w":"clear"}
