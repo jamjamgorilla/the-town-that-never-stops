@@ -26,3 +26,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:12 | Chuck just remembered they left cereal with orange juice at Duck Pond. | {"t":29977032.0,"who":["chuck"],"k":"night","w":"fog"}
 04:12 | Earl said "not yet" to The Arcade and left. | {"t":29977032.5,"at":"the-arcade","who":["earl"],"k":"night","mv":{"ferris":"walnut-house","earl":"the-arcade"},"w":"fog"}
 04:13 | Officer Dan dreamed about Chuck. In the dream, Chuck was the mayor. | {"t":29977033.0,"who":["officer-dan"],"k":"night","w":"fog"}
+04:13 | Penny heard a honk outside and decided it was none of their business. | {"t":29977033.5,"who":["penny"],"k":"night","w":"fog"}
