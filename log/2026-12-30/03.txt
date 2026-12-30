@@ -40,3 +40,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 22:19 | Lorraine practiced their signature on a napkin and then autographed The Courthouse. | {"t":29976679.0,"at":"the-courthouse","who":["lorraine"],"k":"small","mv":{"lorraine":"the-courthouse"},"w":"fog"}
 22:19 | Lou taught Gladys a secret handshake. It takes four minutes. | {"t":29976679.5,"at":"hank-s-farm","who":["lou","gladys"],"k":"small","fx":"heart","mv":{"gladys":"hank-s-farm"},"w":"clouds"}
 22:20 | Agnes told Tobias a secret. Tobias already told Agnes that one. | {"t":29976680.0,"at":"hank-s-farm","who":["agnes","tobias"],"k":"small","mv":{"lorraine":"spruce-house"},"w":"clouds"}
+22:20 | Bucky saved Moira a seat at The School. | {"t":29976680.5,"at":"the-school","who":["bucky","moira"],"k":"small","mv":{"gladys":"cedar-house","bucky":"the-school","moira":"the-school"},"w":"clouds"}
