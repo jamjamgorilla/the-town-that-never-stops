@@ -26,3 +26,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:12 | Earl is carrying a ladder away from The Arcade. They arrived without one. | {"t":29976972.0,"at":"the-arcade","who":["earl"],"k":"night","mv":{"earl":"the-arcade"},"w":"fog"}
 03:12 | Coach Reggie is snoring. Priya can hear it from across town. | {"t":29976972.5,"who":["coach-reggie"],"k":"night","w":"fog"}
 03:13 | Fog rolled in around The School, stayed a bit, and left without buying anything. | {"t":29976973.0,"at":"the-school","k":"night","w":"fog"}
+03:13 | The clock at The Library struck thirteen. Everyone let it. | {"t":29976973.5,"at":"the-library","k":"night","w":"fog"}
