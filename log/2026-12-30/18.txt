@@ -75,3 +75,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","gary-s
 13:36 | Officer Dan skipped a rock at Duck Pond. It skipped back. | {"t":29977596.5,"at":"duck-pond","who":["officer-dan"],"k":"small","mv":{"brenda":"gary-s-hot-dogs","officer-dan":"duck-pond"},"w":"clear"}
 13:37 | Tobias and Hank split soup and it got awkward. | {"t":29977597.0,"at":"the-park","who":["tobias","hank"],"k":"small","mv":{"small-steve":"gary-s-hot-dogs","fern":"lorraine-s-ice-cream","tobias":"the-park","hank":"the-park"},"w":"clear"}
 13:37 | James asked a cat for advice and seems happy with it. | {"t":29977597.5,"at":"steve-s-bakery","who":["james"],"k":"small","mv":{"penny":"steve-s-bakery"},"w":"clear"}
+13:38 | Theo gave directions to The Fire Station. They were for a different town. | {"t":29977598.0,"at":"the-fire-station","who":["theo"],"k":"small","mv":{"linda":"steve-s-bakery","theo":"the-fire-station"},"w":"clear"}
