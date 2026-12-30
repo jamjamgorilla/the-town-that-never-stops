@@ -22,3 +22,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","gar
 19:20 | Walt and Beatrix agreed on something, then checked if they were sick. | {"t":29976500,"at":"the-school","who":["walt","beatrix"],"k":"small","mv":{"officer-dan":"the-arcade","linda":"the-library","walt":"the-school"},"w":"clouds"}
 19:21 | Lorraine caught a boot at Duck Pond. It fits. | {"t":29976501,"at":"duck-pond","who":["lorraine"],"k":"small","mv":{"juniper":"spruce-house","theo":"hazel-house","lorraine":"duck-pond"},"w":"clouds"}
 19:22 | A goose walked into The Arcade and sat down. | {"t":29976502,"at":"the-arcade","k":"goose","fx":"goose","mv":{"wendell":"the-observatory"},"w":"clouds"}
+19:23 | Moira borrowed a pen from Town Hall three years ago and brought it back today. | {"t":29976503,"at":"town-hall","who":["moira"],"k":"small","mv":{"roxy":"hazel-house","agnes":"gary-s-hot-dogs","moira":"town-hall"},"w":"clouds"}
