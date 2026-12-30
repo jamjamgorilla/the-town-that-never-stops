@@ -21,3 +21,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","lorraine-
 11:09 | Fern named a goat Professor. The goat did not agree to this. | {"t":29977449.5,"at":"the-school","who":["fern"],"k":"small","mv":{"chuck":"duck-pond","brenda":"duck-pond"},"w":"clear"}
 11:10 | Officer Dan is telling people that the park bench is worth millions. | {"t":29977450.0,"at":"the-fire-station","who":["officer-dan"],"k":"small","mv":{"pickles":"lorraine-s-ice-cream","bucky":"gary-s-hot-dogs"},"w":"clear"}
 11:10 | Tobias started learning tap dancing. It is not going well. | {"t":29977450.5,"at":"lorraine-s-ice-cream","who":["tobias"],"k":"small","mv":{"moira":"the-bank","fern":"lorraine-s-ice-cream","tobias":"lorraine-s-ice-cream"},"w":"clear"}
+11:11 | Small Steve got lost in The Fire Station, which has one room. | {"t":29977451.0,"at":"the-fire-station","who":["small-steve"],"k":"small","mv":{"small-steve":"the-fire-station","linda":"suds-laundromat"},"w":"clear"}
