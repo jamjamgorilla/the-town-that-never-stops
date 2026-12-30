@@ -47,3 +47,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","steve-s-
 20:45 | Moira held the door at Town Hall for eleven people and is now stuck there. | {"t":29976585,"at":"town-hall","who":["moira"],"k":"small","mv":{"small-steve":"elm-house","lou":"pine-house"},"w":"fog"}
 20:46 | Mo entered the jar of buttons in a contest at Town Hall. It came in third. | {"t":29976586,"at":"town-hall","who":["mo"],"k":"small","mv":{"priya":"lorraine-s-ice-cream","otis":"elm-house","mo":"town-hall"},"w":"fog"}
 20:47 | Harold found a dollar outside Steve's Bakery and bragged about it. | {"t":29976587,"at":"steve-s-bakery","who":["harold"],"k":"small","mv":{"agnes":"willow-house","harold":"steve-s-bakery"},"w":"fog"}
+20:48 | A seagull followed Stan all the way to Town Hall. | {"t":29976588,"at":"town-hall","who":["stan"],"k":"small","mv":{"priya":"gary-s-hot-dogs","lou":"cedar-house","stan":"town-hall"},"w":"fog"}
