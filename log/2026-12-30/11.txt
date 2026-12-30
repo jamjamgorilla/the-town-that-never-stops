@@ -33,3 +33,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:15 | Marge returned something to Suds Laundromat that was never from Suds Laundromat. | {"t":29977155.5,"at":"suds-laundromat","who":["marge"],"k":"small","mv":{"chuck":"spruce-house","marge":"suds-laundromat"},"w":"fog"}
 06:16 | Beatrix ate a whole onion standing up. | {"t":29977156.0,"at":"duck-pond","who":["beatrix"],"k":"small","mv":{"beatrix":"duck-pond"},"w":"fog"}
 06:16 | Lorraine stood in the wrong line at Town Hall for forty minutes. | {"t":29977156.5,"at":"town-hall","who":["lorraine"],"k":"small","mv":{"lorraine":"town-hall"},"w":"fog"}
+06:17 | Rocco finished Small Steve's sentence. It was the wrong sentence. | {"t":29977157.0,"at":"the-courthouse","who":["rocco","small-steve"],"k":"small","mv":{"rocco":"the-courthouse","small-steve":"the-courthouse"},"w":"fog"}
