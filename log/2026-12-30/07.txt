@@ -61,3 +61,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:29 | A pigeon looked at the moon for a long time. | {"t":29976929.5,"at":"spruce-house","k":"night","w":"fog"}
 02:30 | Wendell got up for water and stepped on something. The town heard about it. | {"t":29976930.0,"who":["wendell"],"k":"night","w":"fog"}
 02:30 | A turtle got into the trash behind The Observatory. It has a system. | {"t":29976930.5,"at":"the-observatory","k":"night","w":"fog"}
+02:31 | Earl wrote down a dream. In the morning it'll just say "seven pancakes." | {"t":29976931.0,"who":["earl"],"k":"night","w":"fog"}
