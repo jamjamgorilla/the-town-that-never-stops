@@ -78,3 +78,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:38 | Penny rolled over and is now fully off the bed. | {"t":29976818.0,"who":["penny"],"k":"night","w":"clouds"}
 00:38 | Priya said "watch this" at The School. Nobody was watching. | {"t":29976818.5,"at":"the-school","who":["priya"],"k":"small","mv":{"nurse-kim":"maple-house","priya":"the-school"},"w":"clouds"}
 00:39 | The moon came out over The Fire Station for exactly one minute. | {"t":29976819.0,"at":"the-fire-station","k":"night","w":"clouds"}
+00:39 | The clock at The Bank struck thirteen. Everyone let it. | {"t":29976819.5,"at":"the-bank","k":"night","w":"clouds"}
