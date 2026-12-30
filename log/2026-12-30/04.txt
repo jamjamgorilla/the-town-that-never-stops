@@ -117,3 +117,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:57 | Earl ate cereal with orange juice on a bench and checked the time every ten seconds. | {"t":29976777.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clouds"}
 23:58 | A cat walked down the middle of the road like it owns Hank's Farm. | {"t":29976778.0,"at":"hank-s-farm","k":"night","w":"clouds"}
 23:58 | Walt called Juniper about a hot dog with no bun. It couldn't wait. | {"t":29976778.5,"who":["walt"],"k":"night","w":"clouds"}
+23:59 | Earl walked past Mo's Garage, nodded at nothing, and kept going. | {"t":29976779.0,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"clouds"}
