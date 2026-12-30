@@ -100,3 +100,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:49 | Lou set nine alarms and turned off all of them in advance. | {"t":29977129.0,"who":["lou"],"k":"night","w":"fog"}
 05:49 | Earl said "not yet" to The Park and left. | {"t":29977129.5,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"fog"}
 05:50 | Big Steve ate seven pancakes and said it tasted like a Wednesday. | {"t":29977130.0,"at":"steve-s-bakery","who":["big-steve"],"k":"small","mv":{"big-steve":"steve-s-bakery"},"w":"fog"}
+05:50 | A stray dog looked at the moon for a long time. | {"t":29977130.5,"at":"birch-house","k":"night","w":"fog"}
