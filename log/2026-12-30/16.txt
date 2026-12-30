@@ -82,3 +82,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","lorraine-
 11:40 | Lou had a picnic alone at Hank's Farm. A goose made it two. | {"t":29977480.0,"at":"hank-s-farm","who":["lou"],"k":"small","mv":{"wendell":"the-park","ferris":"steve-s-bakery","lou":"hank-s-farm"},"w":"clear"}
 11:40 | Walt waved at a mannequin at The School and waited for an answer. | {"t":29977480.5,"at":"the-school","who":["walt"],"k":"small","mv":{"ferris":"the-fire-station"},"w":"clear"}
 11:41 | Doris and Nurse Kim both think they invented nachos. | {"t":29977481.0,"at":"the-library","who":["doris","nurse-kim"],"k":"small","mv":{"penny":"lorraine-s-ice-cream","hank":"the-school","doris":"the-library","nurse-kim":"the-library"},"w":"clear"}
+11:41 | Small Steve said "you too" when nobody had said anything. | {"t":29977481.5,"at":"duck-pond","who":["small-steve"],"k":"small","mv":{"coach-reggie":"the-courthouse","small-steve":"duck-pond"},"w":"clear"}
