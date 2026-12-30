@@ -116,3 +116,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","lorrai
 09:57 | Agnes raced a squirrel up a tree at The Park and is still up there. | {"t":29977377.0,"at":"the-park","who":["agnes"],"k":"small","mv":{"wendell":"town-hall","agnes":"the-park"},"w":"clear"}
 09:57 | Gary bought one single grape for a stray dog. It wanted the receipt. | {"t":29977377.5,"at":"the-courthouse","who":["gary"],"k":"small","mv":{"fern":"lorraine-s-ice-cream"},"w":"clear"}
 09:58 | Theo bought Gary a plain bagel. Gary cried a little. | {"t":29977378.0,"at":"the-park","who":["theo","gary"],"k":"small","fx":"heart","mv":{"roxy":"lorraine-s-ice-cream","brenda":"town-hall","theo":"the-park","gary":"the-park"},"w":"clear"}
+09:58 | Agnes started learning puppetry. It is not going well. | {"t":29977378.5,"at":"the-park","who":["agnes"],"k":"small","mv":{"hank":"the-courthouse","rocco":"steve-s-bakery"},"w":"clear"}
