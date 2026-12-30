@@ -25,3 +25,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:11 | Doris rolled over and is now fully off the bed. | {"t":29976791.5,"who":["doris"],"k":"night","w":"clouds"}
 00:12 | Coach Reggie is snoring. Chuck can hear it from across town. | {"t":29976792.0,"who":["coach-reggie"],"k":"night","w":"clouds"}
 00:12 | Fern and Brenda had the same dream and will never find out. | {"t":29976792.5,"who":["fern"],"k":"night","w":"clouds"}
+00:13 | Hank and Mo are both awake and don't know it. | {"t":29976793.0,"who":["hank"],"k":"night","w":"clouds"}
