@@ -118,3 +118,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:58 | A leaf blew all the way from The Courthouse to somewhere better. | {"t":29977078.0,"at":"the-courthouse","k":"night","w":"fog"}
 04:58 | Hank talked in their sleep. It was mostly the word "soup." | {"t":29977078.5,"who":["hank"],"k":"night","w":"fog"}
 04:59 | Tobias is winning an argument with Delphine in the shower. | {"t":29977079.0,"who":["tobias"],"k":"night","w":"fog"}
+04:59 | Harold dreamed they were important. Woke up dizzy. | {"t":29977079.5,"who":["harold"],"k":"night","w":"fog"}
