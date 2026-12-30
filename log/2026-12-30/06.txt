@@ -70,3 +70,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 01:34 | Earl dreamed about Otis. In the dream, Otis was driving the bus. | {"t":29976874.0,"who":["earl"],"k":"night","w":"clouds"}
 01:34 | Fern is winning an argument with Lorraine in the shower. | {"t":29976874.5,"who":["fern"],"k":"night","w":"clouds"}
 01:35 | Quiet. Even the raccoons are asleep. | {"t":29976875.0,"at":"hazel-house","k":"night","mv":{"nurse-kim":"maple-house"},"w":"clouds"}
+01:35 | Every streetlight went off for one second. Then they came back. | {"t":29976875.5,"at":"maple-house","k":"night","w":"clouds"}
