@@ -54,3 +54,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-bank"
 10:26 | Tobias traded the kazoo for a baked potato. Worth it. | {"t":29977406.0,"at":"the-bank","who":["tobias"],"k":"small","mv":{"penny":"town-hall","linda":"hank-s-farm","tobias":"the-bank"},"w":"clear"}
 10:26 | Stan found a note that says "every door is a maybe." It's in their own handwriting. | {"t":29977406.5,"at":"town-hall","who":["stan"],"k":"small","mv":{"lou":"the-school","james":"the-park"},"w":"clear"}
 10:27 | Rocco is walking fried rice on a leash. Nobody has said anything yet. | {"t":29977407.0,"at":"the-arcade","who":["rocco"],"k":"small","mv":{"big-steve":"the-park","linda":"the-school","rocco":"the-arcade"},"w":"clear"}
+10:27 | Pickles and Bucky both think they invented a mystery sandwich. | {"t":29977407.5,"at":"the-arcade","who":["pickles","bucky"],"k":"small","mv":{"fern":"duck-pond","pickles":"the-arcade","bucky":"the-arcade"},"w":"clear"}
