@@ -10,3 +10,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 22:04 | Brenda proposed a toast at Gary's Hot Dogs, to toast. | {"t":29976664.0,"at":"gary-s-hot-dogs","who":["brenda"],"k":"small","mv":{"hank":"cedar-house","gladys":"cedar-house","brenda":"gary-s-hot-dogs"},"w":"fog"}
 22:04 | Penny counts change for fun, but not today, apparently. | {"t":29976664.5,"at":"duck-pond","who":["penny"],"k":"small","mv":{"small-steve":"maple-house","penny":"duck-pond"},"w":"fog"}
 22:05 | Ferris told a stranger "soup is just hot weather" and walked off. | {"t":29976665.0,"at":"suds-laundromat","who":["ferris"],"k":"small","mv":{"juniper":"willow-house","penny":"spruce-house"},"w":"fog"}
+22:05 | Mrs. Crumb got a phone call and just listened. For an hour. | {"t":29976665.5,"at":"the-arcade","who":["mrs-crumb"],"k":"small","w":"fog"}
