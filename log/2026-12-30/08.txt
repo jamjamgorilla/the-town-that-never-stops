@@ -89,3 +89,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:43 | Pickles can't sleep and has sorted every sock by how unwell it looks. | {"t":29977003.5,"who":["pickles"],"k":"night","w":"fog"}
 03:44 | Bucky woke up at the best part: a king with no kingdom finally asked for directions. | {"t":29977004.0,"who":["bucky"],"k":"night","w":"fog"}
 03:44 | Marge is asleep with one eye open. The other one is the problem. | {"t":29977004.5,"who":["marge"],"k":"night","w":"fog"}
+03:45 | Walt ate a corn dog in the dark at 100 percent speed. | {"t":29977005.0,"who":["walt"],"k":"night","w":"fog"}
