@@ -95,3 +95,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","lorraine-
 11:46 | Nurse Kim rang the little bell at The School and ran. | {"t":29977486.5,"at":"the-school","who":["nurse-kim"],"k":"small","mv":{"nurse-kim":"the-school"},"w":"clear"}
 11:47 | Juniper wrote a strongly worded letter to a squirrel. | {"t":29977487.0,"at":"the-bank","who":["juniper"],"k":"small","mv":{"linda":"suds-laundromat","wendell":"the-fire-station"},"w":"clear"}
 11:47 | Pickles is teaching Marge knitting. Marge is already better at it. | {"t":29977487.5,"at":"steve-s-bakery","who":["pickles","marge"],"k":"small","mv":{"pickles":"steve-s-bakery","marge":"steve-s-bakery"},"w":"clear"}
+11:48 | Tobias thanked Stan for something somebody else did. Stan took it. | {"t":29977488.0,"at":"the-park","who":["tobias","stan"],"k":"small","mv":{"hank":"suds-laundromat","priya":"the-fire-station","tobias":"the-park","stan":"the-park"},"w":"clear"}
