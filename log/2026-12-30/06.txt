@@ -39,3 +39,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 01:18 | Brenda heard a thud outside and decided it was none of their business. | {"t":29976858.5,"who":["brenda"],"k":"night","w":"clouds"}
 01:19 | Juniper dreamed that their own elbow owed them nine dollars. | {"t":29976859.0,"who":["juniper"],"k":"night","mv":{"linda":"cedar-house"},"w":"clouds"}
 01:19 | Laughing, then coughing came from Hank's Farm. Then nothing. | {"t":29976859.5,"at":"hank-s-farm","k":"night","w":"clouds"}
+01:20 | Earl is at The Hospital. The Hospital is closed. | {"t":29976860.0,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"clouds"}
