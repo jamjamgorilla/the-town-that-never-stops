@@ -29,3 +29,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 22:13 | Brenda started learning bird calls. It is not going well. | {"t":29976673.5,"at":"the-fire-station","who":["brenda"],"k":"small","mv":{"brenda":"the-fire-station"},"w":"fog"}
 22:14 | Dizzy drew Nurse Kim as a stray dog. Nurse Kim wants a copy. | {"t":29976674.0,"at":"town-hall","who":["dizzy","nurse-kim"],"k":"small","fx":"heart","mv":{"officer-dan":"birch-house","nurse-kim":"town-hall"},"w":"fog"}
 22:14 | Small Steve said "watch this" at The Library. Nobody was watching. | {"t":29976674.5,"at":"the-library","who":["small-steve"],"k":"small","mv":{"small-steve":"the-library"},"w":"fog"}
+22:15 | Agnes and Moira agreed on something, then checked if they were sick. | {"t":29976675.0,"at":"the-observatory","who":["agnes","moira"],"k":"small","mv":{"ferris":"walnut-house","agnes":"the-observatory","moira":"the-observatory"},"w":"fog"}
