@@ -28,3 +28,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","steve-s-
 20:26 | Mrs. Crumb gave directions to Hank's Farm. They were for a different town. | {"t":29976566,"at":"hank-s-farm","who":["mrs-crumb"],"k":"small","mv":{"big-steve":"hank-s-farm","juniper":"willow-house"},"w":"fog"}
 20:27 | Linda said "watch this" at The Observatory. Nobody was watching. | {"t":29976567,"at":"the-observatory","who":["linda"],"k":"small","mv":{"mo":"walnut-house","roxy":"lorraine-s-ice-cream"},"w":"fog"}
 20:28 | Lou walked into The Library, forgot why, and left. | {"t":29976568,"at":"the-library","who":["lou"],"k":"small","mv":{"pickles":"willow-house","priya":"spruce-house","lou":"the-library"},"w":"fog"}
+20:29 | Dizzy is carrying one shoe. It isn't theirs. | {"t":29976569,"at":"the-bank","who":["dizzy"],"k":"small","mv":{"pickles":"gary-s-hot-dogs","coach-reggie":"cedar-house"},"w":"fog"}
