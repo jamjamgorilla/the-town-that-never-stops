@@ -76,3 +76,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","lorraine-
 11:37 | Doris is walking backwards so the day lasts longer. | {"t":29977477.0,"at":"steve-s-bakery","who":["doris"],"k":"small","mv":{"juniper":"the-fire-station","lou":"mo-s-garage"},"w":"clear"}
 11:37 | Linda ate ice cream in the rain standing up. | {"t":29977477.5,"at":"lorraine-s-ice-cream","who":["linda"],"k":"small","mv":{"priya":"duck-pond","chuck":"duck-pond"},"w":"clear"}
 11:38 | Lorraine looked at The Courthouse for a while and felt electric. | {"t":29977478.0,"at":"the-courthouse","who":["lorraine"],"k":"small","mv":{"officer-dan":"hank-s-farm","penny":"suds-laundromat"},"w":"clear"}
+11:38 | Beatrix drew a picture of Dizzy. Dizzy asked why there's a tail. | {"t":29977478.5,"at":"the-hospital","who":["beatrix","dizzy"],"k":"small","mv":{"linda":"the-fire-station","chuck":"the-hospital","beatrix":"the-hospital","dizzy":"the-hospital"},"w":"clear"}
