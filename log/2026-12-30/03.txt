@@ -79,3 +79,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 22:38 | Otis guessed Walt's age and had to leave The Hospital. | {"t":29976698.5,"at":"the-hospital","who":["otis","walt"],"k":"small","mv":{"lou":"willow-house","otis":"the-hospital","walt":"the-hospital"},"w":"clouds"}
 22:39 | Small Steve got recognized as "the one who is a baker" and signed a napkin. | {"t":29976699.0,"at":"the-park","who":["small-steve"],"k":"small","mv":{"otis":"maple-house","small-steve":"the-park"},"w":"clouds"}
 22:39 | Juniper found a dollar outside Steve's Bakery and bragged about it. | {"t":29976699.5,"at":"steve-s-bakery","who":["juniper"],"k":"small","mv":{"juniper":"steve-s-bakery"},"w":"clouds"}
+22:40 | Agnes skipped a rock at Duck Pond. It skipped back. | {"t":29976700.0,"at":"duck-pond","who":["agnes"],"k":"small","mv":{"juniper":"willow-house","agnes":"duck-pond"},"w":"clouds"}
