@@ -95,3 +95,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 01:46 | The wind moved a chair outside Hank's Farm. It looks better there. | {"t":29976886.5,"at":"hank-s-farm","k":"night","w":"clouds"}
 01:47 | A chicken looked at the moon for a long time. | {"t":29976887.0,"at":"willow-house","k":"night","w":"clouds"}
 01:47 | Theo heard a long, slow creak outside and decided it was none of their business. | {"t":29976887.5,"who":["theo"],"k":"night","w":"clouds"}
+01:48 | Walt gave James a compliment by accident. | {"t":29976888.0,"at":"the-observatory","who":["walt","james"],"k":"small","mv":{"priya":"elm-house","james":"the-observatory"},"w":"clouds"}
