@@ -89,3 +89,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 22:43 | Chuck got banned from The Observatory, apologized, and got un-banned. | {"t":29976703.5,"at":"the-observatory","who":["chuck"],"k":"small","mv":{"priya":"elm-house","officer-dan":"birch-house","chuck":"the-observatory"},"w":"clouds"}
 22:44 | Rocco found a very large spoon in a bush near Duck Pond and kept it. | {"t":29976704.0,"at":"duck-pond","who":["rocco"],"k":"small","mv":{"rocco":"duck-pond"},"w":"clouds"}
 22:44 | Rocco made Lorraine promise not to tell. Lorraine told Gary's Hot Dogs. | {"t":29976704.5,"at":"gary-s-hot-dogs","who":["rocco","lorraine"],"k":"small","mv":{"rocco":"gary-s-hot-dogs","lorraine":"gary-s-hot-dogs"},"w":"clouds"}
+22:45 | Brenda tried to pay at Steve's Bakery with a really good story. | {"t":29976705.0,"at":"steve-s-bakery","who":["brenda"],"k":"small","mv":{"otis":"maple-house","chuck":"spruce-house","brenda":"steve-s-bakery"},"w":"clouds"}
