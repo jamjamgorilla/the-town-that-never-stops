@@ -68,3 +68,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:33 | Hank heard marbles outside and decided it was none of their business. | {"t":29977113.0,"who":["hank"],"k":"night","w":"fog"}
 05:33 | James tipped Lorraine's Ice Cream in buttons. | {"t":29977113.5,"at":"lorraine-s-ice-cream","who":["james"],"k":"small","mv":{"james":"lorraine-s-ice-cream"},"w":"fog"}
 05:34 | Bucky asked Suds Laundromat if they had this in blue. It was a wall. | {"t":29977114.0,"at":"suds-laundromat","who":["bucky"],"k":"small","mv":{"bucky":"suds-laundromat"},"w":"fog"}
+05:34 | Two goats had a meeting outside The Hospital. | {"t":29977114.5,"at":"the-hospital","k":"night","w":"fog"}
