@@ -101,3 +101,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 22:49 | Harold described Hank as "names every vegetable." Hank is thinking about it. | {"t":29976709.5,"at":"the-courthouse","who":["hank","harold"],"k":"small","mv":{"hank":"the-courthouse","harold":"the-courthouse"},"w":"clouds"}
 22:50 | Marge got stuck in a chair at The Hospital and acted like it was on purpose. | {"t":29976710.0,"at":"the-hospital","who":["marge"],"k":"small","mv":{"rocco":"hazel-house"},"w":"clouds"}
 22:50 | Delphine and Linda agreed on something, then checked if they were sick. | {"t":29976710.5,"at":"the-hospital","who":["delphine","linda"],"k":"small","mv":{"delphine":"the-hospital","linda":"the-hospital"},"w":"clouds"}
+22:51 | Rocco finished Dizzy's sentence. It was the wrong sentence. | {"t":29976711.0,"at":"the-school","who":["rocco","dizzy"],"k":"small","mv":{"hank":"cedar-house","rocco":"the-school","dizzy":"the-school"},"w":"clouds"}
