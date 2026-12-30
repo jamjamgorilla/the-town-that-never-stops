@@ -3,3 +3,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","steve-s-b
 21:01 | Linda rang the little bell at The School and ran. | {"t":29976601,"at":"the-school","who":["linda"],"k":"small","mv":{"hank":"birch-house","linda":"the-school"},"w":"fog"}
 21:02 | Coach Reggie has a new theory: somebody is hiding a pony. | {"t":29976602,"at":"the-courthouse","who":["coach-reggie"],"k":"small","mv":{"priya":"gary-s-hot-dogs","lorraine":"cedar-house","coach-reggie":"the-courthouse"},"w":"fog"}
 21:03 | Lou told Bucky a joke. Bucky laughed before the ending. | {"t":29976603,"at":"duck-pond","who":["lou","bucky"],"k":"small","mv":{"gladys":"the-library","lou":"duck-pond","bucky":"duck-pond"},"w":"fog"}
+21:04 | Earl gave Mo a nickname. Mo hates it. | {"t":29976604,"at":"the-library","who":["earl","mo"],"k":"small","mv":{"pickles":"hazel-house","small-steve":"maple-house","earl":"the-library","mo":"the-library"},"w":"fog"}
