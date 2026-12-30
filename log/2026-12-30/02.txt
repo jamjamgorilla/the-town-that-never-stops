@@ -45,3 +45,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","steve-s-b
 21:27 | Officer Dan practiced their signature on a napkin and then autographed Hank's Farm. | {"t":29976627.5,"at":"hank-s-farm","who":["officer-dan"],"k":"small","mv":{"roxy":"walnut-house"},"w":"fog"}
 21:28 | Priya caught a boot at Duck Pond. It fits. | {"t":29976628.0,"at":"duck-pond","who":["priya"],"k":"small","mv":{"agnes":"maple-house","gladys":"spruce-house","priya":"duck-pond"},"w":"fog"}
 21:28 | Theo and Gary argued about whether a baked potato counts as a meal. | {"t":29976628.5,"at":"the-hospital","who":["theo","gary"],"k":"small","mv":{"roxy":"the-observatory","hank":"gary-s-hot-dogs","theo":"the-hospital","gary":"the-hospital"},"w":"fog"}
+21:29 | Doris ate a plain bagel standing up. | {"t":29976629.0,"at":"the-hospital","who":["doris"],"k":"small","mv":{"fern":"the-observatory","ferris":"lorraine-s-ice-cream","doris":"the-hospital"},"w":"fog"}
