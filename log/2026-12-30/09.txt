@@ -87,3 +87,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:42 | A thud came from under The Hospital. | {"t":29977062.5,"at":"the-hospital","k":"night","w":"fog"}
 04:43 | A raccoon walked down the middle of the road like it owns The Hospital. | {"t":29977063.0,"at":"the-hospital","k":"night","w":"fog"}
 04:43 | James got up for water and stepped on something. The town heard about it. | {"t":29977063.5,"who":["james"],"k":"night","w":"fog"}
+04:44 | The light at The School flickered twice. Nobody was there to see it. | {"t":29977064.0,"at":"the-school","k":"night","w":"fog"}
