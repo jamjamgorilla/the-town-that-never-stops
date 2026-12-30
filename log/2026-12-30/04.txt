@@ -72,3 +72,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:35 | Big Steve is looking out the window at a frog. The frog is looking in. | {"t":29976755.0,"who":["big-steve"],"k":"night","w":"clouds"}
 23:35 | Quiet. Even the pigeons are asleep. | {"t":29976755.5,"at":"walnut-house","k":"night","w":"clouds"}
 23:36 | Earl dreamed about a mystery sandwich. It dreamed back. | {"t":29976756.0,"who":["earl"],"k":"night","w":"clouds"}
+23:36 | Earl texted Bucky "you up?" by mistake. Bucky was up. | {"t":29976756.5,"who":["earl"],"k":"night","w":"clouds"}
