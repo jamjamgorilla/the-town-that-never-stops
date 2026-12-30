@@ -48,3 +48,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","gary-s
 13:23 | James bowed after sitting down at Gary's Hot Dogs. | {"t":29977583.0,"at":"gary-s-hot-dogs","who":["james"],"k":"small","mv":{"officer-dan":"gary-s-hot-dogs"},"w":"clear"}
 13:23 | Lorraine spelled Tobias's name wrong on purpose. | {"t":29977583.5,"at":"the-fire-station","who":["lorraine","tobias"],"k":"small","mv":{"agnes":"steve-s-bakery","fern":"lorraine-s-ice-cream","lorraine":"the-fire-station","tobias":"the-fire-station"},"w":"clear"}
 13:24 | Juniper put a sign outside Gary's Hot Dogs that just says "soon." | {"t":29977584.0,"at":"gary-s-hot-dogs","who":["juniper"],"k":"small","mv":{"priya":"gary-s-hot-dogs"},"w":"clear"}
+13:24 | Linda bought fried rice for a goat. It wanted the receipt. | {"t":29977584.5,"at":"steve-s-bakery","who":["linda"],"k":"small","mv":{"small-steve":"steve-s-bakery"},"w":"clear"}
