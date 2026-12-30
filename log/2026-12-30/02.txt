@@ -63,3 +63,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","steve-s-b
 21:36 | Marge fell in at Duck Pond and said it was on purpose. | {"t":29976636.5,"at":"duck-pond","who":["marge"],"k":"small","mv":{"otis":"spruce-house","big-steve":"gary-s-hot-dogs","marge":"duck-pond"},"w":"fog"}
 21:37 | Juniper asked Duck Pond how it was doing. It rippled. | {"t":29976637.0,"at":"duck-pond","who":["juniper"],"k":"small","mv":{"linda":"the-observatory","rocco":"the-arcade","juniper":"duck-pond"},"w":"fog"}
 21:37 | Fern bowed after sitting down at The Observatory. | {"t":29976637.5,"at":"the-observatory","who":["fern"],"k":"small","mv":{"hank":"spruce-house","big-steve":"maple-house"},"w":"fog"}
+21:38 | Otis found a wooden duck in a bush near The Library and kept it. | {"t":29976638.0,"at":"the-library","who":["otis"],"k":"small","mv":{"linda":"the-park","gladys":"the-arcade","otis":"the-library"},"w":"fog"}
