@@ -60,3 +60,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","lorrai
 14:29 | Walt asked Suds Laundromat if they had this in blue. It was a wall. | {"t":29977649.0,"at":"suds-laundromat","who":["walt"],"k":"small","mv":{"bucky":"the-hospital","officer-dan":"the-school","walt":"suds-laundromat"},"w":"clear"}
 14:29 | Officer Dan and Harold both think they invented a corn dog. | {"t":29977649.5,"at":"the-school","who":["officer-dan","harold"],"k":"small","mv":{"coach-reggie":"town-hall","nurse-kim":"the-park","harold":"the-school"},"w":"clear"}
 14:30 | James wrote a strong letter to a goat. | {"t":29977650.0,"at":"mo-s-garage","who":["james"],"k":"small","mv":{"linda":"the-hospital","big-steve":"the-bank"},"w":"clear"}
+14:30 | Roxy is whispering to a parking meter. | {"t":29977650.5,"at":"the-observatory","who":["roxy"],"k":"small","mv":{"lou":"gary-s-hot-dogs","james":"suds-laundromat","roxy":"the-observatory"},"w":"clear"}
