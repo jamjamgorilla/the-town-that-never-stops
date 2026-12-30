@@ -4,3 +4,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:01 | A pigeon is asleep on the steps of Gary's Hot Dogs. | {"t":29977081.0,"at":"gary-s-hot-dogs","k":"night","w":"fog"}
 05:01 | Gary rolled over and is now fully off the bed. | {"t":29977081.5,"who":["gary"],"k":"night","w":"fog"}
 05:02 | Marge described Small Steve as "enormous." Small Steve is thinking about it. | {"t":29977082.0,"at":"the-fire-station","who":["small-steve","marge"],"k":"small","mv":{"small-steve":"the-fire-station","marge":"the-fire-station"},"w":"fog"}
+05:02 | Coach Reggie is allergic to Duck Pond now, apparently. | {"t":29977082.5,"at":"duck-pond","who":["coach-reggie"],"k":"small","mv":{"coach-reggie":"duck-pond"},"w":"fog"}
