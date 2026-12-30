@@ -44,3 +44,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:21 | Earl waved up at the roof of Suds Laundromat. Something waved back. | {"t":29976801.0,"at":"suds-laundromat","who":["earl"],"k":"night","w":"clouds"}
 00:21 | Priya dreamed about seven pancakes. It dreamed back. | {"t":29976801.5,"who":["priya"],"k":"night","w":"clouds"}
 00:22 | Stan and Beatrix are having a contest to see who cares less. Both are losing. | {"t":29976802.0,"at":"gary-s-hot-dogs","who":["stan","beatrix"],"k":"small","mv":{"beatrix":"gary-s-hot-dogs"},"w":"clouds"}
+00:22 | A splash came from under The Bank. | {"t":29976802.5,"at":"the-bank","k":"night","w":"clouds"}
