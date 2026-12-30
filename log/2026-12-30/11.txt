@@ -18,3 +18,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:08 | Juniper gave Small Steve a nickname. Small Steve hates it. | {"t":29977148.0,"at":"mo-s-garage","who":["juniper","small-steve"],"k":"small","mv":{"juniper":"mo-s-garage","small-steve":"mo-s-garage"},"w":"fog"}
 06:08 | Nurse Kim took the long way to Gary's Hot Dogs and is proud of it. | {"t":29977148.5,"at":"gary-s-hot-dogs","who":["nurse-kim"],"k":"small","mv":{"rocco":"hazel-house","nurse-kim":"gary-s-hot-dogs"},"w":"fog"}
 06:09 | James is wearing two hats in case one gets tired. | {"t":29977149.0,"at":"duck-pond","who":["james"],"k":"small","mv":{"james":"duck-pond"},"w":"fog"}
+06:09 | Beatrix tried to high five a street sign. | {"t":29977149.5,"at":"the-observatory","who":["beatrix"],"k":"small","mv":{"gladys":"cedar-house"},"w":"fog"}
