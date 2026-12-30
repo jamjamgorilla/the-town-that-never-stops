@@ -46,3 +46,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:22 | Earl is carrying a ladder away from The Fire Station. They arrived without one. | {"t":29977042.0,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"fog"}
 04:22 | Roxy dreamed that an owl named Greg won an argument. | {"t":29977042.5,"who":["roxy"],"k":"night","w":"fog"}
 04:23 | Officer Dan and James are both awake and don't know it. | {"t":29977043.0,"who":["officer-dan"],"k":"night","w":"fog"}
+04:23 | Earl wrote something down, looked at Steve's Bakery, and crossed it out. | {"t":29977043.5,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"fog"}
