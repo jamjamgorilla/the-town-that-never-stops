@@ -31,3 +31,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:14 | Stan lost the cardboard robot somewhere near The Park. | {"t":29977154.5,"at":"the-park","who":["stan"],"k":"small","mv":{"bucky":"hazel-house"},"w":"fog"}
 06:15 | Tobias sneezed so loud that Hank's Farm went quiet. | {"t":29977155.0,"at":"hank-s-farm","who":["tobias"],"k":"small","mv":{"officer-dan":"birch-house","pickles":"willow-house"},"w":"fog"}
 06:15 | Marge returned something to Suds Laundromat that was never from Suds Laundromat. | {"t":29977155.5,"at":"suds-laundromat","who":["marge"],"k":"small","mv":{"chuck":"spruce-house","marge":"suds-laundromat"},"w":"fog"}
+06:16 | Beatrix ate a whole onion standing up. | {"t":29977156.0,"at":"duck-pond","who":["beatrix"],"k":"small","mv":{"beatrix":"duck-pond"},"w":"fog"}
