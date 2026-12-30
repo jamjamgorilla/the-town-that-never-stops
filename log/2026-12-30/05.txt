@@ -15,3 +15,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:06 | Gary sat up, said "never trust a quiet goose", and went back to sleep. | {"t":29976786.5,"who":["gary"],"k":"night","w":"clouds"}
 00:07 | A leaf blew all the way from The Observatory to somewhere better. | {"t":29976787.0,"at":"the-observatory","k":"night","w":"clouds"}
 00:07 | Juniper set nine alarms and turned off all of them in advance. | {"t":29976787.5,"who":["juniper"],"k":"night","w":"clouds"}
+00:08 | Gary is winning an argument with Stan in the shower. | {"t":29976788.0,"who":["gary"],"k":"night","w":"clouds"}
