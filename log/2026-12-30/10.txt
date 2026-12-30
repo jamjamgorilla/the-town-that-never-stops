@@ -60,3 +60,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:29 | Hank woke up, checked the fridge, and went back to bed disappointed. | {"t":29977109.0,"who":["hank"],"k":"night","w":"fog"}
 05:29 | One clap came from The School. Then nothing. | {"t":29977109.5,"at":"the-school","k":"night","w":"fog"}
 05:30 | Tobias and Chuck are both awake and don't know it. | {"t":29977110.0,"who":["tobias"],"k":"night","w":"fog"}
+05:30 | Agnes called Fern about chili. It couldn't wait. | {"t":29977110.5,"who":["agnes"],"k":"night","w":"fog"}
