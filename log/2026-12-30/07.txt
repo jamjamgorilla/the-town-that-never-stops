@@ -111,3 +111,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:54 | Juniper turned the pillow over to the cold side. Best moment of the week. | {"t":29976954.5,"who":["juniper"],"k":"night","w":"fog"}
 02:55 | A raccoon got into the trash behind The Hospital. It has a system. | {"t":29976955.0,"at":"the-hospital","k":"night","w":"fog"}
 02:55 | Big Steve dreamed about Earl. In the dream, Earl was the mayor. | {"t":29976955.5,"who":["big-steve"],"k":"night","w":"fog"}
+02:56 | Earl waved up at the roof of Mo's Garage. Something waved back. | {"t":29976956.0,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"fog"}
