@@ -77,3 +77,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","m
 16:37 | Lou told Rocco the story of how a raccoon in a tie paid The Fire Station back. Rocco was there. | {"t":29977777.5,"at":"the-courthouse","who":["lou","rocco"],"k":"small","mv":{"lou":"the-courthouse","priya":"town-hall","rocco":"the-courthouse"},"w":"snow"}
 16:38 | Rocco bought spaghetti for a chicken. It wanted the receipt. | {"t":29977778.0,"at":"the-courthouse","who":["rocco"],"k":"small","mv":{"juniper":"the-bank","lou":"steve-s-bakery"},"w":"snow"}
 16:38 | Otis pressed every button at Lorraine's Ice Cream. | {"t":29977778.5,"at":"lorraine-s-ice-cream","who":["otis"],"k":"small","mv":{"otis":"lorraine-s-ice-cream","fern":"the-bank"},"w":"snow"}
+16:39 | Nurse Kim pushed a door that says pull. Then again. | {"t":29977779.0,"at":"the-courthouse","who":["nurse-kim"],"k":"small","mv":{"juniper":"duck-pond"},"w":"snow"}
