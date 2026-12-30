@@ -59,3 +59,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:28 | Quiet. Even the crows are asleep. | {"t":29976928.5,"at":"spruce-house","k":"night","w":"fog"}
 02:29 | Gary can't sleep and has sorted every sock by how dizzy it looks. | {"t":29976929.0,"who":["gary"],"k":"night","w":"fog"}
 02:29 | A pigeon looked at the moon for a long time. | {"t":29976929.5,"at":"spruce-house","k":"night","w":"fog"}
+02:30 | Wendell got up for water and stepped on something. The town heard about it. | {"t":29976930.0,"who":["wendell"],"k":"night","w":"fog"}
