@@ -79,3 +79,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-bank"
 10:38 | Moira beat Roxy at rock paper scissors, nine to nothing. | {"t":29977418.5,"at":"hank-s-farm","who":["moira","roxy"],"k":"small","mv":{"chuck":"gary-s-hot-dogs","agnes":"mo-s-garage","moira":"hank-s-farm","roxy":"hank-s-farm"},"w":"clear"}
 10:39 | Juniper asked a turtle for advice and seems happy with it. | {"t":29977419.0,"at":"the-courthouse","who":["juniper"],"k":"small","mv":{"pickles":"town-hall"},"w":"clear"}
 10:39 | Fern got lost in Duck Pond, which has one room. | {"t":29977419.5,"at":"duck-pond","who":["fern"],"k":"small","mv":{"bucky":"lorraine-s-ice-cream","priya":"mo-s-garage","fern":"duck-pond"},"w":"clear"}
+10:40 | Theo is wearing two hats in case one gets tired. | {"t":29977420.0,"at":"town-hall","who":["theo"],"k":"small","mv":{"juniper":"the-bank","ferris":"the-school","theo":"town-hall"},"w":"clear"}
