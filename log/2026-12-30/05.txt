@@ -50,3 +50,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:24 | Earl said "not yet" to The Courthouse and left. | {"t":29976804.0,"at":"the-courthouse","who":["earl"],"k":"night","mv":{"earl":"the-courthouse"},"w":"clouds"}
 00:24 | Priya dreamed that the gym teacher can't swim. | {"t":29976804.5,"who":["priya"],"k":"night","w":"clouds"}
 00:25 | Stan woke up at the best part: their third grade teacher finally gave them a parade. | {"t":29976805.0,"who":["stan"],"k":"night","w":"clouds"}
+00:25 | Ferris turned the pillow over to the cold side. Best moment of the week. | {"t":29976805.5,"who":["ferris"],"k":"night","w":"clouds"}
