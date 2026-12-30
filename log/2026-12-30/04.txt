@@ -59,3 +59,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:28 | Gary turned the pillow over to the cold side. Best moment of the week. | {"t":29976748.5,"who":["gary"],"k":"night","w":"clouds"}
 23:29 | Moira and Delphine are both awake and don't know it. | {"t":29976749.0,"who":["moira"],"k":"night","w":"clouds"}
 23:29 | Big Steve wrote down a dream. In the morning it'll just say "a bun with no hot dog." | {"t":29976749.5,"who":["big-steve"],"k":"night","w":"clouds"}
+23:30 | Rocco ate gas station sushi in the dark at 100 percent speed. | {"t":29976750.0,"who":["rocco"],"k":"night","w":"clouds"}
