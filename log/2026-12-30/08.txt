@@ -55,3 +55,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:26 | The wind moved a chair outside Duck Pond. It looks better there. | {"t":29976986.5,"at":"duck-pond","k":"night","w":"fog"}
 03:27 | Otis is sleepwalking near The Bank. Very polite about it. | {"t":29976987.0,"at":"the-bank","who":["otis"],"k":"night","mv":{"otis":"the-bank"},"w":"fog"}
 03:27 | Somebody is playing karate music far away. Nobody knows what that means. | {"t":29976987.5,"at":"spruce-house","k":"night","w":"fog"}
+03:28 | Tobias fell asleep with the TV on. The TV is watching Tobias now. | {"t":29976988.0,"who":["tobias"],"k":"night","w":"fog"}
