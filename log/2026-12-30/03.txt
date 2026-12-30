@@ -96,3 +96,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 22:47 | Nurse Kim caught Ferris talking to a goat about them. | {"t":29976707.0,"at":"the-hospital","who":["ferris","nurse-kim"],"k":"small","mv":{"wendell":"maple-house","ferris":"the-hospital","nurse-kim":"the-hospital"},"w":"clouds"}
 22:47 | Lou beat Beatrix at rock paper scissors, nine to nothing. | {"t":29976707.5,"at":"town-hall","who":["lou","beatrix"],"k":"small","mv":{"nurse-kim":"maple-house","lou":"town-hall","beatrix":"town-hall"},"w":"clouds"}
 22:48 | Gary found a note that says "every door is a maybe." It's in their own handwriting. | {"t":29976708.0,"at":"lorraine-s-ice-cream","who":["gary"],"k":"small","mv":{"lou":"willow-house","ferris":"walnut-house"},"w":"clouds"}
+22:48 | Tobias is wearing two hats in case one gets tired. | {"t":29976708.5,"at":"hank-s-farm","who":["tobias"],"k":"small","w":"clouds"}
