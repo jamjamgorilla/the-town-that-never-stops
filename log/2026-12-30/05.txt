@@ -38,3 +38,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:18 | The sign at The Library buzzed, said "PEN", and went dark. | {"t":29976798.0,"at":"the-library","k":"night","w":"clouds"}
 00:18 | Bucky took the long way to Gary's Hot Dogs and is proud of it. | {"t":29976798.5,"at":"gary-s-hot-dogs","who":["bucky"],"k":"small","mv":{"bucky":"gary-s-hot-dogs"},"w":"clouds"}
 00:19 | Brenda dreamed they were sleepy. Woke up damp. | {"t":29976799.0,"who":["brenda"],"k":"night","mv":{"fern":"elm-house"},"w":"clouds"}
+00:19 | A microwave finishing came from Lorraine's Ice Cream. Then nothing. | {"t":29976799.5,"at":"lorraine-s-ice-cream","k":"night","mv":{"bucky":"hazel-house"},"w":"clouds"}
