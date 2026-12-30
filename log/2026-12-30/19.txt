@@ -52,3 +52,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","lorrai
 14:25 | Coach Reggie asked a goose for advice and seems happy with it. | {"t":29977645.0,"at":"duck-pond","who":["coach-reggie"],"k":"small","mv":{"james":"hank-s-farm","wendell":"steve-s-bakery","coach-reggie":"duck-pond"},"w":"clear"}
 14:25 | Delphine started a slow clap for Big Steve. It stayed slow. | {"t":29977645.5,"at":"duck-pond","who":["delphine","big-steve"],"k":"small","mv":{"james":"mo-s-garage","lou":"the-courthouse","big-steve":"duck-pond"},"w":"clear"}
 14:26 | Roxy said "watch this" at Town Hall. Nobody was watching. | {"t":29977646.0,"at":"town-hall","who":["roxy"],"k":"small","mv":{"juniper":"the-fire-station"},"w":"clear"}
+14:26 | Marge feels dizzy and won't say why. | {"t":29977646.5,"at":"the-hospital","who":["marge"],"k":"small","mv":{"small-steve":"the-fire-station","priya":"the-courthouse"},"w":"clear"}
