@@ -107,3 +107,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:52 | Beatrix is teaching Walt beatboxing. Walt is already better at it. | {"t":29977192.5,"at":"the-library","who":["beatrix","walt"],"k":"small","mv":{"walt":"the-library"},"w":"fog"}
 06:53 | Hank is whispering to a parking meter. | {"t":29977193.0,"at":"steve-s-bakery","who":["hank"],"k":"small","mv":{"hank":"steve-s-bakery"},"w":"fog"}
 06:53 | Small Steve told Penny "we need to talk", then forgot about what. | {"t":29977193.5,"at":"the-observatory","who":["small-steve","penny"],"k":"small","mv":{"penny":"the-observatory"},"w":"fog"}
+06:54 | Chuck and Earl agreed on something, then checked if they were sick. | {"t":29977194.0,"at":"the-arcade","who":["chuck","earl"],"k":"small","mv":{"chuck":"the-arcade","earl":"the-arcade"},"w":"fog"}
