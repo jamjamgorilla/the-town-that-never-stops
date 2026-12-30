@@ -95,3 +95,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:46 | Nurse Kim wrote down a dream. In the morning it'll just say "soup." | {"t":29977066.5,"who":["nurse-kim"],"k":"night","w":"fog"}
 04:47 | Brenda woke up at the best part: a talking sandwich finally sold them a bridge. | {"t":29977067.0,"who":["brenda"],"k":"night","w":"fog"}
 04:47 | Coach Reggie is looking out the window at a goat. The goat is looking in. | {"t":29977067.5,"who":["coach-reggie"],"k":"night","w":"fog"}
+04:48 | Ferris fell asleep with the TV on. The TV is watching Ferris now. | {"t":29977068.0,"who":["ferris"],"k":"night","w":"fog"}
