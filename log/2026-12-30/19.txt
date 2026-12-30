@@ -24,3 +24,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","lorrai
 14:11 | Brenda caught a boot at Duck Pond. It fits. | {"t":29977631.0,"at":"duck-pond","who":["brenda"],"k":"small","mv":{"coach-reggie":"suds-laundromat","small-steve":"hank-s-farm","brenda":"duck-pond"},"w":"clear"}
 14:11 | Ferris beat Fern at rock paper scissors, nine to nothing. | {"t":29977631.5,"at":"mo-s-garage","who":["ferris","fern"],"k":"small","mv":{"officer-dan":"the-bank","lou":"duck-pond","fern":"mo-s-garage"},"w":"clear"}
 14:12 | Harold found a note that says "soup is just hot weather." It's in their own handwriting. | {"t":29977632.0,"at":"mo-s-garage","who":["harold"],"k":"small","mv":{"fern":"gary-s-hot-dogs","officer-dan":"the-courthouse"},"w":"clear"}
+14:12 | Gary is walking toast on a leash. Nobody has said anything yet. | {"t":29977632.5,"at":"lorraine-s-ice-cream","who":["gary"],"k":"small","mv":{"fern":"the-school","otis":"town-hall"},"w":"clear"}
