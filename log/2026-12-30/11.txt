@@ -49,3 +49,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:23 | Moira asked The School if it does birthdays. It does not matter what The School is. | {"t":29977163.5,"at":"the-school","who":["moira"],"k":"small","mv":{"moira":"the-school"},"w":"fog"}
 06:24 | Linda drew a picture of Roxy. Roxy asked why there's a tail. | {"t":29977164.0,"at":"duck-pond","who":["linda","roxy"],"k":"small","mv":{"lou":"willow-house","moira":"walnut-house","linda":"duck-pond","roxy":"duck-pond"},"w":"fog"}
 06:24 | Ferris and Wendell did the thing where you both step the same way. Six times. | {"t":29977164.5,"at":"duck-pond","who":["ferris","wendell"],"k":"small","mv":{"wendell":"duck-pond"},"w":"fog"}
+06:25 | Harold practiced stand-up comedy at Steve's Bakery until somebody asked them to stop. | {"t":29977165.0,"at":"steve-s-bakery","who":["harold"],"k":"small","mv":{"penny":"spruce-house"},"w":"fog"}
