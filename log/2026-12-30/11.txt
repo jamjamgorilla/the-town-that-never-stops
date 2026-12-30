@@ -64,3 +64,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:31 | Penny did a very slow lap around The Park. | {"t":29977171.0,"at":"the-park","who":["penny"],"k":"small","mv":{"otis":"maple-house","roxy":"hazel-house","penny":"the-park"},"w":"fog"}
 06:31 | Mo pushed a door that says pull. Then again. | {"t":29977171.5,"at":"the-school","who":["mo"],"k":"small","mv":{"mo":"the-school"},"w":"fog"}
 06:32 | Small Steve walked into The Courthouse, forgot why, and left. | {"t":29977172.0,"at":"the-courthouse","who":["small-steve"],"k":"small","mv":{"small-steve":"the-courthouse"},"w":"fog"}
+06:32 | Mrs. Crumb held the door at Steve's Bakery for eleven people and is now stuck there. | {"t":29977172.5,"at":"steve-s-bakery","who":["mrs-crumb"],"k":"small","mv":{"wendell":"maple-house"},"w":"fog"}
