@@ -72,3 +72,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:35 | A car drove through town slowly, changed its mind, and drove back. | {"t":29976815.0,"at":"walnut-house","k":"night","w":"clouds"}
 00:35 | Marge is having a dream where a talking sandwich runs Suds Laundromat. | {"t":29976815.5,"who":["marge"],"k":"night","w":"clouds"}
 00:36 | Brenda set nine alarms and turned off all of them in advance. | {"t":29976816.0,"who":["brenda"],"k":"night","w":"clouds"}
+00:36 | Otis sat up, said "rain is free", and went back to sleep. | {"t":29976816.5,"who":["otis"],"k":"night","w":"clouds"}
