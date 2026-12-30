@@ -48,3 +48,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","lorrai
 14:23 | Beatrix came to Mo's Garage dressed for a different event. | {"t":29977643.0,"at":"mo-s-garage","who":["beatrix"],"k":"small","mv":{"coach-reggie":"lorraine-s-ice-cream","brenda":"mo-s-garage"},"w":"clear"}
 14:23 | Beatrix is grading everybody at Mo's Garage. Highest so far: C plus. | {"t":29977643.5,"at":"mo-s-garage","who":["beatrix"],"k":"small","mv":{"rocco":"the-bank"},"w":"clear"}
 14:24 | Linda and Earl are having a contest to see who cares less. Both are losing. | {"t":29977644.0,"at":"the-fire-station","who":["linda","earl"],"k":"small","mv":{"pickles":"lorraine-s-ice-cream","brenda":"lorraine-s-ice-cream","earl":"the-fire-station"},"w":"clear"}
+14:24 | Moira wrote a strongly worded letter to a raccoon. | {"t":29977644.5,"at":"the-bank","who":["moira"],"k":"small","mv":{"priya":"mo-s-garage","officer-dan":"steve-s-bakery"},"w":"clear"}
