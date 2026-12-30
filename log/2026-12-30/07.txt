@@ -27,3 +27,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:12 | The clock at Duck Pond struck thirteen. Everyone let it. | {"t":29976912.5,"at":"duck-pond","k":"night","w":"fog"}
 02:13 | The vending machine near The Observatory hummed a song. | {"t":29976913.0,"at":"the-observatory","k":"night","w":"fog"}
 02:13 | Doris is winning an argument with Mo in the shower. | {"t":29976913.5,"who":["doris"],"k":"night","w":"fog"}
+02:14 | Earl wrote something down, looked at Duck Pond, and crossed it out. | {"t":29976914.0,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"fog"}
