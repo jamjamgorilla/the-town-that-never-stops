@@ -15,3 +15,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 22:06 | Chuck bought a birdcage with no bird at The Observatory. There was no plan. | {"t":29976666.5,"at":"the-observatory","who":["chuck"],"k":"small","mv":{"chuck":"the-observatory"},"w":"fog"}
 22:07 | Rocco works at Suds Laundromat now, because they stood there too long. | {"t":29976667.0,"at":"suds-laundromat","who":["rocco"],"k":"small","mv":{"bucky":"hazel-house","chuck":"spruce-house","rocco":"suds-laundromat"},"w":"fog"}
 22:07 | Harold wrote a strong letter to a turtle. | {"t":29976667.5,"at":"the-fire-station","who":["harold"],"k":"small","mv":{"harold":"the-fire-station"},"w":"fog"}
+22:08 | Nurse Kim came to The Hospital dressed for a different event. | {"t":29976668.0,"at":"the-hospital","who":["nurse-kim"],"k":"small","mv":{"mo":"cedar-house","nurse-kim":"the-hospital"},"w":"fog"}
