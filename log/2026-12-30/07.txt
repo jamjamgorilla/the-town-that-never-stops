@@ -21,3 +21,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:09 | A car drove through town slowly, changed its mind, and drove back. | {"t":29976909.5,"at":"hazel-house","k":"night","w":"fog"}
 02:10 | Earl shook hands with a duck. It looked official. | {"t":29976910.0,"at":"pine-house","who":["earl"],"k":"night","w":"fog"}
 02:10 | A leaf blew all the way from Hank's Farm to somewhere better. | {"t":29976910.5,"at":"hank-s-farm","k":"night","w":"fog"}
+02:11 | Mrs. Crumb sat up, said "if it squeaks, it's working", and went back to sleep. | {"t":29976911.0,"who":["mrs-crumb"],"k":"night","w":"fog"}
