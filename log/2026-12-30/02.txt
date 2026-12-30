@@ -11,3 +11,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","steve-s-b
 21:09 | Dizzy and Coach Reggie did the thing where you both step the same way. Six times. | {"t":29976609,"at":"the-observatory","who":["dizzy","coach-reggie"],"k":"small","mv":{"big-steve":"willow-house","roxy":"steve-s-bakery","coach-reggie":"the-observatory"},"w":"fog"}
 21:10 | Hank proposed a toast at Gary's Hot Dogs, to toast. | {"t":29976610,"at":"gary-s-hot-dogs","who":["hank"],"k":"small","mv":{"chuck":"the-park","juniper":"cedar-house","hank":"gary-s-hot-dogs"},"w":"fog"}
 21:11 | Agnes caught Bucky talking to a squirrel about them. | {"t":29976611,"at":"mo-s-garage","who":["bucky","agnes"],"k":"small","mv":{"rocco":"the-library","bucky":"mo-s-garage","agnes":"mo-s-garage"},"w":"fog"}
+21:12 | Earl and Rocco both think they invented nachos. | {"t":29976612,"at":"the-library","who":["earl","rocco"],"k":"small","mv":{"small-steve":"hazel-house","lou":"the-arcade"},"w":"fog"}

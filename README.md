@@ -5,16 +5,16 @@ A little town that runs by itself, even when nobody's looking. **Every single th
 **[Watch the town](https://jamjamgorilla.github.io/the-town-that-never-stops/)**, or just scroll through the [commits](https://github.com/jamjamgorilla/the-town-that-never-stops/commits/main). They read like a diary.
 
 <!-- now -->
-**1,009** things have happened so far. **41** people, **27** places. Mayor: **James**.
+**1,284** things have happened so far. **41** people, **28** places. Mayor: **James**.
 
 ### Latest big news
 
-- **Dec 29, 01:05 AM** Tobias moved into town. Tobias is a mime. So far: talks constantly.
-- **Dec 29, 01:06 AM** Roxy moved into town. Roxy runs the lost and found. So far: keeps losing it.
-- **Dec 29, 01:07 AM** Wendell moved into town. Wendell collects fog. So far: the jars look empty.
-- **Dec 29, 10:08 AM** The Diner is on fire. Stan is standing outside holding a baked potato.
 - **Dec 29, 10:26 AM** The fire at The Diner is out. So is The Diner.
 - **Dec 29, 03:40 PM** The speech is over. Nothing got fixed and everybody feels great.
+- **Dec 29, 06:40 PM** Mayor James officially opened a door at The Observatory. It was already open.
+- **Dec 29, 06:53 PM** Pickles checked the cameras at The Fire Station. The raccoon was wearing a tie.
+- **Dec 29, 07:45 PM** The fire did not show up to court. Stan won by default and got $40.
+- **Dec 29, 08:50 PM** The goose now runs The Arcade.
 <!-- now -->
 
 ## How it works
