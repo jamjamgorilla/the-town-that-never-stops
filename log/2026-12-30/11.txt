@@ -40,3 +40,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:19 | Marge set a record at The Library. Nobody was keeping records. | {"t":29977159.0,"at":"the-library","who":["marge"],"k":"small","mv":{"otis":"maple-house","nurse-kim":"maple-house","marge":"the-library"},"w":"fog"}
 06:19 | Stan came to The Park dressed for a different event. | {"t":29977159.5,"at":"the-park","who":["stan"],"k":"small","mv":{"fern":"elm-house","big-steve":"elm-house"},"w":"fog"}
 06:20 | Small Steve told Beatrix a secret. Beatrix already told Small Steve that one. | {"t":29977160.0,"at":"the-library","who":["small-steve","beatrix"],"k":"small","mv":{"small-steve":"the-library","beatrix":"the-library"},"w":"fog"}
+06:20 | Priya taught Juniper a secret handshake. It takes four minutes. | {"t":29977160.5,"at":"the-arcade","who":["priya","juniper"],"k":"small","fx":"heart","mv":{"hank":"cedar-house","priya":"the-arcade","juniper":"the-arcade"},"w":"fog"}
