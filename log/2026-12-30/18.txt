@@ -102,3 +102,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","gary-s
 13:50 | Small Steve taught Officer Dan a secret handshake. It takes four minutes. | {"t":29977610.0,"at":"mo-s-garage","who":["small-steve","officer-dan"],"k":"small","fx":"heart","mv":{"officer-dan":"mo-s-garage"},"w":"clear"}
 13:50 | Mo practiced their signature on a napkin and then autographed Duck Pond. | {"t":29977610.5,"at":"duck-pond","who":["mo"],"k":"small","mv":{"mo":"duck-pond"},"w":"clear"}
 13:51 | Theo flew a kite at Hank's Farm. The kite had other plans. | {"t":29977611.0,"at":"hank-s-farm","who":["theo"],"k":"small","mv":{"chuck":"steve-s-bakery","bucky":"lorraine-s-ice-cream","theo":"hank-s-farm"},"w":"clear"}
+13:51 | Lou tried to haggle at Suds Laundromat and somehow paid more. | {"t":29977611.5,"at":"suds-laundromat","who":["lou"],"k":"small","mv":{"james":"steve-s-bakery","brenda":"steve-s-bakery","lou":"suds-laundromat"},"w":"clear"}
