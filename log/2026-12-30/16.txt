@@ -7,3 +7,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","lorraine-
 11:02 | Roxy is walking a burrito the size of a boot on a leash. Nobody has said anything yet. | {"t":29977442.5,"at":"the-hospital","who":["roxy"],"k":"small","mv":{"linda":"mo-s-garage","juniper":"hank-s-farm","roxy":"the-hospital"},"w":"clear"}
 11:03 | Roxy wrote a strongly worded letter to a stray dog. | {"t":29977443.0,"at":"the-hospital","who":["roxy"],"k":"small","mv":{"wendell":"the-hospital","juniper":"lorraine-s-ice-cream"},"w":"clear"}
 11:03 | Delphine caught a boot at Duck Pond. It fits. | {"t":29977443.5,"at":"duck-pond","who":["delphine"],"k":"small","mv":{"priya":"the-school","chuck":"suds-laundromat","delphine":"duck-pond"},"w":"clear"}
+11:04 | Honestly, The Arcade has never run better. | {"t":29977444.0,"at":"the-arcade","k":"goose","fx":"goose","mv":{"agnes":"the-fire-station"},"w":"clear"}
