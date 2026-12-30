@@ -102,3 +102,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 15:50 | Wendell is allergic to The Park now, apparently. | {"t":29977730.0,"at":"the-park","who":["wendell"],"k":"small","mv":{"tobias":"the-hospital"},"w":"snow"}
 15:50 | Theo slipped on the ice outside Duck Pond and turned it into a dance. | {"t":29977730.5,"at":"duck-pond","who":["theo"],"k":"small","mv":{"coach-reggie":"lorraine-s-ice-cream","wendell":"the-courthouse"},"w":"snow"}
 15:51 | Theo and Lou are having a contest to see who cares less. Both are losing. | {"t":29977731.0,"at":"duck-pond","who":["theo","lou"],"k":"small","mv":{"linda":"town-hall","nurse-kim":"steve-s-bakery","lou":"duck-pond"},"w":"snow"}
+15:51 | Delphine fell asleep at Hank's Farm and woke up with a stray dog on them. | {"t":29977731.5,"at":"hank-s-farm","who":["delphine"],"k":"small","mv":{"bucky":"the-hospital","nurse-kim":"suds-laundromat","delphine":"hank-s-farm"},"w":"snow"}
