@@ -9,3 +9,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","gar
 19:07 | Small Steve did a cartwheel at The Park. Most of one. | {"t":29976487,"at":"the-park","who":["small-steve"],"k":"small","mv":{"mrs-crumb":"walnut-house","brenda":"elm-house"},"w":"clouds"}
 19:08 | Wendell tried to high five a street sign. | {"t":29976488,"at":"town-hall","who":["wendell"],"k":"small","mv":{"otis":"maple-house"},"w":"clouds"}
 19:09 | Hank told a stranger "never trust a quiet goose" and walked off. | {"t":29976489,"at":"steve-s-bakery","who":["hank"],"k":"small","mv":{"coach-reggie":"willow-house","penny":"the-library"},"w":"clouds"}
+19:10 | Bucky found a dollar outside The Park and bragged about it. | {"t":29976490,"at":"the-park","who":["bucky"],"k":"small","mv":{"chuck":"steve-s-bakery","lorraine":"hank-s-farm"},"w":"clouds"}
