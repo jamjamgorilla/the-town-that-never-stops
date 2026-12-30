@@ -105,3 +105,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:51 | James named a turtle Sir. The turtle did not agree to this. | {"t":29976771.5,"at":"the-library","who":["james"],"k":"small","mv":{"james":"the-library"},"w":"clouds"}
 23:52 | Small Steve had the same dream again: their own elbow owed them nine dollars. | {"t":29976772.0,"who":["small-steve"],"k":"night","mv":{"james":"birch-house"},"w":"clouds"}
 23:52 | The vending machine near Town Hall hummed a song. | {"t":29976772.5,"at":"town-hall","k":"night","w":"clouds"}
+23:53 | Ferris dreamed they were proud. Woke up suspicious. | {"t":29976773.0,"who":["ferris"],"k":"night","w":"clouds"}
