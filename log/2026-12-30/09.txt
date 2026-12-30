@@ -23,3 +23,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:10 | Stan woke up at the best part: their third grade teacher finally knew their password. | {"t":29977030.5,"who":["stan"],"k":"night","w":"fog"}
 04:11 | Somebody is playing birdwatching music far away. Nobody knows what that means. | {"t":29977031.0,"at":"spruce-house","k":"night","w":"fog"}
 04:11 | A shopping cart rolled past The Arcade on its own. | {"t":29977031.5,"at":"the-arcade","k":"night","w":"fog"}
+04:12 | Chuck just remembered they left cereal with orange juice at Duck Pond. | {"t":29977032.0,"who":["chuck"],"k":"night","w":"fog"}
