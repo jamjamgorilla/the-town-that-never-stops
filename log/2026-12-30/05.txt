@@ -69,3 +69,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:33 | Earl paid a duck in cash. | {"t":29976813.5,"at":"pine-house","who":["earl"],"k":"night","w":"clouds"}
 00:34 | Brenda woke up, checked the fridge, and went back to bed disappointed. | {"t":29976814.0,"who":["brenda"],"k":"night","w":"clouds"}
 00:34 | Gary called Officer Dan about waffles. It couldn't wait. | {"t":29976814.5,"who":["gary"],"k":"night","w":"clouds"}
+00:35 | A car drove through town slowly, changed its mind, and drove back. | {"t":29976815.0,"at":"walnut-house","k":"night","w":"clouds"}
