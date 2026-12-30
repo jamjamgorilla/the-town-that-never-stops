@@ -115,3 +115,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 15:56 | Gary and Tobias split a burrito the size of a boot and it got awkward. | {"t":29977736.5,"at":"the-fire-station","who":["gary","tobias"],"k":"small","mv":{"moira":"the-park","otis":"suds-laundromat","tobias":"the-fire-station"},"w":"snow"}
 15:57 | Theo made a sandcastle at Duck Pond. There's no sand there. | {"t":29977737.0,"at":"duck-pond","who":["theo"],"k":"small","mv":{"agnes":"the-bank","moira":"suds-laundromat"},"w":"snow"}
 15:57 | Coach Reggie had a picnic alone at The Park. A chicken made it two. | {"t":29977737.5,"at":"the-park","who":["coach-reggie"],"k":"small","mv":{"otis":"mo-s-garage","coach-reggie":"the-park"},"w":"snow"}
+15:58 | Walt is telling people that the bakery uses store-bought bread. | {"t":29977738.0,"at":"suds-laundromat","who":["walt"],"k":"small","mv":{"wendell":"lorraine-s-ice-cream","agnes":"the-courthouse"},"w":"snow"}
