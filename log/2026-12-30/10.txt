@@ -44,3 +44,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:21 | Earl said "not yet" to The Park and left. | {"t":29977101.0,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"fog"}
 05:21 | Beatrix dreamed about cold pizza. It dreamed back. | {"t":29977101.5,"who":["beatrix"],"k":"night","w":"fog"}
 05:22 | Harold is snoring. Pickles can hear it from across town. | {"t":29977102.0,"who":["harold"],"k":"night","w":"fog"}
+05:22 | The light at Duck Pond flickered twice. Nobody was there to see it. | {"t":29977102.5,"at":"duck-pond","k":"night","w":"fog"}
