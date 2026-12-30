@@ -45,3 +45,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","steve-s-
 20:43 | Dizzy pushed a door that says pull. Then again. | {"t":29976583,"at":"the-observatory","who":["dizzy"],"k":"small","mv":{"fern":"cedar-house","officer-dan":"hank-s-farm"},"w":"fog"}
 20:44 | Lorraine tried to high five a street sign. | {"t":29976584,"at":"steve-s-bakery","who":["lorraine"],"k":"small","mv":{"brenda":"the-park","coach-reggie":"cedar-house"},"w":"fog"}
 20:45 | Moira held the door at Town Hall for eleven people and is now stuck there. | {"t":29976585,"at":"town-hall","who":["moira"],"k":"small","mv":{"small-steve":"elm-house","lou":"pine-house"},"w":"fog"}
+20:46 | Mo entered the jar of buttons in a contest at Town Hall. It came in third. | {"t":29976586,"at":"town-hall","who":["mo"],"k":"small","mv":{"priya":"lorraine-s-ice-cream","otis":"elm-house","mo":"town-hall"},"w":"fog"}
