@@ -22,3 +22,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:10 | Theo is having a dream where a horse in a suit runs The Library. | {"t":29976970.0,"who":["theo"],"k":"night","w":"fog"}
 03:10 | Juniper dreamed that a librarian made of fog sold them a bridge. | {"t":29976970.5,"who":["juniper"],"k":"night","w":"fog"}
 03:11 | Bucky rolled over and is now fully off the bed. | {"t":29976971.0,"who":["bucky"],"k":"night","w":"fog"}
+03:11 | A door that isn't there closing came from under Steve's Bakery. | {"t":29976971.5,"at":"steve-s-bakery","k":"night","w":"fog"}
