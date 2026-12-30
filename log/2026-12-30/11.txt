@@ -112,3 +112,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:55 | Penny got lost inside The Library. It is one room. | {"t":29977195.0,"at":"the-library","who":["penny"],"k":"small","mv":{"fern":"elm-house","penny":"the-library"},"w":"fog"}
 06:55 | Coach Reggie got a splinter from a handshake. | {"t":29977195.5,"at":"the-arcade","who":["coach-reggie"],"k":"small","mv":{"coach-reggie":"the-arcade"},"w":"fog"}
 06:56 | Lorraine raced a squirrel up a tree at Hank's Farm and is still up there. | {"t":29977196.0,"at":"hank-s-farm","who":["lorraine"],"k":"small","mv":{"brenda":"hazel-house","lorraine":"hank-s-farm"},"w":"fog"}
+06:56 | Claude practiced karate at The Bank until somebody asked them to stop. | {"t":29977196.5,"at":"the-bank","who":["claude"],"k":"small","w":"fog"}
