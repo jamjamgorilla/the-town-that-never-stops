@@ -33,3 +33,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:15 | Priya called Big Steve about fried rice. It couldn't wait. | {"t":29976975.5,"who":["priya"],"k":"night","w":"fog"}
 03:16 | Lou woke up at the best part: a talking sandwich finally gave them a parade. | {"t":29976976.0,"who":["lou"],"k":"night","w":"fog"}
 03:16 | Somebody left the door at The Park open. The goose is inside. | {"t":29976976.5,"at":"the-park","k":"night","w":"fog"}
+03:17 | Earl shook hands with a frog. It looked official. | {"t":29976977.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"fog"}
