@@ -21,3 +21,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:09 | Chuck read a whole sign at The Arcade out loud, slowly. | {"t":29976789.5,"at":"the-arcade","who":["chuck"],"k":"small","mv":{"chuck":"the-arcade"},"w":"clouds"}
 00:10 | The moon came out over Gary's Hot Dogs for exactly one minute. | {"t":29976790.0,"at":"gary-s-hot-dogs","k":"night","w":"clouds"}
 00:10 | Nurse Kim waved at Fern. Fern was waving at somebody else. | {"t":29976790.5,"at":"town-hall","who":["nurse-kim","fern"],"k":"small","mv":{"nurse-kim":"town-hall","fern":"town-hall"},"w":"clouds"}
+00:11 | Earl is carrying a ladder away from Gary's Hot Dogs. They arrived without one. | {"t":29976791.0,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","w":"clouds"}
