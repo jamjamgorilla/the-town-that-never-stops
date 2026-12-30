@@ -117,3 +117,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:57 | Gladys dreamed that a horse in a suit was driving the bus. | {"t":29977077.5,"who":["gladys"],"k":"night","w":"fog"}
 04:58 | A leaf blew all the way from The Courthouse to somewhere better. | {"t":29977078.0,"at":"the-courthouse","k":"night","w":"fog"}
 04:58 | Hank talked in their sleep. It was mostly the word "soup." | {"t":29977078.5,"who":["hank"],"k":"night","w":"fog"}
+04:59 | Tobias is winning an argument with Delphine in the shower. | {"t":29977079.0,"who":["tobias"],"k":"night","w":"fog"}
