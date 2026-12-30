@@ -26,3 +26,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","gary-s
 13:12 | Big Steve beat Marge at rock paper scissors, nine to nothing. | {"t":29977572.0,"at":"steve-s-bakery","who":["big-steve","marge"],"k":"small","mv":{"marge":"steve-s-bakery"},"w":"clear"}
 13:12 | Beatrix had a picnic alone at The Park. A squirrel made it two. | {"t":29977572.5,"at":"the-park","who":["beatrix"],"k":"small","mv":{"ferris":"steve-s-bakery","moira":"lorraine-s-ice-cream","beatrix":"the-park"},"w":"clear"}
 13:13 | Dizzy ate a burrito the size of a boot standing up. | {"t":29977573.0,"at":"gary-s-hot-dogs","who":["dizzy"],"k":"small","mv":{"roxy":"gary-s-hot-dogs","bucky":"gary-s-hot-dogs"},"w":"clear"}
+13:13 | Bucky is grading everybody at Gary's Hot Dogs. Highest so far: C plus. | {"t":29977573.5,"at":"gary-s-hot-dogs","who":["bucky"],"k":"small","mv":{"moira":"gary-s-hot-dogs"},"w":"clear"}
