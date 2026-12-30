@@ -106,3 +106,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","steve-s-b
 21:58 | Pickles borrowed ten bucks from Theo and said the word "tomorrow." | {"t":29976658.0,"at":"the-library","who":["pickles","theo"],"k":"small","mv":{"chuck":"hazel-house","bucky":"hank-s-farm","theo":"the-library"},"w":"fog"}
 21:58 | Otis found a dollar outside Mo's Garage and bragged about it. | {"t":29976658.5,"at":"mo-s-garage","who":["otis"],"k":"small","mv":{"rocco":"pine-house"},"w":"fog"}
 21:59 | Dizzy told a goose to act natural. | {"t":29976659.0,"at":"town-hall","who":["dizzy"],"k":"small","mv":{"wendell":"the-library","penny":"elm-house"},"w":"fog"}
+21:59 | Delphine got stuck in a chair at Gary's Hot Dogs and acted like it was on purpose. | {"t":29976659.5,"at":"gary-s-hot-dogs","who":["delphine"],"k":"small","mv":{"wendell":"walnut-house","rocco":"birch-house"},"w":"fog"}
