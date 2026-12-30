@@ -11,3 +11,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:04 | The wind moved a chair outside The Fire Station. It looks better there. | {"t":29976724.5,"at":"the-fire-station","k":"night","w":"clouds"}
 23:05 | Ferris woke up, checked the fridge, and went back to bed disappointed. | {"t":29976725.0,"who":["ferris"],"k":"night","w":"clouds"}
 23:05 | Earl just remembered they left soup at The Observatory. | {"t":29976725.5,"who":["earl"],"k":"night","w":"clouds"}
+23:06 | Nurse Kim tried counting sheep and got a raccoon. | {"t":29976726.0,"who":["nurse-kim"],"k":"night","w":"clouds"}
