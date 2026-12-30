@@ -20,3 +20,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:09 | The moon came out over The Observatory for exactly one minute. | {"t":29977029.0,"at":"the-observatory","k":"night","w":"fog"}
 04:09 | Roxy bought a suspicious briefcase at Mo's Garage. There was no plan. | {"t":29977029.5,"at":"mo-s-garage","who":["roxy"],"k":"small","mv":{"roxy":"mo-s-garage"},"w":"fog"}
 04:10 | Officer Dan got up for water and stepped on something. The town heard about it. | {"t":29977030.0,"who":["officer-dan"],"k":"night","w":"fog"}
+04:10 | Stan woke up at the best part: their third grade teacher finally knew their password. | {"t":29977030.5,"who":["stan"],"k":"night","w":"fog"}
