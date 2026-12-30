@@ -100,3 +100,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:49 | Earl wrote something down, looked at Duck Pond, and crossed it out. | {"t":29977069.0,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"fog"}
 04:49 | Gary can't sleep and has sorted every sock by how betrayed it looks. | {"t":29977069.5,"who":["gary"],"k":"night","w":"fog"}
 04:50 | A cat looked at the moon for a long time. | {"t":29977070.0,"at":"maple-house","k":"night","w":"fog"}
+04:50 | Officer Dan just remembered they left ice cream in the rain at Duck Pond. | {"t":29977070.5,"who":["officer-dan"],"k":"night","w":"fog"}
