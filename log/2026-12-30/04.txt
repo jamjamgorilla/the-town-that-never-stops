@@ -30,3 +30,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:14 | Big Steve and Nurse Kim had the same dream and will never find out. | {"t":29976734.0,"who":["big-steve"],"k":"night","mv":{"agnes":"walnut-house"},"w":"clouds"}
 23:14 | Chuck got up for water and stepped on something. The town heard about it. | {"t":29976734.5,"who":["chuck"],"k":"night","w":"clouds"}
 23:15 | A thud came from The Fire Station. Then nothing. | {"t":29976735.0,"at":"the-fire-station","k":"night","w":"clouds"}
+23:15 | Earl is having a dream where a king with no kingdom runs The Hospital. | {"t":29976735.5,"who":["earl"],"k":"night","w":"clouds"}
