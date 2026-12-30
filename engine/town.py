@@ -548,7 +548,8 @@ def commit(moments, state, get):
 
 def main():
     settings = json.loads((ROOT / "town/settings.json").read_text(encoding="utf-8-sig"))
-    step = max(1, min(60, int(settings.get("minutes_between_commits", 5))))
+    gap = float(settings.get("minutes_between_commits", 5))
+    step = .5 if gap < 1 else min(60, int(gap))       # half a minute is the fastest it goes
     now = int(time.time() // 60)
     f = ROOT / "state.json"
     state = json.loads(f.read_text(encoding="utf-8")) if f.exists() else new_state(now - 60)
