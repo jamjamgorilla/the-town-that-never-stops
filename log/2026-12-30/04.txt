@@ -85,3 +85,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:41 | Fog rolled in around The Courthouse, stayed a bit, and left without buying anything. | {"t":29976761.5,"at":"the-courthouse","k":"night","w":"clouds"}
 23:42 | A leaf blew all the way from The Observatory to somewhere better. | {"t":29976762.0,"at":"the-observatory","k":"night","w":"clouds"}
 23:42 | Fern sat up, said "you only drop it once", and went back to sleep. | {"t":29976762.5,"who":["fern"],"k":"night","w":"clouds"}
+23:43 | Pickles talked in their sleep. It was mostly the word "soup." | {"t":29976763.0,"who":["pickles"],"k":"night","w":"clouds"}
