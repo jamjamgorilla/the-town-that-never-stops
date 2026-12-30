@@ -14,3 +14,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:06 | Rocco laughed at something from last week. | {"t":29977146.0,"at":"the-park","who":["rocco"],"k":"small","mv":{"rocco":"the-park"},"w":"fog"}
 06:06 | Moira borrowed a pen from The Bank three years ago and brought it back today. | {"t":29977146.5,"at":"the-bank","who":["moira"],"k":"small","mv":{"moira":"the-bank"},"w":"fog"}
 06:07 | Claude tried to pay at The Observatory with a really good story. | {"t":29977147.0,"at":"the-observatory","who":["claude"],"k":"small","w":"fog"}
+06:07 | Nurse Kim got a phone call and just listened. For an hour. | {"t":29977147.5,"at":"the-observatory","who":["nurse-kim"],"k":"small","mv":{"mo":"cedar-house","nurse-kim":"the-observatory"},"w":"fog"}
