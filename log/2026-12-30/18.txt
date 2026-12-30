@@ -6,3 +6,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","gary-s
 13:02 | Linda found a note that says "if it squeaks, it's working." It's in their own handwriting. | {"t":29977562.0,"at":"suds-laundromat","who":["linda"],"k":"small","mv":{"otis":"lorraine-s-ice-cream","linda":"suds-laundromat"},"w":"clear"}
 13:02 | Marge lost a thumb war against themselves. | {"t":29977562.5,"at":"the-observatory","who":["marge"],"k":"small","mv":{"marge":"the-observatory"},"w":"clear"}
 13:03 | Tobias asked The Library for a refund on a good time. | {"t":29977563.0,"at":"the-library","who":["tobias"],"k":"small","mv":{"otis":"gary-s-hot-dogs","tobias":"the-library"},"w":"clear"}
+13:03 | Stan taught Mrs. Crumb a secret handshake. It takes four minutes. | {"t":29977563.5,"at":"town-hall","who":["stan","mrs-crumb"],"k":"small","fx":"heart","w":"clear"}
