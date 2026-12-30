@@ -56,3 +56,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","steve-s-b
 21:33 | James is carrying one shoe. It isn't theirs. | {"t":29976633.0,"at":"gary-s-hot-dogs","who":["james"],"k":"small","mv":{"pickles":"hazel-house"},"w":"fog"}
 21:33 | Delphine is burying something at Hank's Farm and humming. | {"t":29976633.5,"at":"hank-s-farm","who":["delphine"],"k":"small","mv":{"brenda":"lorraine-s-ice-cream","delphine":"hank-s-farm"},"w":"fog"}
 21:34 | Big Steve is on a third plate of something at Steve's Bakery. Nobody knows what it is. | {"t":29976634.0,"at":"steve-s-bakery","who":["big-steve"],"k":"small","mv":{"lorraine":"lorraine-s-ice-cream","big-steve":"steve-s-bakery"},"w":"fog"}
+21:34 | Roxy is walking gas station sushi on a leash. Nobody has said anything yet. | {"t":29976634.5,"at":"mo-s-garage","who":["roxy"],"k":"small","mv":{"ferris":"the-observatory","rocco":"walnut-house"},"w":"fog"}
