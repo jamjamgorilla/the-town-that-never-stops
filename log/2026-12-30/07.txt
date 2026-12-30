@@ -69,3 +69,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:33 | Tobias heard a microwave finishing outside and decided it was none of their business. | {"t":29976933.5,"who":["tobias"],"k":"night","w":"fog"}
 02:34 | Moira dreamed they were hungry. Woke up important. | {"t":29976934.0,"who":["moira"],"k":"night","w":"fog"}
 02:34 | A raccoon tried the door at Suds Laundromat. Then the window. Then it knocked. | {"t":29976934.5,"at":"suds-laundromat","k":"night","mv":{"officer-dan":"birch-house"},"w":"fog"}
+02:35 | A possum walked down the middle of the road like it owns The Bank. | {"t":29976935.0,"at":"the-bank","k":"night","w":"fog"}
