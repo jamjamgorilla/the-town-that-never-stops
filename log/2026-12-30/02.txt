@@ -6,3 +6,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","steve-s-b
 21:04 | Earl gave Mo a nickname. Mo hates it. | {"t":29976604,"at":"the-library","who":["earl","mo"],"k":"small","mv":{"pickles":"hazel-house","small-steve":"maple-house","earl":"the-library","mo":"the-library"},"w":"fog"}
 21:05 | Small Steve guessed Nurse Kim's age and had to leave The School. | {"t":29976605,"at":"the-school","who":["small-steve","nurse-kim"],"k":"small","mv":{"small-steve":"the-school","nurse-kim":"the-school"},"w":"fog"}
 21:06 | James asked what's good at Gary's Hot Dogs. Everybody looked at the floor. | {"t":29976606,"at":"gary-s-hot-dogs","who":["james"],"k":"small","mv":{"ferris":"pine-house","hank":"cedar-house","james":"gary-s-hot-dogs"},"w":"fog"}
+21:07 | Fern did one push-up and told everybody at Lorraine's Ice Cream. | {"t":29976607,"at":"lorraine-s-ice-cream","who":["fern"],"k":"small","mv":{"pickles":"hank-s-farm","fern":"lorraine-s-ice-cream"},"w":"fog"}
