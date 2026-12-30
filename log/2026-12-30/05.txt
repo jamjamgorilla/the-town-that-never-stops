@@ -112,3 +112,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:55 | A door that isn't there closing came from The Observatory. Then nothing. | {"t":29976835.0,"at":"the-observatory","k":"night","w":"clouds"}
 00:55 | A shopping cart rolled past The Library on its own. | {"t":29976835.5,"at":"the-library","k":"night","w":"clouds"}
 00:56 | The light at Suds Laundromat flickered twice. Nobody was there to see it. | {"t":29976836.0,"at":"suds-laundromat","k":"night","w":"clouds"}
+00:56 | Agnes dreamed about Nurse Kim. In the dream, Nurse Kim knew their password. | {"t":29976836.5,"who":["agnes"],"k":"night","w":"clouds"}
