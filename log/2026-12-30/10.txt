@@ -13,3 +13,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:05 | A duck tried the door at Duck Pond. Then the window. Then it knocked. | {"t":29977085.5,"at":"duck-pond","k":"night","w":"fog"}
 05:06 | The clock at Mo's Garage struck thirteen. Everyone let it. | {"t":29977086.0,"at":"mo-s-garage","k":"night","w":"fog"}
 05:06 | Pickles is asleep with one eye open. The other one is the problem. | {"t":29977086.5,"who":["pickles"],"k":"night","w":"fog"}
+05:07 | Fern called Lou about a corn dog. It couldn't wait. | {"t":29977087.0,"who":["fern"],"k":"night","w":"fog"}
