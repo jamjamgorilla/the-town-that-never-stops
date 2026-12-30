@@ -55,3 +55,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","lorrai
 09:26 | Lou asked Fern for help. Fern said "it's a long story." | {"t":29977346.5,"at":"suds-laundromat","who":["fern","lou"],"k":"small","mv":{"big-steve":"gary-s-hot-dogs","rocco":"mo-s-garage","lou":"suds-laundromat"},"w":"clear"}
 09:27 | Ferris is whispering to a parking meter. | {"t":29977347.0,"at":"the-hospital","who":["ferris"],"k":"small","mv":{"linda":"the-school","agnes":"mo-s-garage"},"w":"clear"}
 09:27 | Doris is allergic to Suds Laundromat now, apparently. | {"t":29977347.5,"at":"suds-laundromat","who":["doris"],"k":"small","mv":{"officer-dan":"the-school","big-steve":"the-courthouse"},"w":"clear"}
+09:28 | Doris flew a kite at The Park. The kite had other plans. | {"t":29977348.0,"at":"the-park","who":["doris"],"k":"small","mv":{"brenda":"suds-laundromat","otis":"lorraine-s-ice-cream","doris":"the-park"},"w":"clear"}
