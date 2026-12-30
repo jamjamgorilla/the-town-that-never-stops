@@ -58,3 +58,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:28 | Gary beat Nurse Kim at rock paper scissors, nine to nothing. | {"t":29977168.0,"at":"hank-s-farm","who":["gary","nurse-kim"],"k":"small","mv":{"ferris":"walnut-house","gary":"hank-s-farm","nurse-kim":"hank-s-farm"},"w":"fog"}
 06:28 | Earl proposed a toast at Steve's Bakery, to toast. | {"t":29977168.5,"at":"steve-s-bakery","who":["earl"],"k":"small","mv":{"pickles":"willow-house","james":"birch-house","earl":"steve-s-bakery"},"w":"fog"}
 06:29 | Gladys spent an hour at Mo's Garage and bought one screw. | {"t":29977169.0,"at":"mo-s-garage","who":["gladys"],"k":"small","mv":{"moira":"walnut-house","gladys":"mo-s-garage"},"w":"fog"}
+06:29 | Wendell got recognized as "the one who collects fog" and signed a napkin. | {"t":29977169.5,"at":"duck-pond","who":["wendell"],"k":"small","mv":{"nurse-kim":"maple-house"},"w":"fog"}
