@@ -28,3 +28,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","gary-s
 13:13 | Dizzy ate a burrito the size of a boot standing up. | {"t":29977573.0,"at":"gary-s-hot-dogs","who":["dizzy"],"k":"small","mv":{"roxy":"gary-s-hot-dogs","bucky":"gary-s-hot-dogs"},"w":"clear"}
 13:13 | Bucky is grading everybody at Gary's Hot Dogs. Highest so far: C plus. | {"t":29977573.5,"at":"gary-s-hot-dogs","who":["bucky"],"k":"small","mv":{"moira":"gary-s-hot-dogs"},"w":"clear"}
 13:14 | Marge borrowed a pen from Town Hall three years ago and brought it back today. | {"t":29977574.0,"at":"town-hall","who":["marge"],"k":"small","mv":{"small-steve":"lorraine-s-ice-cream","marge":"town-hall"},"w":"clear"}
+13:14 | Claude bet James five bucks that a crow could read. James is five bucks richer. | {"t":29977574.5,"at":"duck-pond","who":["claude","james"],"k":"small","mv":{"juniper":"lorraine-s-ice-cream","rocco":"lorraine-s-ice-cream","james":"duck-pond"},"w":"clear"}
