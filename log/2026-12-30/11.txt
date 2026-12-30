@@ -41,3 +41,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:19 | Stan came to The Park dressed for a different event. | {"t":29977159.5,"at":"the-park","who":["stan"],"k":"small","mv":{"fern":"elm-house","big-steve":"elm-house"},"w":"fog"}
 06:20 | Small Steve told Beatrix a secret. Beatrix already told Small Steve that one. | {"t":29977160.0,"at":"the-library","who":["small-steve","beatrix"],"k":"small","mv":{"small-steve":"the-library","beatrix":"the-library"},"w":"fog"}
 06:20 | Priya taught Juniper a secret handshake. It takes four minutes. | {"t":29977160.5,"at":"the-arcade","who":["priya","juniper"],"k":"small","fx":"heart","mv":{"hank":"cedar-house","priya":"the-arcade","juniper":"the-arcade"},"w":"fog"}
+06:21 | Roxy got a splinter from a handshake. | {"t":29977161.0,"at":"the-observatory","who":["roxy"],"k":"small","mv":{"roxy":"the-observatory"},"w":"fog"}
