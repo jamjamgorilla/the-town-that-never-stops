@@ -28,3 +28,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:13 | Moira got up for water and stepped on something. The town heard about it. | {"t":29977093.0,"who":["moira"],"k":"night","w":"fog"}
 05:13 | Quiet. Even the seagulls are asleep. | {"t":29977093.5,"at":"hazel-house","k":"night","w":"fog"}
 05:14 | Somebody left the door at The Library open. The frog is inside. | {"t":29977094.0,"at":"the-library","k":"night","w":"fog"}
+05:14 | Beatrix wrote down a dream. In the morning it'll just say "a plain bagel." | {"t":29977094.5,"who":["beatrix"],"k":"night","w":"fog"}
