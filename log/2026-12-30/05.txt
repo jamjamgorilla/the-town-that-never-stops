@@ -40,3 +40,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:19 | Brenda dreamed they were sleepy. Woke up damp. | {"t":29976799.0,"who":["brenda"],"k":"night","mv":{"fern":"elm-house"},"w":"clouds"}
 00:19 | A microwave finishing came from Lorraine's Ice Cream. Then nothing. | {"t":29976799.5,"at":"lorraine-s-ice-cream","k":"night","mv":{"bucky":"hazel-house"},"w":"clouds"}
 00:20 | Fern had the same dream again: forty identical dogs was driving the bus. | {"t":29976800.0,"who":["fern"],"k":"night","w":"clouds"}
+00:20 | Otis tried counting sheep and got a stray dog. | {"t":29976800.5,"who":["otis"],"k":"night","w":"clouds"}
