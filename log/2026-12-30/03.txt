@@ -87,3 +87,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 22:42 | Stan showed Beatrix a cardboard robot. Beatrix was not ready. | {"t":29976702.5,"at":"gary-s-hot-dogs","who":["stan","beatrix"],"k":"small","mv":{"stan":"gary-s-hot-dogs","beatrix":"gary-s-hot-dogs"},"w":"clouds"}
 22:43 | Priya caught a boot at Duck Pond. It fits. | {"t":29976703.0,"at":"duck-pond","who":["priya"],"k":"small","mv":{"agnes":"walnut-house","chuck":"spruce-house","priya":"duck-pond"},"w":"clouds"}
 22:43 | Chuck got banned from The Observatory, apologized, and got un-banned. | {"t":29976703.5,"at":"the-observatory","who":["chuck"],"k":"small","mv":{"priya":"elm-house","officer-dan":"birch-house","chuck":"the-observatory"},"w":"clouds"}
+22:44 | Rocco found a very large spoon in a bush near Duck Pond and kept it. | {"t":29976704.0,"at":"duck-pond","who":["rocco"],"k":"small","mv":{"rocco":"duck-pond"},"w":"clouds"}
