@@ -75,3 +75,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:36 | Dizzy got stuck in a chair at The Observatory and acted like it was on purpose. | {"t":29977176.5,"at":"the-observatory","who":["dizzy"],"k":"small","mv":{"priya":"elm-house"},"w":"fog"}
 06:37 | Gladys tried to pet a possum that turned out to be a hat. | {"t":29977177.0,"at":"the-observatory","who":["gladys"],"k":"small","mv":{"gladys":"the-observatory"},"w":"fog"}
 06:37 | Ferris ate waffles and said it tasted like a Wednesday. | {"t":29977177.5,"at":"mo-s-garage","who":["ferris"],"k":"small","mv":{"officer-dan":"birch-house","coach-reggie":"birch-house","ferris":"mo-s-garage"},"w":"fog"}
+06:38 | Theo pressed every button at The Arcade. | {"t":29977178.0,"at":"the-arcade","who":["theo"],"k":"small","mv":{"penny":"spruce-house"},"w":"fog"}
