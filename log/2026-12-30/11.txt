@@ -71,3 +71,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:34 | Marge asked Suds Laundromat if they had this in blue. It was a wall. | {"t":29977174.5,"at":"suds-laundromat","who":["marge"],"k":"small","mv":{"wendell":"maple-house","marge":"suds-laundromat"},"w":"fog"}
 06:35 | Priya and Penny argued about whether ice cream in the rain counts as a meal. | {"t":29977175.0,"at":"town-hall","who":["priya","penny"],"k":"small","mv":{"brenda":"hazel-house","priya":"town-hall","penny":"town-hall"},"w":"fog"}
 06:35 | Pickles sat on a bench and told the bench everything. | {"t":29977175.5,"at":"duck-pond","who":["pickles"],"k":"small","mv":{"mo":"cedar-house","pickles":"duck-pond"},"w":"fog"}
+06:36 | Stan practiced their signature on a napkin and then autographed The Park. | {"t":29977176.0,"at":"the-park","who":["stan"],"k":"small","mv":{"gladys":"cedar-house"},"w":"fog"}
