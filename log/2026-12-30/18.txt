@@ -67,3 +67,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","gary-s
 13:32 | Agnes asked what's good at Lorraine's Ice Cream. Everybody looked at the floor. | {"t":29977592.5,"at":"lorraine-s-ice-cream","who":["agnes"],"k":"small","mv":{"small-steve":"gary-s-hot-dogs","nurse-kim":"lorraine-s-ice-cream","agnes":"lorraine-s-ice-cream"},"w":"clear"}
 13:33 | Ferris pressed every button at Gary's Hot Dogs. | {"t":29977593.0,"at":"gary-s-hot-dogs","who":["ferris"],"k":"small","mv":{"priya":"steve-s-bakery"},"w":"clear"}
 13:33 | Harold started a slow clap for Penny. It stayed slow. | {"t":29977593.5,"at":"the-park","who":["harold","penny"],"k":"small","mv":{"roxy":"gary-s-hot-dogs","linda":"gary-s-hot-dogs","penny":"the-park"},"w":"clear"}
+13:34 | A duck followed Otis all the way to The Courthouse. | {"t":29977594.0,"at":"the-courthouse","who":["otis"],"k":"small","mv":{"fern":"gary-s-hot-dogs","otis":"the-courthouse"},"w":"clear"}
