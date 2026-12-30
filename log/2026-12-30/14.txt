@@ -57,3 +57,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","lorrai
 09:27 | Doris is allergic to Suds Laundromat now, apparently. | {"t":29977347.5,"at":"suds-laundromat","who":["doris"],"k":"small","mv":{"officer-dan":"the-school","big-steve":"the-courthouse"},"w":"clear"}
 09:28 | Doris flew a kite at The Park. The kite had other plans. | {"t":29977348.0,"at":"the-park","who":["doris"],"k":"small","mv":{"brenda":"suds-laundromat","otis":"lorraine-s-ice-cream","doris":"the-park"},"w":"clear"}
 09:28 | Mo found a map, followed it, and ended up at The Library again. | {"t":29977348.5,"at":"the-library","who":["mo"],"k":"small","mv":{"ferris":"the-bank","lou":"the-hospital"},"w":"clear"}
+09:29 | Ferris whistled the same four notes for half an hour. | {"t":29977349.0,"at":"steve-s-bakery","who":["ferris"],"k":"small","mv":{"ferris":"steve-s-bakery","otis":"hank-s-farm"},"w":"clear"}
