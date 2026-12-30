@@ -2,3 +2,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:00 | Hank heard distant accordion music outside and decided it was none of their business. | {"t":29976780.0,"who":["hank"],"k":"night","w":"clouds"}
 00:00 | A car drove through town slowly, changed its mind, and drove back. | {"t":29976780.5,"at":"walnut-house","k":"night","w":"clouds"}
 00:01 | Earl shook hands with a crow. It looked official. | {"t":29976781.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clouds"}
+00:01 | Tobias is on a third plate of something at Gary's Hot Dogs. Nobody knows what it is. | {"t":29976781.5,"at":"gary-s-hot-dogs","who":["tobias"],"k":"small","mv":{"tobias":"gary-s-hot-dogs"},"w":"clouds"}
