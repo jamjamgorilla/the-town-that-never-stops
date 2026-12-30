@@ -10,3 +10,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:04 | Theo wrote down a dream. In the morning it'll just say "a burrito the size of a boot." | {"t":29976904.0,"who":["theo"],"k":"night","w":"clouds"}
 02:04 | Agnes and Stan are both awake and don't know it. | {"t":29976904.5,"who":["agnes"],"k":"night","w":"clouds"}
 02:05 | Earl ate a bun with no hot dog on a bench and checked the time every ten seconds. | {"t":29976905.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clouds"}
+02:05 | Delphine stood in the wrong line at The Courthouse for forty minutes. | {"t":29976905.5,"at":"the-courthouse","who":["delphine"],"k":"small","mv":{"delphine":"the-courthouse"},"w":"clouds"}
