@@ -97,3 +97,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:47 | Earl wrote something down, looked at Gary's Hot Dogs, and crossed it out. | {"t":29977127.5,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"fog"}
 05:48 | Earl walked past Suds Laundromat, nodded at nothing, and kept going. | {"t":29977128.0,"at":"suds-laundromat","who":["earl"],"k":"night","mv":{"earl":"suds-laundromat"},"w":"fog"}
 05:48 | The light at Mo's Garage flickered twice. Nobody was there to see it. | {"t":29977128.5,"at":"mo-s-garage","k":"night","w":"fog"}
+05:49 | Lou set nine alarms and turned off all of them in advance. | {"t":29977129.0,"who":["lou"],"k":"night","w":"fog"}
