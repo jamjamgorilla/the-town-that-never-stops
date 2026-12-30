@@ -13,3 +13,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","steve-s-b
 21:11 | Agnes caught Bucky talking to a squirrel about them. | {"t":29976611,"at":"mo-s-garage","who":["bucky","agnes"],"k":"small","mv":{"rocco":"the-library","bucky":"mo-s-garage","agnes":"mo-s-garage"},"w":"fog"}
 21:12 | Earl and Rocco both think they invented nachos. | {"t":29976612,"at":"the-library","who":["earl","rocco"],"k":"small","mv":{"small-steve":"hazel-house","lou":"the-arcade"},"w":"fog"}
 21:12 | Harold tripped over nothing and blamed Mo. | {"t":29976612.5,"at":"the-hospital","who":["harold","mo"],"k":"small","mv":{"gladys":"lorraine-s-ice-cream","priya":"the-observatory","harold":"the-hospital","mo":"the-hospital"},"w":"fog"}
+21:13 | Beatrix skipped a rock at Duck Pond. It skipped back. | {"t":29976613.0,"at":"duck-pond","who":["beatrix"],"k":"small","mv":{"hank":"the-library","wendell":"elm-house","beatrix":"duck-pond"},"w":"fog"}
