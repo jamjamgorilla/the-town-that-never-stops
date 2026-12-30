@@ -5,3 +5,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:01 | Beatrix fell asleep with the TV on. The TV is watching Beatrix now. | {"t":29976961.5,"who":["beatrix"],"k":"night","w":"fog"}
 03:02 | Bucky set nine alarms and turned off all of them in advance. | {"t":29976962.0,"who":["bucky"],"k":"night","w":"fog"}
 03:02 | A goat tried the door at The Arcade. Then the window. Then it knocked. | {"t":29976962.5,"at":"the-arcade","k":"night","w":"fog"}
+03:03 | A pigeon is asleep on the steps of Gary's Hot Dogs. | {"t":29976963.0,"at":"gary-s-hot-dogs","k":"night","w":"fog"}
