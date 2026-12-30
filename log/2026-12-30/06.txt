@@ -99,3 +99,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 01:48 | The clock at Gary's Hot Dogs struck thirteen. Everyone let it. | {"t":29976888.5,"at":"gary-s-hot-dogs","k":"night","w":"clouds"}
 01:49 | Earl is at Steve's Bakery. Steve's Bakery is closed. | {"t":29976889.0,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"clouds"}
 01:49 | A frog got into the trash behind Gary's Hot Dogs. It has a system. | {"t":29976889.5,"at":"gary-s-hot-dogs","k":"night","w":"clouds"}
+01:50 | Earl and Priya had the same dream and will never find out. | {"t":29976890.0,"who":["earl"],"k":"night","w":"clouds"}
