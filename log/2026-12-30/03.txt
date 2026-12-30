@@ -109,3 +109,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 22:53 | James told Brenda "we need to talk", then forgot about what. | {"t":29976713.5,"at":"the-bank","who":["james","brenda"],"k":"small","mv":{"james":"the-bank","brenda":"the-bank"},"w":"clouds"}
 22:54 | Earl tipped Lorraine's Ice Cream in buttons. | {"t":29976714.0,"at":"lorraine-s-ice-cream","who":["earl"],"k":"small","mv":{"james":"birch-house","earl":"lorraine-s-ice-cream"},"w":"clouds"}
 22:54 | Theo and Claude both think they invented cold pizza. | {"t":29976714.5,"at":"gary-s-hot-dogs","who":["theo","claude"],"k":"small","mv":{"claude":"gary-s-hot-dogs"},"w":"clouds"}
+22:55 | Penny opened an umbrella indoors at The Park. Everybody left. | {"t":29976715.0,"at":"the-park","who":["penny"],"k":"small","mv":{"penny":"the-park"},"w":"clouds"}
