@@ -37,3 +37,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","gar
 19:35 | Officer Dan was called about the goose at The Arcade. Officer Dan is in the car with the doors locked. | {"t":29976515,"at":"the-arcade","k":"goose","fx":"goose","mv":{"bucky":"hazel-house","mo":"lorraine-s-ice-cream"},"w":"fog"}
 19:36 | Dizzy got banned from The Arcade, apologized, and got un-banned. | {"t":29976516,"at":"the-arcade","who":["dizzy"],"k":"small","mv":{"gladys":"steve-s-bakery","dizzy":"the-arcade"},"w":"fog"}
 19:37 | Small Steve asked a turtle for advice and seems happy with it. | {"t":29976517,"at":"mo-s-garage","who":["small-steve"],"k":"small","mv":{"mo":"elm-house","hank":"spruce-house"},"w":"fog"}
+19:38 | Brenda moved a chair at The Library one inch. Much better. | {"t":29976518,"at":"the-library","who":["brenda"],"k":"small","mv":{"lou":"the-park","juniper":"the-library","brenda":"the-library"},"w":"fog"}
