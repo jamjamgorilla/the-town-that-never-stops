@@ -20,3 +20,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 22:09 | Theo got lost inside The Arcade. It is one room. | {"t":29976669.0,"at":"the-arcade","who":["theo"],"k":"small","mv":{"chuck":"spruce-house","theo":"the-arcade"},"w":"fog"}
 22:09 | Mo asked for a cheese wheel "but make it sad." Lorraine's Ice Cream knew exactly what that meant. | {"t":29976669.5,"at":"lorraine-s-ice-cream","who":["mo"],"k":"small","mv":{"rocco":"hazel-house","mo":"lorraine-s-ice-cream"},"w":"fog"}
 22:10 | Otis told Wendell a joke. Wendell laughed before the ending. | {"t":29976670.0,"at":"the-hospital","who":["otis","wendell"],"k":"small","mv":{"mo":"cedar-house","otis":"the-hospital","wendell":"the-hospital"},"w":"fog"}
+22:10 | Ferris asked to speak to whoever is in charge at The Bank. It was them. | {"t":29976670.5,"at":"the-bank","who":["ferris"],"k":"small","mv":{"pickles":"willow-house","ferris":"the-bank"},"w":"fog"}
