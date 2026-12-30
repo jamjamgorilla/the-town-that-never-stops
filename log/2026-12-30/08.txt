@@ -20,3 +20,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:09 | James had the same dream again: a polite shark owed them nine dollars. | {"t":29976969.0,"who":["james"],"k":"night","w":"fog"}
 03:09 | Priya talked in their sleep. It was mostly the word "soup." | {"t":29976969.5,"who":["priya"],"k":"night","w":"fog"}
 03:10 | Theo is having a dream where a horse in a suit runs The Library. | {"t":29976970.0,"who":["theo"],"k":"night","w":"fog"}
+03:10 | Juniper dreamed that a librarian made of fog sold them a bridge. | {"t":29976970.5,"who":["juniper"],"k":"night","w":"fog"}
