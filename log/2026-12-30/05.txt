@@ -118,3 +118,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:58 | Two goats had a meeting outside The Fire Station. | {"t":29976838.0,"at":"the-fire-station","k":"night","w":"clouds"}
 00:58 | The sign at The Library buzzed, said "PEN", and went dark. | {"t":29976838.5,"at":"the-library","k":"night","w":"clouds"}
 00:59 | Lorraine turned the pillow over to the cold side. Best moment of the week. | {"t":29976839.0,"who":["lorraine"],"k":"night","mv":{"pickles":"willow-house"},"w":"clouds"}
+00:59 | Mrs. Crumb woke up at the best part: the moon finally sold them a bridge. | {"t":29976839.5,"who":["mrs-crumb"],"k":"night","w":"clouds"}
