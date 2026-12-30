@@ -21,3 +21,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 15:09 | Mo practiced magic tricks at Mo's Garage until somebody asked them to stop. | {"t":29977689.5,"at":"mo-s-garage","who":["mo"],"k":"small","mv":{"wendell":"town-hall","coach-reggie":"the-fire-station"},"w":"clear"}
 15:10 | Harold feels hopeful and won't say why. | {"t":29977690.0,"at":"suds-laundromat","who":["harold"],"k":"small","mv":{"small-steve":"hank-s-farm","big-steve":"mo-s-garage"},"w":"clear"}
 15:10 | Bucky told a stranger "rain is free" and walked off. | {"t":29977690.5,"at":"suds-laundromat","who":["bucky"],"k":"small","mv":{"rocco":"the-courthouse","lou":"the-hospital"},"w":"clear"}
+15:11 | Lou fell asleep at The Park and woke up with a seagull on them. | {"t":29977691.0,"at":"the-park","who":["lou"],"k":"small","mv":{"pickles":"steve-s-bakery","juniper":"the-courthouse","lou":"the-park"},"w":"clear"}
