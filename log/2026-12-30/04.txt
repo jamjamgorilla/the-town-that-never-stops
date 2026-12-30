@@ -46,3 +46,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:22 | James dreamed about Rocco. In the dream, Rocco asked for directions. | {"t":29976742.0,"who":["james"],"k":"night","w":"clouds"}
 23:22 | A goose walked down the middle of the road like it owns The School. | {"t":29976742.5,"at":"the-school","k":"night","mv":{"james":"birch-house"},"w":"clouds"}
 23:23 | Mo can't sleep and has sorted every sock by how betrayed it looks. | {"t":29976743.0,"who":["mo"],"k":"night","w":"clouds"}
+23:23 | A stray dog looked at the moon for a long time. | {"t":29976743.5,"at":"willow-house","k":"night","w":"clouds"}
