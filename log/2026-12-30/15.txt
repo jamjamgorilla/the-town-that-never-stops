@@ -52,3 +52,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-bank"
 10:25 | Chuck tried to high five a street sign. | {"t":29977405.0,"at":"the-school","who":["chuck"],"k":"small","mv":{"moira":"town-hall","penny":"the-hospital"},"w":"clear"}
 10:25 | Chuck guessed Harold's age and had to leave Gary's Hot Dogs. | {"t":29977405.5,"at":"gary-s-hot-dogs","who":["chuck","harold"],"k":"small","mv":{"rocco":"the-hospital","ferris":"mo-s-garage","chuck":"gary-s-hot-dogs","harold":"gary-s-hot-dogs"},"w":"clear"}
 10:26 | Tobias traded the kazoo for a baked potato. Worth it. | {"t":29977406.0,"at":"the-bank","who":["tobias"],"k":"small","mv":{"penny":"town-hall","linda":"hank-s-farm","tobias":"the-bank"},"w":"clear"}
+10:26 | Stan found a note that says "every door is a maybe." It's in their own handwriting. | {"t":29977406.5,"at":"town-hall","who":["stan"],"k":"small","mv":{"lou":"the-school","james":"the-park"},"w":"clear"}
