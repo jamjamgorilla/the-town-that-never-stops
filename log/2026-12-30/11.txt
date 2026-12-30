@@ -89,3 +89,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:43 | Doris wrote a strong letter to a squirrel. | {"t":29977183.5,"at":"the-park","who":["doris"],"k":"small","w":"fog"}
 06:44 | Gladys is telling people that somebody is hiding a pony. | {"t":29977184.0,"at":"the-observatory","who":["gladys"],"k":"small","mv":{"chuck":"spruce-house","gladys":"the-observatory"},"w":"fog"}
 06:44 | Fern and Penny agreed to meet at Mo's Garage and waited on opposite sides of it. | {"t":29977184.5,"at":"mo-s-garage","who":["fern","penny"],"k":"small","mv":{"mo":"cedar-house","fern":"mo-s-garage","penny":"mo-s-garage"},"w":"fog"}
+06:45 | Lorraine found a note that says "the moon owes me money." It's in their own handwriting. | {"t":29977185.0,"at":"mo-s-garage","who":["lorraine"],"k":"small","mv":{"bucky":"hazel-house","lorraine":"mo-s-garage"},"w":"fog"}
