@@ -90,3 +90,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","lorrai
 14:44 | James is allergic to The Hospital now, apparently. | {"t":29977664.0,"at":"the-hospital","who":["james"],"k":"small","mv":{"moira":"town-hall","harold":"suds-laundromat","james":"the-hospital"},"w":"clear"}
 14:44 | Lou caught Brenda talking to a chicken about them. | {"t":29977664.5,"at":"the-bank","who":["brenda","lou"],"k":"small","mv":{"tobias":"gary-s-hot-dogs","coach-reggie":"steve-s-bakery","brenda":"the-bank","lou":"the-bank"},"w":"clear"}
 14:45 | Harold tried on glasses that aren't theirs and saw everything. | {"t":29977665.0,"at":"the-arcade","who":["harold"],"k":"small","mv":{"bucky":"town-hall","beatrix":"town-hall","harold":"the-arcade"},"w":"clear"}
+14:45 | Mo got banned from The Arcade, apologized, and got un-banned. | {"t":29977665.5,"at":"the-arcade","who":["mo"],"k":"small","mv":{"chuck":"the-bank","moira":"suds-laundromat","mo":"the-arcade"},"w":"clear"}
