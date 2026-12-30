@@ -97,3 +97,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:47 | Coach Reggie is looking out the window at a goat. The goat is looking in. | {"t":29977067.5,"who":["coach-reggie"],"k":"night","w":"fog"}
 04:48 | Ferris fell asleep with the TV on. The TV is watching Ferris now. | {"t":29977068.0,"who":["ferris"],"k":"night","w":"fog"}
 04:48 | Bucky is having a dream where a librarian made of fog runs The Fire Station. | {"t":29977068.5,"who":["bucky"],"k":"night","w":"fog"}
+04:49 | Earl wrote something down, looked at Duck Pond, and crossed it out. | {"t":29977069.0,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"fog"}
