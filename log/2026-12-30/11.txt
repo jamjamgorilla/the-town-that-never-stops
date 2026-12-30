@@ -6,3 +6,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:02 | Gladys told Gary a joke. Gary laughed before the ending. | {"t":29977142.0,"at":"the-school","who":["gladys","gary"],"k":"small","mv":{"gladys":"the-school","gary":"the-school"},"w":"fog"}
 06:02 | Mo held a tiny funeral for a pickle. | {"t":29977142.5,"at":"the-library","who":["mo"],"k":"small","mv":{"big-steve":"elm-house","mo":"the-library"},"w":"fog"}
 06:03 | Gary and Earl both think they invented nachos. | {"t":29977143.0,"at":"the-school","who":["gary","earl"],"k":"small","mv":{"rocco":"hazel-house","earl":"the-school"},"w":"fog"}
+06:03 | Claude asked Gary for help. Gary said "I thought it was mine." | {"t":29977143.5,"at":"the-observatory","who":["gary","claude"],"k":"small","mv":{"gary":"the-observatory","claude":"the-observatory"},"w":"fog"}
