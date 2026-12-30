@@ -19,7 +19,8 @@ A little town that runs by itself, even when nobody's looking. **Every single th
 
 ## How it works
 
-- Every 10 minutes or so, a GitHub Action wakes up, plays out what happened in town since last time, and makes one commit for each moment. The town makes those itself, under its own name, **The Town**.
+- A GitHub Action wakes up, plays out what happened in town since last time, and makes one commit for each moment. The town makes those itself, under its own name, **The Town**.
+- **It updates in huge batches.** It's set to wake up every 10 minutes, but GitHub often waits hours, so hundreds of commits can land at once. Nothing gets skipped: every minute the town was asleep still gets its own commit, with the time it happened. If it looks frozen, it's just waiting for the next batch.
 - There's no AI in it while it runs. It's plain Python and dice. People have friends, enemies, money and junk they carry around, and stories that go on for days.
 - The website reads the log and plays it back, about an hour behind.
 
