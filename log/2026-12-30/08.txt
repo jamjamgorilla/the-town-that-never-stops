@@ -41,3 +41,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:19 | Otis texted Theo "you up?" by mistake. Theo was up. | {"t":29976979.5,"who":["otis"],"k":"night","w":"fog"}
 03:20 | The vending machine near The Library hummed a song. | {"t":29976980.0,"at":"the-library","k":"night","w":"fog"}
 03:20 | Earl paid a chicken in cash. | {"t":29976980.5,"at":"pine-house","who":["earl"],"k":"night","w":"fog"}
+03:21 | One clap came from Gary's Hot Dogs. Then nothing. | {"t":29976981.0,"at":"gary-s-hot-dogs","k":"night","w":"fog"}
