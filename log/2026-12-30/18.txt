@@ -21,3 +21,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","gary-s
 13:09 | Chuck proposed a toast at Gary's Hot Dogs, to toast. | {"t":29977569.5,"at":"gary-s-hot-dogs","who":["chuck"],"k":"small","mv":{"bucky":"lorraine-s-ice-cream","chuck":"gary-s-hot-dogs"},"w":"clear"}
 13:10 | Tobias got a phone call and just listened. For an hour. | {"t":29977570.0,"at":"gary-s-hot-dogs","who":["tobias"],"k":"small","mv":{"bucky":"steve-s-bakery","tobias":"gary-s-hot-dogs"},"w":"clear"}
 13:10 | Mo stood in the wrong line at Town Hall for forty minutes. | {"t":29977570.5,"at":"town-hall","who":["mo"],"k":"small","mv":{"juniper":"gary-s-hot-dogs","bucky":"lorraine-s-ice-cream"},"w":"clear"}
+13:11 | James laughed at something from last week. | {"t":29977571.0,"at":"the-library","who":["james"],"k":"small","mv":{"james":"the-library"},"w":"clear"}
