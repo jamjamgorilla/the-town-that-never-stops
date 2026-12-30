@@ -91,3 +91,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:44 | The clock at Town Hall struck thirteen. Everyone let it. | {"t":29976764.5,"at":"town-hall","k":"night","w":"clouds"}
 23:45 | Gladys got up for water and stepped on something. The town heard about it. | {"t":29976765.0,"who":["gladys"],"k":"night","w":"clouds"}
 23:45 | Theo rolled over and is now fully off the bed. | {"t":29976765.5,"who":["theo"],"k":"night","w":"clouds"}
+23:46 | Theo is practicing tap dancing in the dark. The neighbors know. | {"t":29976766.0,"who":["theo"],"k":"night","w":"clouds"}
