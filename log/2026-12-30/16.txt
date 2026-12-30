@@ -41,3 +41,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","lorraine-
 11:19 | Stan pressed every button at Town Hall. | {"t":29977459.5,"at":"town-hall","who":["stan"],"k":"small","mv":{"juniper":"the-hospital"},"w":"clear"}
 11:20 | Theo did a very slow lap around Lorraine's Ice Cream. | {"t":29977460.0,"at":"lorraine-s-ice-cream","who":["theo"],"k":"small","mv":{"moira":"gary-s-hot-dogs","small-steve":"mo-s-garage"},"w":"clear"}
 11:20 | Marge bought a hot dog with no bun for a frog. It wanted the receipt. | {"t":29977460.5,"at":"lorraine-s-ice-cream","who":["marge"],"k":"small","mv":{"small-steve":"the-hospital","agnes":"town-hall","marge":"lorraine-s-ice-cream"},"w":"clear"}
+11:21 | Small Steve showed Penny an accordion. Penny was not ready. | {"t":29977461.0,"at":"the-hospital","who":["small-steve","penny"],"k":"small","mv":{"brenda":"the-park","penny":"the-hospital"},"w":"clear"}
