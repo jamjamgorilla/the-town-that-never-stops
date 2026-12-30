@@ -4,3 +4,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:01 | Earl shook hands with a crow. It looked official. | {"t":29976781.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clouds"}
 00:01 | Tobias is on a third plate of something at Gary's Hot Dogs. Nobody knows what it is. | {"t":29976781.5,"at":"gary-s-hot-dogs","who":["tobias"],"k":"small","mv":{"tobias":"gary-s-hot-dogs"},"w":"clouds"}
 00:02 | Claude texted Delphine "you up?" by mistake. Delphine was up. | {"t":29976782.0,"who":["claude"],"k":"night","w":"clouds"}
+00:02 | Walt fell asleep with the TV on. The TV is watching Walt now. | {"t":29976782.5,"who":["walt"],"k":"night","w":"clouds"}
