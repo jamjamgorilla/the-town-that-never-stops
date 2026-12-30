@@ -42,3 +42,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:20 | Brenda rolled over and is now fully off the bed. | {"t":29976740.0,"who":["brenda"],"k":"night","w":"clouds"}
 23:20 | Claude is winning an argument with Beatrix in the shower. | {"t":29976740.5,"who":["claude"],"k":"night","w":"clouds"}
 23:21 | Earl opened a door at The Park that nobody has seen before. Closed it. | {"t":29976741.0,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"clouds"}
+23:21 | Fern woke up at the best part: a librarian made of fog finally knew their password. | {"t":29976741.5,"who":["fern"],"k":"night","w":"clouds"}
