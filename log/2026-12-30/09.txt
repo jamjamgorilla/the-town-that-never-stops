@@ -37,3 +37,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:17 | A seagull walked down the middle of the road like it owns Gary's Hot Dogs. | {"t":29977037.5,"at":"gary-s-hot-dogs","k":"night","w":"fog"}
 04:18 | Somebody left the door at The Courthouse open. The pigeon is inside. | {"t":29977038.0,"at":"the-courthouse","k":"night","w":"fog"}
 04:18 | The vending machine near The Bank hummed a song. | {"t":29977038.5,"at":"the-bank","k":"night","w":"fog"}
+04:19 | Tobias raced a squirrel up a tree at Hank's Farm and is still up there. | {"t":29977039.0,"at":"hank-s-farm","who":["tobias"],"k":"small","mv":{"penny":"spruce-house","tobias":"hank-s-farm"},"w":"fog"}
