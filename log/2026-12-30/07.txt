@@ -98,3 +98,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:48 | Wendell called Juniper about ice cream in the rain. It couldn't wait. | {"t":29976948.0,"who":["wendell"],"k":"night","w":"fog"}
 02:48 | The clock at Duck Pond struck thirteen. Everyone let it. | {"t":29976948.5,"at":"duck-pond","k":"night","w":"fog"}
 02:49 | A car drove through town slowly, changed its mind, and drove back. | {"t":29976949.0,"at":"maple-house","k":"night","w":"fog"}
+02:49 | Juniper dreamed about a pickle. It dreamed back. | {"t":29976949.5,"who":["juniper"],"k":"night","w":"fog"}
