@@ -32,3 +32,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:15 | A pigeon looked at the moon for a long time. | {"t":29976795.0,"at":"maple-house","k":"night","w":"clouds"}
 00:15 | Ferris got up for water and stepped on something. The town heard about it. | {"t":29976795.5,"who":["ferris"],"k":"night","w":"clouds"}
 00:16 | Earl opened a door at Suds Laundromat that nobody has seen before. Closed it. | {"t":29976796.0,"at":"suds-laundromat","who":["earl"],"k":"night","mv":{"earl":"suds-laundromat"},"w":"clouds"}
+00:16 | Officer Dan talked in their sleep. It was mostly the word "soup." | {"t":29976796.5,"who":["officer-dan"],"k":"night","w":"clouds"}
