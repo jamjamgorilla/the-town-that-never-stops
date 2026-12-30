@@ -22,3 +22,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","lorrai
 09:10 | Theo lost a thumb war against themselves. | {"t":29977330.0,"at":"duck-pond","who":["theo"],"k":"small","mv":{"rocco":"gary-s-hot-dogs","wendell":"the-courthouse"},"w":"fog"}
 09:10 | Coach Reggie waved at a mannequin at The Bank and waited for an answer. | {"t":29977330.5,"at":"the-bank","who":["coach-reggie"],"k":"small","mv":{"wendell":"town-hall","ferris":"gary-s-hot-dogs","coach-reggie":"the-bank"},"w":"fog"}
 09:11 | Delphine looked at The Bank for a while and felt unstoppable. | {"t":29977331.0,"at":"the-bank","who":["delphine"],"k":"small","mv":{"big-steve":"lorraine-s-ice-cream","nurse-kim":"gary-s-hot-dogs","delphine":"the-bank"},"w":"fog"}
+09:11 | Coach Reggie borrowed ten bucks from Juniper and said the word "tomorrow." | {"t":29977331.5,"at":"the-bank","who":["coach-reggie","juniper"],"k":"small","mv":{"fern":"the-bank","juniper":"the-bank"},"w":"fog"}
