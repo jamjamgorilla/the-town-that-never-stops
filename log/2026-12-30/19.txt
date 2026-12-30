@@ -75,3 +75,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","lorrai
 14:36 | Claude applauded a stray dog for crossing the road. | {"t":29977656.5,"at":"lorraine-s-ice-cream","who":["claude"],"k":"small","mv":{"agnes":"the-bank","linda":"the-fire-station","claude":"lorraine-s-ice-cream"},"w":"clear"}
 14:37 | Theo fell in at Duck Pond and said it was on purpose. | {"t":29977657.0,"at":"duck-pond","who":["theo"],"k":"small","mv":{"juniper":"lorraine-s-ice-cream","fern":"gary-s-hot-dogs","theo":"duck-pond"},"w":"clear"}
 14:37 | Fern fell asleep at The Park and woke up with a pigeon on them. | {"t":29977657.5,"at":"the-park","who":["fern"],"k":"small","mv":{"officer-dan":"the-courthouse","agnes":"duck-pond","fern":"the-park"},"w":"clear"}
+14:38 | Lorraine borrowed ten bucks from Lou and said the word "tomorrow." | {"t":29977658.0,"at":"duck-pond","who":["lorraine","lou"],"k":"small","mv":{"chuck":"mo-s-garage","lou":"duck-pond"},"w":"clear"}
