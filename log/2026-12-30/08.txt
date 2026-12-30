@@ -37,3 +37,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:17 | Ferris and Walt raced to The Courthouse. A seagull beat both. | {"t":29976977.5,"at":"the-courthouse","who":["ferris","walt"],"k":"small","mv":{"ferris":"the-courthouse","walt":"the-courthouse"},"w":"fog"}
 03:18 | A cat looked at the moon for a long time. | {"t":29976978.0,"at":"cedar-house","k":"night","w":"fog"}
 03:18 | Juniper is asleep with one eye open. The other one is the problem. | {"t":29976978.5,"who":["juniper"],"k":"night","w":"fog"}
+03:19 | Coach Reggie can't sleep and has sorted every sock by how confused it looks. | {"t":29976979.0,"who":["coach-reggie"],"k":"night","w":"fog"}
