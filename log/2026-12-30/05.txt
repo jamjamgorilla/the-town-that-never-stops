@@ -60,3 +60,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:29 | Two chickens had a meeting outside The Observatory. | {"t":29976809.0,"at":"the-observatory","k":"night","w":"clouds"}
 00:29 | Otis wrote down a dream. In the morning it'll just say "spaghetti." | {"t":29976809.5,"who":["otis"],"k":"night","w":"clouds"}
 00:30 | Priya texted Penny "you up?" by mistake. Penny was up. | {"t":29976810.0,"who":["priya"],"k":"night","w":"clouds"}
+00:30 | Marge is sleepwalking near Gary's Hot Dogs. Very polite about it. | {"t":29976810.5,"at":"gary-s-hot-dogs","who":["marge"],"k":"night","mv":{"marge":"gary-s-hot-dogs"},"w":"clouds"}
