@@ -102,3 +102,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:50 | Big Steve ate seven pancakes and said it tasted like a Wednesday. | {"t":29977130.0,"at":"steve-s-bakery","who":["big-steve"],"k":"small","mv":{"big-steve":"steve-s-bakery"},"w":"fog"}
 05:50 | A stray dog looked at the moon for a long time. | {"t":29977130.5,"at":"birch-house","k":"night","w":"fog"}
 05:51 | Otis dreamed about Doris. In the dream, Doris taught them to fly, badly. | {"t":29977131.0,"who":["otis"],"k":"night","w":"fog"}
+05:51 | Penny dreamed that the town was built on a different town. | {"t":29977131.5,"who":["penny"],"k":"night","w":"fog"}
