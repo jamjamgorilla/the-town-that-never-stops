@@ -7,3 +7,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","gar
 19:05 | Penny and Chuck both think they invented one single grape. | {"t":29976485,"at":"steve-s-bakery","who":["penny","chuck"],"k":"small","mv":{"theo":"spruce-house","lorraine":"the-library","penny":"steve-s-bakery","chuck":"steve-s-bakery"},"w":"clouds"}
 19:06 | Small Steve thanked Bucky for something somebody else did. Bucky took it. | {"t":29976486,"at":"the-park","who":["small-steve","bucky"],"k":"small","mv":{"roxy":"spruce-house","chuck":"the-library","small-steve":"the-park","bucky":"the-park"},"w":"clouds"}
 19:07 | Small Steve did a cartwheel at The Park. Most of one. | {"t":29976487,"at":"the-park","who":["small-steve"],"k":"small","mv":{"mrs-crumb":"walnut-house","brenda":"elm-house"},"w":"clouds"}
+19:08 | Wendell tried to high five a street sign. | {"t":29976488,"at":"town-hall","who":["wendell"],"k":"small","mv":{"otis":"maple-house"},"w":"clouds"}
