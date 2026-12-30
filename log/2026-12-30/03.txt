@@ -115,3 +115,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 22:56 | Fern is teaching Lou pottery. Lou is already better at it. | {"t":29976716.5,"at":"the-fire-station","who":["fern","lou"],"k":"small","mv":{"fern":"the-fire-station","lou":"the-fire-station"},"w":"clouds"}
 22:57 | Moira said "you too" when nobody had said anything. | {"t":29976717.0,"at":"lorraine-s-ice-cream","who":["moira"],"k":"small","mv":{"penny":"spruce-house","moira":"lorraine-s-ice-cream"},"w":"clouds"}
 22:57 | Walt tried on glasses that aren't theirs and saw everything. | {"t":29976717.5,"at":"the-observatory","who":["walt"],"k":"small","mv":{"wendell":"maple-house","fern":"elm-house","moira":"walnut-house","walt":"the-observatory"},"w":"clouds"}
+22:58 | Otis got lost inside The Arcade. It is one room. | {"t":29976718.0,"at":"the-arcade","who":["otis"],"k":"small","mv":{"otis":"the-arcade"},"w":"clouds"}
