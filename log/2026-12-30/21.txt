@@ -92,3 +92,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","m
 16:45 | Rocco spent an hour at Mo's Garage and bought one screw. | {"t":29977785.0,"at":"mo-s-garage","who":["rocco"],"k":"small","mv":{"brenda":"the-hospital","lou":"steve-s-bakery","rocco":"mo-s-garage"},"w":"snow"}
 16:45 | Gary polished the fog machine again. It's the third time today. | {"t":29977785.5,"at":"hank-s-farm","who":["gary"],"k":"small","mv":{"harold":"suds-laundromat","penny":"the-courthouse","gary":"hank-s-farm"},"w":"snow"}
 16:46 | Lou got into a staring contest with a pigeon. The pigeon won. | {"t":29977786.0,"at":"steve-s-bakery","who":["lou"],"k":"small","mv":{"brenda":"steve-s-bakery","small-steve":"duck-pond"},"w":"snow"}
+16:46 | Pickles fixed a wobbly table at Mo's Garage with toast. | {"t":29977786.5,"at":"mo-s-garage","who":["pickles"],"k":"small","mv":{"big-steve":"the-park","juniper":"mo-s-garage"},"w":"snow"}
