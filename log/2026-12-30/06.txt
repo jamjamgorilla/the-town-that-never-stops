@@ -47,3 +47,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 01:22 | The sign at Steve's Bakery buzzed, said "PEN", and went dark. | {"t":29976862.5,"at":"steve-s-bakery","k":"night","w":"clouds"}
 01:23 | Somebody left the door at The Fire Station open. The seagull is inside. | {"t":29976863.0,"at":"the-fire-station","k":"night","w":"clouds"}
 01:23 | Earl ate one single grape on a bench and checked the time every ten seconds. | {"t":29976863.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clouds"}
+01:24 | The clock at The School struck thirteen. Everyone let it. | {"t":29976864.0,"at":"the-school","k":"night","w":"clouds"}
