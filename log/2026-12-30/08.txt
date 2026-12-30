@@ -50,3 +50,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:24 | Earl ate soup on a bench and checked the time every ten seconds. | {"t":29976984.0,"at":"pine-house","who":["earl"],"k":"night","w":"fog"}
 03:24 | Priya sat up, said "every door is a maybe", and went back to sleep. | {"t":29976984.5,"who":["priya"],"k":"night","w":"fog"}
 03:25 | A turtle got into the trash behind Mo's Garage. It has a system. | {"t":29976985.0,"at":"mo-s-garage","k":"night","w":"fog"}
+03:25 | Earl said "not yet" to Steve's Bakery and left. | {"t":29976985.5,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"fog"}
