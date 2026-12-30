@@ -48,3 +48,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:23 | Somebody left the door at The Library open. The goose is inside. | {"t":29976923.0,"at":"the-library","k":"night","w":"fog"}
 02:23 | Priya is practicing puppetry in the dark. The neighbors know. | {"t":29976923.5,"who":["priya"],"k":"night","w":"fog"}
 02:24 | Beatrix tried counting sheep and got a chicken. | {"t":29976924.0,"who":["beatrix"],"k":"night","mv":{"small-steve":"maple-house"},"w":"fog"}
+02:24 | Fog rolled in around The Observatory, stayed a bit, and left without buying anything. | {"t":29976924.5,"at":"the-observatory","k":"night","w":"fog"}
