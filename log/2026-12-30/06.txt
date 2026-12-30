@@ -53,3 +53,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 01:25 | Stan dreamed that the pond is deeper than it looks. | {"t":29976865.5,"who":["stan"],"k":"night","w":"clouds"}
 01:26 | Ferris had the same dream again: a polite shark won an argument. | {"t":29976866.0,"who":["ferris"],"k":"night","mv":{"moira":"walnut-house"},"w":"clouds"}
 01:26 | Nurse Kim is sleepwalking near Town Hall. Very polite about it. | {"t":29976866.5,"at":"town-hall","who":["nurse-kim"],"k":"night","mv":{"officer-dan":"birch-house","nurse-kim":"town-hall"},"w":"clouds"}
+01:27 | Nurse Kim got up for water and stepped on something. The town heard about it. | {"t":29976867.0,"who":["nurse-kim"],"k":"night","w":"clouds"}
