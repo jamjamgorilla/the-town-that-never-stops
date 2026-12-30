@@ -6,3 +6,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:02 | Claude texted Delphine "you up?" by mistake. Delphine was up. | {"t":29976782.0,"who":["claude"],"k":"night","w":"clouds"}
 00:02 | Walt fell asleep with the TV on. The TV is watching Walt now. | {"t":29976782.5,"who":["walt"],"k":"night","w":"clouds"}
 00:03 | The wind moved a chair outside The Courthouse. It looks better there. | {"t":29976783.0,"at":"the-courthouse","k":"night","w":"clouds"}
+00:03 | Two geese had a meeting outside The Fire Station. | {"t":29976783.5,"at":"the-fire-station","k":"night","w":"clouds"}
