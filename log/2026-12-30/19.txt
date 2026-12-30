@@ -3,3 +3,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","lorrai
 14:00 | Pickles practiced bird calls at Gary's Hot Dogs until somebody asked them to stop. | {"t":29977620.5,"at":"gary-s-hot-dogs","who":["pickles"],"k":"small","mv":{"linda":"the-bank"},"w":"clear"}
 14:01 | Roxy told Otis a secret. Otis already told Roxy that one. | {"t":29977621.0,"at":"gary-s-hot-dogs","who":["roxy","otis"],"k":"small","mv":{"rocco":"town-hall","james":"duck-pond","roxy":"gary-s-hot-dogs","otis":"gary-s-hot-dogs"},"w":"clear"}
 14:01 | Fern dropped their keys, picked them up, and dropped them again. | {"t":29977621.5,"at":"gary-s-hot-dogs","who":["fern"],"k":"small","mv":{"wendell":"steve-s-bakery","moira":"hank-s-farm"},"w":"clear"}
+14:02 | Bucky returned something to Mo's Garage that was never from Mo's Garage. | {"t":29977622.0,"at":"mo-s-garage","who":["bucky"],"k":"small","mv":{"agnes":"mo-s-garage","big-steve":"the-park","bucky":"mo-s-garage"},"w":"clear"}
