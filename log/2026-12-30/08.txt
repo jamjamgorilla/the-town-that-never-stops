@@ -65,3 +65,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:31 | Tobias dreamed that there are only 11 real trees. | {"t":29976991.5,"who":["tobias"],"k":"night","mv":{"otis":"maple-house"},"w":"fog"}
 03:32 | Earl walked past Steve's Bakery, nodded at nothing, and kept going. | {"t":29976992.0,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"fog"}
 03:32 | Coach Reggie just remembered they left a bun with no hot dog at The Fire Station. | {"t":29976992.5,"who":["coach-reggie"],"k":"night","w":"fog"}
+03:33 | Every streetlight went off for one second. Then they came back. | {"t":29976993.0,"at":"birch-house","k":"night","w":"fog"}
