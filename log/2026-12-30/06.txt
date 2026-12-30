@@ -112,3 +112,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 01:55 | A goose tried the door at The Fire Station. Then the window. Then it knocked. | {"t":29976895.0,"at":"the-fire-station","k":"night","w":"clouds"}
 01:55 | Somebody left the door at The Park open. The seagull is inside. | {"t":29976895.5,"at":"the-park","k":"night","w":"clouds"}
 01:56 | Otis dreamed that the mayor is two kids in a coat. | {"t":29976896.0,"who":["otis"],"k":"night","w":"clouds"}
+01:56 | Brenda is asleep with one eye open. The other one is the problem. | {"t":29976896.5,"who":["brenda"],"k":"night","w":"clouds"}
