@@ -34,3 +34,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 22:16 | Gladys gave directions to The Hospital. They were for a different town. | {"t":29976676.0,"at":"the-hospital","who":["gladys"],"k":"small","mv":{"gladys":"the-hospital"},"w":"fog"}
 22:16 | Lorraine is walking toast on a leash. Nobody has said anything yet. | {"t":29976676.5,"at":"steve-s-bakery","who":["lorraine"],"k":"small","mv":{"lorraine":"steve-s-bakery"},"w":"fog"}
 22:17 | Claude walked into Town Hall, forgot why, and left. | {"t":29976677.0,"at":"town-hall","who":["claude"],"k":"small","mv":{"claude":"town-hall"},"w":"fog"}
+22:17 | Doris asked a duck for advice and seems happy with it. | {"t":29976677.5,"at":"gary-s-hot-dogs","who":["doris"],"k":"small","mv":{"agnes":"walnut-house","nurse-kim":"maple-house","doris":"gary-s-hot-dogs"},"w":"fog"}
