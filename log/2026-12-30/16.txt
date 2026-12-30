@@ -10,3 +10,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","lorraine-
 11:04 | Honestly, The Arcade has never run better. | {"t":29977444.0,"at":"the-arcade","k":"goose","fx":"goose","mv":{"agnes":"the-fire-station"},"w":"clear"}
 11:04 | Big Steve asked The Library for a refund on a good time. | {"t":29977444.5,"at":"the-library","who":["big-steve"],"k":"small","mv":{"ferris":"town-hall","brenda":"mo-s-garage","big-steve":"the-library"},"w":"clear"}
 11:05 | Penny parked across three spaces. Penny does not have a car. | {"t":29977445.0,"at":"the-fire-station","who":["penny"],"k":"small","mv":{"bucky":"the-fire-station","wendell":"lorraine-s-ice-cream","penny":"the-fire-station"},"w":"clear"}
+11:05 | Mo tried to high five a street sign. | {"t":29977445.5,"at":"duck-pond","who":["mo"],"k":"small","mv":{"officer-dan":"the-school","penny":"the-hospital","mo":"duck-pond"},"w":"clear"}
