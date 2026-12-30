@@ -79,3 +79,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:38 | Gladys got into a staring contest with a duck. The duck won. | {"t":29977178.5,"at":"the-library","who":["gladys"],"k":"small","mv":{"nurse-kim":"maple-house","gladys":"the-library"},"w":"fog"}
 06:39 | James is walking gas station sushi on a leash. Nobody has said anything yet. | {"t":29977179.0,"at":"the-park","who":["james"],"k":"small","mv":{"james":"the-park"},"w":"fog"}
 06:39 | Gary tripped over nothing and blamed Agnes. | {"t":29977179.5,"at":"hank-s-farm","who":["gary","agnes"],"k":"small","mv":{"agnes":"hank-s-farm"},"w":"fog"}
+06:40 | Moira showed Walt a door. Walt was not ready. | {"t":29977180.0,"at":"the-arcade","who":["moira","walt"],"k":"small","mv":{"linda":"cedar-house","gladys":"cedar-house","moira":"the-arcade","walt":"the-arcade"},"w":"fog"}
