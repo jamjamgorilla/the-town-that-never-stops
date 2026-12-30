@@ -112,3 +112,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:55 | Theo is having a dream where an owl named Greg runs The School. | {"t":29977135.0,"who":["theo"],"k":"night","w":"fog"}
 05:55 | Harold is snoring. Chuck can hear it from across town. | {"t":29977135.5,"who":["harold"],"k":"night","w":"fog"}
 05:56 | Somebody whispering "no" came from under The School. | {"t":29977136.0,"at":"the-school","k":"night","w":"fog"}
+05:56 | Earl shook hands with a seagull. It looked official. | {"t":29977136.5,"at":"pine-house","who":["earl"],"k":"night","w":"fog"}
