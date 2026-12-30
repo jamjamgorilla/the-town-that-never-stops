@@ -67,3 +67,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:32 | Pickles called James about a melted sundae. It couldn't wait. | {"t":29976752.5,"who":["pickles"],"k":"night","w":"clouds"}
 23:33 | Linda set nine alarms and turned off all of them in advance. | {"t":29976753.0,"who":["linda"],"k":"night","w":"clouds"}
 23:33 | The moon came out over The Observatory for exactly one minute. | {"t":29976753.5,"at":"the-observatory","k":"night","mv":{"hank":"cedar-house"},"w":"clouds"}
+23:34 | Mrs. Crumb fell asleep with the TV on. The TV is watching Mrs. Crumb now. | {"t":29976754.0,"who":["mrs-crumb"],"k":"night","w":"clouds"}
