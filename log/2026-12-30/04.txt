@@ -14,3 +14,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:06 | Nurse Kim tried counting sheep and got a raccoon. | {"t":29976726.0,"who":["nurse-kim"],"k":"night","w":"clouds"}
 23:06 | Earl shook hands with a frog. It looked official. | {"t":29976726.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clouds"}
 23:07 | Earl paid a cat in cash. | {"t":29976727.0,"at":"pine-house","who":["earl"],"k":"night","w":"clouds"}
+23:07 | Officer Dan called Small Steve about fried rice. It couldn't wait. | {"t":29976727.5,"who":["officer-dan"],"k":"night","mv":{"otis":"maple-house"},"w":"clouds"}
