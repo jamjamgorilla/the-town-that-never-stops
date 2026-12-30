@@ -30,3 +30,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:14 | Mrs. Crumb dreamed they were suspicious. Woke up sleepy. | {"t":29976974.0,"who":["mrs-crumb"],"k":"night","w":"fog"}
 03:14 | Bucky is awake thinking about something they said in 2009. | {"t":29976974.5,"who":["bucky"],"k":"night","w":"fog"}
 03:15 | The sign at The Arcade buzzed, said "PEN", and went dark. | {"t":29976975.0,"at":"the-arcade","k":"night","w":"fog"}
+03:15 | Priya called Big Steve about fried rice. It couldn't wait. | {"t":29976975.5,"who":["priya"],"k":"night","w":"fog"}
