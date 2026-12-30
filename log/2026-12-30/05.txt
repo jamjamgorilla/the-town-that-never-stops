@@ -23,3 +23,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 00:10 | Nurse Kim waved at Fern. Fern was waving at somebody else. | {"t":29976790.5,"at":"town-hall","who":["nurse-kim","fern"],"k":"small","mv":{"nurse-kim":"town-hall","fern":"town-hall"},"w":"clouds"}
 00:11 | Earl is carrying a ladder away from Gary's Hot Dogs. They arrived without one. | {"t":29976791.0,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","w":"clouds"}
 00:11 | Doris rolled over and is now fully off the bed. | {"t":29976791.5,"who":["doris"],"k":"night","w":"clouds"}
+00:12 | Coach Reggie is snoring. Chuck can hear it from across town. | {"t":29976792.0,"who":["coach-reggie"],"k":"night","w":"clouds"}
