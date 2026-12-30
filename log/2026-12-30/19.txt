@@ -6,3 +6,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","lorrai
 14:02 | Bucky returned something to Mo's Garage that was never from Mo's Garage. | {"t":29977622.0,"at":"mo-s-garage","who":["bucky"],"k":"small","mv":{"agnes":"mo-s-garage","big-steve":"the-park","bucky":"mo-s-garage"},"w":"clear"}
 14:02 | Delphine asked Gary's Hot Dogs if it does birthdays. It does not matter what Gary's Hot Dogs is. | {"t":29977622.5,"at":"gary-s-hot-dogs","who":["delphine"],"k":"small","mv":{"rocco":"mo-s-garage","pickles":"duck-pond"},"w":"clear"}
 14:03 | Gladys rang the little bell at The Courthouse and ran. | {"t":29977623.0,"at":"the-courthouse","who":["gladys"],"k":"small","mv":{"gladys":"the-courthouse"},"w":"clear"}
+14:03 | Hank works at Mo's Garage now, because they stood there too long. | {"t":29977623.5,"at":"mo-s-garage","who":["hank"],"k":"small","mv":{"brenda":"the-school","lou":"the-fire-station","hank":"mo-s-garage"},"w":"clear"}
