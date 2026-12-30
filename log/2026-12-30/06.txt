@@ -64,3 +64,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 01:31 | Big Steve is having a dream where a horse in a suit runs Lorraine's Ice Cream. | {"t":29976871.0,"who":["big-steve"],"k":"night","w":"clouds"}
 01:31 | Fog rolled in around Steve's Bakery, stayed a bit, and left without buying anything. | {"t":29976871.5,"at":"steve-s-bakery","k":"night","w":"clouds"}
 01:32 | Big Steve is asleep with one eye open. The other one is the problem. | {"t":29976872.0,"who":["big-steve"],"k":"night","w":"clouds"}
+01:32 | A goat walked down the middle of the road like it owns Town Hall. | {"t":29976872.5,"at":"town-hall","k":"night","w":"clouds"}
