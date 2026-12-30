@@ -16,3 +16,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:07 | Big Steve is looking out the window at a turtle. The turtle is looking in. | {"t":29976907.0,"who":["big-steve"],"k":"night","w":"clouds"}
 02:07 | The moon came out over Town Hall for exactly one minute. | {"t":29976907.5,"at":"town-hall","k":"night","w":"clouds"}
 02:08 | Tobias called Hank about gas station sushi. It couldn't wait. | {"t":29976908.0,"who":["tobias"],"k":"night","w":"clouds"}
+02:08 | Earl paid a raccoon in cash. | {"t":29976908.5,"at":"pine-house","who":["earl"],"k":"night","w":"clouds"}
