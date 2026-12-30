@@ -92,3 +92,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 15:45 | Tobias wrote a strongly worded letter to a pigeon. | {"t":29977725.0,"at":"mo-s-garage","who":["tobias"],"k":"small","mv":{"agnes":"the-school","rocco":"steve-s-bakery"},"w":"clear"}
 15:45 | Doris tried to impress Harold with pottery. Harold left halfway through. | {"t":29977725.5,"at":"the-library","who":["doris","harold"],"k":"small","mv":{"tobias":"town-hall","juniper":"the-hospital","harold":"the-library"},"w":"clear"}
 15:46 | Otis lost a race against a paper bag. | {"t":29977726.0,"at":"the-hospital","who":["otis"],"k":"small","mv":{"fern":"suds-laundromat","otis":"the-hospital"},"w":"clear"}
+15:46 | Bucky did one push-up and told everybody at Steve's Bakery. | {"t":29977726.5,"at":"steve-s-bakery","who":["bucky"],"k":"small","mv":{"agnes":"steve-s-bakery","juniper":"town-hall"},"w":"clear"}
