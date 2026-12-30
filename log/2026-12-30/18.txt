@@ -33,3 +33,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","gary-s
 13:15 | Wendell tried to high five a street sign. | {"t":29977575.5,"at":"hank-s-farm","who":["wendell"],"k":"small","mv":{"officer-dan":"steve-s-bakery","wendell":"hank-s-farm"},"w":"clear"}
 13:16 | Tobias feels nostalgic and won't say why. | {"t":29977576.0,"at":"gary-s-hot-dogs","who":["tobias"],"k":"small","mv":{"fern":"lorraine-s-ice-cream"},"w":"clear"}
 13:16 | Doris keeps saying "long story short" and then telling all of it. | {"t":29977576.5,"at":"mo-s-garage","who":["doris"],"k":"small","mv":{"coach-reggie":"steve-s-bakery","juniper":"steve-s-bakery"},"w":"clear"}
+13:17 | Wendell is teaching James falconry without the falcon. James is already better at it. | {"t":29977577.0,"at":"hank-s-farm","who":["wendell","james"],"k":"small","mv":{"fern":"steve-s-bakery","nurse-kim":"lorraine-s-ice-cream","james":"hank-s-farm"},"w":"clear"}
