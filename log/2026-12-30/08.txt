@@ -108,3 +108,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:53 | Doris held the door at The Park for eleven people and is now stuck there. | {"t":29977013.0,"at":"the-park","who":["doris"],"k":"small","mv":{"doris":"the-park"},"w":"fog"}
 03:53 | A cat looked at the moon for a long time. | {"t":29977013.5,"at":"spruce-house","k":"night","w":"fog"}
 03:54 | Quiet. Even the chickens are asleep. | {"t":29977014.0,"at":"maple-house","k":"night","w":"fog"}
+03:54 | Beatrix sat up, said "soup is just hot weather", and went back to sleep. | {"t":29977014.5,"who":["beatrix"],"k":"night","mv":{"ferris":"walnut-house"},"w":"fog"}
