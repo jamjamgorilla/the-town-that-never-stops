@@ -115,3 +115,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:56 | Earl opened a door at The Observatory that nobody has seen before. Closed it. | {"t":29977076.5,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"fog"}
 04:57 | Dizzy dreamed that the geese are organized. | {"t":29977077.0,"who":["dizzy"],"k":"night","w":"fog"}
 04:57 | Gladys dreamed that a horse in a suit was driving the bus. | {"t":29977077.5,"who":["gladys"],"k":"night","w":"fog"}
+04:58 | A leaf blew all the way from The Courthouse to somewhere better. | {"t":29977078.0,"at":"the-courthouse","k":"night","w":"fog"}
