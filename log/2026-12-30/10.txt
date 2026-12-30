@@ -83,3 +83,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 05:40 | Quiet. Even the geese are asleep. | {"t":29977120.5,"at":"hazel-house","k":"night","w":"fog"}
 05:41 | Delphine rang the little bell at The Hospital and ran. | {"t":29977121.0,"at":"the-hospital","who":["delphine"],"k":"small","mv":{"delphine":"the-hospital"},"w":"fog"}
 05:41 | Bucky woke up at the best part: the moon finally wouldn't stop clapping. | {"t":29977121.5,"who":["bucky"],"k":"night","w":"fog"}
+05:42 | A car drove through town slowly, changed its mind, and drove back. | {"t":29977122.0,"at":"spruce-house","k":"night","w":"fog"}
