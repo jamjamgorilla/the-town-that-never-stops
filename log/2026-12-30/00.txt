@@ -23,3 +23,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","gar
 19:21 | Lorraine caught a boot at Duck Pond. It fits. | {"t":29976501,"at":"duck-pond","who":["lorraine"],"k":"small","mv":{"juniper":"spruce-house","theo":"hazel-house","lorraine":"duck-pond"},"w":"clouds"}
 19:22 | A goose walked into The Arcade and sat down. | {"t":29976502,"at":"the-arcade","k":"goose","fx":"goose","mv":{"wendell":"the-observatory"},"w":"clouds"}
 19:23 | Moira borrowed a pen from Town Hall three years ago and brought it back today. | {"t":29976503,"at":"town-hall","who":["moira"],"k":"small","mv":{"roxy":"hazel-house","agnes":"gary-s-hot-dogs","moira":"town-hall"},"w":"clouds"}
+19:24 | Chuck asked Steve's Bakery for a menu and read it like a novel. | {"t":29976504,"at":"steve-s-bakery","who":["chuck"],"k":"small","mv":{"linda":"hazel-house","gladys":"maple-house"},"w":"clouds"}
