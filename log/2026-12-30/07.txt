@@ -12,3 +12,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:05 | Earl ate a bun with no hot dog on a bench and checked the time every ten seconds. | {"t":29976905.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clouds"}
 02:05 | Delphine stood in the wrong line at The Courthouse for forty minutes. | {"t":29976905.5,"at":"the-courthouse","who":["delphine"],"k":"small","mv":{"delphine":"the-courthouse"},"w":"clouds"}
 02:06 | Somebody is playing bonsai music far away. Nobody knows what that means. | {"t":29976906.0,"at":"maple-house","k":"night","w":"clouds"}
+02:06 | Beatrix fell asleep with the TV on. The TV is watching Beatrix now. | {"t":29976906.5,"who":["beatrix"],"k":"night","w":"clouds"}
