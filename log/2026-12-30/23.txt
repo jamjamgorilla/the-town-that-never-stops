@@ -117,3 +117,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","hank-s
 18:57 | Roxy and Big Steve argued about whether seven pancakes counts as a meal. | {"t":29977917.5,"at":"steve-s-bakery","who":["roxy","big-steve"],"k":"small","mv":{"big-steve":"steve-s-bakery","otis":"steve-s-bakery"},"w":"snow"}
 18:58 | Brenda hit James with a snowball and hid behind Steve's Bakery. | {"t":29977918.0,"at":"steve-s-bakery","who":["brenda","james"],"k":"small","mv":{"coach-reggie":"gary-s-hot-dogs","bucky":"steve-s-bakery","james":"steve-s-bakery"},"w":"snow"}
 18:58 | Stan held a tiny funeral for soup. | {"t":29977918.5,"at":"town-hall","who":["stan"],"k":"small","mv":{"nurse-kim":"steve-s-bakery","big-steve":"gary-s-hot-dogs","stan":"town-hall"},"w":"snow"}
+18:59 | Stan dropped their keys, picked them up, and dropped them again. | {"t":29977919.0,"at":"town-hall","who":["stan"],"k":"small","mv":{"moira":"gary-s-hot-dogs"},"w":"snow"}
