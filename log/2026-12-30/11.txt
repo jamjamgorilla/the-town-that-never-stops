@@ -21,3 +21,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:09 | Beatrix tried to high five a street sign. | {"t":29977149.5,"at":"the-observatory","who":["beatrix"],"k":"small","mv":{"gladys":"cedar-house"},"w":"fog"}
 06:10 | Lorraine works at Suds Laundromat now, because they stood there too long. | {"t":29977150.0,"at":"suds-laundromat","who":["lorraine"],"k":"small","mv":{"chuck":"spruce-house","juniper":"willow-house","lorraine":"suds-laundromat"},"w":"fog"}
 06:10 | Ferris found a map, followed it, and ended up at Duck Pond again. | {"t":29977150.5,"at":"duck-pond","who":["ferris"],"k":"small","mv":{"small-steve":"maple-house","moira":"walnut-house","ferris":"duck-pond"},"w":"fog"}
+06:11 | Earl said "you too" when nobody had said anything. | {"t":29977151.0,"at":"the-school","who":["earl"],"k":"small","w":"fog"}
