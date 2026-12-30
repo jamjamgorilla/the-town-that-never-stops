@@ -31,3 +31,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","lorraine-
 11:14 | Otis asked what's good at Gary's Hot Dogs. Everybody looked at the floor. | {"t":29977454.5,"at":"gary-s-hot-dogs","who":["otis"],"k":"small","mv":{"ferris":"duck-pond","otis":"gary-s-hot-dogs"},"w":"clear"}
 11:15 | Marge ordered a bun with no hot dog at Gary's Hot Dogs and sent it back for being "too loud." | {"t":29977455.0,"at":"gary-s-hot-dogs","who":["marge"],"k":"small","mv":{"small-steve":"the-park","marge":"gary-s-hot-dogs"},"w":"clear"}
 11:15 | Marge flew a kite at Hank's Farm. The kite had other plans. | {"t":29977455.5,"at":"hank-s-farm","who":["marge"],"k":"small","mv":{"marge":"hank-s-farm"},"w":"clear"}
+11:16 | Juniper gave Gladys a nickname. Gladys hates it. | {"t":29977456.0,"at":"the-park","who":["juniper","gladys"],"k":"small","mv":{"otis":"steve-s-bakery","james":"the-courthouse","gladys":"the-park"},"w":"clear"}
