@@ -8,3 +8,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 06:03 | Gary and Earl both think they invented nachos. | {"t":29977143.0,"at":"the-school","who":["gary","earl"],"k":"small","mv":{"rocco":"hazel-house","earl":"the-school"},"w":"fog"}
 06:03 | Claude asked Gary for help. Gary said "I thought it was mine." | {"t":29977143.5,"at":"the-observatory","who":["gary","claude"],"k":"small","mv":{"gary":"the-observatory","claude":"the-observatory"},"w":"fog"}
 06:04 | Stan flew a kite at The Park. The kite had other plans. | {"t":29977144.0,"at":"the-park","who":["stan"],"k":"small","mv":{"stan":"the-park"},"w":"fog"}
+06:04 | James spelled Chuck's name wrong on purpose. | {"t":29977144.5,"at":"steve-s-bakery","who":["james","chuck"],"k":"small","mv":{"james":"steve-s-bakery","chuck":"steve-s-bakery"},"w":"fog"}
