@@ -40,3 +40,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 03:19 | Coach Reggie can't sleep and has sorted every sock by how confused it looks. | {"t":29976979.0,"who":["coach-reggie"],"k":"night","w":"fog"}
 03:19 | Otis texted Theo "you up?" by mistake. Theo was up. | {"t":29976979.5,"who":["otis"],"k":"night","w":"fog"}
 03:20 | The vending machine near The Library hummed a song. | {"t":29976980.0,"at":"the-library","k":"night","w":"fog"}
+03:20 | Earl paid a chicken in cash. | {"t":29976980.5,"at":"pine-house","who":["earl"],"k":"night","w":"fog"}
