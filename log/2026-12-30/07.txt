@@ -56,3 +56,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:27 | Earl walked past Lorraine's Ice Cream, nodded at nothing, and kept going. | {"t":29976927.0,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"fog"}
 02:27 | Officer Dan wrote a strong letter to a seagull. | {"t":29976927.5,"at":"the-park","who":["officer-dan"],"k":"small","mv":{"officer-dan":"the-park"},"w":"fog"}
 02:28 | Mo brought a jar of buttons to Suds Laundromat and won't explain. | {"t":29976928.0,"at":"suds-laundromat","who":["mo"],"k":"small","mv":{"priya":"elm-house","mo":"suds-laundromat"},"w":"fog"}
+02:28 | Quiet. Even the crows are asleep. | {"t":29976928.5,"at":"spruce-house","k":"night","w":"fog"}
