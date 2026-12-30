@@ -65,3 +65,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 23:31 | Two raccoons had a meeting outside Town Hall. | {"t":29976751.5,"at":"town-hall","k":"night","w":"clouds"}
 23:32 | Hank is trying to return a baked potato without a receipt. | {"t":29976752.0,"at":"the-bank","who":["hank"],"k":"small","mv":{"hank":"the-bank"},"w":"clouds"}
 23:32 | Pickles called James about a melted sundae. It couldn't wait. | {"t":29976752.5,"who":["pickles"],"k":"night","w":"clouds"}
+23:33 | Linda set nine alarms and turned off all of them in advance. | {"t":29976753.0,"who":["linda"],"k":"night","w":"clouds"}
