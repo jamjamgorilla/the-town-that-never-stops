@@ -69,3 +69,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 04:33 | The wind moved a chair outside The Arcade. It looks better there. | {"t":29977053.5,"at":"the-arcade","k":"night","mv":{"moira":"walnut-house"},"w":"fog"}
 04:34 | The moon came out over The Hospital for exactly one minute. | {"t":29977054.0,"at":"the-hospital","k":"night","w":"fog"}
 04:34 | A car drove through town slowly, changed its mind, and drove back. | {"t":29977054.5,"at":"cedar-house","k":"night","w":"fog"}
+04:35 | The clock at The Library struck thirteen. Everyone let it. | {"t":29977055.0,"at":"the-library","k":"night","w":"fog"}
