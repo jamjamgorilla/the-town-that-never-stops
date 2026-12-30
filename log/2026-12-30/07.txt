@@ -95,3 +95,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:46 | Fern thanked Theo for something somebody else did. Theo took it. | {"t":29976946.5,"at":"the-school","who":["fern","theo"],"k":"small","mv":{"fern":"the-school","theo":"the-school"},"w":"fog"}
 02:47 | Earl sat up, said "the best time was 3:15", and went back to sleep. | {"t":29976947.0,"who":["earl"],"k":"night","mv":{"fern":"elm-house"},"w":"fog"}
 02:47 | Fern texted Marge "you up?" by mistake. Marge was up. | {"t":29976947.5,"who":["fern"],"k":"night","w":"fog"}
+02:48 | Wendell called Juniper about ice cream in the rain. It couldn't wait. | {"t":29976948.0,"who":["wendell"],"k":"night","w":"fog"}
