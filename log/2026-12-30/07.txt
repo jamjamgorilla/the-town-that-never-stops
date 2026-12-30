@@ -38,3 +38,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 02:18 | Dizzy is sleepwalking near The Fire Station. Very polite about it. | {"t":29976918.0,"at":"the-fire-station","who":["dizzy"],"k":"night","mv":{"dizzy":"the-fire-station"},"w":"fog"}
 02:18 | Big Steve woke up, checked the fridge, and went back to bed disappointed. | {"t":29976918.5,"who":["big-steve"],"k":"night","w":"fog"}
 02:19 | Brenda dreamed about a hot dog with no bun. It dreamed back. | {"t":29976919.0,"who":["brenda"],"k":"night","w":"fog"}
+02:19 | Hank woke up at the best part: the moon finally asked for directions. | {"t":29976919.5,"who":["hank"],"k":"night","w":"fog"}
