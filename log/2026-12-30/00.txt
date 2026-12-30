@@ -40,3 +40,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","gar
 19:38 | Brenda moved a chair at The Library one inch. Much better. | {"t":29976518,"at":"the-library","who":["brenda"],"k":"small","mv":{"lou":"the-park","juniper":"the-library","brenda":"the-library"},"w":"fog"}
 19:39 | Tobias took a picture of Hank's Farm. It's mostly thumb. | {"t":29976519,"at":"hank-s-farm","who":["tobias"],"k":"small","mv":{"small-steve":"willow-house","linda":"steve-s-bakery","tobias":"hank-s-farm"},"w":"fog"}
 19:40 | Mo filled out a form at Town Hall about losing a form. | {"t":29976520,"at":"town-hall","who":["mo"],"k":"small","mv":{"rocco":"hazel-house","chuck":"the-observatory","mo":"town-hall"},"w":"fog"}
+19:41 | Dizzy told Juniper a joke. Juniper laughed before the ending. | {"t":29976521,"at":"the-arcade","who":["dizzy","juniper"],"k":"small","mv":{"gladys":"walnut-house","juniper":"the-arcade"},"w":"fog"}
