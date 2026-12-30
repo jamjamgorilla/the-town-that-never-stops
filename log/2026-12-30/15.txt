@@ -4,3 +4,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-bank"
 10:01 | Roxy proposed a toast at Gary's Hot Dogs, to toast. | {"t":29977381.0,"at":"gary-s-hot-dogs","who":["roxy"],"k":"small","mv":{"linda":"duck-pond","nurse-kim":"the-park","roxy":"gary-s-hot-dogs"},"w":"clear"}
 10:01 | Officer Dan fixed a wobbly table at The Hospital with a hot dog with no bun. | {"t":29977381.5,"at":"the-hospital","who":["officer-dan"],"k":"small","mv":{"priya":"the-school","wendell":"suds-laundromat"},"w":"clear"}
 10:02 | Juniper got lost inside The Library. It is one room. | {"t":29977382.0,"at":"the-library","who":["juniper"],"k":"small","mv":{"fern":"hank-s-farm","rocco":"the-school","juniper":"the-library"},"w":"clear"}
+10:02 | Bucky said "you too" when nobody had said anything. | {"t":29977382.5,"at":"suds-laundromat","who":["bucky"],"k":"small","mv":{"juniper":"mo-s-garage","priya":"the-hospital"},"w":"clear"}
