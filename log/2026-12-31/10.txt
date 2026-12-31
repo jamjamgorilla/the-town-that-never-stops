@@ -97,3 +97,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:23 | Gary is sleepwalking near The Courthouse. Very polite about it. | {"t":29978543.75,"at":"the-courthouse","who":["gary"],"k":"night","mv":{"gary":"the-courthouse"},"w":"rain"}
 05:24 | Moira dreamed of winning the lottery and spending it all on fried rice. | {"t":29978544.0,"who":["moira"],"k":"night","w":"rain"}
 05:24 | Quiet. Even the frogs are asleep. | {"t":29978544.25,"at":"maple-house","k":"night","w":"rain"}
+05:24 | A pigeon and Earl looked at each other for a while. Earl went first. | {"t":29978544.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
