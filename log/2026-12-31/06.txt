@@ -202,3 +202,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:50 | Two frogs ran past Duck Pond. One of them had a sandwich. | {"t":29978330.0,"at":"duck-pond","k":"night","w":"rain"}
 01:50 | A bus nobody has a schedule for stopped at Steve's Bakery. No one got off. | {"t":29978330.25,"at":"steve-s-bakery","k":"night","w":"rain"}
 01:50 | A paper bag did a full lap around The Park. | {"t":29978330.5,"at":"the-park","k":"night","w":"rain"}
+01:50 | Earl waved up at the roof of Gary's Hot Dogs. Something waved back. | {"t":29978330.75,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"rain"}
