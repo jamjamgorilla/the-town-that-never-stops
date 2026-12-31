@@ -104,3 +104,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:25 | A bus nobody has a schedule for stopped at The Library. No one got off. | {"t":29978425.5,"at":"the-library","k":"night","w":"rain"}
 03:25 | The wind moved a chair outside The School. It looks better there. | {"t":29978425.75,"at":"the-school","k":"night","mv":{"doris":"pine-house"},"w":"rain"}
 03:26 | Oscar woke up at the best part: a talking sandwich finally ate the roof. | {"t":29978426.0,"who":["oscar"],"k":"night","w":"rain"}
+03:26 | Brenda sent cereal with orange juice to Claude's table at Gary's Hot Dogs. With a note. The note says "eat it." | {"t":29978426.25,"at":"gary-s-hot-dogs","who":["brenda","claude"],"k":"small","mv":{"brenda":"gary-s-hot-dogs","claude":"gary-s-hot-dogs"},"w":"rain"}
