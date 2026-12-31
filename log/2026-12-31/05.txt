@@ -92,3 +92,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:22 | Fern is eating toast over the sink so it doesn't count. | {"t":29978242.5,"who":["fern"],"k":"night","w":"rain"}
 00:22 | Lou rehearsed a phone call to Gary's Hot Dogs. It went badly even in rehearsal. | {"t":29978242.75,"who":["lou"],"k":"night","w":"rain"}
 00:23 | The clock at Duck Pond struck thirteen. Everyone let it. | {"t":29978243.0,"at":"duck-pond","k":"night","w":"rain"}
+00:23 | Marge and Big Steve had the same dream and will never find out. | {"t":29978243.25,"who":["marge"],"k":"night","w":"rain"}
