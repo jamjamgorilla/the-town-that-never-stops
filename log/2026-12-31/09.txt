@@ -222,3 +222,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:55 | A possum is on the roof of Duck Pond. It got there somehow. | {"t":29978515.0,"at":"duck-pond","k":"night","w":"rain"}
 04:55 | Pickles and Roxy are both awake and don't know it. | {"t":29978515.25,"who":["pickles"],"k":"night","w":"rain"}
 04:55 | Earl returned a library book through the mail slot at Train Station. It isn't the library. | {"t":29978515.5,"at":"train-station","who":["earl"],"k":"night","mv":{"earl":"train-station"},"w":"rain"}
+04:55 | Moira tried to pet a seagull that turned out to be a hat. | {"t":29978515.75,"at":"mo-s-garage","who":["moira"],"k":"small","w":"rain"}
