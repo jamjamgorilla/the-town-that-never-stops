@@ -162,3 +162,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:40 | Brenda tried on glasses that aren't theirs and saw everything. | {"t":29979160.0,"at":"the-courthouse","who":["brenda"],"k":"small","mv":{"marge":"the-fire-station","gary":"suds-laundromat"},"w":"clear"}
 15:40 | Earl spent an hour at Suds Laundromat and bought one screw. | {"t":29979160.25,"at":"suds-laundromat","who":["earl"],"k":"small","mv":{"officer-dan":"steve-s-bakery","brenda":"gary-s-hot-dogs","earl":"suds-laundromat"},"w":"clear"}
 15:40 | Otis gave a long speech about being somebody who delivers mail. | {"t":29979160.5,"at":"the-fire-station","who":["otis"],"k":"small","mv":{"earl":"pine-house","fern":"hank-s-farm","otis":"the-fire-station"},"w":"clear"}
+15:40 | Dizzy feels calm and won't say why. | {"t":29979160.75,"at":"the-courthouse","who":["dizzy"],"k":"small","mv":{"priya":"duck-pond","dizzy":"the-courthouse"},"w":"clear"}
