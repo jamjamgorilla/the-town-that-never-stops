@@ -82,3 +82,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","willow
 21:40 | Small Steve asked a chicken for advice and seems happy with it. | {"t":29978080.0,"at":"lorraine-s-ice-cream","who":["small-steve"],"k":"small","mv":{"claude":"the-observatory","juniper":"the-arcade"},"w":"snow"}
 21:40 | Ferris made a sandcastle at The Fire Station. There's no sand there. | {"t":29978080.5,"at":"the-fire-station","who":["ferris"],"k":"small","mv":{"penny":"elm-house","oscar":"willow-house","ferris":"the-fire-station"},"w":"snow"}
 21:41 | Agnes started learning knitting. It is not going well. | {"t":29978081.0,"at":"gary-s-hot-dogs","who":["agnes"],"k":"small","mv":{"claude":"the-arcade","wendell":"the-library","agnes":"gary-s-hot-dogs"},"w":"snow"}
+21:41 | Mo asked Claude for help. Claude said "nobody told me not to." | {"t":29978081.5,"at":"the-arcade","who":["claude","mo"],"k":"small","mv":{"mo":"the-arcade"},"w":"snow"}
