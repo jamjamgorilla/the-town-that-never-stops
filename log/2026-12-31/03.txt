@@ -123,3 +123,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:34 | Dizzy came to Train Station dressed for a different event. | {"t":29978134.25,"at":"train-station","who":["dizzy"],"k":"small","mv":{"dizzy":"train-station"},"w":"rain"}
 22:34 | Lou put a sign outside Suds Laundromat that just says "soon." | {"t":29978134.5,"at":"suds-laundromat","who":["lou"],"k":"small","mv":{"lou":"suds-laundromat"},"w":"rain"}
 22:34 | Claude bought Lou one single grape. Lou cried a little. | {"t":29978134.75,"at":"the-school","who":["claude","lou"],"k":"small","fx":"heart","mv":{"lou":"the-school","oscar":"pine-house","linda":"cedar-house"},"w":"rain"}
+22:35 | Marge told Bucky a joke. Bucky laughed before the ending. | {"t":29978135.0,"at":"town-hall","who":["marge","bucky"],"k":"small","mv":{"lou":"willow-house","marge":"town-hall","bucky":"town-hall"},"w":"rain"}
