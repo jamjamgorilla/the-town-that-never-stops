@@ -92,3 +92,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:22 | Officer Dan found a map, followed it, and ended up at Duck Pond again. | {"t":29979022.5,"at":"duck-pond","who":["officer-dan"],"k":"small","mv":{"ferris":"steve-s-bakery","penny":"gary-s-hot-dogs"},"w":"snow"}
 13:22 | James named a duck Mister Wet. The duck did not agree to this. | {"t":29979022.75,"at":"the-library","who":["james"],"k":"small","mv":{"nurse-kim":"gary-s-hot-dogs","otis":"lorraine-s-ice-cream"},"w":"snow"}
 13:23 | Nurse Kim told Wendell a joke. Wendell laughed before the ending. | {"t":29979023.0,"at":"town-hall","who":["nurse-kim","wendell"],"k":"small","mv":{"lou":"gary-s-hot-dogs","nurse-kim":"town-hall","wendell":"town-hall"},"w":"snow"}
+13:23 | Dizzy built a snowman that looks a lot like Claude. Claude saw it. | {"t":29979023.25,"at":"the-arcade","who":["dizzy","claude"],"k":"small","mv":{"walt":"gary-s-hot-dogs","claude":"the-arcade"},"w":"snow"}
