@@ -91,3 +91,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:22 | Stan talked in their sleep. It was mostly the word "soup." | {"t":29978362.25,"who":["stan"],"k":"night","w":"rain"}
 02:22 | A splash came from The Observatory. Then nothing. | {"t":29978362.5,"at":"the-observatory","k":"night","mv":{"agnes":"walnut-house"},"w":"rain"}
 02:22 | Earl wrote something down, looked at Train Station, and crossed it out. | {"t":29978362.75,"at":"train-station","who":["earl"],"k":"night","w":"rain"}
+02:23 | Walt remembered Big Steve's birthday. It was in the spring. | {"t":29978363.0,"who":["walt"],"k":"night","mv":{"claude":"willow-house"},"w":"rain"}
