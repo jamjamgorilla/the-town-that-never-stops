@@ -225,3 +225,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:55 | Mrs. Crumb asked a raccoon for advice and seems happy with it. | {"t":29979235.75,"at":"gary-s-hot-dogs","who":["mrs-crumb"],"k":"small","mv":{"doris":"suds-laundromat","agnes":"the-hospital","mrs-crumb":"gary-s-hot-dogs"},"w":"clear"}
 16:56 | James named a squirrel Tiny. The squirrel did not agree to this. | {"t":29979236.0,"at":"lorraine-s-ice-cream","who":["james"],"k":"small","mv":{"roxy":"suds-laundromat","james":"lorraine-s-ice-cream"},"w":"clear"}
 16:56 | Claude left the pogo stick at Duck Pond, ran back, and hugged it. | {"t":29979236.25,"at":"duck-pond","who":["claude"],"k":"small","mv":{"penny":"mo-s-garage","gary":"the-hospital","claude":"duck-pond"},"w":"clear"}
+16:56 | Marge held the door at Hank's Farm for eleven people and is now stuck there. | {"t":29979236.5,"at":"hank-s-farm","who":["marge"],"k":"small","mv":{"dizzy":"the-hospital"},"w":"clear"}
