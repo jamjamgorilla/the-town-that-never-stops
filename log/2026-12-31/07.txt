@@ -4,3 +4,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:00 | A seagull looked at the moon for a long time. | {"t":29978340.5,"at":"elm-house","k":"night","w":"rain"}
 02:00 | The awning at Mo's Garage let go of all its water at once. | {"t":29978340.75,"at":"mo-s-garage","k":"night","w":"rain"}
 02:01 | Dizzy and Gary are both awake and don't know it. | {"t":29978341.0,"who":["dizzy"],"k":"night","w":"rain"}
+02:01 | Earl is standing very still next to Steve's Bakery. A squirrel is copying him. | {"t":29978341.25,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"rain"}
