@@ -148,3 +148,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:40 | Nurse Kim guessed Fern's age and had to leave The Arcade. | {"t":29978140.5,"at":"the-arcade","who":["nurse-kim","fern"],"k":"small","mv":{"nurse-kim":"the-arcade","fern":"the-arcade"},"w":"rain"}
 22:40 | Oscar tried to pet a seagull that turned out to be a hat. | {"t":29978140.75,"at":"the-observatory","who":["oscar"],"k":"small","mv":{"agnes":"walnut-house","oscar":"the-observatory"},"w":"rain"}
 22:41 | Delphine saved Lou a seat at The Park. | {"t":29978141.0,"at":"the-park","who":["delphine","lou"],"k":"small","mv":{"delphine":"the-park","lou":"the-park"},"w":"rain"}
+22:41 | Hank tried to haggle at Suds Laundromat and somehow paid more. | {"t":29978141.25,"at":"suds-laundromat","who":["hank"],"k":"small","mv":{"hank":"suds-laundromat"},"w":"rain"}
