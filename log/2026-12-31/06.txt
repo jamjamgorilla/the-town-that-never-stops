@@ -55,3 +55,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:13 | Earl wrote something down, looked at Lorraine's Ice Cream, and crossed it out. | {"t":29978293.25,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"rain"}
 01:13 | Lorraine and Wendell are having a contest to see who cares less. Both are losing. | {"t":29978293.5,"at":"mo-s-garage","who":["lorraine","wendell"],"k":"small","mv":{"wendell":"mo-s-garage"},"w":"rain"}
 01:13 | Tobias tried sleeping on the other side of the bed. It's a different country over there. | {"t":29978293.75,"who":["tobias"],"k":"night","w":"rain"}
+01:14 | Walt dreamed that Oscar was a stray dog. Nothing else was different. | {"t":29978294.0,"who":["walt"],"k":"night","w":"rain"}
