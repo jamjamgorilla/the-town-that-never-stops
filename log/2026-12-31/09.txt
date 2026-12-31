@@ -68,3 +68,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:16 | A shopping cart rolled past Suds Laundromat on its own. | {"t":29978476.5,"at":"suds-laundromat","k":"night","w":"rain"}
 04:16 | A frog is on the roof of The Observatory. It got there somehow. | {"t":29978476.75,"at":"the-observatory","k":"night","w":"rain"}
 04:17 | Officer Dan is having a dream where a very tall baby runs Town Hall. | {"t":29978477.0,"who":["officer-dan"],"k":"night","w":"rain"}
+04:17 | Harold just remembered they left cold pizza at Town Hall. | {"t":29978477.25,"who":["harold"],"k":"night","w":"rain"}
