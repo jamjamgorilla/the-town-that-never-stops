@@ -113,3 +113,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:31 | Mo told Roxy a secret. Roxy already told Mo that one. | {"t":29978131.75,"at":"the-fire-station","who":["mo","roxy"],"k":"small","mv":{"dizzy":"maple-house","delphine":"hazel-house","roxy":"the-fire-station"},"w":"rain"}
 22:32 | Hank counted the windows at The School twice and got two answers. | {"t":29978132.0,"at":"the-school","who":["hank"],"k":"small","mv":{"hank":"the-school"},"w":"rain"}
 22:32 | Delphine told a stranger "soup is just hot weather" and walked off. | {"t":29978132.25,"at":"hank-s-farm","who":["delphine"],"k":"small","mv":{"bucky":"hazel-house","delphine":"hank-s-farm"},"w":"rain"}
+22:32 | Delphine and Juniper split waffles and it got awkward. | {"t":29978132.5,"at":"hank-s-farm","who":["delphine","juniper"],"k":"small","mv":{"doris":"pine-house","juniper":"hank-s-farm"},"w":"rain"}
