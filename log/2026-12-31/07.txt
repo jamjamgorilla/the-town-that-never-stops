@@ -35,3 +35,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:08 | Doris put on one sock, thought about it, and went back to bed like that. | {"t":29978348.25,"who":["doris"],"k":"night","w":"rain"}
 02:08 | It's so quiet at Train Station that you can hear the signs. | {"t":29978348.5,"at":"train-station","k":"night","w":"rain"}
 02:08 | A cat and Earl looked at each other for a while. Earl went first. | {"t":29978348.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
+02:09 | A car drove up to Train Station slowly, changed its mind, and drove back. | {"t":29978349.0,"at":"train-station","k":"night","w":"rain"}
