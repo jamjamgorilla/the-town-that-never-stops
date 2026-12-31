@@ -142,3 +142,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:35 | Somebody mopped the sidewalk in front of Suds Laundromat and didn't leave a name. | {"t":29978255.0,"at":"suds-laundromat","k":"night","w":"rain"}
 00:35 | The sign at Train Station buzzed, said "PEN", and went dark. | {"t":29978255.25,"at":"train-station","k":"night","w":"rain"}
 00:35 | Pickles found fried rice in a coat pocket at a very bad time to find it. | {"t":29978255.5,"who":["pickles"],"k":"night","w":"rain"}
+00:35 | Coach Reggie is snoring. Dizzy can hear it from across town. | {"t":29978255.75,"who":["coach-reggie"],"k":"night","w":"rain"}
