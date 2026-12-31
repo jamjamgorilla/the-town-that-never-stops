@@ -226,3 +226,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:56 | Brenda dreamed about Doris. In the dream, Doris wouldn't stop clapping. | {"t":29978216.0,"who":["brenda"],"k":"night","w":"rain"}
 23:56 | One clap came from under Town Hall. | {"t":29978216.25,"at":"town-hall","k":"night","w":"rain"}
 23:56 | Agnes is eating a bun with no hot dog over the sink so it doesn't count. | {"t":29978216.5,"who":["agnes"],"k":"night","mv":{"mrs-crumb":"birch-house"},"w":"rain"}
+23:56 | Big Steve dreamed that Roxy was a squirrel. Nothing else was different. | {"t":29978216.75,"who":["big-steve"],"k":"night","mv":{"chuck":"spruce-house"},"w":"rain"}
