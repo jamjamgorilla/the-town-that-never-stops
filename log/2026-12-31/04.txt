@@ -147,3 +147,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:36 | Officer Dan heard somebody whispering "no" from the kitchen and blamed the kitchen. | {"t":29978196.25,"who":["officer-dan"],"k":"night","w":"rain"}
 23:36 | Linda bought something online called "stand-up comedy for beginners." It's arriving in six weeks. | {"t":29978196.5,"who":["linda"],"k":"night","mv":{"gary":"birch-house"},"w":"rain"}
 23:36 | A chicken is on the roof of The School. It got there somehow. | {"t":29978196.75,"at":"the-school","k":"night","w":"rain"}
+23:37 | Hank got up for water and stepped on something. The town heard about it. | {"t":29978197.0,"who":["hank"],"k":"night","mv":{"dizzy":"maple-house"},"w":"rain"}
