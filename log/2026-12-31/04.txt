@@ -128,3 +128,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:31 | A balloon came down behind Lorraine's Ice Cream. It's from a party nobody remembers. | {"t":29978191.5,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
 23:31 | A bus nobody has a schedule for stopped at Gary's Hot Dogs. No one got off. | {"t":29978191.75,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
 23:32 | Somebody left a chair facing the wall outside The Arcade. | {"t":29978192.0,"at":"the-arcade","k":"night","w":"rain"}
+23:32 | Mrs. Crumb opened the curtains, saw a possum, and closed the curtains. | {"t":29978192.25,"who":["mrs-crumb"],"k":"night","w":"rain"}
