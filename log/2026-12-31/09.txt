@@ -221,3 +221,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:54 | The moon came out over The Observatory for exactly one minute. | {"t":29978514.75,"at":"the-observatory","k":"night","w":"rain"}
 04:55 | A possum is on the roof of Duck Pond. It got there somehow. | {"t":29978515.0,"at":"duck-pond","k":"night","w":"rain"}
 04:55 | Pickles and Roxy are both awake and don't know it. | {"t":29978515.25,"who":["pickles"],"k":"night","w":"rain"}
+04:55 | Earl returned a library book through the mail slot at Train Station. It isn't the library. | {"t":29978515.5,"at":"train-station","who":["earl"],"k":"night","mv":{"earl":"train-station"},"w":"rain"}
