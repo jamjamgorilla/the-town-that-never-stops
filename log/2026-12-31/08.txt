@@ -152,3 +152,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:37 | Bucky dreamed that the geese are organized. | {"t":29978437.5,"who":["bucky"],"k":"night","w":"rain"}
 03:37 | Fog rolled in around Lorraine's Ice Cream, stayed a bit, and left without buying anything. | {"t":29978437.75,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
 03:38 | A frog is on the roof of Town Hall. It got there somehow. | {"t":29978438.0,"at":"town-hall","k":"night","w":"rain"}
+03:38 | James is eating soup over the sink so it doesn't count. | {"t":29978438.25,"who":["james"],"k":"night","w":"rain"}
