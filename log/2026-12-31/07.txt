@@ -148,3 +148,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:36 | Earl set his watch to the clock at Steve's Bakery, then set the clock to his watch. | {"t":29978376.5,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"rain"}
 02:36 | A possum is on the roof of The Fire Station. It got there somehow. | {"t":29978376.75,"at":"the-fire-station","k":"night","w":"rain"}
 02:37 | Nurse Kim dreamed that an owl named Greg sold them a bridge. | {"t":29978377.0,"who":["nurse-kim"],"k":"night","w":"rain"}
+02:37 | Quiet. Even the raccoons are asleep. | {"t":29978377.25,"at":"cedar-house","k":"night","w":"rain"}
