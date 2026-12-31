@@ -201,3 +201,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:49 | Moira filled out a form at The Hospital about losing a form. | {"t":29979229.75,"at":"the-hospital","who":["moira"],"k":"small","mv":{"stan":"duck-pond","juniper":"steve-s-bakery","moira":"the-hospital"},"w":"clear"}
 16:50 | Hank drew Big Steve as a chicken. Big Steve wants a copy. | {"t":29979230.0,"at":"the-diner","who":["hank","big-steve"],"k":"small","fx":"heart","mv":{"nurse-kim":"the-park","brenda":"the-diner","big-steve":"the-diner"},"w":"clear"}
 16:50 | Nurse Kim opened an umbrella indoors at The Park. Everybody left. | {"t":29979230.25,"at":"the-park","who":["nurse-kim"],"k":"small","mv":{"agnes":"the-park","hank":"mo-s-garage"},"w":"clear"}
+16:50 | Small Steve asked Duck Pond how it was doing. It rippled. | {"t":29979230.5,"at":"duck-pond","who":["small-steve"],"k":"small","mv":{"gary":"duck-pond","james":"the-fire-station","small-steve":"duck-pond"},"w":"clear"}
