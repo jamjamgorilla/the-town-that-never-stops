@@ -95,3 +95,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:23 | Pickles and Gladys both think they invented a corn dog. | {"t":29979083.25,"at":"steve-s-bakery","who":["pickles","gladys"],"k":"small","mv":{"fern":"lorraine-s-ice-cream","walt":"hank-s-farm","gladys":"steve-s-bakery"},"w":"snow"}
 14:23 | Penny lost a race against a paper bag. | {"t":29979083.5,"at":"steve-s-bakery","who":["penny"],"k":"small","mv":{"gary":"duck-pond","james":"gary-s-hot-dogs"},"w":"snow"}
 14:23 | Mo gave directions to Gary's Hot Dogs. They were for a different town. | {"t":29979083.75,"at":"gary-s-hot-dogs","who":["mo"],"k":"small","mv":{"big-steve":"lorraine-s-ice-cream","tobias":"mo-s-garage"},"w":"snow"}
+14:24 | Otis said "a wet sock teaches twice" to a full room at The Hospital. Silence. | {"t":29979084.0,"at":"the-hospital","who":["otis"],"k":"small","mv":{"bucky":"train-station","juniper":"the-courthouse","otis":"the-hospital"},"w":"snow"}
