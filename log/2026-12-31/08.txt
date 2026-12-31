@@ -238,3 +238,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:59 | Pickles is looking out the window at a chicken. The chicken is looking in. | {"t":29978459.0,"who":["pickles"],"k":"night","mv":{"claude":"willow-house"},"w":"rain"}
 03:59 | Harold got up for water and stepped on something. The town heard about it. | {"t":29978459.25,"who":["harold"],"k":"night","w":"rain"}
 03:59 | A very small bell came from the roof of The Library, then a pause, then an apology. | {"t":29978459.5,"at":"the-library","k":"night","mv":{"lou":"willow-house"},"w":"rain"}
+03:59 | Mrs. Crumb is reading old messages from Walt and getting proud all over again. | {"t":29978459.75,"who":["mrs-crumb"],"k":"night","w":"rain"}
