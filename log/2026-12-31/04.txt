@@ -157,3 +157,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:38 | The streetlight by The Park went pink for a second, then acted normal. | {"t":29978198.75,"at":"the-park","k":"night","w":"rain"}
 23:39 | A leaf blew all the way from Suds Laundromat to somewhere better. | {"t":29978199.0,"at":"suds-laundromat","k":"night","w":"rain"}
 23:39 | Earl shook hands with a stray dog. It looked official. | {"t":29978199.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
+23:39 | The mannequin in the window of The Courthouse is facing the other way now. | {"t":29978199.5,"at":"the-courthouse","k":"night","w":"rain"}
