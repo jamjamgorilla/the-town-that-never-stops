@@ -166,3 +166,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 10:41 | Pickles ate cereal with orange juice standing up. | {"t":29978861.0,"at":"suds-laundromat","who":["pickles"],"k":"small","mv":{"priya":"town-hall","delphine":"town-hall","pickles":"suds-laundromat"},"w":"fog"}
 10:41 | Otis caught Ferris talking to a goose about them. | {"t":29978861.25,"at":"the-fire-station","who":["ferris","otis"],"k":"small","mv":{"linda":"the-courthouse","bucky":"town-hall","otis":"the-fire-station"},"w":"fog"}
 10:41 | Theo found a note that says "the moon owes me money." It's in their own handwriting. | {"t":29978861.5,"at":"hank-s-farm","who":["theo"],"k":"small","mv":{"delphine":"steve-s-bakery","chuck":"town-hall"},"w":"fog"}
+10:41 | Linda asked Gary's Hot Dogs for a menu and read it like a novel. | {"t":29978861.75,"at":"gary-s-hot-dogs","who":["linda"],"k":"small","mv":{"harold":"duck-pond","linda":"gary-s-hot-dogs"},"w":"fog"}
