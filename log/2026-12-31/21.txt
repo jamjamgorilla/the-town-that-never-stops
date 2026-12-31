@@ -48,3 +48,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:11 | Tobias sold Bucky a map of The Park. It's a drawing of a door. | {"t":29979191.5,"at":"the-park","who":["tobias","bucky"],"k":"small","mv":{"priya":"steve-s-bakery","claude":"the-park","bucky":"the-park"},"w":"clear"}
 16:11 | Brenda told a goose to act natural. | {"t":29979191.75,"at":"gary-s-hot-dogs","who":["brenda"],"k":"small","mv":{"harold":"hank-s-farm","doris":"the-bank"},"w":"clear"}
 16:12 | Mo asked Beatrix to describe Mo's Garage in one word. Beatrix used nine. | {"t":29979192.0,"at":"mo-s-garage","who":["mo","beatrix"],"k":"small","mv":{"wendell":"the-fire-station","harold":"the-courthouse","beatrix":"mo-s-garage"},"w":"clear"}
+16:12 | Lou parked across three spaces. Lou does not have a car. | {"t":29979192.25,"at":"gary-s-hot-dogs","who":["lou"],"k":"small","mv":{"lou":"gary-s-hot-dogs","delphine":"the-diner"},"w":"clear"}
