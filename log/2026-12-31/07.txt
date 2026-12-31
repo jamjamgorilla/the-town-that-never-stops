@@ -31,3 +31,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:07 | Wendell is reading old messages from Small Steve and getting dizzy all over again. | {"t":29978347.25,"who":["wendell"],"k":"night","w":"rain"}
 02:07 | Earl walked past Train Station, nodded at nothing, and kept going. | {"t":29978347.5,"at":"train-station","who":["earl"],"k":"night","mv":{"earl":"train-station"},"w":"rain"}
 02:07 | The wind moved a chair outside Gary's Hot Dogs. It looks better there. | {"t":29978347.75,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
+02:08 | Earl swept the path to Suds Laundromat and then walked on the grass. | {"t":29978348.0,"at":"suds-laundromat","who":["earl"],"k":"night","mv":{"earl":"suds-laundromat"},"w":"rain"}
