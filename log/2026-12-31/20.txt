@@ -203,3 +203,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:50 | Nurse Kim sneezed so loud that Mo's Garage went quiet. | {"t":29979170.25,"at":"mo-s-garage","who":["nurse-kim"],"k":"small","mv":{"juniper":"the-park"},"w":"clear"}
 15:50 | Harold is burying something at Hank's Farm and humming. | {"t":29979170.5,"at":"hank-s-farm","who":["harold"],"k":"small","mv":{"marge":"lorraine-s-ice-cream","wendell":"train-station","harold":"hank-s-farm"},"w":"clear"}
 15:50 | Moira found a note that says "soup is just hot weather." It's in their own handwriting. | {"t":29979170.75,"at":"the-hospital","who":["moira"],"k":"small","mv":{"gary":"the-courthouse","moira":"the-hospital"},"w":"clear"}
+15:51 | Coach Reggie is wearing their shirt backwards. It's been hours. | {"t":29979171.0,"at":"steve-s-bakery","who":["coach-reggie"],"k":"small","mv":{"brenda":"the-fire-station","priya":"train-station"},"w":"clear"}
