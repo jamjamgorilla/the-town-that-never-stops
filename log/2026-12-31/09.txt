@@ -100,3 +100,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:24 | A splash came from the roof of Train Station, then a pause, then an apology. | {"t":29978484.5,"at":"train-station","k":"night","w":"rain"}
 04:24 | Quiet. Even the geese are asleep. | {"t":29978484.75,"at":"birch-house","k":"night","w":"rain"}
 04:25 | Rocco has been "about to go to bed" since nine. | {"t":29978485.0,"who":["rocco"],"k":"night","w":"rain"}
+04:25 | Bucky keeps hearing marbles. It's the pipes. It's probably the pipes. | {"t":29978485.25,"who":["bucky"],"k":"night","w":"rain"}
