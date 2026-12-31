@@ -96,3 +96,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:23 | Juniper named the unicycle Toast. | {"t":29979323.5,"at":"gary-s-hot-dogs","who":["juniper"],"k":"small","mv":{"brenda":"the-diner","pickles":"gary-s-hot-dogs"},"w":"clear"}
 18:23 | Small Steve whistled the same four notes for half an hour. | {"t":29979323.75,"at":"gary-s-hot-dogs","who":["small-steve"],"k":"small","mv":{"small-steve":"gary-s-hot-dogs"},"w":"clear"}
 18:24 | Moira pressed every button at The Courthouse. | {"t":29979324.0,"at":"the-courthouse","who":["moira"],"k":"small","mv":{"earl":"pine-house","james":"the-diner","moira":"the-courthouse"},"w":"clear"}
+18:24 | Walt ordered ice cream in the rain at Steve's Bakery and sent it back for being "too loud." | {"t":29979324.25,"at":"steve-s-bakery","who":["walt"],"k":"small","mv":{"wendell":"steve-s-bakery"},"w":"clear"}
