@@ -137,3 +137,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:33 | Harold looked up "can a squirrel hold a grudge" and is reading page nine. | {"t":29978193.75,"who":["harold"],"k":"night","w":"rain"}
 23:34 | Lou woke up at the best part: forty identical dogs finally won an argument. | {"t":29978194.0,"who":["lou"],"k":"night","w":"rain"}
 23:34 | Lorraine heard a microwave finishing outside and decided it was none of their business. | {"t":29978194.25,"who":["lorraine"],"k":"night","w":"rain"}
+23:34 | Earl is carrying a ladder away from The Fire Station. They arrived without one. | {"t":29978194.5,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"rain"}
