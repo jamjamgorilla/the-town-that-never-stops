@@ -202,3 +202,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:50 | Penny is eating cereal with orange juice over the sink so it doesn't count. | {"t":29978570.0,"who":["penny"],"k":"night","w":"rain"}
 05:50 | Coach Reggie started learning beatboxing. It is not going well. | {"t":29978570.25,"at":"suds-laundromat","who":["coach-reggie"],"k":"small","w":"rain"}
 05:50 | Nurse Kim opened the curtains, saw a chicken, and closed the curtains. | {"t":29978570.5,"who":["nurse-kim"],"k":"night","w":"rain"}
+05:50 | Hank is snoring. James can hear it from across town. | {"t":29978570.75,"who":["hank"],"k":"night","w":"rain"}
