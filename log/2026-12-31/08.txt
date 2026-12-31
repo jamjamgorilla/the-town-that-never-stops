@@ -11,3 +11,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:02 | Penny woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29978402.25,"who":["penny"],"k":"night","w":"rain"}
 03:02 | Theo borrowed ten bucks from Officer Dan and said the word "tomorrow." | {"t":29978402.5,"at":"gary-s-hot-dogs","who":["theo","officer-dan"],"k":"small","mv":{"theo":"gary-s-hot-dogs","officer-dan":"gary-s-hot-dogs"},"w":"rain"}
 03:02 | It's so quiet at Gary's Hot Dogs that you can hear the signs. | {"t":29978402.75,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
+03:03 | Theo said "watch this" at Gary's Hot Dogs. Nobody was watching. | {"t":29978403.0,"at":"gary-s-hot-dogs","who":["theo"],"k":"small","w":"rain"}
