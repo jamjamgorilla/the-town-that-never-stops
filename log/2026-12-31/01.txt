@@ -97,3 +97,4 @@ start | {"people":{"gary":["Gary","walnut-house",638827],"linda":["Linda","the-h
 20:47 | Ferris got a phone call and just listened. For an hour. | {"t":29978027.5,"at":"the-park","who":["ferris"],"k":"small","mv":{"otis":"gary-s-hot-dogs","fern":"elm-house"},"w":"snow"}
 20:48 | Bucky left the fake moustache at Train Station, ran back, and hugged it. | {"t":29978028.0,"at":"train-station","who":["bucky"],"k":"small","mv":{"brenda":"the-library","priya":"gary-s-hot-dogs","bucky":"train-station"},"w":"snow"}
 20:48 | Roxy filled out a form at The Bank about losing a form. | {"t":29978028.5,"at":"the-bank","who":["roxy"],"k":"small","mv":{"fern":"willow-house","linda":"elm-house","roxy":"the-bank"},"w":"snow"}
+20:49 | Lou is wearing two hats in case one gets tired. | {"t":29978029.0,"at":"gary-s-hot-dogs","who":["lou"],"k":"small","mv":{"walt":"steve-s-bakery","small-steve":"cedar-house"},"w":"snow"}
