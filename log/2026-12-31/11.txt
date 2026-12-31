@@ -126,3 +126,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:31 | Earl raced a squirrel up a tree at The Park and is still up there. | {"t":29978611.0,"at":"the-park","who":["earl"],"k":"small","mv":{"earl":"the-park"},"w":"rain"}
 06:31 | Delphine started a slow clap for Lou. It stayed slow. | {"t":29978611.25,"at":"the-bank","who":["delphine","lou"],"k":"small","mv":{"delphine":"the-bank","lou":"the-bank"},"w":"rain"}
 06:31 | Delphine ate cold pizza and said it tasted like a Wednesday. | {"t":29978611.5,"at":"hank-s-farm","who":["delphine"],"k":"small","mv":{"delphine":"hank-s-farm"},"w":"rain"}
+06:31 | Mo borrowed a pen from Train Station three years ago and brought it back today. | {"t":29978611.75,"at":"train-station","who":["mo"],"k":"small","mv":{"delphine":"hazel-house","wendell":"maple-house","mo":"train-station"},"w":"rain"}
