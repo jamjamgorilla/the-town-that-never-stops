@@ -37,3 +37,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","willow
 21:17 | Gary and Doris agreed to meet at Gary's Hot Dogs and waited on opposite sides of it. | {"t":29978057.5,"at":"gary-s-hot-dogs","who":["gary","doris"],"k":"small","mv":{"doris":"gary-s-hot-dogs"},"w":"snow"}
 21:18 | Fern read a whole sign at The Library out loud, slowly. | {"t":29978058.0,"at":"the-library","who":["fern"],"k":"small","mv":{"mrs-crumb":"spruce-house","fern":"the-library"},"w":"snow"}
 21:18 | Otis pushed a door that says pull. Then again. | {"t":29978058.5,"at":"town-hall","who":["otis"],"k":"small","mv":{"dizzy":"hazel-house","mrs-crumb":"hank-s-farm","otis":"town-hall"},"w":"snow"}
+21:19 | James got a splinter from a handshake. | {"t":29978059.0,"at":"the-school","who":["james"],"k":"small","mv":{"gary":"elm-house","tobias":"the-park"},"w":"snow"}
