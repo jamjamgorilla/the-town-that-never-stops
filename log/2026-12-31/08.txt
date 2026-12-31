@@ -54,3 +54,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:13 | A possum is on the roof of Town Hall. It got there somehow. | {"t":29978413.0,"at":"town-hall","k":"night","w":"rain"}
 03:13 | Juniper is winning an argument with Priya in the shower. | {"t":29978413.25,"who":["juniper"],"k":"night","w":"rain"}
 03:13 | Tobias is reading old messages from Priya and getting dizzy all over again. | {"t":29978413.5,"who":["tobias"],"k":"night","w":"rain"}
+03:13 | Earl opened a door at The Hospital that nobody has seen before. Closed it. | {"t":29978413.75,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"rain"}
