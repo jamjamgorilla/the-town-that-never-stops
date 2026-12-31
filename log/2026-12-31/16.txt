@@ -78,3 +78,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:19 | Dizzy got stuck in a chair at Suds Laundromat and acted like it was on purpose. | {"t":29978899.0,"at":"suds-laundromat","who":["dizzy"],"k":"small","mv":{"priya":"train-station","juniper":"hank-s-farm"},"w":"fog"}
 11:19 | Roxy got banned from The Arcade, apologized, and got un-banned. | {"t":29978899.25,"at":"the-arcade","who":["roxy"],"k":"small","mv":{"priya":"the-hospital","delphine":"town-hall","roxy":"the-arcade"},"w":"fog"}
 11:19 | Ferris wrote a strong letter to a frog. | {"t":29978899.5,"at":"the-hospital","who":["ferris"],"k":"small","mv":{"big-steve":"the-park","rocco":"steve-s-bakery"},"w":"fog"}
+11:19 | Lou held the door at Town Hall for eleven people and is now stuck there. | {"t":29978899.75,"at":"town-hall","who":["lou"],"k":"small","mv":{"mrs-crumb":"hank-s-farm","wendell":"the-courthouse","lou":"town-hall"},"w":"fog"}
