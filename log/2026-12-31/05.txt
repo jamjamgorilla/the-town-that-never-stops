@@ -61,3 +61,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:14 | Harold is awake thinking about something they said in 2009. | {"t":29978234.75,"who":["harold"],"k":"night","w":"rain"}
 00:15 | Marge had the same dream again: their own elbow taught them to fly, badly. | {"t":29978235.0,"who":["marge"],"k":"night","w":"rain"}
 00:15 | Brenda remembered Roxy's birthday. It was in the spring. | {"t":29978235.25,"who":["brenda"],"k":"night","w":"rain"}
+00:15 | The wind moved a chair outside Steve's Bakery. It looks better there. | {"t":29978235.5,"at":"steve-s-bakery","k":"night","w":"rain"}
