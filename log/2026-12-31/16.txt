@@ -189,3 +189,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:46 | Harold is carrying one shoe. It isn't theirs. | {"t":29978926.75,"at":"gary-s-hot-dogs","who":["harold"],"k":"small","mv":{"ferris":"town-hall","priya":"steve-s-bakery","harold":"gary-s-hot-dogs"},"w":"fog"}
 11:47 | Earl did a very slow lap around Mo's Garage. | {"t":29978927.0,"at":"mo-s-garage","who":["earl"],"k":"small","mv":{"mrs-crumb":"mo-s-garage","fern":"town-hall"},"w":"fog"}
 11:47 | Nurse Kim ate soup standing up. | {"t":29978927.25,"at":"suds-laundromat","who":["nurse-kim"],"k":"small","w":"fog"}
+11:47 | Coach Reggie caught a boot at Duck Pond. It fits. | {"t":29978927.5,"at":"duck-pond","who":["coach-reggie"],"k":"small","mv":{"delphine":"train-station","wendell":"the-bank","coach-reggie":"duck-pond"},"w":"fog"}
