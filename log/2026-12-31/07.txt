@@ -15,3 +15,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:03 | Earl started one chapter four chapters ago. | {"t":29978343.25,"who":["earl"],"k":"night","w":"rain"}
 02:03 | Fern flew a kite at The Park. The kite had other plans. | {"t":29978343.5,"at":"the-park","who":["fern"],"k":"small","mv":{"theo":"elm-house","fern":"the-park"},"w":"rain"}
 02:03 | The light at Hank's Farm flickered twice. Nobody was there to see it. | {"t":29978343.75,"at":"hank-s-farm","k":"night","w":"rain"}
+02:04 | Lorraine is awake thinking about something they said in 2009. | {"t":29978344.0,"who":["lorraine"],"k":"night","w":"rain"}
