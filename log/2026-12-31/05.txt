@@ -184,3 +184,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:45 | Rocco turned the pillow over to the cold side. Best moment of the week. | {"t":29978265.5,"who":["rocco"],"k":"night","w":"rain"}
 00:45 | Officer Dan tried counting sheep and got a crow. | {"t":29978265.75,"who":["officer-dan"],"k":"night","w":"rain"}
 00:46 | A chicken got into the trash behind Steve's Bakery. It has a system. | {"t":29978266.0,"at":"steve-s-bakery","k":"night","w":"rain"}
+00:46 | Hank gave Otis a compliment by accident. | {"t":29978266.25,"at":"the-hospital","who":["hank","otis"],"k":"small","mv":{"otis":"the-hospital"},"w":"rain"}
