@@ -116,3 +116,4 @@ start | {"people":{"gary":["Gary","walnut-house",638827],"linda":["Linda","the-h
 20:57 | Harold told a squirrel to act natural. | {"t":29978037.0,"at":"lorraine-s-ice-cream","who":["harold"],"k":"small","mv":{"fern":"cedar-house","big-steve":"willow-house","harold":"lorraine-s-ice-cream"},"w":"snow"}
 20:57 | Brenda fell in at Duck Pond and said it was on purpose. | {"t":29978037.5,"at":"duck-pond","who":["brenda"],"k":"small","mv":{"brenda":"duck-pond","claude":"walnut-house"},"w":"snow"}
 20:58 | Beatrix spelled Walt's name wrong on purpose. | {"t":29978038.0,"at":"duck-pond","who":["beatrix","walt"],"k":"small","mv":{"chuck":"elm-house","tobias":"hank-s-farm","beatrix":"duck-pond","walt":"duck-pond"},"w":"snow"}
+20:58 | Priya caught a boot at Duck Pond. It fits. | {"t":29978038.5,"at":"duck-pond","who":["priya"],"k":"small","mv":{"delphine":"spruce-house","fern":"spruce-house","priya":"duck-pond"},"w":"snow"}
