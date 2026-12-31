@@ -76,3 +76,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:18 | The phone at Mo's Garage rang eleven times. On the twelfth, it stopped itself. | {"t":29978418.5,"at":"mo-s-garage","k":"night","w":"rain"}
 03:18 | Rocco and Earl are both awake and don't know it. | {"t":29978418.75,"who":["rocco"],"k":"night","w":"rain"}
 03:19 | Earl shook hands with a squirrel. It looked official. | {"t":29978419.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
+03:19 | The sign at Gary's Hot Dogs buzzed, said "PEN", and went dark. | {"t":29978419.25,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
