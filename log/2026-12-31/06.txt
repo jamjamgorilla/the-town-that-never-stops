@@ -106,3 +106,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:26 | The phone at The Courthouse rang eleven times. On the twelfth, it stopped itself. | {"t":29978306.0,"at":"the-courthouse","k":"night","w":"rain"}
 01:26 | Gladys dreamed about Gary. In the dream, Gary ate the roof. | {"t":29978306.25,"who":["gladys"],"k":"night","w":"rain"}
 01:26 | Coach Reggie heard distant accordion music outside and decided it was none of their business. | {"t":29978306.5,"who":["coach-reggie"],"k":"night","w":"rain"}
+01:26 | Ferris found waffles in a coat pocket at a very bad time to find it. | {"t":29978306.75,"who":["ferris"],"k":"night","w":"rain"}
