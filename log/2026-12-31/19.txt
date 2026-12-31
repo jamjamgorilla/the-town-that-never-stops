@@ -146,3 +146,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:36 | Otis skipped a rock at Duck Pond. It skipped back. | {"t":29979096.0,"at":"duck-pond","who":["otis"],"k":"small","mv":{"brenda":"hank-s-farm","otis":"duck-pond"},"w":"snow"}
 14:36 | Lorraine has decided to only walk in straight lines today. | {"t":29979096.25,"at":"town-hall","who":["lorraine"],"k":"small","mv":{"fern":"the-school","agnes":"mo-s-garage","lorraine":"town-hall"},"w":"snow"}
 14:36 | Walt whistled the same four notes for half an hour. | {"t":29979096.5,"at":"mo-s-garage","who":["walt"],"k":"small","mv":{"pickles":"the-hospital","james":"lorraine-s-ice-cream","walt":"mo-s-garage"},"w":"snow"}
+14:36 | Penny hit Roxy with a snowball and hid behind Gary's Hot Dogs. | {"t":29979096.75,"at":"gary-s-hot-dogs","who":["penny","roxy"],"k":"small","mv":{"james":"the-hospital","pickles":"gary-s-hot-dogs","penny":"gary-s-hot-dogs","roxy":"gary-s-hot-dogs"},"w":"snow"}
