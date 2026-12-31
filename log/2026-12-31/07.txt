@@ -170,3 +170,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:42 | Two ducks ran past The Courthouse. One of them had a sandwich. | {"t":29978382.0,"at":"the-courthouse","k":"night","w":"rain"}
 02:42 | The moon came out over Suds Laundromat for exactly one minute. | {"t":29978382.25,"at":"suds-laundromat","k":"night","w":"rain"}
 02:42 | Juniper woke up, said "Steve's Bakery" very clearly, and has no memory of it. | {"t":29978382.5,"who":["juniper"],"k":"night","w":"rain"}
+02:42 | Earl is at The Park. The Park is closed. | {"t":29978382.75,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"rain"}
