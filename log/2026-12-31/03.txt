@@ -157,3 +157,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:42 | Oscar fell in at Duck Pond and said it was on purpose. | {"t":29978142.75,"at":"duck-pond","who":["oscar"],"k":"small","mv":{"rocco":"hazel-house","oscar":"duck-pond"},"w":"rain"}
 22:43 | James sat on a bench and told the bench everything. | {"t":29978143.0,"at":"suds-laundromat","who":["james"],"k":"small","mv":{"james":"suds-laundromat"},"w":"rain"}
 22:43 | Gladys practiced pottery at The School until somebody asked them to stop. | {"t":29978143.25,"at":"the-school","who":["gladys"],"k":"small","w":"rain"}
+22:43 | Walt asked to speak to whoever is in charge at The School. It was them. | {"t":29978143.5,"at":"the-school","who":["walt"],"k":"small","mv":{"walt":"the-school"},"w":"rain"}
