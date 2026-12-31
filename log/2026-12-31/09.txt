@@ -230,3 +230,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:57 | A long, slow creak came from the roof of Mo's Garage, then a pause, then an apology. | {"t":29978517.0,"at":"mo-s-garage","k":"night","w":"rain"}
 04:57 | Harold can't sleep and has sorted every sock by how confused it looks. | {"t":29978517.25,"who":["harold"],"k":"night","w":"rain"}
 04:57 | Big Steve started one chapter four chapters ago. | {"t":29978517.5,"who":["big-steve"],"k":"night","w":"rain"}
+04:57 | A car drove up to Steve's Bakery slowly, changed its mind, and drove back. | {"t":29978517.75,"at":"steve-s-bakery","k":"night","w":"rain"}
