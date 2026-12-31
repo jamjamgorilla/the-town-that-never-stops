@@ -98,3 +98,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:24 | Every light near Duck Pond went off for one second. Then they came back. | {"t":29978244.0,"at":"duck-pond","k":"night","w":"rain"}
 00:24 | The front window of The Courthouse fogged up from the inside. | {"t":29978244.25,"at":"the-courthouse","k":"night","w":"rain"}
 00:24 | The phone at Hank's Farm rang eleven times. On the twelfth, it stopped itself. | {"t":29978244.5,"at":"hank-s-farm","k":"night","w":"rain"}
+00:24 | A shopping cart rolled past Hank's Farm on its own. | {"t":29978244.75,"at":"hank-s-farm","k":"night","w":"rain"}
