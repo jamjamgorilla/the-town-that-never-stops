@@ -26,3 +26,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:06 | Coach Reggie read a whole sign at The Courthouse out loud, slowly. | {"t":29978286.0,"at":"the-courthouse","who":["coach-reggie"],"k":"small","w":"rain"}
 01:06 | Earl shook hands with a duck. It looked official. | {"t":29978286.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 01:06 | The streetlight by The Park went pink for a second, then acted normal. | {"t":29978286.5,"at":"the-park","k":"night","w":"rain"}
+01:06 | Oscar set nine alarms and turned off all of them in advance. | {"t":29978286.75,"who":["oscar"],"k":"night","w":"rain"}
