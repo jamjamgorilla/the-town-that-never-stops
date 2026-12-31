@@ -170,3 +170,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:42 | Wendell keeps saying "long story short" and then telling all of it. | {"t":29978622.0,"at":"the-bank","who":["wendell"],"k":"small","mv":{"delphine":"hazel-house","wendell":"the-bank"},"w":"rain"}
 06:42 | Harold fixed a wobbly table at The Fire Station with a bun with no hot dog. | {"t":29978622.25,"at":"the-fire-station","who":["harold"],"k":"small","mv":{"claude":"willow-house","doris":"pine-house"},"w":"rain"}
 06:42 | Linda is wearing their shirt backwards. It's been hours. | {"t":29978622.5,"at":"the-fire-station","who":["linda"],"k":"small","mv":{"linda":"the-fire-station"},"w":"rain"}
+06:42 | Dizzy fell asleep at The Park and woke up with a squirrel on them. | {"t":29978622.75,"at":"the-park","who":["dizzy"],"k":"small","mv":{"dizzy":"the-park"},"w":"rain"}
