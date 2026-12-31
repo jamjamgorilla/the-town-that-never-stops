@@ -29,3 +29,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:06 | Nurse Kim is burying something at Hank's Farm and humming. | {"t":29979006.75,"at":"hank-s-farm","who":["nurse-kim"],"k":"small","mv":{"roxy":"steve-s-bakery","nurse-kim":"hank-s-farm"},"w":"fog"}
 13:07 | Mo made a sandcastle at Mo's Garage. There's no sand there. | {"t":29979007.0,"at":"mo-s-garage","who":["mo"],"k":"small","mv":{"coach-reggie":"gary-s-hot-dogs","ferris":"lorraine-s-ice-cream"},"w":"fog"}
 13:07 | Theo ate spaghetti standing up. | {"t":29979007.25,"at":"gary-s-hot-dogs","who":["theo"],"k":"small","mv":{"gary":"lorraine-s-ice-cream"},"w":"fog"}
+13:07 | Juniper finished Brenda's sentence. It was the wrong sentence. | {"t":29979007.5,"at":"lorraine-s-ice-cream","who":["juniper","brenda"],"k":"small","mv":{"nurse-kim":"gary-s-hot-dogs","walt":"lorraine-s-ice-cream"},"w":"fog"}
