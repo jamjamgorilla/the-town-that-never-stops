@@ -188,3 +188,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:46 | The sign at The Park buzzed, said "PEN", and went dark. | {"t":29978386.5,"at":"the-park","k":"night","mv":{"wendell":"maple-house"},"w":"rain"}
 02:46 | Marge lost the blanket at some point tonight. The investigation is open. | {"t":29978386.75,"who":["marge"],"k":"night","w":"rain"}
 02:47 | Somebody left a chair facing the wall outside The Library. | {"t":29978387.0,"at":"the-library","k":"night","w":"rain"}
+02:47 | Gary dreamed about a second town. It had the same people but better parking. | {"t":29978387.25,"who":["gary"],"k":"night","w":"rain"}
