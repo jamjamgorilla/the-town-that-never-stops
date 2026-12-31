@@ -153,3 +153,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:37 | Officer Dan is trying to return nachos without a receipt. | {"t":29979037.75,"at":"gary-s-hot-dogs","who":["officer-dan"],"k":"small","mv":{"roxy":"gary-s-hot-dogs","ferris":"steve-s-bakery"},"w":"snow"}
 13:38 | Beatrix practiced their signature on a napkin and then autographed The Courthouse. | {"t":29979038.0,"at":"the-courthouse","who":["beatrix"],"k":"small","mv":{"beatrix":"the-courthouse"},"w":"snow"}
 13:38 | Priya and Delphine both think they invented gas station sushi. | {"t":29979038.25,"at":"steve-s-bakery","who":["priya","delphine"],"k":"small","mv":{"hank":"steve-s-bakery","doris":"lorraine-s-ice-cream","delphine":"steve-s-bakery"},"w":"snow"}
+13:38 | Chuck tipped Lorraine's Ice Cream in buttons. | {"t":29979038.5,"at":"lorraine-s-ice-cream","who":["chuck"],"k":"small","mv":{"brenda":"steve-s-bakery","chuck":"lorraine-s-ice-cream"},"w":"snow"}
