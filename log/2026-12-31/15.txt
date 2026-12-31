@@ -204,3 +204,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 10:50 | Lorraine is walking a pickle on a leash. Nobody has said anything yet. | {"t":29978870.5,"at":"the-library","who":["lorraine"],"k":"small","mv":{"juniper":"the-bank","theo":"town-hall","lorraine":"the-library"},"w":"fog"}
 10:50 | James opened an umbrella indoors at The Bank. Everybody left. | {"t":29978870.75,"at":"the-bank","who":["james"],"k":"small","mv":{"linda":"the-school","hank":"duck-pond"},"w":"fog"}
 10:51 | Claude lost the fog machine somewhere near Duck Pond. | {"t":29978871.0,"at":"duck-pond","who":["claude"],"k":"small","mv":{"nurse-kim":"the-courthouse","lou":"the-bank"},"w":"fog"}
+10:51 | Fern works at Mo's Garage now, because they stood there too long. | {"t":29978871.25,"at":"mo-s-garage","who":["fern"],"k":"small","mv":{"delphine":"gary-s-hot-dogs","fern":"mo-s-garage"},"w":"fog"}
