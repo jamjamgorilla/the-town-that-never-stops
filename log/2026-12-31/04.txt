@@ -59,3 +59,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:14 | Gary got up for water and stepped on something. The town heard about it. | {"t":29978174.25,"who":["gary"],"k":"night","w":"rain"}
 23:14 | Beatrix called Chuck about leftover cake. It couldn't wait. | {"t":29978174.5,"who":["beatrix"],"k":"night","w":"rain"}
 23:14 | A chicken got into the trash behind Suds Laundromat. It has a system. | {"t":29978174.75,"at":"suds-laundromat","k":"night","w":"rain"}
+23:15 | Lou just remembered they left a whole onion at The Bank. | {"t":29978175.0,"who":["lou"],"k":"night","w":"rain"}
