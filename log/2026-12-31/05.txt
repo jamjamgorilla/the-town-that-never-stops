@@ -160,3 +160,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:39 | Earl paid a stray dog in cash. | {"t":29978259.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 00:39 | A squirrel is asleep on the steps of Mo's Garage. | {"t":29978259.75,"at":"mo-s-garage","k":"night","w":"rain"}
 00:40 | Distant accordion music came from under The Park. | {"t":29978260.0,"at":"the-park","k":"night","w":"rain"}
+00:40 | Moira lost the blanket at some point tonight. The investigation is open. | {"t":29978260.25,"who":["moira"],"k":"night","w":"rain"}
