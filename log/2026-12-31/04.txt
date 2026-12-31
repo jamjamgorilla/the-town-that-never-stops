@@ -111,3 +111,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:27 | A honk came from under Steve's Bakery. | {"t":29978187.25,"at":"steve-s-bakery","k":"night","w":"rain"}
 23:27 | Fog rolled in around The School, stayed a bit, and left without buying anything. | {"t":29978187.5,"at":"the-school","k":"night","w":"rain"}
 23:27 | Ferris texted Priya "you up?" by mistake. Priya was up. | {"t":29978187.75,"who":["ferris"],"k":"night","w":"rain"}
+23:28 | A door that isn't there closing came from The Hospital. Then nothing. | {"t":29978188.0,"at":"the-hospital","k":"night","w":"rain"}
