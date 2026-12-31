@@ -235,3 +235,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:58 | A crow followed Chuck all the way to Hank's Farm. | {"t":29978278.25,"at":"hank-s-farm","who":["chuck"],"k":"small","mv":{"chuck":"hank-s-farm"},"w":"rain"}
 00:58 | Marge woke up, said "The Observatory" very clearly, and has no memory of it. | {"t":29978278.5,"who":["marge"],"k":"night","w":"rain"}
 00:58 | All the birds on the roof of The Hospital moved over by one. | {"t":29978278.75,"at":"the-hospital","k":"night","w":"rain"}
+00:59 | Roxy offered Bucky forty bucks for the grandfather clock. Bucky was offended. | {"t":29978279.0,"at":"the-fire-station","who":["bucky","roxy"],"k":"small","mv":{"chuck":"spruce-house","bucky":"the-fire-station","roxy":"the-fire-station"},"w":"rain"}
