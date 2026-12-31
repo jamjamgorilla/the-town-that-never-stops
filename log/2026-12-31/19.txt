@@ -136,3 +136,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:33 | Harold got banned from The Observatory, apologized, and got un-banned. | {"t":29979093.5,"at":"the-observatory","who":["harold"],"k":"small","mv":{"wendell":"gary-s-hot-dogs","harold":"the-observatory"},"w":"snow"}
 14:33 | Moira practiced their signature on a napkin and then autographed Hank's Farm. | {"t":29979093.75,"at":"hank-s-farm","who":["moira"],"k":"small","mv":{"agnes":"hank-s-farm"},"w":"snow"}
 14:34 | Priya brought a skateboard to Hank's Farm and won't explain. | {"t":29979094.0,"at":"hank-s-farm","who":["priya"],"k":"small","mv":{"pickles":"steve-s-bakery","james":"town-hall","priya":"hank-s-farm"},"w":"snow"}
+14:34 | Walt asked Claude to describe The Hospital in one word. Claude used nine. | {"t":29979094.25,"at":"the-hospital","who":["walt","claude"],"k":"small","mv":{"wendell":"suds-laundromat","hank":"hank-s-farm","claude":"the-hospital"},"w":"snow"}
