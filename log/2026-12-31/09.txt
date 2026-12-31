@@ -84,3 +84,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:20 | Nurse Kim dreamed about Dizzy. In the dream, Dizzy sold them a bridge. | {"t":29978480.5,"who":["nurse-kim"],"k":"night","w":"rain"}
 04:20 | Lorraine is snoring. Juniper can hear it from across town. | {"t":29978480.75,"who":["lorraine"],"k":"night","mv":{"rocco":"hazel-house"},"w":"rain"}
 04:21 | A cat tried the door at Duck Pond. Then the window. Then it knocked. | {"t":29978481.0,"at":"duck-pond","k":"night","w":"rain"}
+04:21 | Earl is standing very still next to Hank's Farm. A raccoon is copying him. | {"t":29978481.25,"at":"hank-s-farm","who":["earl"],"k":"night","mv":{"earl":"hank-s-farm"},"w":"rain"}
