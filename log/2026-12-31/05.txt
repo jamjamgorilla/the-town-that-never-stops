@@ -175,3 +175,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:43 | Agnes put on one sock, thought about it, and went back to bed like that. | {"t":29978263.25,"who":["agnes"],"k":"night","w":"rain"}
 00:43 | Earl ate a whole onion on a bench and checked the time every ten seconds. | {"t":29978263.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 00:43 | A possum walked down the middle of the road like it owns Train Station. | {"t":29978263.75,"at":"train-station","k":"night","w":"rain"}
+00:44 | Claude sat up, said "all ladders go down too", and went back to sleep. | {"t":29978264.0,"who":["claude"],"k":"night","w":"rain"}
