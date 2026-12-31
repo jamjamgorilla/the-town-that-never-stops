@@ -56,3 +56,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:13 | Earl returned a library book through the mail slot at Lorraine's Ice Cream. It isn't the library. | {"t":29978353.5,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"rain"}
 02:13 | Doris woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29978353.75,"who":["doris"],"k":"night","w":"rain"}
 02:14 | Delphine and Stan waved at each other from their windows and will never bring it up. | {"t":29978354.0,"who":["delphine"],"k":"night","w":"rain"}
+02:14 | Earl is carrying a ladder away from Gary's Hot Dogs. They arrived without one. | {"t":29978354.25,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"rain"}
