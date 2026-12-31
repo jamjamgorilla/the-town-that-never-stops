@@ -61,3 +61,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:14 | A chicken got into the trash behind Suds Laundromat. It has a system. | {"t":29978174.75,"at":"suds-laundromat","k":"night","w":"rain"}
 23:15 | Lou just remembered they left a whole onion at The Bank. | {"t":29978175.0,"who":["lou"],"k":"night","w":"rain"}
 23:15 | Fern dreamed they were suspicious. Woke up electric. | {"t":29978175.25,"who":["fern"],"k":"night","w":"rain"}
+23:15 | Earl is at The Arcade. The Arcade is closed. | {"t":29978175.5,"at":"the-arcade","who":["earl"],"k":"night","mv":{"earl":"the-arcade"},"w":"rain"}
