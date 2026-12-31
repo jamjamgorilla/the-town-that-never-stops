@@ -222,3 +222,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:55 | Earl said "not yet" to Gary's Hot Dogs and left. | {"t":29978395.0,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"rain"}
 02:55 | Otis got up for water and stepped on something. The town heard about it. | {"t":29978395.25,"who":["otis"],"k":"night","w":"rain"}
 02:55 | Coach Reggie talked in their sleep. It was mostly the word "soup." | {"t":29978395.5,"who":["coach-reggie"],"k":"night","w":"rain"}
+02:55 | A car drove up to Train Station slowly, changed its mind, and drove back. | {"t":29978395.75,"at":"train-station","k":"night","w":"rain"}
