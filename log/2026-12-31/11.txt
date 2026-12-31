@@ -187,3 +187,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:46 | Lou is grading everybody at The Hospital. Highest so far: C plus. | {"t":29978626.25,"at":"the-hospital","who":["lou"],"k":"small","mv":{"lou":"the-hospital"},"w":"rain"}
 06:46 | Earl gave directions to The Park. They were for a different town. | {"t":29978626.5,"at":"the-park","who":["earl"],"k":"small","mv":{"gary":"birch-house"},"w":"rain"}
 06:46 | Lou sneezed so loud that The Hospital went quiet. | {"t":29978626.75,"at":"the-hospital","who":["lou"],"k":"small","mv":{"brenda":"hazel-house"},"w":"rain"}
+06:47 | Agnes put way too much salt on one single grape and ate it out of pride. | {"t":29978627.0,"at":"steve-s-bakery","who":["agnes"],"k":"small","mv":{"agnes":"steve-s-bakery"},"w":"rain"}
