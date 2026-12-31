@@ -105,3 +105,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:25 | The wind moved a chair outside The School. It looks better there. | {"t":29978425.75,"at":"the-school","k":"night","mv":{"doris":"pine-house"},"w":"rain"}
 03:26 | Oscar woke up at the best part: a talking sandwich finally ate the roof. | {"t":29978426.0,"who":["oscar"],"k":"night","w":"rain"}
 03:26 | Brenda sent cereal with orange juice to Claude's table at Gary's Hot Dogs. With a note. The note says "eat it." | {"t":29978426.25,"at":"gary-s-hot-dogs","who":["brenda","claude"],"k":"small","mv":{"brenda":"gary-s-hot-dogs","claude":"gary-s-hot-dogs"},"w":"rain"}
+03:26 | Earl swept the path to The Hospital and then walked on the grass. | {"t":29978426.5,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"rain"}
