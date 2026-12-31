@@ -236,3 +236,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:58 | Officer Dan is practicing chess in the dark. The neighbors know. | {"t":29978398.5,"who":["officer-dan"],"k":"night","w":"rain"}
 02:58 | Quiet. Even the seagulls are asleep. | {"t":29978398.75,"at":"pine-house","k":"night","w":"rain"}
 02:59 | Bucky left the grandfather clock at The Hospital, ran back, and hugged it. | {"t":29978399.0,"at":"the-hospital","who":["bucky"],"k":"small","mv":{"bucky":"the-hospital"},"w":"rain"}
+02:59 | Priya keeps hearing distant accordion music. It's the pipes. It's probably the pipes. | {"t":29978399.25,"who":["priya"],"k":"night","w":"rain"}
