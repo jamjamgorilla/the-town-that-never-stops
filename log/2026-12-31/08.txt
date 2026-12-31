@@ -122,3 +122,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:30 | Tobias dropped their keys, picked them up, and dropped them again. | {"t":29978430.0,"at":"hank-s-farm","who":["tobias"],"k":"small","mv":{"tobias":"hank-s-farm"},"w":"rain"}
 03:30 | Juniper is awake thinking about something they said in 2009. | {"t":29978430.25,"who":["juniper"],"k":"night","w":"rain"}
 03:30 | Earl set his watch to the clock at Mo's Garage, then set the clock to his watch. | {"t":29978430.5,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"rain"}
+03:30 | Oscar counted the windows at The Park twice and got two answers. | {"t":29978430.75,"at":"the-park","who":["oscar"],"k":"small","mv":{"oscar":"the-park"},"w":"rain"}
