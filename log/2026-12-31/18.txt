@@ -129,3 +129,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:31 | Tobias moved a chair at The Hospital one inch. Much better. | {"t":29979031.75,"at":"the-hospital","who":["tobias"],"k":"small","mv":{"fern":"lorraine-s-ice-cream","tobias":"the-hospital"},"w":"snow"}
 13:32 | Coach Reggie gave the single roller skate to Roxy. Roxy said "oh" for a long time. | {"t":29979032.0,"at":"lorraine-s-ice-cream","who":["coach-reggie","roxy"],"k":"small","fx":"heart","mv":{"nurse-kim":"steve-s-bakery"},"w":"snow"}
 13:32 | Claude tried to high five a street sign. | {"t":29979032.25,"at":"lorraine-s-ice-cream","who":["claude"],"k":"small","mv":{"lou":"steve-s-bakery"},"w":"snow"}
+13:32 | Harold asked Mo's Garage if they had this in blue. It was a wall. | {"t":29979032.5,"at":"mo-s-garage","who":["harold"],"k":"small","mv":{"penny":"steve-s-bakery","bucky":"steve-s-bakery","harold":"mo-s-garage"},"w":"snow"}
