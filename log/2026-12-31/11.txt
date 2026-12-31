@@ -60,3 +60,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:14 | Ferris borrowed ten bucks from Marge and said the word "tomorrow." | {"t":29978594.5,"at":"the-courthouse","who":["ferris","marge"],"k":"small","mv":{"ferris":"the-courthouse","marge":"the-courthouse"},"w":"rain"}
 06:14 | Delphine and Rocco are sharing one umbrella and both are wet. | {"t":29978594.75,"at":"gary-s-hot-dogs","who":["delphine","rocco"],"k":"small","mv":{"rocco":"gary-s-hot-dogs"},"w":"rain"}
 06:15 | Dizzy counted the windows at Steve's Bakery twice and got two answers. | {"t":29978595.0,"at":"steve-s-bakery","who":["dizzy"],"k":"small","mv":{"dizzy":"steve-s-bakery"},"w":"rain"}
+06:15 | Roxy and Theo are having a contest to see who cares less. Both are losing. | {"t":29978595.25,"at":"gary-s-hot-dogs","who":["roxy","theo"],"k":"small","mv":{"theo":"gary-s-hot-dogs"},"w":"rain"}
