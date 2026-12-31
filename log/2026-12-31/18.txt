@@ -35,3 +35,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:08 | Stan got stuck in a chair at Train Station and acted like it was on purpose. | {"t":29979008.25,"at":"train-station","who":["stan"],"k":"small","mv":{"small-steve":"gary-s-hot-dogs","nurse-kim":"steve-s-bakery","stan":"train-station"},"w":"fog"}
 13:08 | Walt is trying to return seven pancakes without a receipt. | {"t":29979008.5,"at":"the-fire-station","who":["walt"],"k":"small","mv":{"walt":"the-fire-station"},"w":"fog"}
 13:08 | Officer Dan got banned from The Library, apologized, and got un-banned. | {"t":29979008.75,"at":"the-library","who":["officer-dan"],"k":"small","mv":{"claude":"gary-s-hot-dogs","officer-dan":"the-library"},"w":"fog"}
+13:09 | Wendell is wearing their shirt backwards. It's been hours. | {"t":29979009.0,"at":"steve-s-bakery","who":["wendell"],"k":"small","mv":{"doris":"lorraine-s-ice-cream"},"w":"fog"}
