@@ -10,3 +10,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:02 | Gary forgot an umbrella and is using a plain bagel. | {"t":29978582.0,"at":"the-courthouse","who":["gary"],"k":"small","mv":{"roxy":"hazel-house"},"w":"rain"}
 06:02 | Walt is whispering to a parking meter. | {"t":29978582.25,"at":"town-hall","who":["walt"],"k":"small","mv":{"walt":"town-hall"},"w":"rain"}
 06:02 | Lorraine took the long way to The Park and is proud of it. | {"t":29978582.5,"at":"the-park","who":["lorraine"],"k":"small","w":"rain"}
+06:02 | Delphine made a sandcastle at The Park. There's no sand there. | {"t":29978582.75,"at":"the-park","who":["delphine"],"k":"small","w":"rain"}
