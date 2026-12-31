@@ -12,3 +12,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:02 | Small Steve gave Claude a nickname. Claude hates it. | {"t":29979182.5,"at":"mo-s-garage","who":["small-steve","claude"],"k":"small","mv":{"gary":"the-school","claude":"mo-s-garage"},"w":"clear"}
 16:02 | Agnes started learning bonsai. It is not going well. | {"t":29979182.75,"at":"the-bank","who":["agnes"],"k":"small","mv":{"big-steve":"the-hospital","lou":"steve-s-bakery","agnes":"the-bank"},"w":"clear"}
 16:03 | Hank saved Pickles a seat at The Park. | {"t":29979183.0,"at":"the-park","who":["hank","pickles"],"k":"small","mv":{"penny":"the-park","otis":"hank-s-farm","pickles":"the-park"},"w":"clear"}
+16:03 | Brenda borrowed ten bucks from Theo and said the word "tomorrow." | {"t":29979183.25,"at":"the-fire-station","who":["brenda","theo"],"k":"small","mv":{"roxy":"mo-s-garage","linda":"lorraine-s-ice-cream","theo":"the-fire-station"},"w":"clear"}
