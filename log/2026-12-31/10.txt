@@ -13,3 +13,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:02 | Somebody is playing birdwatching music far away. Nobody knows what that means. | {"t":29978522.75,"at":"elm-house","k":"night","w":"rain"}
 05:03 | Harold tried on glasses that aren't theirs and saw everything. | {"t":29978523.0,"at":"train-station","who":["harold"],"k":"small","mv":{"harold":"train-station"},"w":"rain"}
 05:03 | Agnes dreamed they were nostalgic. Woke up electric. | {"t":29978523.25,"who":["agnes"],"k":"night","w":"rain"}
+05:03 | Somebody mopped the sidewalk in front of Mo's Garage and didn't leave a name. | {"t":29978523.5,"at":"mo-s-garage","k":"night","w":"rain"}
