@@ -212,3 +212,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:52 | Otis dreamed about a second town. It had the same people but better parking. | {"t":29978572.5,"who":["otis"],"k":"night","w":"rain"}
 05:52 | A shopping cart rolled past The Park on its own. | {"t":29978572.75,"at":"the-park","k":"night","w":"rain"}
 05:53 | Theo dreamed Steve's Bakery was underwater and everybody was fine with it. | {"t":29978573.0,"who":["theo"],"k":"night","w":"rain"}
+05:53 | The moon came out over Lorraine's Ice Cream for exactly one minute. | {"t":29978573.25,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
