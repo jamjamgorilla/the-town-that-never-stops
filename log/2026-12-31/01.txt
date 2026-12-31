@@ -96,3 +96,4 @@ start | {"people":{"gary":["Gary","walnut-house",638827],"linda":["Linda","the-h
 20:47 | Moira looked at The Library for a while and felt dizzy. | {"t":29978027.0,"at":"the-library","who":["moira"],"k":"small","mv":{"chuck":"spruce-house","big-steve":"pine-house"},"w":"snow"}
 20:47 | Ferris got a phone call and just listened. For an hour. | {"t":29978027.5,"at":"the-park","who":["ferris"],"k":"small","mv":{"otis":"gary-s-hot-dogs","fern":"elm-house"},"w":"snow"}
 20:48 | Bucky left the fake moustache at Train Station, ran back, and hugged it. | {"t":29978028.0,"at":"train-station","who":["bucky"],"k":"small","mv":{"brenda":"the-library","priya":"gary-s-hot-dogs","bucky":"train-station"},"w":"snow"}
+20:48 | Roxy filled out a form at The Bank about losing a form. | {"t":29978028.5,"at":"the-bank","who":["roxy"],"k":"small","mv":{"fern":"willow-house","linda":"elm-house","roxy":"the-bank"},"w":"snow"}
