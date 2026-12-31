@@ -21,3 +21,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:04 | Claude entered the lava lamp in a contest at Mo's Garage. It came in third. | {"t":29978464.75,"at":"mo-s-garage","who":["claude"],"k":"small","mv":{"theo":"elm-house","claude":"mo-s-garage"},"w":"rain"}
 04:05 | A long, slow creak came from under Hank's Farm. | {"t":29978465.0,"at":"hank-s-farm","k":"night","w":"rain"}
 04:05 | Gladys is sleepwalking near The Library. Very polite about it. | {"t":29978465.25,"at":"the-library","who":["gladys"],"k":"night","mv":{"gladys":"the-library"},"w":"rain"}
+04:05 | A possum looked at the moon for a long time. | {"t":29978465.5,"at":"elm-house","k":"night","mv":{"claude":"willow-house"},"w":"rain"}
