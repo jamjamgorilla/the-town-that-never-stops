@@ -36,3 +36,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:08 | Brenda bought a bun with no hot dog for a crow. It wanted the receipt. | {"t":29978888.5,"at":"train-station","who":["brenda"],"k":"small","mv":{"oscar":"duck-pond","walt":"town-hall"},"w":"fog"}
 11:08 | Delphine caught Theo talking to a chicken about them. | {"t":29978888.75,"at":"lorraine-s-ice-cream","who":["theo","delphine"],"k":"small","mv":{"agnes":"steve-s-bakery","chuck":"steve-s-bakery","delphine":"lorraine-s-ice-cream"},"w":"fog"}
 11:09 | Priya found a note that says "if it squeaks, it's working." It's in their own handwriting. | {"t":29978889.0,"at":"lorraine-s-ice-cream","who":["priya"],"k":"small","mv":{"agnes":"the-bank","chuck":"the-park"},"w":"fog"}
+11:09 | Ferris got a phone call and just listened. For an hour. | {"t":29978889.25,"at":"the-bank","who":["ferris"],"k":"small","mv":{"lou":"suds-laundromat","otis":"hank-s-farm","ferris":"the-bank"},"w":"fog"}
