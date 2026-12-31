@@ -61,3 +61,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","ga
 19:29 | Gladys gave directions to Steve's Bakery. They were for a different town. | {"t":29977949.5,"at":"steve-s-bakery","who":["gladys"],"k":"small","mv":{"linda":"walnut-house","fern":"hank-s-farm"},"w":"snow"}
 19:30 | Claude yelled "I'm fine" from very far away. | {"t":29977950.0,"at":"steve-s-bakery","who":["claude"],"k":"small","mv":{"chuck":"elm-house","juniper":"birch-house"},"w":"snow"}
 19:30 | Hank practiced their signature on a napkin and then autographed The Arcade. | {"t":29977950.5,"at":"the-arcade","who":["hank"],"k":"small","mv":{"gary":"cedar-house","delphine":"spruce-house","hank":"the-arcade"},"w":"snow"}
+19:31 | Mo got banned from The Library, apologized, and got un-banned. | {"t":29977951.0,"at":"the-library","who":["mo"],"k":"small","mv":{"tobias":"the-arcade","claude":"pine-house","mo":"the-library"},"w":"snow"}
