@@ -201,3 +201,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:49 | Somebody left the door at Gary's Hot Dogs open. The frog is inside. | {"t":29978509.75,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
 04:50 | A duck is asleep on the steps of The Courthouse. | {"t":29978510.0,"at":"the-courthouse","k":"night","w":"rain"}
 04:50 | A very small bell came from under Steve's Bakery. | {"t":29978510.25,"at":"steve-s-bakery","k":"night","w":"rain"}
+04:50 | Quiet. Even the chickens are asleep. | {"t":29978510.5,"at":"maple-house","k":"night","w":"rain"}
