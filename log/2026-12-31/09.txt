@@ -134,3 +134,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:33 | A bus nobody has a schedule for stopped at Lorraine's Ice Cream. No one got off. | {"t":29978493.0,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
 04:33 | A duck and Earl looked at each other for a while. Earl went first. | {"t":29978493.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 04:33 | A balloon came down behind Steve's Bakery. It's from a party nobody remembers. | {"t":29978493.5,"at":"steve-s-bakery","k":"night","w":"rain"}
+04:33 | A cat walked down the middle of the road like it owns Train Station. | {"t":29978493.75,"at":"train-station","k":"night","w":"rain"}
