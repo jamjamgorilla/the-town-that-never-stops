@@ -32,3 +32,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:07 | Earl tapped twice on the wall of The Library. The wall tapped back once. | {"t":29978407.5,"at":"the-library","who":["earl"],"k":"night","mv":{"earl":"the-library"},"w":"rain"}
 03:07 | Tobias is awake thinking about something they said in 2009. | {"t":29978407.75,"who":["tobias"],"k":"night","mv":{"priya":"elm-house"},"w":"rain"}
 03:08 | Beatrix dreamed they were damp. Woke up betrayed. | {"t":29978408.0,"who":["beatrix"],"k":"night","w":"rain"}
+03:08 | Dizzy is lying completely still and being unwell about it. | {"t":29978408.25,"who":["dizzy"],"k":"night","w":"rain"}
