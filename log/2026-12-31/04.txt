@@ -163,3 +163,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:40 | Fern started one chapter four chapters ago. | {"t":29978200.25,"who":["fern"],"k":"night","w":"rain"}
 23:40 | Pickles had a nightmare about beatboxing. There was a judge. | {"t":29978200.5,"who":["pickles"],"k":"night","w":"rain"}
 23:40 | Beatrix bought Small Steve nachos. Small Steve cried a little. | {"t":29978200.75,"at":"suds-laundromat","who":["beatrix","small-steve"],"k":"small","fx":"heart","mv":{"small-steve":"suds-laundromat"},"w":"rain"}
+23:41 | Earl paid a turtle in cash. | {"t":29978201.0,"at":"pine-house","who":["earl"],"k":"night","w":"rain"}
