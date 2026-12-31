@@ -134,3 +134,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:33 | Roxy bowed after sitting down at The Fire Station. | {"t":29979333.0,"at":"the-fire-station","who":["roxy"],"k":"small","mv":{"beatrix":"lorraine-s-ice-cream","marge":"the-diner","roxy":"the-fire-station"},"w":"clear"}
 18:33 | A crow followed Gladys all the way to Steve's Bakery. | {"t":29979333.25,"at":"steve-s-bakery","who":["gladys"],"k":"small","mv":{"roxy":"gary-s-hot-dogs"},"w":"clear"}
 18:33 | Moira asked Duck Pond how it was doing. It rippled. | {"t":29979333.5,"at":"duck-pond","who":["moira"],"k":"small","mv":{"ferris":"steve-s-bakery","coach-reggie":"the-diner","moira":"duck-pond"},"w":"clear"}
+18:33 | Earl proposed a toast at Lorraine's Ice Cream, to toast. | {"t":29979333.75,"at":"lorraine-s-ice-cream","who":["earl"],"k":"small","mv":{"hank":"lorraine-s-ice-cream","priya":"steve-s-bakery","earl":"lorraine-s-ice-cream"},"w":"clear"}
