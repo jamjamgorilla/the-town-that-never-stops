@@ -204,3 +204,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:50 | Earl wrote something down, looked at Gary's Hot Dogs, and crossed it out. | {"t":29978390.5,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"rain"}
 02:50 | Earl opened a door at The Library that nobody has seen before. Closed it. | {"t":29978390.75,"at":"the-library","who":["earl"],"k":"night","mv":{"earl":"the-library"},"w":"rain"}
 02:51 | Somebody left the door at Steve's Bakery open. The chicken is inside. | {"t":29978391.0,"at":"steve-s-bakery","k":"night","w":"rain"}
+02:51 | Otis and Harold are both awake and don't know it. | {"t":29978391.25,"who":["otis"],"k":"night","w":"rain"}
