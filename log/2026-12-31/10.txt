@@ -150,3 +150,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:37 | Bucky got up for water and stepped on something. The town heard about it. | {"t":29978557.0,"who":["bucky"],"k":"night","w":"rain"}
 05:37 | Bucky keeps hearing a door that isn't there closing. It's the pipes. It's probably the pipes. | {"t":29978557.25,"who":["bucky"],"k":"night","w":"rain"}
 05:37 | Stan woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29978557.5,"who":["stan"],"k":"night","w":"rain"}
+05:37 | Harold had a nightmare about yoga. There was a judge. | {"t":29978557.75,"who":["harold"],"k":"night","w":"rain"}
