@@ -160,3 +160,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:39 | A chicken and Earl looked at each other for a while. Earl went first. | {"t":29978439.5,"at":"pine-house","who":["earl"],"k":"night","w":"rain"}
 03:39 | Moira dreamed The Courthouse was underwater and everybody was fine with it. | {"t":29978439.75,"who":["moira"],"k":"night","w":"rain"}
 03:40 | A crow looked at the moon for a long time. | {"t":29978440.0,"at":"willow-house","k":"night","w":"rain"}
+03:40 | Lorraine and Claude are both awake and don't know it. | {"t":29978440.25,"who":["lorraine"],"k":"night","w":"rain"}
