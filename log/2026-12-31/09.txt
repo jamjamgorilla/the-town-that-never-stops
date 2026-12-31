@@ -173,3 +173,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:42 | Hank ate spaghetti standing up. | {"t":29978502.75,"at":"the-hospital","who":["hank"],"k":"small","w":"rain"}
 04:43 | A paper bag did a full lap around Suds Laundromat. | {"t":29978503.0,"at":"suds-laundromat","k":"night","w":"rain"}
 04:43 | Laughing, then coughing came from The School. Then nothing. | {"t":29978503.25,"at":"the-school","k":"night","w":"rain"}
+04:43 | Hank is having a dream where the inventor of stairs runs The School. | {"t":29978503.5,"who":["hank"],"k":"night","w":"rain"}
