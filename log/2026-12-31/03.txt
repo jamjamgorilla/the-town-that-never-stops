@@ -74,3 +74,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:22 | Bucky asked Duck Pond how it was doing. It rippled. | {"t":29978122.0,"at":"duck-pond","who":["bucky"],"k":"small","mv":{"walt":"pine-house","rocco":"hazel-house","bucky":"duck-pond"},"w":"rain"}
 22:22 | Doris wrote a strongly worded letter to a chicken. | {"t":29978122.25,"at":"the-arcade","who":["doris"],"k":"small","mv":{"chuck":"spruce-house","doris":"the-arcade"},"w":"rain"}
 22:22 | Lou told Gladys the story of how Gary got stuck on the roof of Train Station. Gladys was there. | {"t":29978122.5,"at":"gary-s-hot-dogs","who":["lou","gladys"],"k":"small","mv":{"mrs-crumb":"birch-house","doris":"pine-house","lou":"gary-s-hot-dogs","gladys":"gary-s-hot-dogs"},"w":"rain"}
+22:22 | Marge tried to high five a street sign. | {"t":29978122.75,"at":"the-school","who":["marge"],"k":"small","mv":{"marge":"the-school"},"w":"rain"}
