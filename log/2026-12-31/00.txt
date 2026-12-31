@@ -75,3 +75,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","ga
 19:36 | Pickles told a stranger "the moon owes me money" and walked off. | {"t":29977956.5,"at":"lorraine-s-ice-cream","who":["pickles"],"k":"small","mv":{"mrs-crumb":"the-arcade","claude":"the-observatory"},"w":"snow"}
 19:37 | Wendell sat on a bench and told the bench everything. | {"t":29977957.0,"at":"the-park","who":["wendell"],"k":"small","mv":{"walt":"cedar-house","wendell":"the-park"},"w":"snow"}
 19:37 | Penny tipped Gary's Hot Dogs in buttons. | {"t":29977957.5,"at":"gary-s-hot-dogs","who":["penny"],"k":"small","mv":{"agnes":"pine-house","tobias":"spruce-house","penny":"gary-s-hot-dogs"},"w":"snow"}
+19:38 | Claude filled out a form at The Fire Station about losing a form. | {"t":29977958.0,"at":"the-fire-station","who":["claude"],"k":"small","mv":{"brenda":"the-observatory","rocco":"spruce-house","claude":"the-fire-station"},"w":"snow"}
