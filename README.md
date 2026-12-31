@@ -5,16 +5,16 @@ A little town that runs by itself, even when nobody's looking. **Every single th
 **[Watch the town](https://jamjamgorilla.github.io/the-town-that-never-stops/)**, or just scroll through the [commits](https://github.com/jamjamgorilla/the-town-that-never-stops/commits/main). They read like a diary.
 
 <!-- now -->
-**7,876** things have happened so far. **42** people, **28** places. Mayor: **James**.
+**9,156** things have happened so far. **42** people, **28** places. Mayor: **James**.
 
 ### Latest big news
 
-- **Dec 30, 06:59 PM** Delphine and Claude signed a peace treaty on a napkin. The bench is one bench again.
-- **Dec 30, 07:09 PM** Train Station is open! Walt cut the ribbon with a framed photo of soup.
-- **Dec 31, 06:00 AM** The hole closed up. Roxy left flowers.
-- **Dec 31, 07:10 AM** The frog broke the record. Harold and Pickles carried it around on their shoulders.
 - **Dec 31, 07:29 AM** The town has run out of lemons. Both stands are now selling a hot dog with no bun.
 - **Dec 31, 11:59 AM** Dizzy used the thirty bucks to buy a louder trumpet.
+- **Dec 31, 02:22 PM** Mayor James won again, with 112 percent of the vote.
+- **Dec 31, 03:02 PM** The Diner is open again. It smells like smoke and confidence.
+- **Dec 31, 05:51 PM** Small Steve, Ferris and Walt are eating cereal at The Hospital and it's the best night in weeks.
+- **Dec 31, 06:00 PM** It's New Year's Eve. Officer Dan is already wearing the hat.
 <!-- now -->
 
 ## How it works
