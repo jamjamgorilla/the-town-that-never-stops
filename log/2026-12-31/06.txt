@@ -228,3 +228,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:56 | Fern got up for water and stepped on something. The town heard about it. | {"t":29978336.5,"who":["fern"],"k":"night","w":"rain"}
 01:56 | Earl is at The Courthouse. The Courthouse is closed. | {"t":29978336.75,"at":"the-courthouse","who":["earl"],"k":"night","mv":{"earl":"the-courthouse"},"w":"rain"}
 01:57 | Lou whispered "never trust a quiet goose" to the ceiling. The ceiling has heard it before. | {"t":29978337.0,"who":["lou"],"k":"night","w":"rain"}
+01:57 | Earl wrote something down, looked at Mo's Garage, and crossed it out. | {"t":29978337.25,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"rain"}
