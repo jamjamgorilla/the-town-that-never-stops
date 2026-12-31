@@ -67,3 +67,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:16 | Rocco spelled Penny's name wrong on purpose. | {"t":29979076.25,"at":"hank-s-farm","who":["rocco","penny"],"k":"small","mv":{"priya":"the-hospital","mrs-crumb":"hank-s-farm","penny":"hank-s-farm"},"w":"snow"}
 14:16 | Otis tried on glasses that aren't theirs and saw everything. | {"t":29979076.5,"at":"town-hall","who":["otis"],"k":"small","mv":{"walt":"the-school","coach-reggie":"gary-s-hot-dogs"},"w":"snow"}
 14:16 | Brenda traded the whistle for soup. Worth it. | {"t":29979076.75,"at":"the-fire-station","who":["brenda"],"k":"small","mv":{"tobias":"the-hospital","roxy":"steve-s-bakery"},"w":"snow"}
+14:17 | Hank and Chuck raced to Train Station. A possum beat both. | {"t":29979077.0,"at":"train-station","who":["hank","chuck"],"k":"small","mv":{"wendell":"the-fire-station","coach-reggie":"the-school","hank":"train-station","chuck":"train-station"},"w":"snow"}
