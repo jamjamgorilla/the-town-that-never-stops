@@ -220,3 +220,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:54 | Beatrix bought toast for a chicken. It wanted the receipt. | {"t":29978634.5,"at":"town-hall","who":["beatrix"],"k":"small","mv":{"penny":"spruce-house","beatrix":"town-hall"},"w":"rain"}
 06:54 | Roxy ordered a pickle at Lorraine's Ice Cream and sent it back for being "too loud." | {"t":29978634.75,"at":"lorraine-s-ice-cream","who":["roxy"],"k":"small","mv":{"roxy":"lorraine-s-ice-cream"},"w":"rain"}
 06:55 | Hank and Earl raced to Gary's Hot Dogs. A turtle beat both. | {"t":29978635.0,"at":"gary-s-hot-dogs","who":["hank","earl"],"k":"small","mv":{"earl":"gary-s-hot-dogs"},"w":"rain"}
+06:55 | Brenda drew Penny as a stray dog. Penny wants a copy. | {"t":29978635.25,"at":"town-hall","who":["brenda","penny"],"k":"small","fx":"heart","mv":{"brenda":"town-hall","penny":"town-hall"},"w":"rain"}
