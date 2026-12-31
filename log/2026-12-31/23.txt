@@ -47,3 +47,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:11 | Hank gave the canoe to Tobias. Tobias said "oh" for a long time. | {"t":29979311.25,"at":"lorraine-s-ice-cream","who":["hank","tobias"],"k":"small","fx":"heart","mv":{"big-steve":"the-diner","tobias":"lorraine-s-ice-cream"},"w":"clear"}
 18:11 | Tobias feels unwell and won't say why. | {"t":29979311.5,"at":"train-station","who":["tobias"],"k":"small","mv":{"tobias":"train-station"},"w":"clear"}
 18:11 | Beatrix asked Gary's Hot Dogs for the wifi password and got a life story. | {"t":29979311.75,"at":"gary-s-hot-dogs","who":["beatrix"],"k":"small","mv":{"walt":"the-diner"},"w":"clear"}
+18:12 | Ferris bought a cursed teapot at The Library. There was no plan. | {"t":29979312.0,"at":"the-library","who":["ferris"],"k":"small","mv":{"priya":"gary-s-hot-dogs","mrs-crumb":"lorraine-s-ice-cream","ferris":"the-library"},"w":"clear"}
