@@ -164,3 +164,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:40 | The stars came out over Hank's Farm. One of them left early. | {"t":29978320.5,"at":"hank-s-farm","k":"night","mv":{"claude":"willow-house"},"w":"rain"}
 01:40 | A stray dog tried the door at Hank's Farm. Then the window. Then it knocked. | {"t":29978320.75,"at":"hank-s-farm","k":"night","w":"rain"}
 01:41 | Gladys woke up at the best part: a librarian made of fog finally asked for directions. | {"t":29978321.0,"who":["gladys"],"k":"night","w":"rain"}
+01:41 | The wind moved a chair outside The Fire Station. It looks better there. | {"t":29978321.25,"at":"the-fire-station","k":"night","w":"rain"}
