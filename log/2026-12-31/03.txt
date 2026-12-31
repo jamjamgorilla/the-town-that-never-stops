@@ -82,3 +82,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:24 | Delphine got lost in The Observatory, which has one room. | {"t":29978124.0,"at":"the-observatory","who":["delphine"],"k":"small","mv":{"lou":"willow-house","delphine":"the-observatory"},"w":"rain"}
 22:24 | Priya did a very slow lap around Duck Pond. | {"t":29978124.25,"at":"duck-pond","who":["priya"],"k":"small","mv":{"mrs-crumb":"birch-house","priya":"duck-pond"},"w":"rain"}
 22:24 | Wendell parked across three spaces. Wendell does not have a car. | {"t":29978124.5,"at":"the-library","who":["wendell"],"k":"small","mv":{"wendell":"the-library"},"w":"rain"}
+22:24 | Bucky got stuck in a chair at Duck Pond and acted like it was on purpose. | {"t":29978124.75,"at":"duck-pond","who":["bucky"],"k":"small","mv":{"dizzy":"maple-house","wendell":"maple-house","bucky":"duck-pond"},"w":"rain"}
