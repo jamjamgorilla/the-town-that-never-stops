@@ -170,3 +170,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:42 | Walt is on a third plate of something at Steve's Bakery. Nobody knows what it is. | {"t":29979102.0,"at":"steve-s-bakery","who":["walt"],"k":"small","mv":{"priya":"steve-s-bakery","big-steve":"the-fire-station","walt":"steve-s-bakery"},"w":"snow"}
 14:42 | Otis asked Duck Pond how it was doing. It rippled. | {"t":29979102.25,"at":"duck-pond","who":["otis"],"k":"small","mv":{"linda":"the-school","fern":"train-station","otis":"duck-pond"},"w":"snow"}
 14:42 | A raccoon followed Big Steve all the way to The Fire Station. | {"t":29979102.5,"at":"the-fire-station","who":["big-steve"],"k":"small","mv":{"lou":"steve-s-bakery"},"w":"snow"}
+14:42 | Otis found a dollar outside Duck Pond and bragged about it. | {"t":29979102.75,"at":"duck-pond","who":["otis"],"k":"small","mv":{"theo":"town-hall","brenda":"gary-s-hot-dogs"},"w":"snow"}
