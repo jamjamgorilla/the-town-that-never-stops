@@ -46,3 +46,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:11 | James heard one clap outside and decided it was none of their business. | {"t":29978351.0,"who":["james"],"k":"night","w":"rain"}
 02:11 | Quiet. Even the chickens are asleep. | {"t":29978351.25,"at":"maple-house","k":"night","mv":{"chuck":"spruce-house"},"w":"rain"}
 02:11 | All the birds on the roof of Lorraine's Ice Cream moved over by one. | {"t":29978351.5,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
+02:11 | A frog is on the roof of Town Hall. It got there somehow. | {"t":29978351.75,"at":"town-hall","k":"night","w":"rain"}
