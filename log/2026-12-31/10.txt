@@ -46,3 +46,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:11 | Doris rehearsed a phone call to Steve's Bakery. It went badly even in rehearsal. | {"t":29978531.0,"who":["doris"],"k":"night","w":"rain"}
 05:11 | The vending machine near The Courthouse hummed a song. | {"t":29978531.25,"at":"the-courthouse","k":"night","w":"rain"}
 05:11 | Harold pushed a door that says pull. Then again. | {"t":29978531.5,"at":"the-fire-station","who":["harold"],"k":"small","w":"rain"}
+05:11 | Priya woke up, said "The Hospital" very clearly, and has no memory of it. | {"t":29978531.75,"who":["priya"],"k":"night","w":"rain"}
