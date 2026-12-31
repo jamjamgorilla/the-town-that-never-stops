@@ -23,3 +23,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:05 | Gladys is sleepwalking near The Library. Very polite about it. | {"t":29978465.25,"at":"the-library","who":["gladys"],"k":"night","mv":{"gladys":"the-library"},"w":"rain"}
 04:05 | A possum looked at the moon for a long time. | {"t":29978465.5,"at":"elm-house","k":"night","mv":{"claude":"willow-house"},"w":"rain"}
 04:05 | Pickles bought something online called "puppetry for beginners." It's arriving in six weeks. | {"t":29978465.75,"who":["pickles"],"k":"night","w":"rain"}
+04:06 | Earl is carrying a ladder away from Lorraine's Ice Cream. They arrived without one. | {"t":29978466.0,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"rain"}
