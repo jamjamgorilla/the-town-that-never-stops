@@ -43,3 +43,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:10 | The moon came out over The School for exactly one minute. | {"t":29978350.25,"at":"the-school","k":"night","w":"rain"}
 02:10 | Earl set his watch to the clock at The Observatory, then set the clock to his watch. | {"t":29978350.5,"at":"the-observatory","who":["earl"],"k":"night","mv":{"claude":"willow-house","earl":"the-observatory"},"w":"rain"}
 02:10 | Marge woke up at the best part: a talking sandwich finally knew their password. | {"t":29978350.75,"who":["marge"],"k":"night","w":"rain"}
+02:11 | James heard one clap outside and decided it was none of their business. | {"t":29978351.0,"who":["james"],"k":"night","w":"rain"}
