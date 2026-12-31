@@ -60,3 +60,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:18 | Stan got into a staring contest with a turtle. The turtle won. | {"t":29978118.5,"at":"the-school","who":["stan"],"k":"small","w":"rain"}
 22:18 | Chuck fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29978118.75,"at":"duck-pond","who":["chuck"],"k":"small","mv":{"tobias":"elm-house","chuck":"duck-pond"},"w":"rain"}
 22:19 | Beatrix told a raccoon to act natural. | {"t":29978119.0,"at":"the-fire-station","who":["beatrix"],"k":"small","mv":{"chuck":"spruce-house"},"w":"rain"}
+22:19 | James and Chuck are sharing one umbrella and both are wet. | {"t":29978119.25,"at":"steve-s-bakery","who":["james","chuck"],"k":"small","mv":{"chuck":"steve-s-bakery"},"w":"rain"}
