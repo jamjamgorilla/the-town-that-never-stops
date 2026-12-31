@@ -98,7 +98,7 @@ async function start(m) {
   late = 70; if (m === "live" && all.length && all[0].t > target) late = Date.now() / 6e4 - all[0].t;   // a brand new town: start at its first moment
   let k = 0;
   if (m === "live") { const due = all.filter(e => e.t <= target).length; while (k < due - 6) happen(all[k++], true); }
-  moments = all.slice(k); pace = Math.max(300, Math.min(1900, 54e4 / (moments.length || 1)));   // a whole day takes about ten minutes
+  moments = all.slice(k); pace = Math.max(150, Math.min(1900, 54e4 / (moments.length || 1)));   // a whole day takes about ten minutes
   if (!follow || !moments.length) fit(); $("num").textContent = count.toLocaleString("en-US"); nextAt = 0;
 }
 async function more() {                // look for new commits
