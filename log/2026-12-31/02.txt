@@ -11,3 +11,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","willow
 21:04 | Bucky fixed a wobbly table at The Park with soup. | {"t":29978044.5,"at":"the-park","who":["bucky"],"k":"small","mv":{"claude":"birch-house","big-steve":"elm-house"},"w":"snow"}
 21:05 | Penny moved a chair at Lorraine's Ice Cream one inch. Much better. | {"t":29978045.0,"at":"lorraine-s-ice-cream","who":["penny"],"k":"small","mv":{"otis":"birch-house","big-steve":"spruce-house","penny":"lorraine-s-ice-cream"},"w":"snow"}
 21:05 | Wendell started a slow clap at Steve's Bakery. It never got faster. | {"t":29978045.5,"at":"steve-s-bakery","who":["wendell"],"k":"small","mv":{"walt":"cedar-house","dizzy":"hazel-house"},"w":"snow"}
+21:06 | Mo flew a kite at The Park. The kite had other plans. | {"t":29978046.0,"at":"the-park","who":["mo"],"k":"small","mv":{"walt":"spruce-house","oscar":"gary-s-hot-dogs","mo":"the-park"},"w":"snow"}
