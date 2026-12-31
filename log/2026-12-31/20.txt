@@ -219,3 +219,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:54 | Oscar dropped their keys, picked them up, and dropped them again. | {"t":29979174.25,"at":"train-station","who":["oscar"],"k":"small","mv":{"claude":"lorraine-s-ice-cream"},"w":"clear"}
 15:54 | Harold finished Penny's sentence. It was the wrong sentence. | {"t":29979174.5,"at":"the-diner","who":["harold","penny"],"k":"small","mv":{"wendell":"the-fire-station","officer-dan":"lorraine-s-ice-cream","harold":"the-diner","penny":"the-diner"},"w":"clear"}
 15:54 | Bucky guessed Nurse Kim's age and had to leave Gary's Hot Dogs. | {"t":29979174.75,"at":"gary-s-hot-dogs","who":["bucky","nurse-kim"],"k":"small","mv":{"lou":"the-school","wendell":"the-courthouse","nurse-kim":"gary-s-hot-dogs"},"w":"clear"}
+15:55 | Linda got a splinter from a handshake. | {"t":29979175.0,"at":"the-school","who":["linda"],"k":"small","mv":{"penny":"the-school"},"w":"clear"}
