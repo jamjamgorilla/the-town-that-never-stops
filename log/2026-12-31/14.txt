@@ -216,3 +216,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 09:53 | Theo paints things, but not today, apparently. | {"t":29978813.5,"at":"the-arcade","who":["theo"],"k":"small","mv":{"nurse-kim":"suds-laundromat","dizzy":"the-hospital","theo":"the-arcade"},"w":"clouds"}
 09:53 | Oscar spent an hour at Suds Laundromat and bought one screw. | {"t":29978813.75,"at":"suds-laundromat","who":["oscar"],"k":"small","mv":{"juniper":"the-courthouse","priya":"the-courthouse","oscar":"suds-laundromat"},"w":"clouds"}
 09:54 | Gladys counted the windows at The Hospital twice and got two answers. | {"t":29978814.0,"at":"the-hospital","who":["gladys"],"k":"small","w":"clouds"}
+09:54 | Gary tripped over nothing and blamed Claude. | {"t":29978814.25,"at":"the-bank","who":["gary","claude"],"k":"small","mv":{"coach-reggie":"the-park","big-steve":"the-hospital","claude":"the-bank"},"w":"clouds"}
