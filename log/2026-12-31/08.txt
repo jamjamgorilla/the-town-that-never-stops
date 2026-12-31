@@ -84,3 +84,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:20 | Somebody mopped the sidewalk in front of The Library and didn't leave a name. | {"t":29978420.5,"at":"the-library","k":"night","w":"rain"}
 03:20 | The awning at Duck Pond let go of all its water at once. | {"t":29978420.75,"at":"duck-pond","k":"night","w":"rain"}
 03:21 | Gary dreamed about Hank. In the dream, Hank was the mayor. | {"t":29978421.0,"who":["gary"],"k":"night","w":"rain"}
+03:21 | A frog sat outside The Park until the light went off, then left like its shift was over. | {"t":29978421.25,"at":"the-park","k":"night","w":"rain"}
