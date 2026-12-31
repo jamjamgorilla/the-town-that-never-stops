@@ -188,3 +188,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:46 | Wendell lost the blanket at some point tonight. The investigation is open. | {"t":29978206.5,"who":["wendell"],"k":"night","w":"rain"}
 23:46 | Two pigeons had a meeting outside The School. | {"t":29978206.75,"at":"the-school","k":"night","w":"rain"}
 23:47 | A crow got into the trash behind Train Station. It has a system. | {"t":29978207.0,"at":"train-station","k":"night","w":"rain"}
+23:47 | The light at The Library flickered twice. Nobody was there to see it. | {"t":29978207.25,"at":"the-library","k":"night","w":"rain"}
