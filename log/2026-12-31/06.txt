@@ -70,3 +70,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:17 | Two turtles had a meeting outside The Library. | {"t":29978297.0,"at":"the-library","k":"night","w":"rain"}
 01:17 | Lou dreamed they were important. Woke up suspicious. | {"t":29978297.25,"who":["lou"],"k":"night","mv":{"wendell":"maple-house"},"w":"rain"}
 01:17 | Lorraine woke up, checked the fridge, and went back to bed disappointed. | {"t":29978297.5,"who":["lorraine"],"k":"night","w":"rain"}
+01:17 | Bucky whispered "soup is just hot weather" to the ceiling. The ceiling has heard it before. | {"t":29978297.75,"who":["bucky"],"k":"night","w":"rain"}
