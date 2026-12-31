@@ -33,3 +33,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:07 | Roxy put on one sock, thought about it, and went back to bed like that. | {"t":29978287.75,"who":["roxy"],"k":"night","w":"rain"}
 01:08 | Claude remembered Linda's birthday. It was in the spring. | {"t":29978288.0,"who":["claude"],"k":"night","w":"rain"}
 01:08 | Fern put way too much salt on leftover cake and ate it out of pride. | {"t":29978288.25,"at":"steve-s-bakery","who":["fern"],"k":"small","mv":{"fern":"steve-s-bakery"},"w":"rain"}
+01:08 | The mannequin in the window of The Hospital is facing the other way now. | {"t":29978288.5,"at":"the-hospital","k":"night","w":"rain"}
