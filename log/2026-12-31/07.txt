@@ -141,3 +141,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:34 | The streetlight by Town Hall went pink for a second, then acted normal. | {"t":29978374.75,"at":"town-hall","k":"night","w":"rain"}
 02:35 | The wind moved a chair outside The Bank. It looks better there. | {"t":29978375.0,"at":"the-bank","k":"night","w":"rain"}
 02:35 | Earl said "not yet" to Suds Laundromat and left. | {"t":29978375.25,"at":"suds-laundromat","who":["earl"],"k":"night","mv":{"earl":"suds-laundromat"},"w":"rain"}
+02:35 | Earl counted the windows on Train Station and got a different number than last night. | {"t":29978375.5,"at":"train-station","who":["earl"],"k":"night","mv":{"earl":"train-station"},"w":"rain"}
