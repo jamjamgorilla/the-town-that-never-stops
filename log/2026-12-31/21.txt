@@ -233,3 +233,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:57 | Dizzy bought a leaf blower at The Library. There was no plan. | {"t":29979237.75,"at":"the-library","who":["dizzy"],"k":"small","mv":{"marge":"the-fire-station","lou":"the-park","dizzy":"the-library"},"w":"clear"}
 16:58 | Rocco fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29979238.0,"at":"duck-pond","who":["rocco"],"k":"small","mv":{"harold":"duck-pond","linda":"train-station","rocco":"duck-pond"},"w":"clear"}
 16:58 | James got into a staring contest with a frog. The frog won. | {"t":29979238.25,"at":"steve-s-bakery","who":["james"],"k":"small","mv":{"brenda":"the-courthouse","james":"steve-s-bakery"},"w":"clear"}
+16:58 | Ferris lost a thumb war against themselves. | {"t":29979238.5,"at":"gary-s-hot-dogs","who":["ferris"],"k":"small","mv":{"coach-reggie":"train-station","otis":"mo-s-garage"},"w":"clear"}
