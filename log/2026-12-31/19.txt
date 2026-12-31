@@ -100,3 +100,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:24 | Tobias is wearing two hats in case one gets tired. | {"t":29979084.5,"at":"the-park","who":["tobias"],"k":"small","mv":{"tobias":"the-park"},"w":"snow"}
 14:24 | Gary got lost inside The Observatory. It is one room. | {"t":29979084.75,"at":"the-observatory","who":["gary"],"k":"small","mv":{"gary":"the-observatory","juniper":"train-station"},"w":"snow"}
 14:25 | James bet Lou five bucks that a squirrel could read. Lou is five bucks richer. | {"t":29979085.0,"at":"gary-s-hot-dogs","who":["james","lou"],"k":"small","mv":{"oscar":"the-school","claude":"the-fire-station","lou":"gary-s-hot-dogs"},"w":"snow"}
+14:25 | Claude bought a pogo stick at The Observatory. There was no plan. | {"t":29979085.25,"at":"the-observatory","who":["claude"],"k":"small","mv":{"mrs-crumb":"the-courthouse","dizzy":"hank-s-farm","claude":"the-observatory"},"w":"snow"}
