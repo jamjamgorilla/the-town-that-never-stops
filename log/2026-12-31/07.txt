@@ -218,3 +218,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:54 | Somebody mopped the sidewalk in front of The Hospital and didn't leave a name. | {"t":29978394.0,"at":"the-hospital","k":"night","w":"rain"}
 02:54 | A balloon came down behind Lorraine's Ice Cream. It's from a party nobody remembers. | {"t":29978394.25,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
 02:54 | Beatrix dreamed of winning the lottery and spending it all on fried rice. | {"t":29978394.5,"who":["beatrix"],"k":"night","w":"rain"}
+02:54 | Claude rehearsed a phone call to Lorraine's Ice Cream. It went badly even in rehearsal. | {"t":29978394.75,"who":["claude"],"k":"night","w":"rain"}
