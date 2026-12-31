@@ -86,3 +86,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:21 | A cat tried the door at Duck Pond. Then the window. Then it knocked. | {"t":29978481.0,"at":"duck-pond","k":"night","w":"rain"}
 04:21 | Earl is standing very still next to Hank's Farm. A raccoon is copying him. | {"t":29978481.25,"at":"hank-s-farm","who":["earl"],"k":"night","mv":{"earl":"hank-s-farm"},"w":"rain"}
 04:21 | Mo lost the blanket at some point tonight. The investigation is open. | {"t":29978481.5,"who":["mo"],"k":"night","w":"rain"}
+04:21 | Ferris is reading old messages from Big Steve and getting dizzy all over again. | {"t":29978481.75,"who":["ferris"],"k":"night","w":"rain"}
