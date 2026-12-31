@@ -26,3 +26,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:06 | Big Steve and Tobias waved at each other from their windows and will never bring it up. | {"t":29978406.0,"who":["big-steve"],"k":"night","w":"rain"}
 03:06 | Pickles is sleepwalking near Suds Laundromat. Very polite about it. | {"t":29978406.25,"at":"suds-laundromat","who":["pickles"],"k":"night","mv":{"pickles":"suds-laundromat"},"w":"rain"}
 03:06 | Earl is carrying a ladder away from Mo's Garage. They arrived without one. | {"t":29978406.5,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"rain"}
+03:06 | Gary sells hot dogs, but not today, apparently. | {"t":29978406.75,"at":"steve-s-bakery","who":["gary"],"k":"small","mv":{"gary":"steve-s-bakery"},"w":"rain"}
