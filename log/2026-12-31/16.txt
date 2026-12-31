@@ -38,3 +38,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:09 | Priya found a note that says "if it squeaks, it's working." It's in their own handwriting. | {"t":29978889.0,"at":"lorraine-s-ice-cream","who":["priya"],"k":"small","mv":{"agnes":"the-bank","chuck":"the-park"},"w":"fog"}
 11:09 | Ferris got a phone call and just listened. For an hour. | {"t":29978889.25,"at":"the-bank","who":["ferris"],"k":"small","mv":{"lou":"suds-laundromat","otis":"hank-s-farm","ferris":"the-bank"},"w":"fog"}
 11:09 | Lorraine is wearing their shirt backwards. It's been hours. | {"t":29978889.5,"at":"train-station","who":["lorraine"],"k":"small","mv":{"moira":"the-park","mrs-crumb":"train-station","lorraine":"train-station"},"w":"fog"}
+11:09 | Earl put a sign outside Hank's Farm that just says "soon." | {"t":29978889.75,"at":"hank-s-farm","who":["earl"],"k":"small","mv":{"penny":"lorraine-s-ice-cream","big-steve":"gary-s-hot-dogs"},"w":"fog"}
