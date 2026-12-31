@@ -35,3 +35,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:08 | Wendell parked across three spaces. Wendell does not have a car. | {"t":29979068.25,"at":"the-courthouse","who":["wendell"],"k":"small","mv":{"agnes":"the-fire-station","claude":"train-station"},"w":"snow"}
 14:08 | Rocco pressed every button at Steve's Bakery. | {"t":29979068.5,"at":"steve-s-bakery","who":["rocco"],"k":"small","mv":{"walt":"the-park","linda":"suds-laundromat"},"w":"snow"}
 14:08 | Juniper took a picture of Hank's Farm. It's mostly thumb. | {"t":29979068.75,"at":"hank-s-farm","who":["juniper"],"k":"small","mv":{"lou":"the-fire-station","pickles":"suds-laundromat","juniper":"hank-s-farm"},"w":"snow"}
+14:09 | Linda found a note that says "the best time was 3:15." It's in their own handwriting. | {"t":29979069.0,"at":"mo-s-garage","who":["linda"],"k":"small","mv":{"juniper":"suds-laundromat","agnes":"the-bank","linda":"mo-s-garage"},"w":"snow"}
