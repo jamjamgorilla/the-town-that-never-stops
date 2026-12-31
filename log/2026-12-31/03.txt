@@ -143,3 +143,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:39 | Hank ordered egg salad at Gary's Hot Dogs and sent it back for being "too loud." | {"t":29978139.25,"at":"gary-s-hot-dogs","who":["hank"],"k":"small","mv":{"doris":"pine-house","hank":"gary-s-hot-dogs"},"w":"rain"}
 22:39 | Otis set up across the street and sells it for 90 cents. | {"t":29978139.5,"at":"pine-house","who":["otis"],"k":"war","mv":{"nurse-kim":"maple-house","otis":"pine-house"},"w":"rain"}
 22:39 | Chuck taught Juniper a secret handshake. It takes four minutes. | {"t":29978139.75,"at":"the-fire-station","who":["chuck","juniper"],"k":"small","fx":"heart","mv":{"chuck":"the-fire-station","juniper":"the-fire-station"},"w":"rain"}
+22:40 | Theo is trying to return gas station sushi without a receipt. | {"t":29978140.0,"at":"the-courthouse","who":["theo"],"k":"small","mv":{"theo":"the-courthouse"},"w":"rain"}
