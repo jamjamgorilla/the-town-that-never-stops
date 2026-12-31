@@ -194,3 +194,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:48 | Earl did one push-up and told everybody at Hank's Farm. | {"t":29979348.0,"at":"hank-s-farm","who":["earl"],"k":"small","mv":{"earl":"hank-s-farm"},"w":"clear"}
 18:48 | Stan moved a chair at Gary's Hot Dogs one inch. Much better. | {"t":29979348.25,"at":"gary-s-hot-dogs","who":["stan"],"k":"small","mv":{"priya":"gary-s-hot-dogs"},"w":"clear"}
 18:48 | Penny dropped their keys, picked them up, and dropped them again. | {"t":29979348.5,"at":"lorraine-s-ice-cream","who":["penny"],"k":"small","mv":{"theo":"steve-s-bakery"},"w":"clear"}
+18:48 | Hank saved Otis a seat at The Diner. | {"t":29979348.75,"at":"the-diner","who":["hank","otis"],"k":"small","mv":{"marge":"steve-s-bakery","hank":"the-diner","otis":"the-diner"},"w":"clear"}
