@@ -107,3 +107,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 10:26 | Theo did a very slow lap around The Park. | {"t":29978846.25,"at":"the-park","who":["theo"],"k":"small","mv":{"rocco":"train-station","delphine":"the-courthouse","theo":"the-park"},"w":"clouds"}
 10:26 | Linda spent an hour at Suds Laundromat and bought one screw. | {"t":29978846.5,"at":"suds-laundromat","who":["linda"],"k":"small","mv":{"lou":"steve-s-bakery","moira":"lorraine-s-ice-cream","linda":"suds-laundromat"},"w":"clouds"}
 10:26 | Mrs. Crumb said "you too" when nobody had said anything. | {"t":29978846.75,"at":"the-arcade","who":["mrs-crumb"],"k":"small","mv":{"harold":"suds-laundromat"},"w":"clouds"}
+10:27 | Small Steve bought toast for a stray dog. It wanted the receipt. | {"t":29978847.0,"at":"the-courthouse","who":["small-steve"],"k":"small","mv":{"gary":"the-school","theo":"train-station"},"w":"clouds"}
