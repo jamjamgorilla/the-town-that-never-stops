@@ -150,3 +150,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:37 | Earl ate a mystery sandwich on a bench and checked the time every ten seconds. | {"t":29978437.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 03:37 | Priya got up for water and stepped on something. The town heard about it. | {"t":29978437.25,"who":["priya"],"k":"night","w":"rain"}
 03:37 | Bucky dreamed that the geese are organized. | {"t":29978437.5,"who":["bucky"],"k":"night","w":"rain"}
+03:37 | Fog rolled in around Lorraine's Ice Cream, stayed a bit, and left without buying anything. | {"t":29978437.75,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
