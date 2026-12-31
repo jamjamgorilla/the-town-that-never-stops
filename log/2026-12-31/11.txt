@@ -164,3 +164,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:40 | Earl and Officer Dan high fived and missed. They are both pretending it was planned. | {"t":29978620.5,"at":"the-park","who":["earl","officer-dan"],"k":"small","mv":{"officer-dan":"the-park"},"w":"rain"}
 06:40 | Ferris gave Dizzy a nickname. Dizzy hates it. | {"t":29978620.75,"at":"the-hospital","who":["ferris","dizzy"],"k":"small","mv":{"fern":"elm-house","ferris":"the-hospital","dizzy":"the-hospital"},"w":"rain"}
 06:41 | Fern is still talking about the time the mayor did an impression of a road. | {"t":29978621.0,"at":"mo-s-garage","who":["fern"],"k":"small","mv":{"penny":"spruce-house","fern":"mo-s-garage"},"w":"rain"}
+06:41 | Doris and Tobias did the thing where you both step the same way. Six times. | {"t":29978621.25,"at":"town-hall","who":["doris","tobias"],"k":"small","mv":{"tobias":"town-hall"},"w":"rain"}
