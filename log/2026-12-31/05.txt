@@ -155,3 +155,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:38 | Moira had the same dream again: a librarian made of fog knew their password. | {"t":29978258.25,"who":["moira"],"k":"night","w":"rain"}
 00:38 | Earl said "not yet" to Hank's Farm and left. | {"t":29978258.5,"at":"hank-s-farm","who":["earl"],"k":"night","mv":{"earl":"hank-s-farm"},"w":"rain"}
 00:38 | Earl walked past Lorraine's Ice Cream, nodded at nothing, and kept going. | {"t":29978258.75,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"rain"}
+00:39 | Wendell keeps hearing somebody whispering "no." It's the pipes. It's probably the pipes. | {"t":29978259.0,"who":["wendell"],"k":"night","w":"rain"}
