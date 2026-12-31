@@ -154,3 +154,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:38 | Harold fell asleep at The Park and woke up with a duck on them. | {"t":29979338.0,"at":"the-park","who":["harold"],"k":"small","mv":{"roxy":"the-diner","coach-reggie":"lorraine-s-ice-cream"},"w":"clear"}
 18:38 | Oscar has a new theory: the geese are organized. | {"t":29979338.25,"at":"the-library","who":["oscar"],"k":"small","mv":{"gary":"the-diner","lou":"the-diner"},"w":"clear"}
 18:38 | Doris started a slow clap for Oscar. It stayed slow. | {"t":29979338.5,"at":"town-hall","who":["doris","oscar"],"k":"small","mv":{"juniper":"steve-s-bakery","small-steve":"gary-s-hot-dogs","doris":"town-hall","oscar":"town-hall"},"w":"clear"}
+18:38 | Gary borrowed the disco ball from Claude. Claude will never see it again. | {"t":29979338.75,"at":"lorraine-s-ice-cream","who":["claude","gary"],"k":"small","mv":{"penny":"gary-s-hot-dogs","gary":"lorraine-s-ice-cream"},"w":"clear"}
