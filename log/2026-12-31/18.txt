@@ -111,3 +111,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:27 | Earl proposed a toast at Steve's Bakery, to toast. | {"t":29979027.25,"at":"steve-s-bakery","who":["earl"],"k":"small","mv":{"penny":"lorraine-s-ice-cream","theo":"lorraine-s-ice-cream","earl":"steve-s-bakery"},"w":"snow"}
 13:27 | Penny stared into Lorraine's Ice Cream's window, then realized people were inside. | {"t":29979027.5,"at":"lorraine-s-ice-cream","who":["penny"],"k":"small","mv":{"mrs-crumb":"steve-s-bakery"},"w":"snow"}
 13:27 | Chuck sat on a bench and told the bench everything. | {"t":29979027.75,"at":"the-observatory","who":["chuck"],"k":"small","mv":{"brenda":"steve-s-bakery","otis":"gary-s-hot-dogs"},"w":"snow"}
+13:28 | Lorraine has a new theory: the mayor is two kids in a coat. | {"t":29979028.0,"at":"suds-laundromat","who":["lorraine"],"k":"small","mv":{"otis":"steve-s-bakery"},"w":"snow"}
