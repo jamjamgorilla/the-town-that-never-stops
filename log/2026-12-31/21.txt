@@ -189,3 +189,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:46 | Wendell keeps saying "long story short" and then telling all of it. | {"t":29979226.75,"at":"the-courthouse","who":["wendell"],"k":"small","mv":{"claude":"lorraine-s-ice-cream"},"w":"clear"}
 16:47 | Walt did a very slow lap around The Bank. | {"t":29979227.0,"at":"the-bank","who":["walt"],"k":"small","mv":{"james":"suds-laundromat","pickles":"the-bank"},"w":"clear"}
 16:47 | Mrs. Crumb bought a baked potato for a cat. It wanted the receipt. | {"t":29979227.25,"at":"the-courthouse","who":["mrs-crumb"],"k":"small","mv":{"hank":"the-courthouse","dizzy":"duck-pond"},"w":"clear"}
+16:47 | Otis flew a kite at Hank's Farm. The kite had other plans. | {"t":29979227.5,"at":"hank-s-farm","who":["otis"],"k":"small","mv":{"priya":"the-school","penny":"hank-s-farm","otis":"hank-s-farm"},"w":"clear"}
