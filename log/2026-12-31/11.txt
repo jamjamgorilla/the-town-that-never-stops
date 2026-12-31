@@ -98,3 +98,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:24 | Lou left the framed photo of soup at The Park, ran back, and hugged it. | {"t":29978604.0,"at":"the-park","who":["lou"],"k":"small","mv":{"lou":"the-park"},"w":"rain"}
 06:24 | Claude found a map, followed it, and ended up at The Fire Station again. | {"t":29978604.25,"at":"the-fire-station","who":["claude"],"k":"small","mv":{"fern":"elm-house","claude":"the-fire-station"},"w":"rain"}
 06:24 | Ferris gave a long speech about being somebody who builds very small bridges. | {"t":29978604.5,"at":"the-bank","who":["ferris"],"k":"small","mv":{"claude":"willow-house","ferris":"the-bank"},"w":"rain"}
+06:24 | Lorraine asked Beatrix for help. Beatrix said "it looked lonely." | {"t":29978604.75,"at":"the-courthouse","who":["beatrix","lorraine"],"k":"small","mv":{"agnes":"walnut-house","beatrix":"the-courthouse","lorraine":"the-courthouse"},"w":"rain"}
