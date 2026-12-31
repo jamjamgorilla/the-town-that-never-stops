@@ -43,3 +43,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:10 | Oscar wrote a strongly worded letter to a chicken. | {"t":29978410.25,"at":"train-station","who":["oscar"],"k":"small","mv":{"theo":"elm-house","oscar":"train-station"},"w":"rain"}
 03:10 | Earl returned a library book through the mail slot at Hank's Farm. It isn't the library. | {"t":29978410.5,"at":"hank-s-farm","who":["earl"],"k":"night","mv":{"earl":"hank-s-farm"},"w":"rain"}
 03:10 | Bucky sat up, said "every door is a maybe", and went back to sleep. | {"t":29978410.75,"who":["bucky"],"k":"night","mv":{"oscar":"pine-house"},"w":"rain"}
+03:11 | James put on one sock, thought about it, and went back to bed like that. | {"t":29978411.0,"who":["james"],"k":"night","w":"rain"}
