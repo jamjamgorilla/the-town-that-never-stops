@@ -104,3 +104,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:25 | Roxy heard distant accordion music outside and decided it was none of their business. | {"t":29978485.5,"who":["roxy"],"k":"night","w":"rain"}
 04:25 | Gary put on one sock, thought about it, and went back to bed like that. | {"t":29978485.75,"who":["gary"],"k":"night","w":"rain"}
 04:26 | All the birds on the roof of Train Station moved over by one. | {"t":29978486.0,"at":"train-station","k":"night","w":"rain"}
+04:26 | Nurse Kim set nine alarms and turned off all of them in advance. | {"t":29978486.25,"who":["nurse-kim"],"k":"night","w":"rain"}
