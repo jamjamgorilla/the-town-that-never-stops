@@ -34,3 +34,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:08 | Moira is lying completely still and being brave about it. | {"t":29978228.0,"who":["moira"],"k":"night","w":"rain"}
 00:08 | Juniper is asleep with one eye open. The other one is the problem. | {"t":29978228.25,"who":["juniper"],"k":"night","w":"rain"}
 00:08 | Earl counted the windows on The Observatory and got a different number than last night. | {"t":29978228.5,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"rain"}
+00:08 | Marge lost the blanket at some point tonight. The investigation is open. | {"t":29978228.75,"who":["marge"],"k":"night","w":"rain"}
