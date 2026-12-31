@@ -139,3 +139,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:34 | Delphine is wearing their shirt backwards. It's been hours. | {"t":29979034.25,"at":"lorraine-s-ice-cream","who":["delphine"],"k":"small","mv":{"delphine":"lorraine-s-ice-cream","bucky":"gary-s-hot-dogs"},"w":"snow"}
 13:34 | Theo guessed Doris's age and had to leave Lorraine's Ice Cream. | {"t":29979034.5,"at":"lorraine-s-ice-cream","who":["theo","doris"],"k":"small","mv":{"nurse-kim":"gary-s-hot-dogs","doris":"lorraine-s-ice-cream"},"w":"snow"}
 13:34 | Oscar is burying something at The Park and humming. | {"t":29979034.75,"at":"the-park","who":["oscar"],"k":"small","mv":{"oscar":"the-park","roxy":"lorraine-s-ice-cream"},"w":"snow"}
+13:35 | Small Steve yelled "I'm fine" from very far away. | {"t":29979035.0,"at":"steve-s-bakery","who":["small-steve"],"k":"small","mv":{"claude":"steve-s-bakery","lou":"lorraine-s-ice-cream"},"w":"snow"}
