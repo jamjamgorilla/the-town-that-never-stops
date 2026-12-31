@@ -169,3 +169,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:41 | Earl is carrying a ladder away from The Observatory. They arrived without one. | {"t":29978441.75,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"rain"}
 03:42 | Fern dreamed that Moira was a turtle. Nothing else was different. | {"t":29978442.0,"who":["fern"],"k":"night","w":"rain"}
 03:42 | Claude wrote down a dream. In the morning it'll just say "one single grape." | {"t":29978442.25,"who":["claude"],"k":"night","mv":{"dizzy":"maple-house"},"w":"rain"}
+03:42 | Small Steve remembered Gary's birthday. It was in the spring. | {"t":29978442.5,"who":["small-steve"],"k":"night","w":"rain"}
