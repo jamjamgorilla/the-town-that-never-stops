@@ -236,3 +236,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:58 | Otis and Tobias waved at each other from their windows and will never bring it up. | {"t":29978458.5,"who":["otis"],"k":"night","w":"rain"}
 03:58 | A frog tried the door at Train Station. Then the window. Then it knocked. | {"t":29978458.75,"at":"train-station","k":"night","w":"rain"}
 03:59 | Pickles is looking out the window at a chicken. The chicken is looking in. | {"t":29978459.0,"who":["pickles"],"k":"night","mv":{"claude":"willow-house"},"w":"rain"}
+03:59 | Harold got up for water and stepped on something. The town heard about it. | {"t":29978459.25,"who":["harold"],"k":"night","w":"rain"}
