@@ -54,3 +54,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:13 | Big Steve got lost inside The Library. It is one room. | {"t":29978893.0,"at":"the-library","who":["big-steve"],"k":"small","mv":{"tobias":"steve-s-bakery","big-steve":"the-library"},"w":"fog"}
 11:13 | Walt has decided to only walk in straight lines today. | {"t":29978893.25,"at":"hank-s-farm","who":["walt"],"k":"small","mv":{"rocco":"the-school","small-steve":"steve-s-bakery","walt":"hank-s-farm"},"w":"fog"}
 11:13 | Dizzy is still practicing the trumpet at The Bank. | {"t":29978893.5,"at":"the-bank","k":"trumpet","fx":"music","mv":{"delphine":"the-school","otis":"duck-pond"},"w":"fog"}
+11:13 | Roxy filled out a form at The Bank about losing a form. | {"t":29978893.75,"at":"the-bank","who":["roxy"],"k":"small","mv":{"lou":"gary-s-hot-dogs","walt":"the-fire-station","roxy":"the-bank"},"w":"fog"}
