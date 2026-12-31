@@ -199,3 +199,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:49 | Mrs. Crumb dreamed about Pickles. In the dream, Pickles gave them a parade. | {"t":29978389.25,"who":["mrs-crumb"],"k":"night","w":"rain"}
 02:49 | Walt is asleep with one eye open. The other one is the problem. | {"t":29978389.5,"who":["walt"],"k":"night","w":"rain"}
 02:49 | Ferris tried sleeping on the other side of the bed. It's a different country over there. | {"t":29978389.75,"who":["ferris"],"k":"night","w":"rain"}
+02:50 | Dizzy whispered "the moon owes me money" to the ceiling. The ceiling has heard it before. | {"t":29978390.0,"who":["dizzy"],"k":"night","w":"rain"}
