@@ -97,3 +97,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:23 | James asked Town Hall for the wifi password and got a life story. | {"t":29979143.75,"at":"town-hall","who":["james"],"k":"small","mv":{"james":"town-hall","agnes":"train-station"},"w":"clear"}
 15:24 | Lorraine asked Town Hall if it does birthdays. It does not matter what Town Hall is. | {"t":29979144.0,"at":"town-hall","who":["lorraine"],"k":"small","mv":{"claude":"hank-s-farm","pickles":"the-school"},"w":"clear"}
 15:24 | Lorraine polished the suspicious briefcase again. It's the third time today. | {"t":29979144.25,"at":"town-hall","who":["lorraine"],"k":"small","mv":{"doris":"hank-s-farm","james":"duck-pond"},"w":"clear"}
+15:24 | James told Brenda "we need to talk", then forgot about what. | {"t":29979144.5,"at":"duck-pond","who":["james","brenda"],"k":"small","mv":{"officer-dan":"suds-laundromat","stan":"steve-s-bakery"},"w":"clear"}
