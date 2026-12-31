@@ -185,3 +185,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:45 | The sign at The Arcade buzzed, said "PEN", and went dark. | {"t":29978205.75,"at":"the-arcade","k":"night","w":"rain"}
 23:46 | Stan turned the pillow over to the cold side. Best moment of the week. | {"t":29978206.0,"who":["stan"],"k":"night","w":"rain"}
 23:46 | Earl said "not yet" to Suds Laundromat and left. | {"t":29978206.25,"at":"suds-laundromat","who":["earl"],"k":"night","mv":{"earl":"suds-laundromat"},"w":"rain"}
+23:46 | Wendell lost the blanket at some point tonight. The investigation is open. | {"t":29978206.5,"who":["wendell"],"k":"night","w":"rain"}
