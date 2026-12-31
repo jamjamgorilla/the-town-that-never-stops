@@ -69,3 +69,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:16 | Otis yelled "I'm fine" from very far away. | {"t":29978596.75,"at":"mo-s-garage","who":["otis"],"k":"small","mv":{"ferris":"walnut-house","otis":"mo-s-garage"},"w":"rain"}
 06:17 | Otis is trying to return gas station sushi without a receipt. | {"t":29978597.0,"at":"hank-s-farm","who":["otis"],"k":"small","mv":{"otis":"hank-s-farm"},"w":"rain"}
 06:17 | Earl waved at Brenda. Brenda was waving at somebody else. | {"t":29978597.25,"at":"hank-s-farm","who":["earl","brenda"],"k":"small","mv":{"brenda":"hank-s-farm"},"w":"rain"}
+06:17 | Tobias told Wendell the story of how one bench was two countries. Wendell was there. | {"t":29978597.5,"at":"the-arcade","who":["tobias","wendell"],"k":"small","mv":{"tobias":"the-arcade","wendell":"the-arcade"},"w":"rain"}
