@@ -14,3 +14,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:03 | A turtle walked down the middle of the road like it owns The Library. | {"t":29978463.0,"at":"the-library","k":"night","w":"rain"}
 04:03 | Moira put on one sock, thought about it, and went back to bed like that. | {"t":29978463.25,"who":["moira"],"k":"night","w":"rain"}
 04:03 | Harold can't sleep and has sorted every sock by how betrayed it looks. | {"t":29978463.5,"who":["harold"],"k":"night","w":"rain"}
+04:03 | Fog rolled in around Train Station, stayed a bit, and left without buying anything. | {"t":29978463.75,"at":"train-station","k":"night","w":"rain"}
