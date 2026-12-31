@@ -86,3 +86,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:21 | A pigeon looked at the moon for a long time. | {"t":29978241.0,"at":"spruce-house","k":"night","w":"rain"}
 00:21 | Small Steve dreamed that Pickles was a crow. Nothing else was different. | {"t":29978241.25,"who":["small-steve"],"k":"night","w":"rain"}
 00:21 | A bus nobody has a schedule for stopped at The School. No one got off. | {"t":29978241.5,"at":"the-school","k":"night","w":"rain"}
+00:21 | Earl is carrying a ladder away from Gary's Hot Dogs. They arrived without one. | {"t":29978241.75,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"rain"}
