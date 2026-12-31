@@ -64,3 +64,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:15 | Penny moved a chair at The Fire Station one inch. Much better. | {"t":29978595.5,"at":"the-fire-station","who":["penny"],"k":"small","mv":{"penny":"the-fire-station"},"w":"rain"}
 06:15 | Rocco has decided to only walk in straight lines today. | {"t":29978595.75,"at":"steve-s-bakery","who":["rocco"],"k":"small","mv":{"rocco":"steve-s-bakery"},"w":"rain"}
 06:16 | Hank lost the pool noodle somewhere near Gary's Hot Dogs. | {"t":29978596.0,"at":"gary-s-hot-dogs","who":["hank"],"k":"small","mv":{"hank":"gary-s-hot-dogs"},"w":"rain"}
+06:16 | Earl is burying something at Hank's Farm and humming. | {"t":29978596.25,"at":"hank-s-farm","who":["earl"],"k":"small","mv":{"delphine":"hazel-house","earl":"hank-s-farm"},"w":"rain"}
