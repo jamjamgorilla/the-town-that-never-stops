@@ -220,3 +220,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:54 | Gladys got recognized as "the one who is a wrestling champion" and signed a napkin. | {"t":29979234.5,"at":"the-arcade","who":["gladys"],"k":"small","mv":{"pickles":"steve-s-bakery","wendell":"town-hall"},"w":"clear"}
 16:54 | Moira made a sandcastle at The Hospital. There's no sand there. | {"t":29979234.75,"at":"the-hospital","who":["moira"],"k":"small","mv":{"brenda":"gary-s-hot-dogs","big-steve":"town-hall"},"w":"clear"}
 16:55 | Chuck and Otis sat at The Courthouse and said nothing. It was nice. | {"t":29979235.0,"at":"the-courthouse","who":["chuck","otis"],"k":"small","fx":"heart","mv":{"doris":"the-hospital","otis":"the-courthouse"},"w":"clear"}
+16:55 | Gary is whispering to a parking meter. | {"t":29979235.25,"at":"duck-pond","who":["gary"],"k":"small","mv":{"priya":"duck-pond","marge":"hank-s-farm"},"w":"clear"}
