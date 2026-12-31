@@ -77,3 +77,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","willow
 21:37 | Priya is wearing two hats in case one gets tired. | {"t":29978077.5,"at":"the-arcade","who":["priya"],"k":"small","mv":{"wendell":"maple-house","doris":"the-observatory"},"w":"snow"}
 21:38 | Mo had a picnic alone at Hank's Farm. A possum made it two. | {"t":29978078.0,"at":"hank-s-farm","who":["mo"],"k":"small","mv":{"nurse-kim":"hazel-house","walt":"hazel-house","mo":"hank-s-farm"},"w":"snow"}
 21:38 | Priya made Earl promise not to tell. Earl told The Arcade. | {"t":29978078.5,"at":"the-arcade","who":["priya","earl"],"k":"small","mv":{"penny":"the-arcade","wendell":"the-arcade","earl":"the-arcade"},"w":"snow"}
+21:39 | Wendell is burying something at The Park and humming. | {"t":29978079.0,"at":"the-park","who":["wendell"],"k":"small","mv":{"agnes":"hank-s-farm","delphine":"maple-house","wendell":"the-park"},"w":"snow"}
