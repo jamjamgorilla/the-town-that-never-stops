@@ -17,3 +17,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:03 | Juniper is teaching Otis yoga. Otis is already better at it. | {"t":29978883.75,"at":"the-hospital","who":["juniper","otis"],"k":"small","mv":{"mrs-crumb":"the-bank","priya":"train-station","otis":"the-hospital"},"w":"fog"}
 11:04 | Wendell asked The Park for the wifi password and got a life story. | {"t":29978884.0,"at":"the-park","who":["wendell"],"k":"small","mv":{"small-steve":"the-courthouse","doris":"the-bank"},"w":"fog"}
 11:04 | Gladys and Doris are having a contest to see who cares less. Both are losing. | {"t":29978884.25,"at":"duck-pond","who":["gladys","doris"],"k":"small","mv":{"harold":"duck-pond","oscar":"the-park","gladys":"duck-pond","doris":"duck-pond"},"w":"fog"}
+11:04 | Earl gave directions to Hank's Farm. They were for a different town. | {"t":29978884.5,"at":"hank-s-farm","who":["earl"],"k":"small","mv":{"fern":"town-hall"},"w":"fog"}
