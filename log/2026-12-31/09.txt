@@ -114,3 +114,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:28 | A leaf blew all the way from The Park to somewhere better. | {"t":29978488.0,"at":"the-park","k":"night","w":"rain"}
 04:28 | Big Steve looked at The Hospital for a while and felt unwell. | {"t":29978488.25,"at":"the-hospital","who":["big-steve"],"k":"small","mv":{"big-steve":"the-hospital"},"w":"rain"}
 04:28 | One clap came from under Gary's Hot Dogs. | {"t":29978488.5,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
+04:28 | Big Steve rolled over and is now fully off the bed. | {"t":29978488.75,"who":["big-steve"],"k":"night","w":"rain"}
