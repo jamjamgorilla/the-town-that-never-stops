@@ -19,3 +19,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:04 | Coach Reggie practiced juggling at The Courthouse until somebody asked them to stop. | {"t":29978344.25,"at":"the-courthouse","who":["coach-reggie"],"k":"small","w":"rain"}
 02:04 | The clock at The Courthouse struck thirteen. Everyone let it. | {"t":29978344.5,"at":"the-courthouse","k":"night","w":"rain"}
 02:04 | Lou opened the curtains, saw a possum, and closed the curtains. | {"t":29978344.75,"who":["lou"],"k":"night","w":"rain"}
+02:05 | Mo parked across three spaces. Mo does not have a car. | {"t":29978345.0,"at":"train-station","who":["mo"],"k":"small","w":"rain"}
