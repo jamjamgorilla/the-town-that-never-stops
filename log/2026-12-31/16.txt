@@ -205,3 +205,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:50 | Coach Reggie set a record at The Observatory. Nobody was keeping records. | {"t":29978930.75,"at":"the-observatory","who":["coach-reggie"],"k":"small","mv":{"harold":"lorraine-s-ice-cream","hank":"the-park","coach-reggie":"the-observatory"},"w":"fog"}
 11:51 | Roxy waved at Wendell. Wendell was waving at somebody else. | {"t":29978931.0,"at":"the-fire-station","who":["roxy","wendell"],"k":"small","mv":{"priya":"the-bank","wendell":"the-fire-station"},"w":"fog"}
 11:51 | Linda pressed every button at The Hospital. | {"t":29978931.25,"at":"the-hospital","who":["linda"],"k":"small","mv":{"rocco":"gary-s-hot-dogs","harold":"the-bank"},"w":"fog"}
+11:51 | Harold ordered gas station sushi at Steve's Bakery and sent it back for being "too loud." | {"t":29978931.5,"at":"steve-s-bakery","who":["harold"],"k":"small","mv":{"harold":"steve-s-bakery","theo":"the-bank"},"w":"fog"}
