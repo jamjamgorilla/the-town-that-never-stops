@@ -51,3 +51,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:16 | Coach Reggie challenged Harold to a walk-off. Neither of them knows what that is. | {"t":29978116.25,"at":"lorraine-s-ice-cream","who":["coach-reggie","harold"],"k":"small","mv":{"harold":"lorraine-s-ice-cream"},"w":"snow"}
 22:16 | Oscar and Officer Dan raced to Duck Pond. A goat beat both. | {"t":29978116.5,"at":"duck-pond","who":["oscar","officer-dan"],"k":"small","mv":{"oscar":"duck-pond","officer-dan":"duck-pond"},"w":"snow"}
 22:16 | Chuck and Gary argued about whether seven pancakes counts as a meal. | {"t":29978116.75,"at":"suds-laundromat","who":["chuck","gary"],"k":"small","mv":{"chuck":"suds-laundromat","gary":"suds-laundromat"},"w":"snow"}
+22:17 | Roxy got recognized as "the one who runs the lost and found" and signed a napkin. | {"t":29978117.0,"at":"the-school","who":["roxy"],"k":"small","mv":{"agnes":"walnut-house","roxy":"the-school"},"w":"rain"}
