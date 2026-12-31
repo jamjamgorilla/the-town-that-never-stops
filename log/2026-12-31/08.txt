@@ -41,3 +41,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:09 | Two turtles had a meeting outside Gary's Hot Dogs. | {"t":29978409.75,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
 03:10 | A goat got into the trash behind Train Station. It has a system. | {"t":29978410.0,"at":"train-station","k":"night","w":"rain"}
 03:10 | Oscar wrote a strongly worded letter to a chicken. | {"t":29978410.25,"at":"train-station","who":["oscar"],"k":"small","mv":{"theo":"elm-house","oscar":"train-station"},"w":"rain"}
+03:10 | Earl returned a library book through the mail slot at Hank's Farm. It isn't the library. | {"t":29978410.5,"at":"hank-s-farm","who":["earl"],"k":"night","mv":{"earl":"hank-s-farm"},"w":"rain"}
