@@ -32,3 +32,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","ga
 19:15 | Lou fixed a wobbly table at The Arcade with a hot dog with no bun. | {"t":29977935.0,"at":"the-arcade","who":["lou"],"k":"small","mv":{"penny":"steve-s-bakery","lou":"the-arcade"},"w":"snow"}
 19:15 | Penny feels betrayed and won't say why. | {"t":29977935.5,"at":"steve-s-bakery","who":["penny"],"k":"small","mv":{"oscar":"the-arcade","bucky":"the-arcade"},"w":"snow"}
 19:16 | Lou is wearing their shirt backwards. It's been hours. | {"t":29977936.0,"at":"the-arcade","who":["lou"],"k":"small","mv":{"big-steve":"lorraine-s-ice-cream","small-steve":"pine-house"},"w":"snow"}
+19:16 | Theo took the long way to Suds Laundromat and is proud of it. | {"t":29977936.5,"at":"suds-laundromat","who":["theo"],"k":"small","mv":{"rocco":"elm-house","priya":"spruce-house","theo":"suds-laundromat"},"w":"snow"}
