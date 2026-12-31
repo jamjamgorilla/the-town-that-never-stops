@@ -106,3 +106,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:26 | Delphine dreamed about a second town. It had the same people but better parking. | {"t":29978366.0,"who":["delphine"],"k":"night","w":"rain"}
 02:26 | The stars came out over The Courthouse. One of them left early. | {"t":29978366.25,"at":"the-courthouse","k":"night","w":"rain"}
 02:26 | Delphine is eating a mystery sandwich over the sink so it doesn't count. | {"t":29978366.5,"who":["delphine"],"k":"night","w":"rain"}
+02:26 | James opened the curtains, saw a squirrel, and closed the curtains. | {"t":29978366.75,"who":["james"],"k":"night","w":"rain"}
