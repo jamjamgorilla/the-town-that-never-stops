@@ -11,3 +11,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:02 | Agnes described Nurse Kim as "has seen too much." Nurse Kim is thinking about it. | {"t":29978882.25,"at":"the-arcade","who":["nurse-kim","agnes"],"k":"small","mv":{"walt":"gary-s-hot-dogs","wendell":"the-park","nurse-kim":"the-arcade","agnes":"the-arcade"},"w":"fog"}
 11:02 | Dizzy is practicing the trumpet at The Bank. | {"t":29978882.5,"at":"the-bank","k":"trumpet","fx":"music","mv":{"fern":"hank-s-farm","agnes":"mo-s-garage"},"w":"fog"}
 11:02 | Tobias found a trophy that says 2nd in a bush near The Arcade and kept it. | {"t":29978882.75,"at":"the-arcade","who":["tobias"],"k":"small","mv":{"priya":"gary-s-hot-dogs","tobias":"the-arcade"},"w":"fog"}
+11:03 | Walt came to Gary's Hot Dogs dressed for a different event. | {"t":29978883.0,"at":"gary-s-hot-dogs","who":["walt"],"k":"small","mv":{"fern":"the-school","claude":"steve-s-bakery"},"w":"fog"}
