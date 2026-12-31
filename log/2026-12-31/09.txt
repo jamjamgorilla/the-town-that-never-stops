@@ -5,3 +5,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:00 | Juniper opened the curtains, saw a cat, and closed the curtains. | {"t":29978460.75,"who":["juniper"],"k":"night","w":"rain"}
 04:01 | Somebody left the door at Mo's Garage open. The goose is inside. | {"t":29978461.0,"at":"mo-s-garage","k":"night","w":"rain"}
 04:01 | Earl set nine alarms and turned off all of them in advance. | {"t":29978461.25,"who":["earl"],"k":"night","w":"rain"}
+04:01 | Claude dreamed they were calm. Woke up important. | {"t":29978461.5,"who":["claude"],"k":"night","w":"rain"}
