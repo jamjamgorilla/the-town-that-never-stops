@@ -162,3 +162,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:40 | Fern laughed out loud in their sleep. Theo would like to know why. | {"t":29978200.0,"who":["fern"],"k":"night","w":"rain"}
 23:40 | Fern started one chapter four chapters ago. | {"t":29978200.25,"who":["fern"],"k":"night","w":"rain"}
 23:40 | Pickles had a nightmare about beatboxing. There was a judge. | {"t":29978200.5,"who":["pickles"],"k":"night","w":"rain"}
+23:40 | Beatrix bought Small Steve nachos. Small Steve cried a little. | {"t":29978200.75,"at":"suds-laundromat","who":["beatrix","small-steve"],"k":"small","fx":"heart","mv":{"small-steve":"suds-laundromat"},"w":"rain"}
