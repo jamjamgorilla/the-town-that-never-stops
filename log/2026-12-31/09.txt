@@ -178,3 +178,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:44 | The wind moved a chair outside The Fire Station. It looks better there. | {"t":29978504.0,"at":"the-fire-station","k":"night","w":"rain"}
 04:44 | The streetlight by Town Hall went pink for a second, then acted normal. | {"t":29978504.25,"at":"town-hall","k":"night","w":"rain"}
 04:44 | Earl is standing very still next to Lorraine's Ice Cream. A goat is copying him. | {"t":29978504.5,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"rain"}
+04:44 | Earl waved up at the roof of The Hospital. Something waved back. | {"t":29978504.75,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"rain"}
