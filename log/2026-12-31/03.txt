@@ -57,3 +57,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:17 | Officer Dan asked Delphine "do I look brave to you?" and Delphine said yes. | {"t":29978117.75,"at":"duck-pond","who":["officer-dan","delphine"],"k":"small","mv":{"rocco":"hazel-house","delphine":"duck-pond"},"w":"rain"}
 22:18 | Beatrix held a tiny funeral for a burrito the size of a boot. | {"t":29978118.0,"at":"the-fire-station","who":["beatrix"],"k":"small","mv":{"chuck":"spruce-house"},"w":"rain"}
 22:18 | Tobias finished Walt's sentence. It was the wrong sentence. | {"t":29978118.25,"at":"town-hall","who":["tobias","walt"],"k":"small","mv":{"tobias":"town-hall","walt":"town-hall"},"w":"rain"}
+22:18 | Stan got into a staring contest with a turtle. The turtle won. | {"t":29978118.5,"at":"the-school","who":["stan"],"k":"small","w":"rain"}
