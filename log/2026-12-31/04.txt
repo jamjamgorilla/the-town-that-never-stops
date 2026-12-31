@@ -124,3 +124,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:30 | Fern checked if the door was locked. It was. It still is. Checking again. | {"t":29978190.5,"who":["fern"],"k":"night","w":"rain"}
 23:30 | Wendell is looking out the window at a cat. The cat is looking in. | {"t":29978190.75,"who":["wendell"],"k":"night","w":"rain"}
 23:31 | Dizzy asked for one single grape "but make it sad." Steve's Bakery knew exactly what that meant. | {"t":29978191.0,"at":"steve-s-bakery","who":["dizzy"],"k":"small","mv":{"dizzy":"steve-s-bakery"},"w":"rain"}
+23:31 | The stars came out over The Arcade. One of them left early. | {"t":29978191.25,"at":"the-arcade","k":"night","w":"rain"}
