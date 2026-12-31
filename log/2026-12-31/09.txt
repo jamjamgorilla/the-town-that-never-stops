@@ -65,3 +65,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:15 | Rocco tried sleeping on the other side of the bed. It's a different country over there. | {"t":29978475.75,"who":["rocco"],"k":"night","w":"rain"}
 04:16 | Brenda whispered "bees have meetings" to the ceiling. The ceiling has heard it before. | {"t":29978476.0,"who":["brenda"],"k":"night","w":"rain"}
 04:16 | Earl swept the path to Duck Pond and then walked on the grass. | {"t":29978476.25,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"rain"}
+04:16 | A shopping cart rolled past Suds Laundromat on its own. | {"t":29978476.5,"at":"suds-laundromat","k":"night","w":"rain"}
