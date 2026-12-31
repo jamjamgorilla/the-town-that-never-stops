@@ -134,3 +134,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:37 | Delphine said "you too" when nobody had said anything. | {"t":29978137.0,"at":"the-bank","who":["delphine"],"k":"small","mv":{"chuck":"spruce-house","mrs-crumb":"birch-house","delphine":"the-bank"},"w":"rain"}
 22:37 | Doris bowed after sitting down at Steve's Bakery. | {"t":29978137.25,"at":"steve-s-bakery","who":["doris"],"k":"small","mv":{"priya":"elm-house","doris":"steve-s-bakery"},"w":"rain"}
 22:37 | James is walking toast on a leash. Nobody has said anything yet. | {"t":29978137.5,"at":"lorraine-s-ice-cream","who":["james"],"k":"small","w":"rain"}
+22:37 | Earl fell asleep at Hank's Farm and woke up with a goose on them. | {"t":29978137.75,"at":"hank-s-farm","who":["earl"],"k":"small","mv":{"tobias":"elm-house","earl":"hank-s-farm"},"w":"rain"}
