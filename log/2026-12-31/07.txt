@@ -72,3 +72,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:17 | Delphine woke up, said "The Library" very clearly, and has no memory of it. | {"t":29978357.5,"who":["delphine"],"k":"night","w":"rain"}
 02:17 | Two goats had a meeting outside The Courthouse. | {"t":29978357.75,"at":"the-courthouse","k":"night","w":"rain"}
 02:18 | Coach Reggie texted Beatrix "you up?" by mistake. Beatrix was up. | {"t":29978358.0,"who":["coach-reggie"],"k":"night","w":"rain"}
+02:18 | Ferris is having a dream where a horse in a suit runs The Arcade. | {"t":29978358.25,"who":["ferris"],"k":"night","w":"rain"}
