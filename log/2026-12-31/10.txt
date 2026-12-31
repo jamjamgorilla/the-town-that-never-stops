@@ -223,3 +223,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:55 | Earl paid a duck in cash. | {"t":29978575.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 05:55 | James dreamed about toast. It dreamed back. | {"t":29978575.5,"who":["james"],"k":"night","w":"rain"}
 05:55 | The sign at Hank's Farm buzzed, said "PEN", and went dark. | {"t":29978575.75,"at":"hank-s-farm","k":"night","w":"rain"}
+05:56 | A car drove up to The Bank slowly, changed its mind, and drove back. | {"t":29978576.0,"at":"the-bank","k":"night","w":"rain"}
