@@ -229,3 +229,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:56 | Bucky got banned from The Arcade, apologized, and got un-banned. | {"t":29978636.75,"at":"the-arcade","who":["bucky"],"k":"small","mv":{"bucky":"the-arcade"},"w":"rain"}
 06:57 | Dizzy lost a thumb war against themselves. | {"t":29978637.0,"at":"the-hospital","who":["dizzy"],"k":"small","mv":{"penny":"spruce-house","dizzy":"the-hospital"},"w":"rain"}
 06:57 | Officer Dan asked Suds Laundromat if they had this in blue. It was a wall. | {"t":29978637.25,"at":"suds-laundromat","who":["officer-dan"],"k":"small","mv":{"officer-dan":"suds-laundromat"},"w":"rain"}
+06:57 | Small Steve jumped in a puddle. The puddle was deeper than expected. | {"t":29978637.5,"at":"the-arcade","who":["small-steve"],"k":"small","mv":{"small-steve":"the-arcade"},"w":"rain"}
