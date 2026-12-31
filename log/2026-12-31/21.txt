@@ -63,3 +63,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:15 | Rocco rang the little bell at The Bank and ran. | {"t":29979195.25,"at":"the-bank","who":["rocco"],"k":"small","mv":{"lou":"duck-pond","officer-dan":"the-bank","rocco":"the-bank"},"w":"clear"}
 16:15 | Linda held the door at The Park for eleven people and is now stuck there. | {"t":29979195.5,"at":"the-park","who":["linda"],"k":"small","mv":{"james":"gary-s-hot-dogs","linda":"the-park"},"w":"clear"}
 16:15 | Marge took the long way to The Park and is proud of it. | {"t":29979195.75,"at":"the-park","who":["marge"],"k":"small","mv":{"delphine":"the-bank","doris":"gary-s-hot-dogs"},"w":"clear"}
+16:16 | Mo caught Harold talking to a seagull about them. | {"t":29979196.0,"at":"the-courthouse","who":["harold","mo"],"k":"small","mv":{"dizzy":"gary-s-hot-dogs","theo":"town-hall","mo":"the-courthouse"},"w":"clear"}
