@@ -185,3 +185,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:45 | Harold is lying completely still and being calm about it. | {"t":29978385.75,"who":["harold"],"k":"night","w":"rain"}
 02:46 | Hank sat up, said "if it squeaks, it's working", and went back to sleep. | {"t":29978386.0,"who":["hank"],"k":"night","w":"rain"}
 02:46 | Officer Dan is looking out the window at a squirrel. The squirrel is looking in. | {"t":29978386.25,"who":["officer-dan"],"k":"night","w":"rain"}
+02:46 | The sign at The Park buzzed, said "PEN", and went dark. | {"t":29978386.5,"at":"the-park","k":"night","mv":{"wendell":"maple-house"},"w":"rain"}
