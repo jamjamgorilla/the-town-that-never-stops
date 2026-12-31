@@ -13,3 +13,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:02 | The phone at Town Hall rang eleven times. On the twelfth, it stopped itself. | {"t":29978282.75,"at":"town-hall","k":"night","w":"rain"}
 01:03 | Earl lost the blanket at some point tonight. The investigation is open. | {"t":29978283.0,"who":["earl"],"k":"night","w":"rain"}
 01:03 | Dizzy is awake thinking about something they said in 2009. | {"t":29978283.25,"who":["dizzy"],"k":"night","w":"rain"}
+01:03 | Rocco can't sleep and has sorted every sock by how hopeful it looks. | {"t":29978283.5,"who":["rocco"],"k":"night","w":"rain"}
