@@ -195,3 +195,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:48 | Tobias had a nightmare about knitting. There was a judge. | {"t":29978508.25,"who":["tobias"],"k":"night","w":"rain"}
 04:48 | The vending machine near The Fire Station hummed a song. | {"t":29978508.5,"at":"the-fire-station","k":"night","w":"rain"}
 04:48 | Brenda dreamed about egg salad. It dreamed back. | {"t":29978508.75,"who":["brenda"],"k":"night","w":"rain"}
+04:49 | Mo fell asleep with the TV on. The TV is watching Mo now. | {"t":29978509.0,"who":["mo"],"k":"night","w":"rain"}
