@@ -215,3 +215,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:53 | Juniper talked in their sleep. It was mostly the word "soup." | {"t":29978213.25,"who":["juniper"],"k":"night","w":"rain"}
 23:53 | Lou rolled over and is now fully off the bed. | {"t":29978213.5,"who":["lou"],"k":"night","w":"rain"}
 23:53 | Gary opened the curtains, saw a chicken, and closed the curtains. | {"t":29978213.75,"who":["gary"],"k":"night","w":"rain"}
+23:54 | Marge checked if the door was locked. It was. It still is. Checking again. | {"t":29978214.0,"who":["marge"],"k":"night","w":"rain"}
