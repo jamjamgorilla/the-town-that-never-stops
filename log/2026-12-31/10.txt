@@ -163,3 +163,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:40 | Gary called Mrs. Crumb about cold pizza. It couldn't wait. | {"t":29978560.25,"who":["gary"],"k":"night","mv":{"fern":"elm-house"},"w":"rain"}
 05:40 | Nurse Kim dreamed that Penny was a frog. Nothing else was different. | {"t":29978560.5,"who":["nurse-kim"],"k":"night","w":"rain"}
 05:40 | Earl is lying completely still and being hopeful about it. | {"t":29978560.75,"who":["earl"],"k":"night","w":"rain"}
+05:41 | Somebody whispering "no" came from under Steve's Bakery. | {"t":29978561.0,"at":"steve-s-bakery","k":"night","w":"rain"}
