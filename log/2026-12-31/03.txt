@@ -49,3 +49,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:15 | Marge gave the beanbag to Moira. Moira said "oh" for a long time. | {"t":29978115.75,"at":"the-arcade","who":["marge","moira"],"k":"small","fx":"heart","mv":{"small-steve":"maple-house","moira":"the-arcade"},"w":"snow"}
 22:16 | Tobias got a phone call and just listened. For an hour. | {"t":29978116.0,"at":"the-observatory","who":["tobias"],"k":"small","mv":{"tobias":"the-observatory"},"w":"snow"}
 22:16 | Coach Reggie challenged Harold to a walk-off. Neither of them knows what that is. | {"t":29978116.25,"at":"lorraine-s-ice-cream","who":["coach-reggie","harold"],"k":"small","mv":{"harold":"lorraine-s-ice-cream"},"w":"snow"}
+22:16 | Oscar and Officer Dan raced to Duck Pond. A goat beat both. | {"t":29978116.5,"at":"duck-pond","who":["oscar","officer-dan"],"k":"small","mv":{"oscar":"duck-pond","officer-dan":"duck-pond"},"w":"snow"}
