@@ -134,3 +134,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:33 | Nurse Kim remembered Chuck's birthday. It was in the spring. | {"t":29978193.0,"who":["nurse-kim"],"k":"night","w":"rain"}
 23:33 | Juniper dreamed that Wendell was a raccoon. Nothing else was different. | {"t":29978193.25,"who":["juniper"],"k":"night","w":"rain"}
 23:33 | The phone at Mo's Garage rang eleven times. On the twelfth, it stopped itself. | {"t":29978193.5,"at":"mo-s-garage","k":"night","w":"rain"}
+23:33 | Harold looked up "can a squirrel hold a grudge" and is reading page nine. | {"t":29978193.75,"who":["harold"],"k":"night","w":"rain"}
