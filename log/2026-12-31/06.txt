@@ -181,3 +181,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:44 | A car drove up to The Hospital slowly, changed its mind, and drove back. | {"t":29978324.75,"at":"the-hospital","k":"night","w":"rain"}
 01:45 | Wendell talked in their sleep. It was mostly the word "soup." | {"t":29978325.0,"who":["wendell"],"k":"night","mv":{"walt":"pine-house"},"w":"rain"}
 01:45 | Bucky woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29978325.25,"who":["bucky"],"k":"night","w":"rain"}
+01:45 | Chuck tried counting sheep and got a seagull. | {"t":29978325.5,"who":["chuck"],"k":"night","w":"rain"}
