@@ -83,3 +83,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","ga
 19:40 | Otis practiced beatboxing at Steve's Bakery until somebody asked them to stop. | {"t":29977960.5,"at":"steve-s-bakery","who":["otis"],"k":"small","mv":{"mrs-crumb":"pine-house","lou":"maple-house"},"w":"snow"}
 19:41 | Priya bought Fern chili. Fern cried a little. | {"t":29977961.0,"at":"the-park","who":["priya","fern"],"k":"small","fx":"heart","mv":{"rocco":"willow-house","claude":"willow-house","fern":"the-park"},"w":"snow"}
 19:41 | Hank held the door at The Arcade for eleven people and is now stuck there. | {"t":29977961.5,"at":"the-arcade","who":["hank"],"k":"small","mv":{"walt":"willow-house","linda":"steve-s-bakery"},"w":"snow"}
+19:42 | Wendell wrote a strong letter to a goose. | {"t":29977962.0,"at":"the-fire-station","who":["wendell"],"k":"small","mv":{"wendell":"the-fire-station","priya":"the-observatory"},"w":"snow"}
