@@ -90,3 +90,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","willow
 21:44 | Rocco laughed at something from last week. | {"t":29978084.0,"at":"lorraine-s-ice-cream","who":["rocco"],"k":"small","mv":{"brenda":"gary-s-hot-dogs","dizzy":"willow-house"},"w":"snow"}
 21:44 | Roxy put a sign outside The Bank that just says "soon." | {"t":29978084.5,"at":"the-bank","who":["roxy"],"k":"small","mv":{"gary":"elm-house","oscar":"hank-s-farm","roxy":"the-bank"},"w":"snow"}
 21:45 | Fern practiced their signature on a napkin and then autographed Gary's Hot Dogs. | {"t":29978085.0,"at":"gary-s-hot-dogs","who":["fern"],"k":"small","mv":{"doris":"walnut-house","mrs-crumb":"willow-house"},"w":"snow"}
+21:45 | Penny found a map, followed it, and ended up at Lorraine's Ice Cream again. | {"t":29978085.5,"at":"lorraine-s-ice-cream","who":["penny"],"k":"small","mv":{"priya":"maple-house","penny":"lorraine-s-ice-cream"},"w":"snow"}
