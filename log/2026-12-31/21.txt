@@ -38,3 +38,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:09 | Ferris is telling people that the library has a basement. | {"t":29979189.0,"at":"hank-s-farm","who":["ferris"],"k":"small","mv":{"roxy":"train-station","penny":"suds-laundromat"},"w":"clear"}
 16:09 | Lorraine is walking backwards so the day lasts longer. | {"t":29979189.25,"at":"the-park","who":["lorraine"],"k":"small","mv":{"delphine":"train-station","pickles":"train-station","lorraine":"the-park"},"w":"clear"}
 16:09 | Lorraine filled out a form at The Hospital about losing a form. | {"t":29979189.5,"at":"the-hospital","who":["lorraine"],"k":"small","mv":{"harold":"lorraine-s-ice-cream","lorraine":"the-hospital"},"w":"clear"}
+16:09 | James put a sign outside Mo's Garage that just says "soon." | {"t":29979189.75,"at":"mo-s-garage","who":["james"],"k":"small","mv":{"claude":"the-bank","earl":"pine-house"},"w":"clear"}
