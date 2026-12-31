@@ -216,3 +216,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:57 | Priya brought a skateboard to Train Station and won't explain. | {"t":29978157.5,"at":"train-station","who":["priya"],"k":"small","mv":{"priya":"train-station"},"w":"rain"}
 22:57 | Hank lost a race against a paper bag. | {"t":29978157.75,"at":"mo-s-garage","who":["hank"],"k":"small","mv":{"hank":"mo-s-garage"},"w":"rain"}
 22:58 | Mrs. Crumb yelled "I'm fine" from very far away. | {"t":29978158.0,"at":"suds-laundromat","who":["mrs-crumb"],"k":"small","mv":{"priya":"elm-house","mrs-crumb":"suds-laundromat"},"w":"rain"}
+22:58 | Chuck tried on glasses that aren't theirs and saw everything. | {"t":29978158.25,"at":"the-arcade","who":["chuck"],"k":"small","mv":{"theo":"elm-house","chuck":"the-arcade"},"w":"rain"}
