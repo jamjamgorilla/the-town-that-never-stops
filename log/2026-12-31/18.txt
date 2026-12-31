@@ -31,3 +31,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:07 | Theo ate spaghetti standing up. | {"t":29979007.25,"at":"gary-s-hot-dogs","who":["theo"],"k":"small","mv":{"gary":"lorraine-s-ice-cream"},"w":"fog"}
 13:07 | Juniper finished Brenda's sentence. It was the wrong sentence. | {"t":29979007.5,"at":"lorraine-s-ice-cream","who":["juniper","brenda"],"k":"small","mv":{"nurse-kim":"gary-s-hot-dogs","walt":"lorraine-s-ice-cream"},"w":"fog"}
 13:07 | Bucky beat Marge at rock paper scissors, nine to nothing. | {"t":29979007.75,"at":"the-library","who":["bucky","marge"],"k":"small","mv":{"harold":"lorraine-s-ice-cream","marge":"the-library"},"w":"fog"}
+13:08 | Roxy held a tiny funeral for toast. | {"t":29979008.0,"at":"the-library","who":["roxy"],"k":"small","mv":{"dizzy":"steve-s-bakery","gary":"gary-s-hot-dogs","roxy":"the-library"},"w":"fog"}

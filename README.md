@@ -5,16 +5,16 @@ A little town that runs by itself, even when nobody's looking. **Every single th
 **[Watch the town](https://jamjamgorilla.github.io/the-town-that-never-stops/)**, or just scroll through the [commits](https://github.com/jamjamgorilla/the-town-that-never-stops/commits/main). They read like a diary.
 
 <!-- now -->
-**6,080** things have happened so far. **42** people, **28** places. Mayor: **James**.
+**7,876** things have happened so far. **42** people, **28** places. Mayor: **James**.
 
 ### Latest big news
 
-- **Dec 30, 02:56 PM** Beatrix is running against Mayor James. The slogan is "Why Not."
-- **Dec 30, 05:26 PM** The goose left The Arcade without a word. Theo is taking it hard.
-- **Dec 30, 05:28 PM** Roxy yelled hello into the hole. The hole said it was busy.
-- **Dec 30, 05:53 PM** Oscar moved into town. Oscar plumber. So far: cries easily.
 - **Dec 30, 06:59 PM** Delphine and Claude signed a peace treaty on a napkin. The bench is one bench again.
 - **Dec 30, 07:09 PM** Train Station is open! Walt cut the ribbon with a framed photo of soup.
+- **Dec 31, 06:00 AM** The hole closed up. Roxy left flowers.
+- **Dec 31, 07:10 AM** The frog broke the record. Harold and Pickles carried it around on their shoulders.
+- **Dec 31, 07:29 AM** The town has run out of lemons. Both stands are now selling a hot dog with no bun.
+- **Dec 31, 11:59 AM** Dizzy used the thirty bucks to buy a louder trumpet.
 <!-- now -->
 
 ## How it works
