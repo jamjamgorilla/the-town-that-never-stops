@@ -212,3 +212,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 09:52 | Earl got banned from The Library, apologized, and got un-banned. | {"t":29978812.5,"at":"the-library","who":["earl"],"k":"small","mv":{"otis":"town-hall","delphine":"steve-s-bakery","earl":"the-library"},"w":"clouds"}
 09:52 | Gary filled out a form at The Bank about losing a form. | {"t":29978812.75,"at":"the-bank","who":["gary"],"k":"small","mv":{"moira":"duck-pond","gary":"the-bank"},"w":"clouds"}
 09:53 | Agnes is burying something at The Park and humming. | {"t":29978813.0,"at":"the-park","who":["agnes"],"k":"small","mv":{"moira":"the-fire-station","brenda":"steve-s-bakery","agnes":"the-park"},"w":"clouds"}
+09:53 | James tried to haggle at Suds Laundromat and somehow paid more. | {"t":29978813.25,"at":"suds-laundromat","who":["james"],"k":"small","mv":{"claude":"duck-pond","fern":"the-park","james":"suds-laundromat"},"w":"clouds"}
