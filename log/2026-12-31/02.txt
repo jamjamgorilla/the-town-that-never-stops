@@ -31,3 +31,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","willow
 21:14 | Pickles came to Duck Pond dressed for a different event. | {"t":29978054.5,"at":"duck-pond","who":["pickles"],"k":"small","mv":{"chuck":"maple-house"},"w":"snow"}
 21:15 | Linda gave Stan a nickname. Stan hates it. | {"t":29978055.0,"at":"hank-s-farm","who":["linda","stan"],"k":"small","mv":{"linda":"hank-s-farm","rocco":"gary-s-hot-dogs","stan":"hank-s-farm"},"w":"snow"}
 21:15 | Chuck finished Ferris's sentence. It was the wrong sentence. | {"t":29978055.5,"at":"town-hall","who":["chuck","ferris"],"k":"small","mv":{"small-steve":"birch-house","dizzy":"birch-house","chuck":"town-hall","ferris":"town-hall"},"w":"snow"}
+21:16 | Walt asked to speak to whoever is in charge at Town Hall. It was them. | {"t":29978056.0,"at":"town-hall","who":["walt"],"k":"small","mv":{"delphine":"walnut-house","walt":"town-hall"},"w":"snow"}
