@@ -229,3 +229,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:56 | Hank tried counting sheep and got a stray dog. | {"t":29978456.75,"who":["hank"],"k":"night","w":"rain"}
 03:57 | Dizzy fell asleep with the TV on. The TV is watching Dizzy now. | {"t":29978457.0,"who":["dizzy"],"k":"night","w":"rain"}
 03:57 | Lorraine is lying completely still and being hungry about it. | {"t":29978457.25,"who":["lorraine"],"k":"night","w":"rain"}
+03:57 | Lou had a nightmare about pottery. There was a judge. | {"t":29978457.5,"who":["lou"],"k":"night","w":"rain"}
