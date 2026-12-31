@@ -175,3 +175,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:43 | Laughing, then coughing came from The School. Then nothing. | {"t":29978503.25,"at":"the-school","k":"night","w":"rain"}
 04:43 | Hank is having a dream where the inventor of stairs runs The School. | {"t":29978503.5,"who":["hank"],"k":"night","w":"rain"}
 04:43 | Otis opened the curtains, saw a raccoon, and closed the curtains. | {"t":29978503.75,"who":["otis"],"k":"night","w":"rain"}
+04:44 | The wind moved a chair outside The Fire Station. It looks better there. | {"t":29978504.0,"at":"the-fire-station","k":"night","w":"rain"}
