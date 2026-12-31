@@ -122,3 +122,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:34 | Oscar and Claude carried a couch past The School. Neither of them owns a couch. | {"t":29978134.0,"at":"the-school","who":["oscar","claude"],"k":"small","mv":{"oscar":"the-school","claude":"the-school"},"w":"rain"}
 22:34 | Dizzy came to Train Station dressed for a different event. | {"t":29978134.25,"at":"train-station","who":["dizzy"],"k":"small","mv":{"dizzy":"train-station"},"w":"rain"}
 22:34 | Lou put a sign outside Suds Laundromat that just says "soon." | {"t":29978134.5,"at":"suds-laundromat","who":["lou"],"k":"small","mv":{"lou":"suds-laundromat"},"w":"rain"}
+22:34 | Claude bought Lou one single grape. Lou cried a little. | {"t":29978134.75,"at":"the-school","who":["claude","lou"],"k":"small","fx":"heart","mv":{"lou":"the-school","oscar":"pine-house","linda":"cedar-house"},"w":"rain"}
