@@ -178,3 +178,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:44 | Claude sat up, said "all ladders go down too", and went back to sleep. | {"t":29978264.0,"who":["claude"],"k":"night","w":"rain"}
 00:44 | James checked if the door was locked. It was. It still is. Checking again. | {"t":29978264.25,"who":["james"],"k":"night","w":"rain"}
 00:44 | Fog rolled in around The Hospital, stayed a bit, and left without buying anything. | {"t":29978264.5,"at":"the-hospital","k":"night","w":"rain"}
+00:44 | The clock at The Library struck thirteen. Everyone let it. | {"t":29978264.75,"at":"the-library","k":"night","w":"rain"}
