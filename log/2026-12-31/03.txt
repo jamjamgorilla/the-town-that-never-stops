@@ -203,3 +203,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:54 | Bucky borrowed a pen from The Bank three years ago and brought it back today. | {"t":29978154.25,"at":"the-bank","who":["bucky"],"k":"small","mv":{"bucky":"the-bank"},"w":"rain"}
 22:54 | Theo spelled Oscar's name wrong on purpose. | {"t":29978154.5,"at":"duck-pond","who":["theo","oscar"],"k":"small","mv":{"theo":"duck-pond","oscar":"duck-pond"},"w":"rain"}
 22:54 | Walt applauded a frog for crossing the road. | {"t":29978154.75,"at":"train-station","who":["walt"],"k":"small","mv":{"walt":"train-station"},"w":"rain"}
+22:55 | Theo fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29978155.0,"at":"duck-pond","who":["theo"],"k":"small","w":"rain"}
