@@ -147,3 +147,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:36 | A honk came from under Steve's Bakery. | {"t":29978436.25,"at":"steve-s-bakery","k":"night","w":"rain"}
 03:36 | Otis is sleepwalking near The Library. Very polite about it. | {"t":29978436.5,"at":"the-library","who":["otis"],"k":"night","mv":{"otis":"the-library"},"w":"rain"}
 03:36 | Small Steve dreamed of winning the lottery and spending it all on leftover cake. | {"t":29978436.75,"who":["small-steve"],"k":"night","w":"rain"}
+03:37 | Earl ate a mystery sandwich on a bench and checked the time every ten seconds. | {"t":29978437.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
