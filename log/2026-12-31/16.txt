@@ -90,3 +90,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:22 | Gladys tried on glasses that aren't theirs and saw everything. | {"t":29978902.0,"at":"duck-pond","who":["gladys"],"k":"small","mv":{"gary":"hank-s-farm","fern":"suds-laundromat"},"w":"fog"}
 11:22 | Marge finished Agnes's sentence. It was the wrong sentence. | {"t":29978902.25,"at":"the-arcade","who":["marge","agnes"],"k":"small","mv":{"priya":"the-park","agnes":"the-arcade"},"w":"fog"}
 11:22 | Lou is walking backwards so the day lasts longer. | {"t":29978902.5,"at":"the-library","who":["lou"],"k":"small","mv":{"otis":"gary-s-hot-dogs","linda":"duck-pond","lou":"the-library"},"w":"fog"}
+11:22 | Coach Reggie raced a squirrel up a tree at Hank's Farm and is still up there. | {"t":29978902.75,"at":"hank-s-farm","who":["coach-reggie"],"k":"small","mv":{"coach-reggie":"hank-s-farm"},"w":"fog"}
