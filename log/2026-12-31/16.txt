@@ -69,3 +69,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:16 | Coach Reggie pressed every button at The Park. | {"t":29978896.75,"at":"the-park","who":["coach-reggie"],"k":"small","mv":{"roxy":"the-hospital","coach-reggie":"the-park"},"w":"fog"}
 11:17 | Coach Reggie asked Gary's Hot Dogs for a menu and read it like a novel. | {"t":29978897.0,"at":"gary-s-hot-dogs","who":["coach-reggie"],"k":"small","mv":{"priya":"lorraine-s-ice-cream","juniper":"duck-pond","coach-reggie":"gary-s-hot-dogs"},"w":"fog"}
 11:17 | Tobias named the inflatable dolphin Princess. | {"t":29978897.25,"at":"gary-s-hot-dogs","who":["tobias"],"k":"small","mv":{"chuck":"duck-pond","tobias":"gary-s-hot-dogs"},"w":"fog"}
+11:17 | Small Steve opened an umbrella indoors at Mo's Garage. Everybody left. | {"t":29978897.5,"at":"mo-s-garage","who":["small-steve"],"k":"small","mv":{"coach-reggie":"lorraine-s-ice-cream","pickles":"the-park"},"w":"fog"}
