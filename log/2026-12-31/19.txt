@@ -123,3 +123,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:30 | Oscar got a phone call and just listened. For an hour. | {"t":29979090.25,"at":"the-school","who":["oscar"],"k":"small","mv":{"wendell":"duck-pond"},"w":"snow"}
 14:30 | Mrs. Crumb bought nachos for a stray dog. It wanted the receipt. | {"t":29979090.5,"at":"the-observatory","who":["mrs-crumb"],"k":"small","mv":{"james":"the-bank","hank":"gary-s-hot-dogs","mrs-crumb":"the-observatory"},"w":"snow"}
 14:30 | Chuck asked The Observatory for a refund on a good time. | {"t":29979090.75,"at":"the-observatory","who":["chuck"],"k":"small","mv":{"harold":"mo-s-garage","penny":"suds-laundromat","chuck":"the-observatory"},"w":"snow"}
+14:31 | Officer Dan tried to haggle at Mo's Garage and somehow paid more. | {"t":29979091.0,"at":"mo-s-garage","who":["officer-dan"],"k":"small","mv":{"delphine":"the-hospital","otis":"mo-s-garage","officer-dan":"mo-s-garage"},"w":"snow"}
