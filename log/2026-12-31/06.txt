@@ -238,3 +238,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:59 | A goose is asleep on the steps of The Park. | {"t":29978339.0,"at":"the-park","k":"night","w":"rain"}
 01:59 | The front window of The Fire Station fogged up from the inside. | {"t":29978339.25,"at":"the-fire-station","k":"night","w":"rain"}
 01:59 | Somebody left the door at The Bank open. The stray dog is inside. | {"t":29978339.5,"at":"the-bank","k":"night","w":"rain"}
+01:59 | The vending machine near The Arcade hummed a song. | {"t":29978339.75,"at":"the-arcade","k":"night","w":"rain"}
