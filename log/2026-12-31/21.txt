@@ -3,3 +3,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:00 | Officer Dan wrote a strongly worded letter to a cat. | {"t":29979180.25,"at":"the-library","who":["officer-dan"],"k":"small","mv":{"stan":"the-hospital","marge":"the-park","officer-dan":"the-library"},"w":"clear"}
 16:00 | Officer Dan borrowed the suspicious briefcase from Lorraine. Lorraine will never see it again. | {"t":29979180.5,"at":"the-school","who":["lorraine","officer-dan"],"k":"small","mv":{"roxy":"town-hall","penny":"hank-s-farm","officer-dan":"the-school"},"w":"clear"}
 16:00 | Beatrix is wearing two hats in case one gets tired. | {"t":29979180.75,"at":"the-hospital","who":["beatrix"],"k":"small","mv":{"wendell":"hank-s-farm"},"w":"clear"}
+16:01 | Roxy stood in the wrong line at The School for forty minutes. | {"t":29979181.0,"at":"the-school","who":["roxy"],"k":"small","mv":{"officer-dan":"duck-pond","wendell":"the-fire-station","roxy":"the-school"},"w":"clear"}
