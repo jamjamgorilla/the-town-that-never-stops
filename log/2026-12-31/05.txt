@@ -29,3 +29,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:06 | Marge had a nightmare about lifting medium weights. There was a judge. | {"t":29978226.75,"who":["marge"],"k":"night","w":"rain"}
 00:07 | Gladys is practicing knitting in the dark. The neighbors know. | {"t":29978227.0,"who":["gladys"],"k":"night","w":"rain"}
 00:07 | A possum and Earl looked at each other for a while. Earl went first. | {"t":29978227.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"rocco":"hazel-house","earl":"pine-house"},"w":"rain"}
+00:07 | Earl waved up at the roof of The Arcade. Something waved back. | {"t":29978227.5,"at":"the-arcade","who":["earl"],"k":"night","mv":{"earl":"the-arcade"},"w":"rain"}
