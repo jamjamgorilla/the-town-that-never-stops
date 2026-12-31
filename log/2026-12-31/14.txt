@@ -104,3 +104,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 09:25 | Penny and Otis high fived and missed. They are both pretending it was planned. | {"t":29978785.5,"at":"town-hall","who":["penny","otis"],"k":"small","mv":{"chuck":"lorraine-s-ice-cream","priya":"hank-s-farm","otis":"town-hall"},"w":"clouds"}
 09:25 | Bucky drew a picture of Otis. Otis asked why there's a tail. | {"t":29978785.75,"at":"gary-s-hot-dogs","who":["bucky","otis"],"k":"small","mv":{"hank":"town-hall","otis":"gary-s-hot-dogs"},"w":"clouds"}
 09:26 | Walt flew a kite at The Park. The kite had other plans. | {"t":29978786.0,"at":"the-park","who":["walt"],"k":"small","mv":{"lou":"town-hall","walt":"the-park"},"w":"clouds"}
+09:26 | Lou gave a long speech about being somebody who runs the arcade. | {"t":29978786.25,"at":"the-school","who":["lou"],"k":"small","mv":{"dizzy":"lorraine-s-ice-cream","pickles":"steve-s-bakery","lou":"the-school"},"w":"clouds"}
