@@ -179,3 +179,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:44 | Walt borrowed ten bucks from Claude and said the word "tomorrow." | {"t":29979344.25,"at":"lorraine-s-ice-cream","who":["walt","claude"],"k":"small","mv":{"brenda":"lorraine-s-ice-cream","lou":"gary-s-hot-dogs"},"w":"clear"}
 18:44 | Delphine is telling people that the pond is deeper than it looks. | {"t":29979344.5,"at":"gary-s-hot-dogs","who":["delphine"],"k":"small","mv":{"juniper":"steve-s-bakery","walt":"the-diner"},"w":"clear"}
 18:44 | Agnes asked Steve's Bakery for a menu and read it like a novel. | {"t":29979344.75,"at":"steve-s-bakery","who":["agnes"],"k":"small","mv":{"marge":"lorraine-s-ice-cream","agnes":"steve-s-bakery"},"w":"clear"}
+18:45 | Tobias caught a boot at Duck Pond. It fits. | {"t":29979345.0,"at":"duck-pond","who":["tobias"],"k":"small","mv":{"fern":"the-diner","brenda":"gary-s-hot-dogs"},"w":"clear"}
