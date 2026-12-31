@@ -7,3 +7,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:01 | Stan described Mo as "also fixes things that aren't broken." Mo is thinking about it. | {"t":29979001.25,"at":"mo-s-garage","who":["mo","stan"],"k":"small","mv":{"priya":"lorraine-s-ice-cream","theo":"lorraine-s-ice-cream","stan":"mo-s-garage"},"w":"fog"}
 13:01 | Harold proposed a toast at Gary's Hot Dogs, to toast. | {"t":29979001.5,"at":"gary-s-hot-dogs","who":["harold"],"k":"small","mv":{"harold":"gary-s-hot-dogs"},"w":"fog"}
 13:01 | Earl got a splinter from a handshake. | {"t":29979001.75,"at":"suds-laundromat","who":["earl"],"k":"small","mv":{"chuck":"steve-s-bakery"},"w":"fog"}
+13:02 | Big Steve bought Fern a bun with no hot dog. Fern cried a little. | {"t":29979002.0,"at":"the-arcade","who":["big-steve","fern"],"k":"small","fx":"heart","mv":{"linda":"gary-s-hot-dogs","mrs-crumb":"lorraine-s-ice-cream","big-steve":"the-arcade","fern":"the-arcade"},"w":"fog"}
