@@ -228,3 +228,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:56 | Earl returned a library book through the mail slot at The Bank. It isn't the library. | {"t":29978576.5,"at":"the-bank","who":["earl"],"k":"night","mv":{"earl":"the-bank"},"w":"rain"}
 05:56 | Lou started one chapter four chapters ago. | {"t":29978576.75,"who":["lou"],"k":"night","w":"rain"}
 05:57 | Juniper is awake thinking about something they said in 2009. | {"t":29978577.0,"who":["juniper"],"k":"night","w":"rain"}
+05:57 | Earl said "not yet" to The Fire Station and left. | {"t":29978577.25,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"rain"}
