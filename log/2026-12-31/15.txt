@@ -8,3 +8,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 10:01 | Nurse Kim found a dollar outside The Bank and bragged about it. | {"t":29978821.5,"at":"the-bank","who":["nurse-kim"],"k":"small","mv":{"otis":"train-station","walt":"the-fire-station","nurse-kim":"the-bank"},"w":"clouds"}
 10:01 | Linda whistled the same four notes for half an hour. | {"t":29978821.75,"at":"the-courthouse","who":["linda"],"k":"small","mv":{"roxy":"the-park","chuck":"gary-s-hot-dogs"},"w":"clouds"}
 10:02 | Lorraine flew a kite at The Park. The kite had other plans. | {"t":29978822.0,"at":"the-park","who":["lorraine"],"k":"small","mv":{"claude":"mo-s-garage","hank":"the-hospital","lorraine":"the-park"},"w":"clouds"}
+10:02 | Rocco is still talking about the time the mayor did an impression of a road. | {"t":29978822.25,"at":"the-bank","who":["rocco"],"k":"small","mv":{"claude":"the-bank","fern":"the-bank"},"w":"clouds"}
