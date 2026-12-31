@@ -93,3 +93,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:22 | Nurse Kim is teaching Walt puppetry. Walt is already better at it. | {"t":29979082.75,"at":"mo-s-garage","who":["nurse-kim","walt"],"k":"small","mv":{"hank":"town-hall","priya":"the-school","walt":"mo-s-garage"},"w":"snow"}
 14:23 | Lou and Rocco did the thing where you both step the same way. Six times. | {"t":29979083.0,"at":"the-courthouse","who":["lou","rocco"],"k":"small","mv":{"oscar":"hank-s-farm","bucky":"duck-pond","rocco":"the-courthouse"},"w":"snow"}
 14:23 | Pickles and Gladys both think they invented a corn dog. | {"t":29979083.25,"at":"steve-s-bakery","who":["pickles","gladys"],"k":"small","mv":{"fern":"lorraine-s-ice-cream","walt":"hank-s-farm","gladys":"steve-s-bakery"},"w":"snow"}
+14:23 | Penny lost a race against a paper bag. | {"t":29979083.5,"at":"steve-s-bakery","who":["penny"],"k":"small","mv":{"gary":"duck-pond","james":"gary-s-hot-dogs"},"w":"snow"}
