@@ -46,3 +46,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:11 | Earl returned a library book through the mail slot at Steve's Bakery. It isn't the library. | {"t":29978291.0,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"rain"}
 01:11 | The vending machine near The Library hummed a song. | {"t":29978291.25,"at":"the-library","k":"night","w":"rain"}
 01:11 | Earl said "not yet" to Town Hall and left. | {"t":29978291.5,"at":"town-hall","who":["earl"],"k":"night","mv":{"earl":"town-hall"},"w":"rain"}
+01:11 | Officer Dan and Pickles are both awake and don't know it. | {"t":29978291.75,"who":["officer-dan"],"k":"night","w":"rain"}
