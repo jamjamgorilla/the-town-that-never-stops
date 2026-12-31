@@ -232,3 +232,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:57 | Small Steve jumped in a puddle. The puddle was deeper than expected. | {"t":29978637.5,"at":"the-arcade","who":["small-steve"],"k":"small","mv":{"small-steve":"the-arcade"},"w":"rain"}
 06:57 | Oscar told Bucky the story of how the mayor did an impression of a road. Bucky was there. | {"t":29978637.75,"at":"the-courthouse","who":["oscar","bucky"],"k":"small","mv":{"bucky":"the-courthouse","oscar":"the-courthouse"},"w":"rain"}
 06:58 | Marge tried to pay at The Hospital with a really good story. | {"t":29978638.0,"at":"the-hospital","who":["marge"],"k":"small","mv":{"oscar":"pine-house","marge":"the-hospital"},"w":"rain"}
+06:58 | Penny borrowed the beanbag from Big Steve. Big Steve will never see it again. | {"t":29978638.25,"at":"the-arcade","who":["big-steve","penny"],"k":"small","mv":{"big-steve":"the-arcade","penny":"the-arcade"},"w":"rain"}
