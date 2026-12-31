@@ -70,3 +70,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:17 | Lorraine spelled Gladys's name wrong on purpose. | {"t":29979017.0,"at":"suds-laundromat","who":["lorraine","gladys"],"k":"small","mv":{"linda":"gary-s-hot-dogs","lorraine":"suds-laundromat","gladys":"suds-laundromat"},"w":"fog"}
 13:17 | Pickles started learning knitting. It is not going well. | {"t":29979017.25,"at":"lorraine-s-ice-cream","who":["pickles"],"k":"small","mv":{"bucky":"steve-s-bakery","linda":"lorraine-s-ice-cream"},"w":"fog"}
 13:17 | Bucky held the door at Steve's Bakery for eleven people and is now stuck there. | {"t":29979017.5,"at":"steve-s-bakery","who":["bucky"],"k":"small","mv":{"agnes":"lorraine-s-ice-cream"},"w":"fog"}
+13:17 | Marge fell in at Duck Pond and said it was on purpose. | {"t":29979017.75,"at":"duck-pond","who":["marge"],"k":"small","mv":{"mrs-crumb":"steve-s-bakery","marge":"duck-pond"},"w":"fog"}
