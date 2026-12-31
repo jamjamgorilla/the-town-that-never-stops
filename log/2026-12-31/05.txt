@@ -166,3 +166,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:41 | James woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29978261.0,"who":["james"],"k":"night","w":"rain"}
 00:41 | Roxy gave directions to Steve's Bakery. They were for a different town. | {"t":29978261.25,"at":"steve-s-bakery","who":["roxy"],"k":"small","w":"rain"}
 00:41 | Marge and Oscar waved at each other from their windows and will never bring it up. | {"t":29978261.5,"who":["marge"],"k":"night","w":"rain"}
+00:41 | Earl returned a library book through the mail slot at The Fire Station. It isn't the library. | {"t":29978261.75,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"rain"}
