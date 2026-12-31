@@ -182,3 +182,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:45 | Tobias caught a boot at Duck Pond. It fits. | {"t":29979345.0,"at":"duck-pond","who":["tobias"],"k":"small","mv":{"fern":"the-diner","brenda":"gary-s-hot-dogs"},"w":"clear"}
 18:45 | Nurse Kim came to Town Hall dressed for a different event. | {"t":29979345.25,"at":"town-hall","who":["nurse-kim"],"k":"small","mv":{"walt":"lorraine-s-ice-cream","earl":"pine-house","nurse-kim":"town-hall"},"w":"clear"}
 18:45 | Nurse Kim is walking backwards so the day lasts longer. | {"t":29979345.5,"at":"town-hall","who":["nurse-kim"],"k":"small","mv":{"dizzy":"lorraine-s-ice-cream","mrs-crumb":"steve-s-bakery"},"w":"clear"}
+18:45 | Moira raced a squirrel up a tree at The Park and is still up there. | {"t":29979345.75,"at":"the-park","who":["moira"],"k":"small","mv":{"stan":"gary-s-hot-dogs","wendell":"gary-s-hot-dogs","moira":"the-park"},"w":"clear"}
