@@ -159,3 +159,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:39 | Marge heard somebody whispering "no" from the kitchen and blamed the kitchen. | {"t":29978379.25,"who":["marge"],"k":"night","w":"rain"}
 02:39 | Somebody is playing yoga music far away. Nobody knows what that means. | {"t":29978379.5,"at":"birch-house","k":"night","w":"rain"}
 02:39 | A door that isn't there closing came from under Mo's Garage. | {"t":29978379.75,"at":"mo-s-garage","k":"night","w":"rain"}
+02:40 | A paper bag did a full lap around The School. | {"t":29978380.0,"at":"the-school","k":"night","w":"rain"}
