@@ -2,3 +2,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:00 | Penny tried to pet a goat that turned out to be a hat. | {"t":29979180.0,"at":"the-hospital","who":["penny"],"k":"small","mv":{"agnes":"suds-laundromat","linda":"the-courthouse","penny":"the-hospital"},"w":"clear"}
 16:00 | Officer Dan wrote a strongly worded letter to a cat. | {"t":29979180.25,"at":"the-library","who":["officer-dan"],"k":"small","mv":{"stan":"the-hospital","marge":"the-park","officer-dan":"the-library"},"w":"clear"}
 16:00 | Officer Dan borrowed the suspicious briefcase from Lorraine. Lorraine will never see it again. | {"t":29979180.5,"at":"the-school","who":["lorraine","officer-dan"],"k":"small","mv":{"roxy":"town-hall","penny":"hank-s-farm","officer-dan":"the-school"},"w":"clear"}
+16:00 | Beatrix is wearing two hats in case one gets tired. | {"t":29979180.75,"at":"the-hospital","who":["beatrix"],"k":"small","mv":{"wendell":"hank-s-farm"},"w":"clear"}
