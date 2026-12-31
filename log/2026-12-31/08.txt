@@ -87,3 +87,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:21 | A frog sat outside The Park until the light went off, then left like its shift was over. | {"t":29978421.25,"at":"the-park","k":"night","w":"rain"}
 03:21 | Earl wrote something down, looked at The School, and crossed it out. | {"t":29978421.5,"at":"the-school","who":["earl"],"k":"night","mv":{"earl":"the-school"},"w":"rain"}
 03:21 | James is practicing lifting medium weights in the dark. The neighbors know. | {"t":29978421.75,"who":["james"],"k":"night","w":"rain"}
+03:22 | James is snoring. Walt can hear it from across town. | {"t":29978422.0,"who":["james"],"k":"night","w":"rain"}
