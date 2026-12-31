@@ -109,3 +109,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:26 | Coach Reggie can't sleep and has sorted every sock by how damp it looks. | {"t":29978486.75,"who":["coach-reggie"],"k":"night","w":"rain"}
 04:27 | James fell asleep with the TV on. The TV is watching James now. | {"t":29978487.0,"who":["james"],"k":"night","w":"rain"}
 04:27 | Earl counted the windows on Town Hall and got a different number than last night. | {"t":29978487.25,"at":"town-hall","who":["earl"],"k":"night","mv":{"earl":"town-hall"},"w":"rain"}
+04:27 | Small Steve laughed out loud in their sleep. Claude would like to know why. | {"t":29978487.5,"who":["small-steve"],"k":"night","w":"rain"}
