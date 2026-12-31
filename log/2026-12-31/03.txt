@@ -202,3 +202,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:54 | Officer Dan gave Stan a nickname. Stan hates it. | {"t":29978154.0,"at":"the-fire-station","who":["officer-dan","stan"],"k":"small","mv":{"agnes":"walnut-house","stan":"the-fire-station"},"w":"rain"}
 22:54 | Bucky borrowed a pen from The Bank three years ago and brought it back today. | {"t":29978154.25,"at":"the-bank","who":["bucky"],"k":"small","mv":{"bucky":"the-bank"},"w":"rain"}
 22:54 | Theo spelled Oscar's name wrong on purpose. | {"t":29978154.5,"at":"duck-pond","who":["theo","oscar"],"k":"small","mv":{"theo":"duck-pond","oscar":"duck-pond"},"w":"rain"}
+22:54 | Walt applauded a frog for crossing the road. | {"t":29978154.75,"at":"train-station","who":["walt"],"k":"small","mv":{"walt":"train-station"},"w":"rain"}
