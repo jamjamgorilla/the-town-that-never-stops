@@ -149,3 +149,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:36 | A chicken is on the roof of The School. It got there somehow. | {"t":29978196.75,"at":"the-school","k":"night","w":"rain"}
 23:37 | Hank got up for water and stepped on something. The town heard about it. | {"t":29978197.0,"who":["hank"],"k":"night","mv":{"dizzy":"maple-house"},"w":"rain"}
 23:37 | Earl waved up at the roof of The Fire Station. Something waved back. | {"t":29978197.25,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"rain"}
+23:37 | Pickles told Fern a secret. Fern already told Pickles that one. | {"t":29978197.5,"at":"the-park","who":["pickles","fern"],"k":"small","mv":{"pickles":"the-park","fern":"the-park"},"w":"rain"}
