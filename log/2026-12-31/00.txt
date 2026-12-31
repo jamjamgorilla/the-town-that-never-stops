@@ -43,3 +43,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","ga
 19:20 | Nurse Kim has a new theory: the bank is out of pens. | {"t":29977940.5,"at":"the-park","who":["nurse-kim"],"k":"small","mv":{"fern":"cedar-house","big-steve":"spruce-house","nurse-kim":"the-park"},"w":"snow"}
 19:21 | Mo found a note that says "a chair is a bed for sitting." It's in their own handwriting. | {"t":29977941.0,"at":"the-observatory","who":["mo"],"k":"small","mv":{"penny":"maple-house","fern":"spruce-house","mo":"the-observatory"},"w":"snow"}
 19:21 | Fern got lost in The Fire Station, which has one room. | {"t":29977941.5,"at":"the-fire-station","who":["fern"],"k":"small","mv":{"mrs-crumb":"the-park","nurse-kim":"gary-s-hot-dogs","fern":"the-fire-station"},"w":"snow"}
+19:22 | Walt flew a kite at Hank's Farm. The kite had other plans. | {"t":29977942.0,"at":"hank-s-farm","who":["walt"],"k":"small","mv":{"wendell":"the-park","walt":"hank-s-farm"},"w":"snow"}
