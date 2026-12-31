@@ -191,3 +191,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:47 | The light at The Library flickered twice. Nobody was there to see it. | {"t":29978207.25,"at":"the-library","k":"night","w":"rain"}
 23:47 | Doris is winning an argument with Small Steve in the shower. | {"t":29978207.5,"who":["doris"],"k":"night","w":"rain"}
 23:47 | Pickles had the same dream again: the inventor of stairs gave them a parade. | {"t":29978207.75,"who":["pickles"],"k":"night","w":"rain"}
+23:48 | Somebody left the door at Gary's Hot Dogs open. The possum is inside. | {"t":29978208.0,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
