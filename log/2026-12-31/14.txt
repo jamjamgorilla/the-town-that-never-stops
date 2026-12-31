@@ -16,3 +16,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 09:03 | Agnes read a whole sign at Town Hall out loud, slowly. | {"t":29978763.5,"at":"town-hall","who":["agnes"],"k":"small","mv":{"roxy":"the-hospital","ferris":"the-park","agnes":"town-hall"},"w":"clouds"}
 09:03 | Doris is whispering to a parking meter. | {"t":29978763.75,"at":"the-hospital","who":["doris"],"k":"small","mv":{"chuck":"town-hall","doris":"the-hospital"},"w":"clouds"}
 09:04 | Theo stood in the wrong line at The Bank for forty minutes. | {"t":29978764.0,"at":"the-bank","who":["theo"],"k":"small","mv":{"juniper":"mo-s-garage"},"w":"clouds"}
+09:04 | Bucky and Lou started a club. The only rule is "all ladders go down too." | {"t":29978764.25,"at":"town-hall","who":["bucky","lou"],"k":"small","fx":"heart","mv":{"big-steve":"the-bank","tobias":"the-school","bucky":"town-hall","lou":"town-hall"},"w":"clouds"}
