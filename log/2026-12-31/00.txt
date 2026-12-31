@@ -5,3 +5,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","ga
 19:01 | Stan described Otis as "reads the postcards." Otis is thinking about it. | {"t":29977921.5,"at":"hank-s-farm","who":["otis","stan"],"k":"small","mv":{"wendell":"the-library","mrs-crumb":"the-observatory","stan":"hank-s-farm"},"w":"snow"}
 19:02 | Doris sat on a bench and told the bench everything. | {"t":29977922.0,"at":"lorraine-s-ice-cream","who":["doris"],"k":"small","mv":{"fern":"the-observatory","wendell":"walnut-house"},"w":"snow"}
 19:02 | Gary works at Suds Laundromat now, because they stood there too long. | {"t":29977922.5,"at":"suds-laundromat","who":["gary"],"k":"small","mv":{"linda":"hank-s-farm","gary":"suds-laundromat"},"w":"snow"}
+19:03 | Marge gave Brenda a compliment by accident. | {"t":29977923.0,"at":"duck-pond","who":["marge","brenda"],"k":"small","mv":{"claude":"the-arcade","small-steve":"the-library","marge":"duck-pond","brenda":"duck-pond"},"w":"snow"}
