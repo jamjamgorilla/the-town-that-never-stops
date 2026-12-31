@@ -10,3 +10,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 10:02 | Lorraine flew a kite at The Park. The kite had other plans. | {"t":29978822.0,"at":"the-park","who":["lorraine"],"k":"small","mv":{"claude":"mo-s-garage","hank":"the-hospital","lorraine":"the-park"},"w":"clouds"}
 10:02 | Rocco is still talking about the time the mayor did an impression of a road. | {"t":29978822.25,"at":"the-bank","who":["rocco"],"k":"small","mv":{"claude":"the-bank","fern":"the-bank"},"w":"clouds"}
 10:02 | Rocco held a tiny funeral for chili. | {"t":29978822.5,"at":"duck-pond","who":["rocco"],"k":"small","mv":{"oscar":"the-bank","rocco":"duck-pond"},"w":"clouds"}
+10:02 | Pickles and Gladys agreed to meet at Steve's Bakery and waited on opposite sides of it. | {"t":29978822.75,"at":"steve-s-bakery","who":["pickles","gladys"],"k":"small","mv":{"juniper":"the-school","wendell":"train-station","gladys":"steve-s-bakery"},"w":"clouds"}
