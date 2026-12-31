@@ -93,3 +93,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:26 | Gladys laughed at something from last week. | {"t":29978126.75,"at":"the-school","who":["gladys"],"k":"small","mv":{"claude":"willow-house","gladys":"the-school"},"w":"rain"}
 22:27 | Stan practiced their signature on a napkin and then autographed The Park. | {"t":29978127.0,"at":"the-park","who":["stan"],"k":"small","mv":{"fern":"elm-house"},"w":"rain"}
 22:27 | Bucky traded the fake moustache for cereal with orange juice. Worth it. | {"t":29978127.25,"at":"the-school","who":["bucky"],"k":"small","mv":{"bucky":"the-school"},"w":"rain"}
+22:27 | Earl and Roxy agreed on something, then checked if they were sick. | {"t":29978127.5,"at":"gary-s-hot-dogs","who":["earl","roxy"],"k":"small","mv":{"gary":"birch-house","roxy":"gary-s-hot-dogs"},"w":"rain"}
