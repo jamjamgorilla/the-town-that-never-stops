@@ -54,3 +54,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:13 | Marge ate cold pizza in the dark at 100 percent speed. | {"t":29978353.0,"who":["marge"],"k":"night","w":"rain"}
 02:13 | A shopping cart rolled past The School on its own. | {"t":29978353.25,"at":"the-school","k":"night","w":"rain"}
 02:13 | Earl returned a library book through the mail slot at Lorraine's Ice Cream. It isn't the library. | {"t":29978353.5,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"rain"}
+02:13 | Doris woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29978353.75,"who":["doris"],"k":"night","w":"rain"}
