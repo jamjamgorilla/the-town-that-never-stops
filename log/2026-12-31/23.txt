@@ -235,3 +235,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:58 | Lorraine ate cold pizza and said it tasted like a Wednesday. | {"t":29979358.25,"at":"gary-s-hot-dogs","who":["lorraine"],"k":"small","mv":{"nurse-kim":"the-diner"},"w":"clear"}
 18:58 | Officer Dan tried to haggle at Suds Laundromat and somehow paid more. | {"t":29979358.5,"at":"suds-laundromat","who":["officer-dan"],"k":"small","mv":{"pickles":"steve-s-bakery","officer-dan":"suds-laundromat"},"w":"clear"}
 18:58 | Juniper spelled Coach Reggie's name wrong on purpose. | {"t":29979358.75,"at":"suds-laundromat","who":["juniper","coach-reggie"],"k":"small","mv":{"ferris":"gary-s-hot-dogs","juniper":"suds-laundromat","coach-reggie":"suds-laundromat"},"w":"clear"}
+18:59 | Small Steve is wearing two hats in case one gets tired. | {"t":29979359.0,"at":"the-bank","who":["small-steve"],"k":"small","mv":{"stan":"gary-s-hot-dogs","officer-dan":"gary-s-hot-dogs"},"w":"clear"}
