@@ -97,3 +97,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:23 | Brenda turned the pillow over to the cold side. Best moment of the week. | {"t":29978483.75,"who":["brenda"],"k":"night","w":"rain"}
 04:24 | Oscar dreamed that Bucky was a turtle. Nothing else was different. | {"t":29978484.0,"who":["oscar"],"k":"night","w":"rain"}
 04:24 | Pickles dreamed that forty identical dogs taught them to fly, badly. | {"t":29978484.25,"who":["pickles"],"k":"night","w":"rain"}
+04:24 | A splash came from the roof of Train Station, then a pause, then an apology. | {"t":29978484.5,"at":"train-station","k":"night","w":"rain"}
