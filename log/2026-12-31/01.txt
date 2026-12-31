@@ -107,3 +107,4 @@ start | {"people":{"gary":["Gary","walnut-house",638827],"linda":["Linda","the-h
 20:52 | Agnes said "watch this" at Suds Laundromat. Nobody was watching. | {"t":29978032.5,"at":"suds-laundromat","who":["agnes"],"k":"small","mv":{"fern":"maple-house","agnes":"suds-laundromat"},"w":"snow"}
 20:53 | James built a snowman that looks a lot like Moira. Moira saw it. | {"t":29978033.0,"at":"the-school","who":["james","moira"],"k":"small","mv":{"mrs-crumb":"willow-house","delphine":"pine-house","moira":"the-school"},"w":"snow"}
 20:53 | Gladys started learning falconry without the falcon. It is not going well. | {"t":29978033.5,"at":"the-library","who":["gladys"],"k":"small","mv":{"tobias":"spruce-house","gladys":"the-library"},"w":"snow"}
+20:54 | Beatrix laughed at something from last week. | {"t":29978034.0,"at":"steve-s-bakery","who":["beatrix"],"k":"small","mv":{"coach-reggie":"hazel-house","agnes":"gary-s-hot-dogs"},"w":"snow"}
