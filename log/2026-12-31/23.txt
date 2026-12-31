@@ -6,3 +6,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:01 | Delphine practiced their signature on a napkin and then autographed The Park. | {"t":29979301.0,"at":"the-park","who":["delphine"],"k":"small","w":"clear"}
 18:01 | Doris laughed at something from last week. | {"t":29979301.25,"at":"the-observatory","who":["doris"],"k":"small","mv":{"coach-reggie":"steve-s-bakery","doris":"the-observatory"},"w":"clear"}
 18:01 | James and Juniper did the thing where you both step the same way. Six times. | {"t":29979301.5,"at":"steve-s-bakery","who":["james","juniper"],"k":"small","mv":{"marge":"gary-s-hot-dogs","james":"steve-s-bakery","juniper":"steve-s-bakery"},"w":"clear"}
+18:01 | Theo borrowed a pen from The Bank three years ago and brought it back today. | {"t":29979301.75,"at":"the-bank","who":["theo"],"k":"small","mv":{"walt":"lorraine-s-ice-cream","juniper":"the-diner","theo":"the-bank"},"w":"clear"}
