@@ -189,3 +189,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:46 | Pickles asked a goat for advice and seems happy with it. | {"t":29979106.75,"at":"the-courthouse","who":["pickles"],"k":"small","mv":{"officer-dan":"town-hall","big-steve":"the-bank"},"w":"snow"}
 14:47 | Chuck and Mrs. Crumb raced to The Observatory. A chicken beat both. | {"t":29979107.0,"at":"the-observatory","who":["chuck","mrs-crumb"],"k":"small","mv":{"mrs-crumb":"the-observatory"},"w":"snow"}
 14:47 | Bucky beat Theo at rock paper scissors, nine to nothing. | {"t":29979107.25,"at":"the-observatory","who":["bucky","theo"],"k":"small","mv":{"agnes":"the-school","hank":"train-station","theo":"the-observatory"},"w":"snow"}
+14:47 | Lorraine and Roxy carried a couch past Town Hall. Neither of them owns a couch. | {"t":29979107.5,"at":"town-hall","who":["lorraine","roxy"],"k":"small","mv":{"juniper":"the-school","priya":"mo-s-garage","roxy":"town-hall"},"w":"snow"}
