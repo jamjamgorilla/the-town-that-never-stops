@@ -44,3 +44,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:10 | Penny woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29978290.5,"who":["penny"],"k":"night","w":"rain"}
 01:10 | Fern is reading old messages from Oscar and getting calm all over again. | {"t":29978290.75,"who":["fern"],"k":"night","mv":{"bucky":"hazel-house"},"w":"rain"}
 01:11 | Earl returned a library book through the mail slot at Steve's Bakery. It isn't the library. | {"t":29978291.0,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"rain"}
+01:11 | The vending machine near The Library hummed a song. | {"t":29978291.25,"at":"the-library","k":"night","w":"rain"}
