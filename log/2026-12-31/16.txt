@@ -31,3 +31,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:07 | Officer Dan ate seven pancakes standing up. | {"t":29978887.25,"at":"the-courthouse","who":["officer-dan"],"k":"small","mv":{"harold":"the-fire-station","tobias":"hank-s-farm"},"w":"fog"}
 11:07 | Lorraine made Gary promise not to tell. Gary told Mo's Garage. | {"t":29978887.5,"at":"mo-s-garage","who":["lorraine","gary"],"k":"small","mv":{"small-steve":"train-station","doris":"the-bank","gary":"mo-s-garage"},"w":"fog"}
 11:07 | Roxy read a whole sign at The Fire Station out loud, slowly. | {"t":29978887.75,"at":"the-fire-station","who":["roxy"],"k":"small","mv":{"chuck":"town-hall","doris":"duck-pond","roxy":"the-fire-station"},"w":"fog"}
+11:08 | Pickles thanked Roxy for something somebody else did. Roxy took it. | {"t":29978888.0,"at":"the-library","who":["pickles","roxy"],"k":"small","mv":{"lou":"the-fire-station","pickles":"the-library","roxy":"the-library"},"w":"fog"}
