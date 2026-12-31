@@ -119,3 +119,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:33 | Wendell caught a boot at Duck Pond. It fits. | {"t":29978133.25,"at":"duck-pond","who":["wendell"],"k":"small","mv":{"delphine":"hazel-house","wendell":"duck-pond"},"w":"rain"}
 22:33 | Linda asked a squirrel for advice and seems happy with it. | {"t":29978133.5,"at":"the-observatory","who":["linda"],"k":"small","mv":{"wendell":"maple-house","linda":"the-observatory"},"w":"rain"}
 22:33 | James asked Lorraine's Ice Cream for a menu and read it like a novel. | {"t":29978133.75,"at":"lorraine-s-ice-cream","who":["james"],"k":"small","mv":{"brenda":"hazel-house","james":"lorraine-s-ice-cream"},"w":"rain"}
+22:34 | Oscar and Claude carried a couch past The School. Neither of them owns a couch. | {"t":29978134.0,"at":"the-school","who":["oscar","claude"],"k":"small","mv":{"oscar":"the-school","claude":"the-school"},"w":"rain"}
