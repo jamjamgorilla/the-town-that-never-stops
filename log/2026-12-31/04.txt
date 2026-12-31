@@ -48,3 +48,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:11 | Mrs. Crumb is lying completely still and being confused about it. | {"t":29978171.5,"who":["mrs-crumb"],"k":"night","w":"rain"}
 23:11 | Pickles heard laughing, then coughing outside and decided it was none of their business. | {"t":29978171.75,"who":["pickles"],"k":"night","w":"rain"}
 23:12 | Penny keeps hearing a thud. It's the pipes. It's probably the pipes. | {"t":29978172.0,"who":["penny"],"k":"night","w":"rain"}
+23:12 | Earl waved up at the roof of Duck Pond. Something waved back. | {"t":29978172.25,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"rain"}
