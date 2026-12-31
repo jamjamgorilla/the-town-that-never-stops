@@ -58,3 +58,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:14 | Tobias got up for water and stepped on something. The town heard about it. | {"t":29978534.0,"who":["tobias"],"k":"night","mv":{"rocco":"hazel-house"},"w":"rain"}
 05:14 | A paper bag did a full lap around The Observatory. | {"t":29978534.25,"at":"the-observatory","k":"night","w":"rain"}
 05:14 | Tobias lost the blanket at some point tonight. The investigation is open. | {"t":29978534.5,"who":["tobias"],"k":"night","w":"rain"}
+05:14 | Penny and Wendell waved at each other from their windows and will never bring it up. | {"t":29978534.75,"who":["penny"],"k":"night","w":"rain"}
