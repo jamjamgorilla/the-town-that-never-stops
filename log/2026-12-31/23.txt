@@ -98,3 +98,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:24 | Moira pressed every button at The Courthouse. | {"t":29979324.0,"at":"the-courthouse","who":["moira"],"k":"small","mv":{"earl":"pine-house","james":"the-diner","moira":"the-courthouse"},"w":"clear"}
 18:24 | Walt ordered ice cream in the rain at Steve's Bakery and sent it back for being "too loud." | {"t":29979324.25,"at":"steve-s-bakery","who":["walt"],"k":"small","mv":{"wendell":"steve-s-bakery"},"w":"clear"}
 18:24 | Gary guessed Otis's age and had to leave The Hospital. | {"t":29979324.5,"at":"the-hospital","who":["gary","otis"],"k":"small","mv":{"hank":"the-diner","juniper":"the-diner","gary":"the-hospital","otis":"the-hospital"},"w":"clear"}
+18:24 | Hank lost a thumb war against themselves. | {"t":29979324.75,"at":"the-fire-station","who":["hank"],"k":"small","mv":{"james":"steve-s-bakery","priya":"gary-s-hot-dogs","hank":"the-fire-station"},"w":"clear"}
