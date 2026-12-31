@@ -175,3 +175,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:43 | A duck looked at the moon for a long time. | {"t":29978203.25,"at":"walnut-house","k":"night","w":"rain"}
 23:43 | Bucky sat up, said "a wet sock teaches twice", and went back to sleep. | {"t":29978203.5,"who":["bucky"],"k":"night","w":"rain"}
 23:43 | Doris is snoring. Linda can hear it from across town. | {"t":29978203.75,"who":["doris"],"k":"night","w":"rain"}
+23:44 | The clock at Hank's Farm struck thirteen. Everyone let it. | {"t":29978204.0,"at":"hank-s-farm","k":"night","w":"rain"}
