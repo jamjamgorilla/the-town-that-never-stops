@@ -178,3 +178,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:44 | Stan called Penny about a hot dog with no bun. It couldn't wait. | {"t":29978384.0,"who":["stan"],"k":"night","w":"rain"}
 02:44 | Gary dreamed they were important. Woke up hungry. | {"t":29978384.25,"who":["gary"],"k":"night","w":"rain"}
 02:44 | Roxy had the same dream again: their third grade teacher owed them nine dollars. | {"t":29978384.5,"who":["roxy"],"k":"night","w":"rain"}
+02:44 | Gary looked up "can a cat hold a grudge" and is reading page nine. | {"t":29978384.75,"who":["gary"],"k":"night","w":"rain"}
