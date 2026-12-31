@@ -50,3 +50,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:12 | The light at Gary's Hot Dogs flickered twice. Nobody was there to see it. | {"t":29978472.0,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
 04:12 | Penny called Big Steve about gas station sushi. It couldn't wait. | {"t":29978472.25,"who":["penny"],"k":"night","w":"rain"}
 04:12 | The sign at The Park buzzed, said "PEN", and went dark. | {"t":29978472.5,"at":"the-park","k":"night","w":"rain"}
+04:12 | Earl ate a plain bagel on a bench and checked the time every ten seconds. | {"t":29978472.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
