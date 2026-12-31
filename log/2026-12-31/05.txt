@@ -172,3 +172,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:42 | Roxy tried to haggle at Suds Laundromat and somehow paid more. | {"t":29978262.5,"at":"suds-laundromat","who":["roxy"],"k":"small","mv":{"roxy":"suds-laundromat"},"w":"rain"}
 00:42 | Earl opened a door at The Observatory that nobody has seen before. Closed it. | {"t":29978262.75,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"rain"}
 00:43 | Oscar and Marge both think they invented gas station sushi. | {"t":29978263.0,"at":"the-fire-station","who":["oscar","marge"],"k":"small","mv":{"oscar":"the-fire-station"},"w":"rain"}
+00:43 | Agnes put on one sock, thought about it, and went back to bed like that. | {"t":29978263.25,"who":["agnes"],"k":"night","w":"rain"}
