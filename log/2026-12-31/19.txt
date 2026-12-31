@@ -173,3 +173,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:42 | Otis found a dollar outside Duck Pond and bragged about it. | {"t":29979102.75,"at":"duck-pond","who":["otis"],"k":"small","mv":{"theo":"town-hall","brenda":"gary-s-hot-dogs"},"w":"snow"}
 14:43 | Stan put a sign outside The Observatory that just says "soon." | {"t":29979103.0,"at":"the-observatory","who":["stan"],"k":"small","mv":{"delphine":"the-school","coach-reggie":"town-hall","stan":"the-observatory"},"w":"snow"}
 14:43 | Claude came to Hank's Farm dressed for a different event. | {"t":29979103.25,"at":"hank-s-farm","who":["claude"],"k":"small","mv":{"lou":"the-school","doris":"duck-pond"},"w":"snow"}
+14:43 | Bucky gave Harold a nickname. Harold hates it. | {"t":29979103.5,"at":"the-observatory","who":["bucky","harold"],"k":"small","mv":{"roxy":"the-courthouse","priya":"gary-s-hot-dogs","bucky":"the-observatory","harold":"the-observatory"},"w":"snow"}
