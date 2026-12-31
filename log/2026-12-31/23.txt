@@ -41,3 +41,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:09 | Agnes skipped a rock at Duck Pond. It skipped back. | {"t":29979309.75,"at":"duck-pond","who":["agnes"],"k":"small","mv":{"coach-reggie":"the-diner","juniper":"lorraine-s-ice-cream","agnes":"duck-pond"},"w":"clear"}
 18:10 | Chuck is telling people that the pigeons work for somebody. | {"t":29979310.0,"at":"the-bank","who":["chuck"],"k":"small","mv":{"doris":"lorraine-s-ice-cream","fern":"gary-s-hot-dogs","chuck":"the-bank"},"w":"clear"}
 18:10 | Oscar wrote a strong letter to a raccoon. | {"t":29979310.25,"at":"lorraine-s-ice-cream","who":["oscar"],"k":"small","mv":{"claude":"steve-s-bakery","james":"lorraine-s-ice-cream"},"w":"clear"}
+18:10 | Priya said "watch this" at The School. Nobody was watching. | {"t":29979310.5,"at":"the-school","who":["priya"],"k":"small","mv":{"priya":"the-school"},"w":"clear"}
