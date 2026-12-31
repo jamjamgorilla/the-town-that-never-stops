@@ -46,3 +46,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:11 | James and Earl did the thing where you both step the same way. Six times. | {"t":29979191.0,"at":"mo-s-garage","who":["james","earl"],"k":"small","mv":{"coach-reggie":"the-diner","juniper":"the-park","earl":"mo-s-garage"},"w":"clear"}
 16:11 | Otis tried to high five a street sign. | {"t":29979191.25,"at":"hank-s-farm","who":["otis"],"k":"small","mv":{"claude":"the-diner","priya":"the-bank"},"w":"clear"}
 16:11 | Tobias sold Bucky a map of The Park. It's a drawing of a door. | {"t":29979191.5,"at":"the-park","who":["tobias","bucky"],"k":"small","mv":{"priya":"steve-s-bakery","claude":"the-park","bucky":"the-park"},"w":"clear"}
+16:11 | Brenda told a goose to act natural. | {"t":29979191.75,"at":"gary-s-hot-dogs","who":["brenda"],"k":"small","mv":{"harold":"hank-s-farm","doris":"the-bank"},"w":"clear"}
