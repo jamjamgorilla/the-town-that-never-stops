@@ -180,3 +180,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:44 | Mrs. Crumb stood in the wrong line at The Hospital for forty minutes. | {"t":29978444.5,"at":"the-hospital","who":["mrs-crumb"],"k":"small","mv":{"mrs-crumb":"the-hospital"},"w":"rain"}
 03:44 | Juniper waved at a mannequin at Mo's Garage and waited for an answer. | {"t":29978444.75,"at":"mo-s-garage","who":["juniper"],"k":"small","mv":{"juniper":"mo-s-garage"},"w":"rain"}
 03:45 | Bucky rolled over and is now fully off the bed. | {"t":29978445.0,"who":["bucky"],"k":"night","w":"rain"}
+03:45 | Coach Reggie dreamed about a second town. It had the same people but better parking. | {"t":29978445.25,"who":["coach-reggie"],"k":"night","w":"rain"}
