@@ -154,3 +154,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:38 | Every light near Steve's Bakery went off for one second. Then they came back. | {"t":29978378.0,"at":"steve-s-bakery","k":"night","w":"rain"}
 02:38 | Delphine can't sleep and has sorted every sock by how brave it looks. | {"t":29978378.25,"who":["delphine"],"k":"night","w":"rain"}
 02:38 | Two stray dogs had a meeting outside The Bank. | {"t":29978378.5,"at":"the-bank","k":"night","w":"rain"}
+02:38 | Rocco started one chapter four chapters ago. | {"t":29978378.75,"who":["rocco"],"k":"night","w":"rain"}
