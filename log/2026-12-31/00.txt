@@ -35,3 +35,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","ga
 19:16 | Theo took the long way to Suds Laundromat and is proud of it. | {"t":29977936.5,"at":"suds-laundromat","who":["theo"],"k":"small","mv":{"rocco":"elm-house","priya":"spruce-house","theo":"suds-laundromat"},"w":"snow"}
 19:17 | Mo walked into Suds Laundromat, forgot why, and left. | {"t":29977937.0,"at":"suds-laundromat","who":["mo"],"k":"small","mv":{"gary":"birch-house"},"w":"snow"}
 19:17 | Brenda read a whole sign at Duck Pond out loud, slowly. | {"t":29977937.5,"at":"duck-pond","who":["brenda"],"k":"small","mv":{"linda":"hazel-house","big-steve":"the-park"},"w":"snow"}
+19:18 | Fern opened an umbrella indoors at The Bank. Everybody left. | {"t":29977938.0,"at":"the-bank","who":["fern"],"k":"small","mv":{"big-steve":"cedar-house","delphine":"the-observatory","fern":"the-bank"},"w":"snow"}
