@@ -122,3 +122,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:30 | Tobias and Lou agreed to meet at Hank's Farm and waited on opposite sides of it. | {"t":29978610.0,"at":"hank-s-farm","who":["tobias","lou"],"k":"small","mv":{"linda":"cedar-house","wendell":"maple-house","tobias":"hank-s-farm","lou":"hank-s-farm"},"w":"rain"}
 06:30 | Gary tried to haggle at Suds Laundromat and somehow paid more. | {"t":29978610.25,"at":"suds-laundromat","who":["gary"],"k":"small","mv":{"tobias":"elm-house","gary":"suds-laundromat"},"w":"rain"}
 06:30 | Wendell asked Train Station for the wifi password and got a life story. | {"t":29978610.5,"at":"train-station","who":["wendell"],"k":"small","mv":{"wendell":"train-station"},"w":"rain"}
+06:30 | Wendell returned something to Mo's Garage that was never from Mo's Garage. | {"t":29978610.75,"at":"mo-s-garage","who":["wendell"],"k":"small","mv":{"wendell":"mo-s-garage"},"w":"rain"}
