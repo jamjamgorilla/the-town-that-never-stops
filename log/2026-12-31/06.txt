@@ -174,3 +174,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:43 | Two squirrels had a meeting outside The Hospital. | {"t":29978323.0,"at":"the-hospital","k":"night","w":"rain"}
 01:43 | The moon came out over Gary's Hot Dogs for exactly one minute. | {"t":29978323.25,"at":"gary-s-hot-dogs","k":"night","mv":{"doris":"pine-house"},"w":"rain"}
 01:43 | Marge is sleepwalking near Train Station. Very polite about it. | {"t":29978323.5,"at":"train-station","who":["marge"],"k":"night","mv":{"gary":"birch-house","marge":"train-station"},"w":"rain"}
+01:43 | Dizzy tried sleeping on the other side of the bed. It's a different country over there. | {"t":29978323.75,"who":["dizzy"],"k":"night","w":"rain"}
