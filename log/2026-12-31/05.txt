@@ -123,3 +123,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:30 | Earl counted the windows on Mo's Garage and got a different number than last night. | {"t":29978250.25,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"rain"}
 00:30 | Dizzy is asleep with one eye open. The other one is the problem. | {"t":29978250.5,"who":["dizzy"],"k":"night","w":"rain"}
 00:30 | Brenda is lying completely still and being betrayed about it. | {"t":29978250.75,"who":["brenda"],"k":"night","w":"rain"}
+00:31 | Small Steve set nine alarms and turned off all of them in advance. | {"t":29978251.0,"who":["small-steve"],"k":"night","w":"rain"}
