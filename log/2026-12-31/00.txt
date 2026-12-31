@@ -77,3 +77,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","ga
 19:37 | Penny tipped Gary's Hot Dogs in buttons. | {"t":29977957.5,"at":"gary-s-hot-dogs","who":["penny"],"k":"small","mv":{"agnes":"pine-house","tobias":"spruce-house","penny":"gary-s-hot-dogs"},"w":"snow"}
 19:38 | Claude filled out a form at The Fire Station about losing a form. | {"t":29977958.0,"at":"the-fire-station","who":["claude"],"k":"small","mv":{"brenda":"the-observatory","rocco":"spruce-house","claude":"the-fire-station"},"w":"snow"}
 19:38 | Doris said "watch this" at Suds Laundromat. Nobody was watching. | {"t":29977958.5,"at":"suds-laundromat","who":["doris"],"k":"small","mv":{"coach-reggie":"the-library","theo":"cedar-house","doris":"suds-laundromat"},"w":"snow"}
+19:39 | Wendell saved Theo a seat at The Park. | {"t":29977959.0,"at":"the-park","who":["wendell","theo"],"k":"small","mv":{"penny":"pine-house","delphine":"the-observatory","theo":"the-park"},"w":"snow"}
