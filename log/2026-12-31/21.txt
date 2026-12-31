@@ -116,3 +116,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:28 | Nurse Kim told Officer Dan "we need to talk", then forgot about what. | {"t":29979208.5,"at":"the-diner","who":["nurse-kim","officer-dan"],"k":"small","mv":{"juniper":"the-park","officer-dan":"the-diner"},"w":"clear"}
 16:28 | Fern laughed at something from last week. | {"t":29979208.75,"at":"hank-s-farm","who":["fern"],"k":"small","mv":{"linda":"mo-s-garage","marge":"the-fire-station"},"w":"clear"}
 16:29 | Small Steve got lost inside The Observatory. It is one room. | {"t":29979209.0,"at":"the-observatory","who":["small-steve"],"k":"small","mv":{"linda":"gary-s-hot-dogs","fern":"the-bank","small-steve":"the-observatory"},"w":"clear"}
+16:29 | Juniper practiced magic tricks at The Park until somebody asked them to stop. | {"t":29979209.25,"at":"the-park","who":["juniper"],"k":"small","mv":{"lou":"the-courthouse","gary":"the-hospital"},"w":"clear"}
