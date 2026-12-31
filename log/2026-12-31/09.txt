@@ -228,3 +228,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:56 | Earl opened a door at Mo's Garage that nobody has seen before. Closed it. | {"t":29978516.5,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"rain"}
 04:56 | Earl shook hands with a squirrel. It looked official. | {"t":29978516.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 04:57 | A long, slow creak came from the roof of Mo's Garage, then a pause, then an apology. | {"t":29978517.0,"at":"mo-s-garage","k":"night","w":"rain"}
+04:57 | Harold can't sleep and has sorted every sock by how confused it looks. | {"t":29978517.25,"who":["harold"],"k":"night","w":"rain"}
