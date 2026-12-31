@@ -86,3 +86,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:21 | Mo dreamed of winning the lottery and spending it all on cold pizza. | {"t":29978301.0,"who":["mo"],"k":"night","w":"rain"}
 01:21 | A bus nobody has a schedule for stopped at Mo's Garage. No one got off. | {"t":29978301.25,"at":"mo-s-garage","k":"night","w":"rain"}
 01:21 | A car drove up to Mo's Garage slowly, changed its mind, and drove back. | {"t":29978301.5,"at":"mo-s-garage","k":"night","w":"rain"}
+01:21 | Earl counted the windows on Mo's Garage and got a different number than last night. | {"t":29978301.75,"at":"mo-s-garage","who":["earl"],"k":"night","w":"rain"}
