@@ -195,3 +195,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:52 | Nurse Kim got stuck in a chair at Mo's Garage and acted like it was on purpose. | {"t":29978152.25,"at":"mo-s-garage","who":["nurse-kim"],"k":"small","mv":{"claude":"willow-house","nurse-kim":"mo-s-garage"},"w":"rain"}
 22:52 | Linda waved at a mannequin at The Bank and waited for an answer. | {"t":29978152.5,"at":"the-bank","who":["linda"],"k":"small","mv":{"delphine":"hazel-house","linda":"the-bank"},"w":"rain"}
 22:52 | Brenda told a crow to act natural. | {"t":29978152.75,"at":"suds-laundromat","who":["brenda"],"k":"small","mv":{"brenda":"suds-laundromat"},"w":"rain"}
+22:53 | Lou tried to high five a street sign. | {"t":29978153.0,"at":"the-bank","who":["lou"],"k":"small","mv":{"lou":"the-bank"},"w":"rain"}
