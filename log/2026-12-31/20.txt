@@ -4,3 +4,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:00 | James held a tiny funeral for a cheese wheel. | {"t":29979120.5,"at":"the-fire-station","who":["james"],"k":"small","mv":{"beatrix":"the-courthouse","hank":"duck-pond"},"w":"clear"}
 15:00 | Big Steve spent an hour at Suds Laundromat and bought one screw. | {"t":29979120.75,"at":"suds-laundromat","who":["big-steve"],"k":"small","mv":{"lou":"the-school","big-steve":"suds-laundromat"},"w":"clear"}
 15:01 | Penny brought a framed photo of soup to The Arcade and won't explain. | {"t":29979121.0,"at":"the-arcade","who":["penny"],"k":"small","mv":{"harold":"lorraine-s-ice-cream","fern":"suds-laundromat","penny":"the-arcade"},"w":"clear"}
+15:01 | Coach Reggie proposed a toast at Steve's Bakery, to toast. | {"t":29979121.25,"at":"steve-s-bakery","who":["coach-reggie"],"k":"small","mv":{"coach-reggie":"steve-s-bakery","pickles":"the-courthouse"},"w":"clear"}
