@@ -52,3 +52,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:12 | Dizzy woke up, checked the fridge, and went back to bed disappointed. | {"t":29978412.5,"who":["dizzy"],"k":"night","w":"rain"}
 03:12 | Penny dreamed that the gym teacher can't swim. | {"t":29978412.75,"who":["penny"],"k":"night","w":"rain"}
 03:13 | A possum is on the roof of Town Hall. It got there somehow. | {"t":29978413.0,"at":"town-hall","k":"night","w":"rain"}
+03:13 | Juniper is winning an argument with Priya in the shower. | {"t":29978413.25,"who":["juniper"],"k":"night","w":"rain"}
