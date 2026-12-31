@@ -173,3 +173,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:42 | Mo asked Small Steve to describe The Library in one word. Small Steve used nine. | {"t":29979222.75,"at":"the-library","who":["mo","small-steve"],"k":"small","mv":{"claude":"duck-pond","small-steve":"the-library"},"w":"clear"}
 16:43 | A pigeon followed Roxy all the way to Lorraine's Ice Cream. | {"t":29979223.0,"at":"lorraine-s-ice-cream","who":["roxy"],"k":"small","mv":{"doris":"suds-laundromat","james":"duck-pond","roxy":"lorraine-s-ice-cream"},"w":"clear"}
 16:43 | Moira asked The Courthouse for the wifi password and got a life story. | {"t":29979223.25,"at":"the-courthouse","who":["moira"],"k":"small","mv":{"penny":"train-station","doris":"duck-pond"},"w":"clear"}
+16:43 | Beatrix looked at Town Hall for a while and felt electric. | {"t":29979223.5,"at":"town-hall","who":["beatrix"],"k":"small","mv":{"beatrix":"town-hall"},"w":"clear"}
