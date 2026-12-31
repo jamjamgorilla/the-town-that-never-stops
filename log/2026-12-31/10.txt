@@ -51,3 +51,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:12 | Lou has a new theory: the library has a basement. | {"t":29978532.25,"at":"the-park","who":["lou"],"k":"small","mv":{"lou":"the-park"},"w":"rain"}
 05:12 | Fog rolled in around The Courthouse, stayed a bit, and left without buying anything. | {"t":29978532.5,"at":"the-courthouse","k":"night","w":"rain"}
 05:12 | Oscar turned the pillow over to the cold side. Best moment of the week. | {"t":29978532.75,"who":["oscar"],"k":"night","w":"rain"}
+05:13 | Earl is at The Library. The Library is closed. | {"t":29978533.0,"at":"the-library","who":["earl"],"k":"night","mv":{"earl":"the-library"},"w":"rain"}
