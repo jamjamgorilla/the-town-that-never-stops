@@ -144,3 +144,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:35 | Brenda offered Dizzy thirty bucks to stop. | {"t":29978915.5,"at":"the-bank","who":["brenda"],"k":"trumpet","mv":{"chuck":"hank-s-farm","tobias":"steve-s-bakery","brenda":"the-bank"},"w":"fog"}
 11:35 | Gladys got lost in The Courthouse, which has one room. | {"t":29978915.75,"at":"the-courthouse","who":["gladys"],"k":"small","mv":{"mrs-crumb":"hank-s-farm","roxy":"lorraine-s-ice-cream"},"w":"fog"}
 11:36 | Stan described Nurse Kim as "has seen too much." Nurse Kim is thinking about it. | {"t":29978916.0,"at":"the-library","who":["nurse-kim","stan"],"k":"small","mv":{"tobias":"train-station","fern":"the-bank","nurse-kim":"the-library","stan":"the-library"},"w":"fog"}
+11:36 | Gladys wrote a strongly worded letter to a duck. | {"t":29978916.25,"at":"the-courthouse","who":["gladys"],"k":"small","mv":{"gary":"gary-s-hot-dogs","otis":"duck-pond"},"w":"fog"}
