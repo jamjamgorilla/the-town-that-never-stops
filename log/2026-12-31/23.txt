@@ -208,3 +208,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:51 | Penny is wearing their shirt backwards. It's been hours. | {"t":29979351.5,"at":"the-fire-station","who":["penny"],"k":"small","mv":{"dizzy":"the-diner","lou":"steve-s-bakery"},"w":"clear"}
 18:51 | Chuck wrote a strongly worded letter to a goose. | {"t":29979351.75,"at":"the-school","who":["chuck"],"k":"small","mv":{"gary":"lorraine-s-ice-cream","claude":"the-diner"},"w":"clear"}
 18:52 | Agnes asked Lorraine's Ice Cream if it does birthdays. It does not matter what Lorraine's Ice Cream is. | {"t":29979352.0,"at":"lorraine-s-ice-cream","who":["agnes"],"k":"small","mv":{"james":"lorraine-s-ice-cream","mrs-crumb":"the-diner"},"w":"clear"}
+18:52 | Gladys is allergic to Steve's Bakery now, apparently. | {"t":29979352.25,"at":"steve-s-bakery","who":["gladys"],"k":"small","mv":{"roxy":"lorraine-s-ice-cream"},"w":"clear"}
