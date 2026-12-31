@@ -88,3 +88,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:21 | A bus nobody has a schedule for stopped at The School. No one got off. | {"t":29978241.5,"at":"the-school","k":"night","w":"rain"}
 00:21 | Earl is carrying a ladder away from Gary's Hot Dogs. They arrived without one. | {"t":29978241.75,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"rain"}
 00:22 | A possum is on the roof of The School. It got there somehow. | {"t":29978242.0,"at":"the-school","k":"night","w":"rain"}
+00:22 | Agnes put on one sock, thought about it, and went back to bed like that. | {"t":29978242.25,"who":["agnes"],"k":"night","w":"rain"}
