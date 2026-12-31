@@ -121,3 +121,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:29 | Doris named a duck Paul. The duck did not agree to this. | {"t":29979089.75,"at":"the-park","who":["doris"],"k":"small","mv":{"priya":"the-school","juniper":"suds-laundromat"},"w":"snow"}
 14:30 | Pickles spent an hour at Suds Laundromat and bought one screw. | {"t":29979090.0,"at":"suds-laundromat","who":["pickles"],"k":"small","mv":{"claude":"the-bank","brenda":"hank-s-farm","pickles":"suds-laundromat"},"w":"snow"}
 14:30 | Oscar got a phone call and just listened. For an hour. | {"t":29979090.25,"at":"the-school","who":["oscar"],"k":"small","mv":{"wendell":"duck-pond"},"w":"snow"}
+14:30 | Mrs. Crumb bought nachos for a stray dog. It wanted the receipt. | {"t":29979090.5,"at":"the-observatory","who":["mrs-crumb"],"k":"small","mv":{"james":"the-bank","hank":"gary-s-hot-dogs","mrs-crumb":"the-observatory"},"w":"snow"}
