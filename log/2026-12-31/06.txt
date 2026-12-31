@@ -51,3 +51,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:12 | Earl left a mystery sandwich on the steps of Train Station with a note that says "for later." | {"t":29978292.25,"at":"train-station","who":["earl"],"k":"night","mv":{"earl":"train-station"},"w":"rain"}
 01:12 | Officer Dan and Priya waved at each other from their windows and will never bring it up. | {"t":29978292.5,"who":["officer-dan"],"k":"night","w":"rain"}
 01:12 | It's so quiet at Town Hall that you can hear the signs. | {"t":29978292.75,"at":"town-hall","k":"night","w":"rain"}
+01:13 | Earl is at The Library. The Library is closed. | {"t":29978293.0,"at":"the-library","who":["earl"],"k":"night","mv":{"earl":"the-library"},"w":"rain"}
