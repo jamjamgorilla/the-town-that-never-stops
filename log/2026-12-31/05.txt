@@ -203,3 +203,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:50 | A bus nobody has a schedule for stopped at Duck Pond. No one got off. | {"t":29978270.25,"at":"duck-pond","k":"night","w":"rain"}
 00:50 | Somebody left the door at Duck Pond open. The goose is inside. | {"t":29978270.5,"at":"duck-pond","k":"night","w":"rain"}
 00:50 | Earl is at Steve's Bakery. Steve's Bakery is closed. | {"t":29978270.75,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"rain"}
+00:51 | Earl asked Steve's Bakery if it does birthdays. It does not matter what Steve's Bakery is. | {"t":29978271.0,"at":"steve-s-bakery","who":["earl"],"k":"small","w":"rain"}
