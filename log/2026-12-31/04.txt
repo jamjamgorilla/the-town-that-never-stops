@@ -210,3 +210,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:52 | The moon came out over The Arcade for exactly one minute. | {"t":29978212.0,"at":"the-arcade","k":"night","w":"rain"}
 23:52 | Walt dreamed Duck Pond was underwater and everybody was fine with it. | {"t":29978212.25,"who":["walt"],"k":"night","w":"rain"}
 23:52 | Earl opened a door at Mo's Garage that nobody has seen before. Closed it. | {"t":29978212.5,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"rain"}
+23:52 | Oscar wrote down a dream. In the morning it'll just say "a burrito the size of a boot." | {"t":29978212.75,"who":["oscar"],"k":"night","w":"rain"}
