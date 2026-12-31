@@ -158,3 +158,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:39 | Claude bought a disco ball at Mo's Garage. There was no plan. | {"t":29978919.0,"at":"mo-s-garage","who":["claude"],"k":"small","mv":{"wendell":"hank-s-farm","claude":"mo-s-garage"},"w":"fog"}
 11:39 | Agnes thanked Chuck for something somebody else did. Chuck took it. | {"t":29978919.25,"at":"town-hall","who":["agnes","chuck"],"k":"small","mv":{"gary":"town-hall","harold":"gary-s-hot-dogs","agnes":"town-hall","chuck":"town-hall"},"w":"fog"}
 11:39 | Delphine filled out a form at The Hospital about losing a form. | {"t":29978919.5,"at":"the-hospital","who":["delphine"],"k":"small","mv":{"claude":"duck-pond","delphine":"the-hospital"},"w":"fog"}
+11:39 | Wendell got lost inside The Observatory. It is one room. | {"t":29978919.75,"at":"the-observatory","who":["wendell"],"k":"small","mv":{"juniper":"duck-pond","wendell":"the-observatory"},"w":"fog"}
