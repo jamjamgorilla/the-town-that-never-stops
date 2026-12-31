@@ -29,3 +29,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:06 | Gary sells hot dogs, but not today, apparently. | {"t":29978406.75,"at":"steve-s-bakery","who":["gary"],"k":"small","mv":{"gary":"steve-s-bakery"},"w":"rain"}
 03:07 | Wendell bought something online called "competitive napping for beginners." It's arriving in six weeks. | {"t":29978407.0,"who":["wendell"],"k":"night","mv":{"gary":"birch-house","brenda":"hazel-house"},"w":"rain"}
 03:07 | Priya named a crow Kevin. The crow did not agree to this. | {"t":29978407.25,"at":"mo-s-garage","who":["priya"],"k":"small","mv":{"priya":"mo-s-garage"},"w":"rain"}
+03:07 | Earl tapped twice on the wall of The Library. The wall tapped back once. | {"t":29978407.5,"at":"the-library","who":["earl"],"k":"night","mv":{"earl":"the-library"},"w":"rain"}
