@@ -152,3 +152,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:37 | Nurse Kim feels damp and won't say why. | {"t":29979217.5,"at":"the-diner","who":["nurse-kim"],"k":"small","mv":{"mrs-crumb":"duck-pond","linda":"hank-s-farm"},"w":"clear"}
 16:37 | Wendell is wearing two hats in case one gets tired. | {"t":29979217.75,"at":"the-park","who":["wendell"],"k":"small","mv":{"roxy":"the-park","beatrix":"steve-s-bakery","wendell":"the-park"},"w":"clear"}
 16:38 | Gary ate a mystery sandwich and said it tasted like a Wednesday. | {"t":29979218.0,"at":"the-park","who":["gary"],"k":"small","mv":{"pickles":"the-diner","mrs-crumb":"the-diner","gary":"the-park"},"w":"clear"}
+16:38 | Marge spelled Doris's name wrong on purpose. | {"t":29979218.25,"at":"the-diner","who":["marge","doris"],"k":"small","mv":{"mrs-crumb":"duck-pond","otis":"suds-laundromat","doris":"the-diner"},"w":"clear"}
