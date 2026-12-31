@@ -85,3 +85,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:20 | Bucky waved at Dizzy. Dizzy was waving at somebody else. | {"t":29978360.75,"at":"lorraine-s-ice-cream","who":["bucky","dizzy"],"k":"small","mv":{"bucky":"lorraine-s-ice-cream","dizzy":"lorraine-s-ice-cream"},"w":"rain"}
 02:21 | A stray dog sat outside The Fire Station until the light went off, then left like its shift was over. | {"t":29978361.0,"at":"the-fire-station","k":"night","mv":{"bucky":"hazel-house"},"w":"rain"}
 02:21 | Agnes asked what's good at Lorraine's Ice Cream. Everybody looked at the floor. | {"t":29978361.25,"at":"lorraine-s-ice-cream","who":["agnes"],"k":"small","mv":{"agnes":"lorraine-s-ice-cream"},"w":"rain"}
+02:21 | Claude named the lava lamp Barbara. | {"t":29978361.5,"at":"the-observatory","who":["claude"],"k":"small","mv":{"claude":"the-observatory"},"w":"rain"}
