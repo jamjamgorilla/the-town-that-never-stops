@@ -90,3 +90,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:22 | A possum is on the roof of The School. It got there somehow. | {"t":29978242.0,"at":"the-school","k":"night","w":"rain"}
 00:22 | Agnes put on one sock, thought about it, and went back to bed like that. | {"t":29978242.25,"who":["agnes"],"k":"night","w":"rain"}
 00:22 | Fern is eating toast over the sink so it doesn't count. | {"t":29978242.5,"who":["fern"],"k":"night","w":"rain"}
+00:22 | Lou rehearsed a phone call to Gary's Hot Dogs. It went badly even in rehearsal. | {"t":29978242.75,"who":["lou"],"k":"night","w":"rain"}
