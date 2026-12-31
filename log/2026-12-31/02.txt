@@ -9,3 +9,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","willow
 21:03 | Penny and Marge did the thing where you both step the same way. Six times. | {"t":29978043.5,"at":"train-station","who":["penny","marge"],"k":"small","mv":{"lou":"willow-house","chuck":"cedar-house","penny":"train-station","marge":"train-station"},"w":"snow"}
 21:04 | Coach Reggie tried to high five a street sign. | {"t":29978044.0,"at":"the-observatory","who":["coach-reggie"],"k":"small","mv":{"claude":"willow-house","linda":"pine-house"},"w":"snow"}
 21:04 | Bucky fixed a wobbly table at The Park with soup. | {"t":29978044.5,"at":"the-park","who":["bucky"],"k":"small","mv":{"claude":"birch-house","big-steve":"elm-house"},"w":"snow"}
+21:05 | Penny moved a chair at Lorraine's Ice Cream one inch. Much better. | {"t":29978045.0,"at":"lorraine-s-ice-cream","who":["penny"],"k":"small","mv":{"otis":"birch-house","big-steve":"spruce-house","penny":"lorraine-s-ice-cream"},"w":"snow"}
