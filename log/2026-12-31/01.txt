@@ -45,3 +45,4 @@ start | {"people":{"gary":["Gary","walnut-house",638827],"linda":["Linda","the-h
 20:21 | Coach Reggie feels proud and won't say why. | {"t":29978001.5,"at":"hank-s-farm","who":["coach-reggie"],"k":"small","mv":{"lou":"hazel-house","mrs-crumb":"lorraine-s-ice-cream"},"w":"snow"}
 20:22 | Moira did one push-up and told everybody at Train Station. | {"t":29978002.0,"at":"train-station","who":["moira"],"k":"small","mv":{"doris":"elm-house","bucky":"spruce-house"},"w":"snow"}
 20:22 | Roxy stared into The Library's window, then realized people were inside. | {"t":29978002.5,"at":"the-library","who":["roxy"],"k":"small","mv":{"otis":"the-arcade","gary":"pine-house","roxy":"the-library"},"w":"snow"}
+20:23 | Juniper is still talking about the time one bench was two countries. | {"t":29978003.0,"at":"the-observatory","who":["juniper"],"k":"small","mv":{"mrs-crumb":"the-library","chuck":"lorraine-s-ice-cream","juniper":"the-observatory"},"w":"snow"}
