@@ -79,3 +79,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","ga
 19:38 | Doris said "watch this" at Suds Laundromat. Nobody was watching. | {"t":29977958.5,"at":"suds-laundromat","who":["doris"],"k":"small","mv":{"coach-reggie":"the-library","theo":"cedar-house","doris":"suds-laundromat"},"w":"snow"}
 19:39 | Wendell saved Theo a seat at The Park. | {"t":29977959.0,"at":"the-park","who":["wendell","theo"],"k":"small","mv":{"penny":"pine-house","delphine":"the-observatory","theo":"the-park"},"w":"snow"}
 19:39 | Marge and Moira raced to Duck Pond. A duck beat both. | {"t":29977959.5,"at":"duck-pond","who":["marge","moira"],"k":"small","mv":{"linda":"the-library","chuck":"elm-house","moira":"duck-pond"},"w":"snow"}
+19:40 | Officer Dan told a stray dog to act natural. | {"t":29977960.0,"at":"the-bank","who":["officer-dan"],"k":"small","mv":{"coach-reggie":"pine-house","officer-dan":"the-bank"},"w":"snow"}
