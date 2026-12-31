@@ -114,3 +114,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:28 | Officer Dan did a very slow lap around Lorraine's Ice Cream. | {"t":29979328.0,"at":"lorraine-s-ice-cream","who":["officer-dan"],"k":"small","mv":{"big-steve":"gary-s-hot-dogs","hank":"lorraine-s-ice-cream"},"w":"clear"}
 18:28 | Fern offered Dizzy forty bucks for the leaf blower. Dizzy was offended. | {"t":29979328.25,"at":"the-diner","who":["dizzy","fern"],"k":"small","mv":{"theo":"lorraine-s-ice-cream","fern":"the-diner"},"w":"clear"}
 18:28 | Brenda sneezed so loud that Mo's Garage went quiet. | {"t":29979328.5,"at":"mo-s-garage","who":["brenda"],"k":"small","mv":{"officer-dan":"gary-s-hot-dogs","brenda":"mo-s-garage"},"w":"clear"}
+18:28 | Mrs. Crumb laughed at something from last week. | {"t":29979328.75,"at":"lorraine-s-ice-cream","who":["mrs-crumb"],"k":"small","mv":{"theo":"steve-s-bakery","big-steve":"the-diner"},"w":"clear"}
