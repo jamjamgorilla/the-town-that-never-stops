@@ -86,3 +86,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:21 | James tried counting sheep and got a goose. | {"t":29978181.0,"who":["james"],"k":"night","w":"rain"}
 23:21 | Brenda is teaching Bucky puppetry. Bucky is already better at it. | {"t":29978181.25,"at":"lorraine-s-ice-cream","who":["brenda","bucky"],"k":"small","mv":{"brenda":"lorraine-s-ice-cream","bucky":"lorraine-s-ice-cream"},"w":"rain"}
 23:21 | Wendell is snoring. Officer Dan can hear it from across town. | {"t":29978181.5,"who":["wendell"],"k":"night","mv":{"brenda":"hazel-house"},"w":"rain"}
+23:21 | Brenda put on one sock, thought about it, and went back to bed like that. | {"t":29978181.75,"who":["brenda"],"k":"night","w":"rain"}
