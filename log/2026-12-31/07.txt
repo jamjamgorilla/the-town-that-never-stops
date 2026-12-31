@@ -129,3 +129,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:31 | Coach Reggie rehearsed a phone call to The Fire Station. It went badly even in rehearsal. | {"t":29978371.75,"who":["coach-reggie"],"k":"night","w":"rain"}
 02:32 | Fern turned the pillow over to the cold side. Best moment of the week. | {"t":29978372.0,"who":["fern"],"k":"night","w":"rain"}
 02:32 | Earl shook hands with a frog. It looked official. | {"t":29978372.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
+02:32 | All the birds on the roof of The Observatory moved over by one. | {"t":29978372.5,"at":"the-observatory","k":"night","w":"rain"}
