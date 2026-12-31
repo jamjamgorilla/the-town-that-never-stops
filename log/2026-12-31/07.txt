@@ -114,3 +114,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:28 | Earl tapped twice on the wall of The Fire Station. The wall tapped back once. | {"t":29978368.0,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"chuck":"spruce-house","earl":"the-fire-station"},"w":"rain"}
 02:28 | Earl and Lou are both awake and don't know it. | {"t":29978368.25,"who":["earl"],"k":"night","w":"rain"}
 02:28 | A turtle looked at the moon for a long time. | {"t":29978368.5,"at":"cedar-house","k":"night","w":"rain"}
+02:28 | Earl ate waffles on a bench and checked the time every ten seconds. | {"t":29978368.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
