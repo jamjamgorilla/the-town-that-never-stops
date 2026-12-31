@@ -85,3 +85,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:20 | Two crows ran past The Hospital. One of them had a sandwich. | {"t":29978300.75,"at":"the-hospital","k":"night","w":"rain"}
 01:21 | Mo dreamed of winning the lottery and spending it all on cold pizza. | {"t":29978301.0,"who":["mo"],"k":"night","w":"rain"}
 01:21 | A bus nobody has a schedule for stopped at Mo's Garage. No one got off. | {"t":29978301.25,"at":"mo-s-garage","k":"night","w":"rain"}
+01:21 | A car drove up to Mo's Garage slowly, changed its mind, and drove back. | {"t":29978301.5,"at":"mo-s-garage","k":"night","w":"rain"}
