@@ -81,3 +81,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:19 | Agnes tried to high five a street sign. | {"t":29978599.75,"at":"the-bank","who":["agnes"],"k":"small","mv":{"rocco":"hazel-house","agnes":"the-bank"},"w":"rain"}
 06:20 | Coach Reggie and Linda argued about whether chili counts as a meal. | {"t":29978600.0,"at":"lorraine-s-ice-cream","who":["coach-reggie","linda"],"k":"small","mv":{"nurse-kim":"maple-house","linda":"lorraine-s-ice-cream"},"w":"rain"}
 06:20 | Brenda got into a staring contest with a goose. The goose won. | {"t":29978600.25,"at":"hank-s-farm","who":["brenda"],"k":"small","mv":{"penny":"spruce-house"},"w":"rain"}
+06:20 | Chuck waved at a mannequin at Lorraine's Ice Cream and waited for an answer. | {"t":29978600.5,"at":"lorraine-s-ice-cream","who":["chuck"],"k":"small","mv":{"dizzy":"maple-house","chuck":"lorraine-s-ice-cream"},"w":"rain"}
