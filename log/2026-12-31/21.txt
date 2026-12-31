@@ -7,3 +7,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:01 | Stan borrowed a pen from The Hospital three years ago and brought it back today. | {"t":29979181.25,"at":"the-hospital","who":["stan"],"k":"small","mv":{"delphine":"the-hospital","juniper":"the-school"},"w":"clear"}
 16:01 | James pushed a door that says pull. Then again. | {"t":29979181.5,"at":"mo-s-garage","who":["james"],"k":"small","mv":{"pickles":"suds-laundromat","earl":"pine-house"},"w":"clear"}
 16:01 | Agnes traded the very large spoon for spaghetti. Worth it. | {"t":29979181.75,"at":"suds-laundromat","who":["agnes"],"k":"small","mv":{"doris":"suds-laundromat","lou":"the-hospital"},"w":"clear"}
+16:02 | Marge got lost in The Park, which has one room. | {"t":29979182.0,"at":"the-park","who":["marge"],"k":"small","mv":{"pickles":"steve-s-bakery","penny":"gary-s-hot-dogs"},"w":"clear"}
