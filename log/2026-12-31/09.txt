@@ -31,3 +31,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:07 | Small Steve looked up "can a squirrel hold a grudge" and is reading page nine. | {"t":29978467.25,"who":["small-steve"],"k":"night","w":"rain"}
 04:07 | Theo borrowed a pen from The School three years ago and brought it back today. | {"t":29978467.5,"at":"the-school","who":["theo"],"k":"small","mv":{"theo":"the-school"},"w":"rain"}
 04:07 | A seagull got into the trash behind Steve's Bakery. It has a system. | {"t":29978467.75,"at":"steve-s-bakery","k":"night","w":"rain"}
+04:08 | Somebody is playing juggling music far away. Nobody knows what that means. | {"t":29978468.0,"at":"cedar-house","k":"night","w":"rain"}
