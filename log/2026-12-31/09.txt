@@ -78,3 +78,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:19 | The moon came out over The Arcade for exactly one minute. | {"t":29978479.0,"at":"the-arcade","k":"night","w":"rain"}
 04:19 | Wendell woke up, checked the fridge, and went back to bed disappointed. | {"t":29978479.25,"who":["wendell"],"k":"night","w":"rain"}
 04:19 | Gary is lying completely still and being brave about it. | {"t":29978479.5,"who":["gary"],"k":"night","w":"rain"}
+04:19 | Earl opened a door at Lorraine's Ice Cream that nobody has seen before. Closed it. | {"t":29978479.75,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","w":"rain"}
