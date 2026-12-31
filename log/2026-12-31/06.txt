@@ -154,3 +154,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:38 | Oscar is practicing tap dancing in the dark. The neighbors know. | {"t":29978318.0,"who":["oscar"],"k":"night","w":"rain"}
 01:38 | Linda and Nurse Kim waved at each other from their windows and will never bring it up. | {"t":29978318.25,"who":["linda"],"k":"night","w":"rain"}
 01:38 | Earl tapped twice on the wall of Gary's Hot Dogs. The wall tapped back once. | {"t":29978318.5,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"rain"}
+01:38 | Claude laughed at something from last week. | {"t":29978318.75,"at":"suds-laundromat","who":["claude"],"k":"small","mv":{"claude":"suds-laundromat"},"w":"rain"}
