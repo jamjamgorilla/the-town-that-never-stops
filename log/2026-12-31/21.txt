@@ -32,3 +32,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:07 | Roxy asked Duck Pond for the wifi password and got a life story. | {"t":29979187.5,"at":"duck-pond","who":["roxy"],"k":"small","mv":{"theo":"the-hospital","brenda":"gary-s-hot-dogs","roxy":"duck-pond"},"w":"clear"}
 16:07 | Brenda wrote a strong letter to a duck. | {"t":29979187.75,"at":"gary-s-hot-dogs","who":["brenda"],"k":"small","mv":{"juniper":"gary-s-hot-dogs","gary":"mo-s-garage"},"w":"clear"}
 16:08 | Earl counted the windows at The Courthouse twice and got two answers. | {"t":29979188.0,"at":"the-courthouse","who":["earl"],"k":"small","mv":{"fern":"hank-s-farm","lou":"train-station"},"w":"clear"}
+16:08 | Small Steve proposed a toast at Steve's Bakery, to toast. | {"t":29979188.25,"at":"steve-s-bakery","who":["small-steve"],"k":"small","mv":{"wendell":"duck-pond","delphine":"the-fire-station","small-steve":"steve-s-bakery"},"w":"clear"}
