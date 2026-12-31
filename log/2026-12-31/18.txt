@@ -207,3 +207,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:51 | Stan said "a chair is a bed for sitting" to a full room at Mo's Garage. Silence. | {"t":29979051.25,"at":"mo-s-garage","who":["stan"],"k":"small","w":"snow"}
 13:51 | Claude started a slow clap for Stan. It stayed slow. | {"t":29979051.5,"at":"mo-s-garage","who":["claude","stan"],"k":"small","mv":{"agnes":"gary-s-hot-dogs","bucky":"lorraine-s-ice-cream","claude":"mo-s-garage"},"w":"snow"}
 13:51 | Otis tried to pay at Gary's Hot Dogs with a really good story. | {"t":29979051.75,"at":"gary-s-hot-dogs","who":["otis"],"k":"small","mv":{"linda":"lorraine-s-ice-cream","roxy":"steve-s-bakery"},"w":"snow"}
+13:52 | Penny told Lorraine a joke. Lorraine laughed before the ending. | {"t":29979052.0,"at":"steve-s-bakery","who":["penny","lorraine"],"k":"small","mv":{"agnes":"steve-s-bakery","penny":"steve-s-bakery","lorraine":"steve-s-bakery"},"w":"snow"}
