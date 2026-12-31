@@ -11,3 +11,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:02 | Two chickens had a meeting outside Town Hall. | {"t":29978162.25,"at":"town-hall","k":"night","w":"rain"}
 23:02 | Oscar is practicing whittling in the dark. The neighbors know. | {"t":29978162.5,"who":["oscar"],"k":"night","w":"rain"}
 23:02 | The phone at The Bank rang eleven times. On the twelfth, it stopped itself. | {"t":29978162.75,"at":"the-bank","k":"night","mv":{"walt":"pine-house"},"w":"rain"}
+23:03 | A bus nobody has a schedule for stopped at Lorraine's Ice Cream. No one got off. | {"t":29978163.0,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
