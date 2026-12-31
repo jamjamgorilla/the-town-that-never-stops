@@ -46,3 +46,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:11 | James put on one sock, thought about it, and went back to bed like that. | {"t":29978411.0,"who":["james"],"k":"night","w":"rain"}
 03:11 | A pigeon is asleep on the steps of Mo's Garage. | {"t":29978411.25,"at":"mo-s-garage","k":"night","w":"rain"}
 03:11 | The moon came out over Train Station for exactly one minute. | {"t":29978411.5,"at":"train-station","k":"night","w":"rain"}
+03:11 | A leaf blew all the way from Lorraine's Ice Cream to somewhere better. | {"t":29978411.75,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
