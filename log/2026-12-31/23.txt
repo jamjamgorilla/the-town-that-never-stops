@@ -112,3 +112,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:27 | Tobias practiced their signature on a napkin and then autographed The School. | {"t":29979327.5,"at":"the-school","who":["tobias"],"k":"small","mv":{"otis":"steve-s-bakery","beatrix":"lorraine-s-ice-cream","tobias":"the-school"},"w":"clear"}
 18:27 | James ate a hot dog with no bun standing up. | {"t":29979327.75,"at":"steve-s-bakery","who":["james"],"k":"small","mv":{"priya":"the-diner","nurse-kim":"gary-s-hot-dogs"},"w":"clear"}
 18:28 | Officer Dan did a very slow lap around Lorraine's Ice Cream. | {"t":29979328.0,"at":"lorraine-s-ice-cream","who":["officer-dan"],"k":"small","mv":{"big-steve":"gary-s-hot-dogs","hank":"lorraine-s-ice-cream"},"w":"clear"}
+18:28 | Fern offered Dizzy forty bucks for the leaf blower. Dizzy was offended. | {"t":29979328.25,"at":"the-diner","who":["dizzy","fern"],"k":"small","mv":{"theo":"lorraine-s-ice-cream","fern":"the-diner"},"w":"clear"}
