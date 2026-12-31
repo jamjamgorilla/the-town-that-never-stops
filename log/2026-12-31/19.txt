@@ -202,3 +202,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:50 | Beatrix started learning parkour. It is not going well. | {"t":29979110.0,"at":"the-school","who":["beatrix"],"k":"small","mv":{"hank":"steve-s-bakery","theo":"the-courthouse","beatrix":"the-school"},"w":"snow"}
 14:50 | Big Steve is wearing two hats in case one gets tired. | {"t":29979110.25,"at":"gary-s-hot-dogs","who":["big-steve"],"k":"small","mv":{"linda":"gary-s-hot-dogs","big-steve":"gary-s-hot-dogs"},"w":"snow"}
 14:50 | Dizzy opened an umbrella indoors at The Bank. Everybody left. | {"t":29979110.5,"at":"the-bank","who":["dizzy"],"k":"small","mv":{"james":"train-station","wendell":"hank-s-farm"},"w":"snow"}
+14:50 | Delphine and Wendell both think they invented fried rice. | {"t":29979110.75,"at":"the-courthouse","who":["delphine","wendell"],"k":"small","mv":{"james":"steve-s-bakery","delphine":"the-courthouse","wendell":"the-courthouse"},"w":"snow"}
