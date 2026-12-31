@@ -155,3 +155,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:38 | Delphine can't sleep and has sorted every sock by how brave it looks. | {"t":29978378.25,"who":["delphine"],"k":"night","w":"rain"}
 02:38 | Two stray dogs had a meeting outside The Bank. | {"t":29978378.5,"at":"the-bank","k":"night","w":"rain"}
 02:38 | Rocco started one chapter four chapters ago. | {"t":29978378.75,"who":["rocco"],"k":"night","w":"rain"}
+02:39 | Earl swept the path to Gary's Hot Dogs and then walked on the grass. | {"t":29978379.0,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"rain"}
