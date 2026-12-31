@@ -148,3 +148,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 09:36 | Gary started learning falconry without the falcon. It is not going well. | {"t":29978796.5,"at":"steve-s-bakery","who":["gary"],"k":"small","mv":{"brenda":"the-park"},"w":"clouds"}
 09:36 | Harold brought a telescope to Gary's Hot Dogs and won't explain. | {"t":29978796.75,"at":"gary-s-hot-dogs","who":["harold"],"k":"small","mv":{"penny":"steve-s-bakery","doris":"the-hospital"},"w":"clouds"}
 09:37 | Hank asked to speak to whoever is in charge at The Courthouse. It was them. | {"t":29978797.0,"at":"the-courthouse","who":["hank"],"k":"small","mv":{"chuck":"lorraine-s-ice-cream","claude":"duck-pond","hank":"the-courthouse"},"w":"clouds"}
+09:37 | Linda looked at The Fire Station for a while and felt hopeful. | {"t":29978797.25,"at":"the-fire-station","who":["linda"],"k":"small","mv":{"tobias":"the-courthouse","pickles":"the-courthouse","linda":"the-fire-station"},"w":"clouds"}
