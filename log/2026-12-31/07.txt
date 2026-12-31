@@ -167,3 +167,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:41 | Walt and Theo had the same dream and will never find out. | {"t":29978381.25,"who":["walt"],"k":"night","w":"rain"}
 02:41 | Earl walked past The Library, nodded at nothing, and kept going. | {"t":29978381.5,"at":"the-library","who":["earl"],"k":"night","mv":{"earl":"the-library"},"w":"rain"}
 02:41 | Earl is carrying a ladder away from Mo's Garage. They arrived without one. | {"t":29978381.75,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"rain"}
+02:42 | Two ducks ran past The Courthouse. One of them had a sandwich. | {"t":29978382.0,"at":"the-courthouse","k":"night","w":"rain"}
