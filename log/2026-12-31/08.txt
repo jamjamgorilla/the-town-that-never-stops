@@ -82,3 +82,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:20 | Pickles heard a splash outside and decided it was none of their business. | {"t":29978420.0,"who":["pickles"],"k":"night","w":"rain"}
 03:20 | Every light near The School went off for one second. Then they came back. | {"t":29978420.25,"at":"the-school","k":"night","w":"rain"}
 03:20 | Somebody mopped the sidewalk in front of The Library and didn't leave a name. | {"t":29978420.5,"at":"the-library","k":"night","w":"rain"}
+03:20 | The awning at Duck Pond let go of all its water at once. | {"t":29978420.75,"at":"duck-pond","k":"night","w":"rain"}
