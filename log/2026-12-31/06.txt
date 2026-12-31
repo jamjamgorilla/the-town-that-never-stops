@@ -77,3 +77,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:18 | Dizzy just remembered they left a corn dog at The Hospital. | {"t":29978298.75,"who":["dizzy"],"k":"night","w":"rain"}
 01:19 | Walt dreamed that the inventor of stairs was driving the bus. | {"t":29978299.0,"who":["walt"],"k":"night","w":"rain"}
 01:19 | Somebody left the door at The School open. The seagull is inside. | {"t":29978299.25,"at":"the-school","k":"night","w":"rain"}
+01:19 | Fern found a map, followed it, and ended up at The Arcade again. | {"t":29978299.5,"at":"the-arcade","who":["fern"],"k":"small","mv":{"linda":"cedar-house","fern":"the-arcade"},"w":"rain"}
