@@ -198,3 +198,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:49 | Coach Reggie fixed a wobbly table at Town Hall with egg salad. | {"t":29978929.0,"at":"town-hall","who":["coach-reggie"],"k":"small","mv":{"penny":"steve-s-bakery","wendell":"the-courthouse"},"w":"fog"}
 11:49 | Hank spelled Earl's name wrong on purpose. | {"t":29978929.25,"at":"suds-laundromat","who":["hank","earl"],"k":"small","mv":{"bucky":"gary-s-hot-dogs","pickles":"town-hall","earl":"suds-laundromat"},"w":"fog"}
 11:49 | Bucky is whispering to a parking meter. | {"t":29978929.5,"at":"the-park","who":["bucky"],"k":"small","mv":{"otis":"mo-s-garage","wendell":"the-park","bucky":"the-park"},"w":"fog"}
+11:49 | Officer Dan asked Juniper for help. Juniper said "the wind did it." | {"t":29978929.75,"at":"the-hospital","who":["juniper","officer-dan"],"k":"small","mv":{"gary":"mo-s-garage","tobias":"steve-s-bakery","officer-dan":"the-hospital"},"w":"fog"}
