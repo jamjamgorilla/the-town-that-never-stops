@@ -29,3 +29,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:06 | Lou found a jet ski in a bush near Town Hall and kept it. | {"t":29979066.75,"at":"town-hall","who":["lou"],"k":"small","mv":{"fern":"the-bank","walt":"duck-pond"},"w":"snow"}
 14:07 | Gary sold Earl a map of The Courthouse. It's a drawing of a door. | {"t":29979067.0,"at":"the-courthouse","who":["gary","earl"],"k":"small","mv":{"bucky":"lorraine-s-ice-cream","mrs-crumb":"the-bank","earl":"the-courthouse"},"w":"snow"}
 14:07 | Mrs. Crumb is carrying one shoe. It isn't theirs. | {"t":29979067.25,"at":"the-bank","who":["mrs-crumb"],"k":"small","mv":{"ferris":"the-hospital","hank":"the-hospital"},"w":"snow"}
+14:07 | Walt looked at Duck Pond for a while and felt electric. | {"t":29979067.5,"at":"duck-pond","who":["walt"],"k":"small","mv":{"theo":"the-courthouse","brenda":"the-park"},"w":"snow"}
