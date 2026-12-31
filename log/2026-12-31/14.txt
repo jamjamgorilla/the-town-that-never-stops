@@ -90,3 +90,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 09:22 | Roxy got a splinter from a handshake. | {"t":29978782.0,"at":"town-hall","who":["roxy"],"k":"small","mv":{"penny":"the-park","ferris":"town-hall"},"w":"clouds"}
 09:22 | Priya tried on glasses that aren't theirs and saw everything. | {"t":29978782.25,"at":"suds-laundromat","who":["priya"],"k":"small","mv":{"penny":"the-bank","walt":"the-bank","priya":"suds-laundromat"},"w":"clouds"}
 09:22 | Priya held the door at The Park for eleven people and is now stuck there. | {"t":29978782.5,"at":"the-park","who":["priya"],"k":"small","mv":{"priya":"the-park","lou":"town-hall"},"w":"clouds"}
+09:22 | Mo yelled "I'm fine" from very far away. | {"t":29978782.75,"at":"steve-s-bakery","who":["mo"],"k":"small","mv":{"dizzy":"duck-pond","brenda":"lorraine-s-ice-cream"},"w":"clouds"}
