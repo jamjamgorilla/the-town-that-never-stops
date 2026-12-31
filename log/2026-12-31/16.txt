@@ -146,3 +146,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:36 | Stan described Nurse Kim as "has seen too much." Nurse Kim is thinking about it. | {"t":29978916.0,"at":"the-library","who":["nurse-kim","stan"],"k":"small","mv":{"tobias":"train-station","fern":"the-bank","nurse-kim":"the-library","stan":"the-library"},"w":"fog"}
 11:36 | Gladys wrote a strongly worded letter to a duck. | {"t":29978916.25,"at":"the-courthouse","who":["gladys"],"k":"small","mv":{"gary":"gary-s-hot-dogs","otis":"duck-pond"},"w":"fog"}
 11:36 | Juniper lost a thumb war against themselves. | {"t":29978916.5,"at":"hank-s-farm","who":["juniper"],"k":"small","mv":{"wendell":"town-hall","otis":"the-courthouse"},"w":"fog"}
+11:36 | Gary found a note that says "a chair is a bed for sitting." It's in their own handwriting. | {"t":29978916.75,"at":"gary-s-hot-dogs","who":["gary"],"k":"small","mv":{"priya":"lorraine-s-ice-cream","wendell":"the-school"},"w":"fog"}
