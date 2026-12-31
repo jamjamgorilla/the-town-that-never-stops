@@ -182,3 +182,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:45 | A tourist asked Gary if it's true that Tobias almost held a world record for lifting medium weights. Gary charged them two bucks. | {"t":29978625.0,"at":"the-school","who":["gary"],"k":"small","mv":{"gary":"the-school"},"w":"rain"}
 06:45 | Beatrix is telling people that the pond is deeper than it looks. | {"t":29978625.25,"at":"steve-s-bakery","who":["beatrix"],"k":"small","w":"rain"}
 06:45 | Theo is walking ice cream in the rain on a leash. Nobody has said anything yet. | {"t":29978625.5,"at":"the-arcade","who":["theo"],"k":"small","mv":{"wendell":"maple-house","theo":"the-arcade"},"w":"rain"}
+06:45 | Claude tried to impress Brenda with bird calls. Brenda left halfway through. | {"t":29978625.75,"at":"suds-laundromat","who":["claude","brenda"],"k":"small","mv":{"claude":"suds-laundromat","brenda":"suds-laundromat"},"w":"rain"}
