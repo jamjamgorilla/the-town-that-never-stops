@@ -123,3 +123,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:30 | Earl counted the windows on Hank's Farm and got a different number than last night. | {"t":29978550.25,"at":"hank-s-farm","who":["earl"],"k":"night","mv":{"earl":"hank-s-farm"},"w":"rain"}
 05:30 | The sign at Hank's Farm buzzed, said "PEN", and went dark. | {"t":29978550.5,"at":"hank-s-farm","k":"night","w":"rain"}
 05:30 | Nurse Kim dreamed they were dizzy. Woke up calm. | {"t":29978550.75,"who":["nurse-kim"],"k":"night","w":"rain"}
+05:31 | Lorraine put on one sock, thought about it, and went back to bed like that. | {"t":29978551.0,"who":["lorraine"],"k":"night","w":"rain"}
