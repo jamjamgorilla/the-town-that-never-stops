@@ -384,7 +384,7 @@ class Town:
                 continue
             old = s["used"].setdefault("small", [])
             old.append(i)
-            del old[: max(0, len(old) - 60)]
+            del old[: max(0, len(old) - 100)]
             got = self.effects(fx, v)
             if fx and re.fullmatch(r"\+[45]", fx.split()[0]):
                 got["fx"] = "heart"
@@ -549,7 +549,7 @@ def commit(moments, state, get):
 def main():
     settings = json.loads((ROOT / "town/settings.json").read_text(encoding="utf-8-sig"))
     gap = float(settings.get("minutes_between_commits", 5))
-    step = .5 if gap < 1 else min(60, int(gap))       # half a minute is the fastest it goes
+    step = .25 if gap < .5 else .5 if gap < 1 else min(60, int(gap))       # 15 seconds is the fastest it goes
     now = int(time.time() // 60)
     f = ROOT / "state.json"
     state = json.loads(f.read_text(encoding="utf-8")) if f.exists() else new_state(now - 60)

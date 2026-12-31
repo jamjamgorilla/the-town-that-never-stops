@@ -225,7 +225,7 @@ Earl walked past {p}, nodded at nothing, and kept going.
 Earl is at {p}. {p} is closed.
 Earl wrote something down, looked at {p}, and crossed it out.
 Earl shook hands with a {animal}. It looked official.
-Every streetlight went off for one second. Then they came back.
+Every light near {p} went off for one second. Then they came back.
 A shopping cart rolled past {p} on its own.
 {a} is snoring. {b} can hear it from across town.
 {a} got up for water and stepped on something. The town heard about it.
@@ -273,8 +273,60 @@ Earl is carrying a ladder away from {p}. They arrived without one.
 Earl ate {food} on a bench and checked the time every ten seconds.
 Earl said "not yet" to {p} and left.
 Quiet. Even the {animals} are asleep.
-A car drove through town slowly, changed its mind, and drove back.
+A car drove up to {p} slowly, changed its mind, and drove back.
 The moon came out over {p} for exactly one minute.
+{a} dreamed about a second town. It had the same people but better parking.
+{a} dreamed that {b} was a {animal}. Nothing else was different.
+{a} dreamed {p} was underwater and everybody was fine with it.
+{a} laughed out loud in their sleep. {b} would like to know why.
+{a} woke up, said "{p}" very clearly, and has no memory of it.
+{a} opened the curtains, saw a {animal}, and closed the curtains.
+{a} is eating {food} over the sink so it doesn't count.
+{a} started one chapter four chapters ago.
+{a} has been "about to go to bed" since nine.
+{a} bought something online called "{hobby} for beginners." It's arriving in six weeks.
+{a} is reading old messages from {b} and getting {feeling} all over again.
+{a} tried sleeping on the other side of the bed. It's a different country over there.
+{a} heard {sound} from the kitchen and blamed the kitchen.
+{a} lost the blanket at some point tonight. The investigation is open.
+{a} remembered {b}'s birthday. It was in the spring.
+{a} woke up sure that today is Saturday. It isn't. It's barely today.
+{a} found {food} in a coat pocket at a very bad time to find it.
+{a} is lying completely still and being {feeling} about it.
+{a} rehearsed a phone call to {p}. It went badly even in rehearsal.
+{a} put on one sock, thought about it, and went back to bed like that.
+{a} whispered {saying} to the ceiling. The ceiling has heard it before.
+{a} dreamed of winning the lottery and spending it all on {food}.
+{a} had a nightmare about {hobby}. There was a judge.
+{a} keeps hearing {sound}. It's the pipes. It's probably the pipes.
+{a} looked up "can a {animal} hold a grudge" and is reading page nine.
+{a} and {b} waved at each other from their windows and will never bring it up.
+A {animal} sat outside {p} until the light went off, then left like its shift was over.
+A {animal} is on the roof of {p}. It got there somehow.
+A {animal} and Earl looked at each other for a while. Earl went first.
+Two {animals} ran past {p}. One of them had a sandwich.
+{sound2} came from the roof of {p}, then a pause, then an apology.
+The front window of {p} fogged up from the inside.
+Somebody left a chair facing the wall outside {p}.
+The phone at {p} rang eleven times. On the twelfth, it stopped itself.
+The awning at {p} let go of all its water at once.
+A paper bag did a full lap around {p}.
+The mannequin in the window of {p} is facing the other way now.
+The cooler at {p} turned itself on and is very proud of it.
+A balloon came down behind {p}. It's from a party nobody remembers.
+All the birds on the roof of {p} moved over by one.
+Somebody mopped the sidewalk in front of {p} and didn't leave a name.
+The streetlight by {p} went pink for a second, then acted normal.
+A bus nobody has a schedule for stopped at {p}. No one got off.
+Earl counted the windows on {p} and got a different number than last night.
+Earl left {food} on the steps of {p} with a note that says "for later."
+Earl is standing very still next to {p}. A {animal} is copying him.
+Earl returned a library book through the mail slot at {p}. It isn't the library.
+Earl tapped twice on the wall of {p}. The wall tapped back once.
+Earl swept the path to {p} and then walked on the grass.
+Earl set his watch to the clock at {p}, then set the clock to his watch.
+It's so quiet at {p} that you can hear the signs.
+The stars came out over {p}. One of them left early.
 """
 
 # --- Stories: they play out over hours or days. Each step: shortest wait, longest wait (minutes), text, what changes ---
