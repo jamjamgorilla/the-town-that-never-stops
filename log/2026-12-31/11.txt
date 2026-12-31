@@ -108,3 +108,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:26 | Small Steve lost a thumb war against themselves. | {"t":29978606.5,"at":"the-fire-station","who":["small-steve"],"k":"small","mv":{"small-steve":"the-fire-station"},"w":"rain"}
 06:26 | Coach Reggie and Mo raced to Lorraine's Ice Cream. A turtle beat both. | {"t":29978606.75,"at":"lorraine-s-ice-cream","who":["coach-reggie","mo"],"k":"small","mv":{"big-steve":"elm-house","mo":"lorraine-s-ice-cream"},"w":"rain"}
 06:27 | Big Steve got a splinter from a handshake. | {"t":29978607.0,"at":"the-library","who":["big-steve"],"k":"small","mv":{"big-steve":"the-library"},"w":"rain"}
+06:27 | Gary got lost inside The Arcade. It is one room. | {"t":29978607.25,"at":"the-arcade","who":["gary"],"k":"small","mv":{"gary":"the-arcade"},"w":"rain"}
