@@ -54,3 +54,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:13 | Earl is at The Fire Station. The Fire Station is closed. | {"t":29978473.0,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"rain"}
 04:13 | Earl left a bun with no hot dog on the steps of Duck Pond with a note that says "for later." | {"t":29978473.25,"at":"duck-pond","who":["earl"],"k":"night","mv":{"big-steve":"elm-house","earl":"duck-pond"},"w":"rain"}
 04:13 | It's so quiet at The Courthouse that you can hear the signs. | {"t":29978473.5,"at":"the-courthouse","k":"night","w":"rain"}
+04:13 | Stan dreamed The Fire Station was underwater and everybody was fine with it. | {"t":29978473.75,"who":["stan"],"k":"night","w":"rain"}
