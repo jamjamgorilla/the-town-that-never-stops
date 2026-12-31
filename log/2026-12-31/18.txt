@@ -131,3 +131,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:32 | Claude tried to high five a street sign. | {"t":29979032.25,"at":"lorraine-s-ice-cream","who":["claude"],"k":"small","mv":{"lou":"steve-s-bakery"},"w":"snow"}
 13:32 | Harold asked Mo's Garage if they had this in blue. It was a wall. | {"t":29979032.5,"at":"mo-s-garage","who":["harold"],"k":"small","mv":{"penny":"steve-s-bakery","bucky":"steve-s-bakery","harold":"mo-s-garage"},"w":"snow"}
 13:32 | Oscar keeps saying "long story short" and then telling all of it. | {"t":29979032.75,"at":"steve-s-bakery","who":["oscar"],"k":"small","mv":{"walt":"gary-s-hot-dogs"},"w":"snow"}
+13:33 | Lou entered the typewriter in a contest at Steve's Bakery. It came in third. | {"t":29979033.0,"at":"steve-s-bakery","who":["lou"],"k":"small","mv":{"ferris":"steve-s-bakery","roxy":"gary-s-hot-dogs"},"w":"snow"}
