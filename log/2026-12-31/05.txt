@@ -201,3 +201,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:49 | A shopping cart rolled past The Bank on its own. | {"t":29978269.75,"at":"the-bank","k":"night","w":"rain"}
 00:50 | A car drove up to Hank's Farm slowly, changed its mind, and drove back. | {"t":29978270.0,"at":"hank-s-farm","k":"night","w":"rain"}
 00:50 | A bus nobody has a schedule for stopped at Duck Pond. No one got off. | {"t":29978270.25,"at":"duck-pond","k":"night","w":"rain"}
+00:50 | Somebody left the door at Duck Pond open. The goose is inside. | {"t":29978270.5,"at":"duck-pond","k":"night","w":"rain"}
