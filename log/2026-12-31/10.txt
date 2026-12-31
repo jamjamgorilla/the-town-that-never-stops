@@ -220,3 +220,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:54 | Somebody left a chair facing the wall outside The Hospital. | {"t":29978574.5,"at":"the-hospital","k":"night","w":"rain"}
 05:54 | A thud came from the roof of The Courthouse, then a pause, then an apology. | {"t":29978574.75,"at":"the-courthouse","k":"night","w":"rain"}
 05:55 | Coach Reggie lost the blanket at some point tonight. The investigation is open. | {"t":29978575.0,"who":["coach-reggie"],"k":"night","w":"rain"}
+05:55 | Earl paid a duck in cash. | {"t":29978575.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
