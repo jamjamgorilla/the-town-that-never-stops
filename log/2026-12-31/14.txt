@@ -5,3 +5,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 09:00 | Brenda whistled the same four notes for half an hour. | {"t":29978760.75,"at":"the-courthouse","who":["brenda"],"k":"small","mv":{"gary":"town-hall","rocco":"the-fire-station","brenda":"the-courthouse"},"w":"clouds"}
 09:01 | Rocco moved a chair at Duck Pond one inch. Much better. | {"t":29978761.0,"at":"duck-pond","who":["rocco"],"k":"small","mv":{"mrs-crumb":"gary-s-hot-dogs","rocco":"duck-pond"},"w":"clouds"}
 09:01 | Earl polished the anvil again. It's the third time today. | {"t":29978761.25,"at":"the-library","who":["earl"],"k":"small","mv":{"roxy":"train-station","delphine":"suds-laundromat"},"w":"clouds"}
+09:01 | Wendell finished Gary's sentence. It was the wrong sentence. | {"t":29978761.5,"at":"the-school","who":["wendell","gary"],"k":"small","mv":{"hank":"the-fire-station","big-steve":"steve-s-bakery","wendell":"the-school","gary":"the-school"},"w":"clouds"}
