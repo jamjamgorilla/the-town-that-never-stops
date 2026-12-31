@@ -34,3 +34,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:08 | Claude remembered Linda's birthday. It was in the spring. | {"t":29978288.0,"who":["claude"],"k":"night","w":"rain"}
 01:08 | Fern put way too much salt on leftover cake and ate it out of pride. | {"t":29978288.25,"at":"steve-s-bakery","who":["fern"],"k":"small","mv":{"fern":"steve-s-bakery"},"w":"rain"}
 01:08 | The mannequin in the window of The Hospital is facing the other way now. | {"t":29978288.5,"at":"the-hospital","k":"night","w":"rain"}
+01:08 | Earl paid a possum in cash. | {"t":29978288.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"fern":"elm-house","earl":"pine-house"},"w":"rain"}
