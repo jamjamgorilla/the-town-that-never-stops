@@ -139,3 +139,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 10:34 | Harold is telling people that there are only 11 real trees. | {"t":29978854.25,"at":"suds-laundromat","who":["harold"],"k":"small","mv":{"ferris":"the-hospital","dizzy":"hank-s-farm"},"w":"clouds"}
 10:34 | Big Steve waved at a mannequin at The Observatory and waited for an answer. | {"t":29978854.5,"at":"the-observatory","who":["big-steve"],"k":"small","mv":{"rocco":"the-fire-station","coach-reggie":"the-courthouse","big-steve":"the-observatory"},"w":"clouds"}
 10:34 | Gladys found a dollar outside Hank's Farm and bragged about it. | {"t":29978854.75,"at":"hank-s-farm","who":["gladys"],"k":"small","mv":{"theo":"the-park","otis":"the-bank"},"w":"fog"}
+10:35 | Dizzy and Gladys raced to Hank's Farm. A chicken beat both. | {"t":29978855.0,"at":"hank-s-farm","who":["dizzy","gladys"],"k":"small","mv":{"claude":"the-school","juniper":"mo-s-garage"},"w":"fog"}
