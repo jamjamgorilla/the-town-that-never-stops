@@ -63,3 +63,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:15 | Fern borrowed the canoe from Harold. Harold will never see it again. | {"t":29978895.25,"at":"the-hospital","who":["harold","fern"],"k":"small","mv":{"wendell":"duck-pond","harold":"the-hospital","fern":"the-hospital"},"w":"fog"}
 11:15 | Oscar and Moira carried a couch past Duck Pond. Neither of them owns a couch. | {"t":29978895.5,"at":"duck-pond","who":["oscar","moira"],"k":"small","mv":{"small-steve":"mo-s-garage","wendell":"gary-s-hot-dogs","moira":"duck-pond"},"w":"fog"}
 11:15 | Ferris has a new theory: the bank is out of pens. | {"t":29978895.75,"at":"the-hospital","who":["ferris"],"k":"small","mv":{"mrs-crumb":"the-fire-station","penny":"suds-laundromat"},"w":"fog"}
+11:16 | Gladys fixed a wobbly table at Duck Pond with chili. | {"t":29978896.0,"at":"duck-pond","who":["gladys"],"k":"small","mv":{"linda":"steve-s-bakery","bucky":"the-school"},"w":"fog"}
