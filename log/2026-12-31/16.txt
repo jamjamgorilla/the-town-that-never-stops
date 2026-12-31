@@ -191,3 +191,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:47 | Nurse Kim ate soup standing up. | {"t":29978927.25,"at":"suds-laundromat","who":["nurse-kim"],"k":"small","w":"fog"}
 11:47 | Coach Reggie caught a boot at Duck Pond. It fits. | {"t":29978927.5,"at":"duck-pond","who":["coach-reggie"],"k":"small","mv":{"delphine":"train-station","wendell":"the-bank","coach-reggie":"duck-pond"},"w":"fog"}
 11:47 | Juniper gave a long speech about being somebody who runs the library. | {"t":29978927.75,"at":"the-hospital","who":["juniper"],"k":"small","mv":{"theo":"steve-s-bakery","coach-reggie":"the-courthouse"},"w":"fog"}
+11:48 | Lorraine and Earl agreed on something, then checked if they were sick. | {"t":29978928.0,"at":"lorraine-s-ice-cream","who":["lorraine","earl"],"k":"small","mv":{"lou":"steve-s-bakery","penny":"the-courthouse","earl":"lorraine-s-ice-cream"},"w":"fog"}
