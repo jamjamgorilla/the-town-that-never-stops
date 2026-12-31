@@ -54,3 +54,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:13 | Beatrix did a very slow lap around Gary's Hot Dogs. | {"t":29979193.0,"at":"gary-s-hot-dogs","who":["beatrix"],"k":"small","mv":{"coach-reggie":"gary-s-hot-dogs","earl":"pine-house","beatrix":"gary-s-hot-dogs"},"w":"clear"}
 16:13 | Nurse Kim fell in at Duck Pond and said it was on purpose. | {"t":29979193.25,"at":"duck-pond","who":["nurse-kim"],"k":"small","mv":{"wendell":"steve-s-bakery","hank":"the-fire-station","nurse-kim":"duck-pond"},"w":"clear"}
 16:13 | Claude is allergic to The Arcade now, apparently. | {"t":29979193.5,"at":"the-arcade","who":["claude"],"k":"small","mv":{"wendell":"lorraine-s-ice-cream","claude":"the-arcade"},"w":"clear"}
+16:13 | Nurse Kim brought a bowling ball to The Observatory and won't explain. | {"t":29979193.75,"at":"the-observatory","who":["nurse-kim"],"k":"small","mv":{"nurse-kim":"the-observatory"},"w":"clear"}
