@@ -120,3 +120,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:29 | Bucky dreamed about a pickle. It dreamed back. | {"t":29978369.5,"who":["bucky"],"k":"night","w":"rain"}
 02:29 | Hank dreamed The School was underwater and everybody was fine with it. | {"t":29978369.75,"who":["hank"],"k":"night","w":"rain"}
 02:30 | A car drove up to The Hospital slowly, changed its mind, and drove back. | {"t":29978370.0,"at":"the-hospital","k":"night","w":"rain"}
+02:30 | Penny set nine alarms and turned off all of them in advance. | {"t":29978370.25,"who":["penny"],"k":"night","w":"rain"}
