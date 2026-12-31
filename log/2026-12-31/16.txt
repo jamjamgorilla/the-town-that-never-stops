@@ -236,3 +236,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:58 | Linda challenged Hank to a walk-off. Neither of them knows what that is. | {"t":29978938.5,"at":"suds-laundromat","who":["linda","hank"],"k":"small","mv":{"agnes":"the-courthouse","wendell":"town-hall","hank":"suds-laundromat"},"w":"fog"}
 11:58 | Lou borrowed a pen from The Hospital three years ago and brought it back today. | {"t":29978938.75,"at":"the-hospital","who":["lou"],"k":"small","mv":{"juniper":"the-park","moira":"suds-laundromat","lou":"the-hospital"},"w":"fog"}
 11:59 | Dizzy tried to high five a street sign. | {"t":29978939.0,"at":"suds-laundromat","who":["dizzy"],"k":"small","mv":{"small-steve":"the-park","agnes":"the-hospital"},"w":"fog"}
+11:59 | Beatrix took the long way to Suds Laundromat and is proud of it. | {"t":29978939.25,"at":"suds-laundromat","who":["beatrix"],"k":"small","mv":{"chuck":"the-courthouse","fern":"lorraine-s-ice-cream"},"w":"fog"}
