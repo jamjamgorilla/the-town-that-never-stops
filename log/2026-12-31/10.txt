@@ -221,3 +221,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:54 | A thud came from the roof of The Courthouse, then a pause, then an apology. | {"t":29978574.75,"at":"the-courthouse","k":"night","w":"rain"}
 05:55 | Coach Reggie lost the blanket at some point tonight. The investigation is open. | {"t":29978575.0,"who":["coach-reggie"],"k":"night","w":"rain"}
 05:55 | Earl paid a duck in cash. | {"t":29978575.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
+05:55 | James dreamed about toast. It dreamed back. | {"t":29978575.5,"who":["james"],"k":"night","w":"rain"}
