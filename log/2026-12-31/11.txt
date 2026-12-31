@@ -129,3 +129,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:31 | Mo borrowed a pen from Train Station three years ago and brought it back today. | {"t":29978611.75,"at":"train-station","who":["mo"],"k":"small","mv":{"delphine":"hazel-house","wendell":"maple-house","mo":"train-station"},"w":"rain"}
 06:32 | Theo guessed Moira's age and had to leave Gary's Hot Dogs. | {"t":29978612.0,"at":"gary-s-hot-dogs","who":["theo","moira"],"k":"small","w":"rain"}
 06:32 | Mo held the door at Train Station for eleven people and is now stuck there. | {"t":29978612.25,"at":"train-station","who":["mo"],"k":"small","mv":{"theo":"elm-house"},"w":"rain"}
+06:32 | Gladys asked a possum for advice and seems happy with it. | {"t":29978612.5,"at":"gary-s-hot-dogs","who":["gladys"],"k":"small","w":"rain"}
