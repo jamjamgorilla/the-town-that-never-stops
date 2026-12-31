@@ -202,3 +202,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:50 | Otis came to The Courthouse dressed for a different event. | {"t":29978630.0,"at":"the-courthouse","who":["otis"],"k":"small","mv":{"delphine":"hazel-house"},"w":"rain"}
 06:50 | Coach Reggie practiced their signature on a napkin and then autographed Town Hall. | {"t":29978630.25,"at":"town-hall","who":["coach-reggie"],"k":"small","mv":{"tobias":"elm-house"},"w":"rain"}
 06:50 | Earl rang the little bell at The Hospital and ran. | {"t":29978630.5,"at":"the-hospital","who":["earl"],"k":"small","mv":{"mrs-crumb":"birch-house","earl":"the-hospital"},"w":"rain"}
+06:50 | Lou and Moira started a club. The only rule is "never trust a quiet goose." | {"t":29978630.75,"at":"the-fire-station","who":["lou","moira"],"k":"small","fx":"heart","mv":{"gary":"birch-house","lou":"the-fire-station","moira":"the-fire-station"},"w":"rain"}
