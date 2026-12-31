@@ -79,3 +79,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:19 | A splash came from the roof of Hank's Farm, then a pause, then an apology. | {"t":29978179.25,"at":"hank-s-farm","k":"night","w":"rain"}
 23:19 | Bucky asked Lorraine's Ice Cream for a menu and read it like a novel. | {"t":29978179.5,"at":"lorraine-s-ice-cream","who":["bucky"],"k":"small","mv":{"bucky":"lorraine-s-ice-cream"},"w":"rain"}
 23:19 | Earl said "not yet" to Duck Pond and left. | {"t":29978179.75,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"rain"}
+23:20 | Moira forgot an umbrella and is using chili. | {"t":29978180.0,"at":"mo-s-garage","who":["moira"],"k":"small","w":"rain"}
