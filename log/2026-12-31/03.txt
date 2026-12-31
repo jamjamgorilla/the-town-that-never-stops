@@ -179,3 +179,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:48 | Lorraine borrowed ten bucks from Coach Reggie and said the word "tomorrow." | {"t":29978148.25,"at":"gary-s-hot-dogs","who":["lorraine","coach-reggie"],"k":"small","mv":{"lorraine":"gary-s-hot-dogs","coach-reggie":"gary-s-hot-dogs"},"w":"rain"}
 22:48 | Coach Reggie moved a chair at The Courthouse one inch. Much better. | {"t":29978148.5,"at":"the-courthouse","who":["coach-reggie"],"k":"small","mv":{"claude":"willow-house","coach-reggie":"the-courthouse"},"w":"rain"}
 22:48 | Hank tipped Steve's Bakery in buttons. | {"t":29978148.75,"at":"steve-s-bakery","who":["hank"],"k":"small","mv":{"priya":"elm-house","doris":"pine-house","hank":"steve-s-bakery"},"w":"rain"}
+22:49 | Priya asked Duck Pond how it was doing. It rippled. | {"t":29978149.0,"at":"duck-pond","who":["priya"],"k":"small","mv":{"priya":"duck-pond"},"w":"rain"}
