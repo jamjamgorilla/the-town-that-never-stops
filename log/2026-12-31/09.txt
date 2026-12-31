@@ -158,3 +158,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:39 | Somebody mopped the sidewalk in front of The Courthouse and didn't leave a name. | {"t":29978499.0,"at":"the-courthouse","k":"night","w":"rain"}
 04:39 | Beatrix sat up, said "never trust a quiet goose", and went back to sleep. | {"t":29978499.25,"who":["beatrix"],"k":"night","w":"rain"}
 04:39 | The cooler at The School turned itself on and is very proud of it. | {"t":29978499.5,"at":"the-school","k":"night","w":"rain"}
+04:39 | Every light near Hank's Farm went off for one second. Then they came back. | {"t":29978499.75,"at":"hank-s-farm","k":"night","w":"rain"}
