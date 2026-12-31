@@ -107,3 +107,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:26 | Mrs. Crumb dreamed that a librarian made of fog was driving the bus. | {"t":29978186.25,"who":["mrs-crumb"],"k":"night","w":"rain"}
 23:26 | The awning at The Arcade let go of all its water at once. | {"t":29978186.5,"at":"the-arcade","k":"night","w":"rain"}
 23:26 | Otis walked into The Park, forgot why, and left. | {"t":29978186.75,"at":"the-park","who":["otis"],"k":"small","mv":{"otis":"the-park"},"w":"rain"}
+23:27 | Earl opened a door at The Arcade that nobody has seen before. Closed it. | {"t":29978187.0,"at":"the-arcade","who":["earl"],"k":"night","mv":{"earl":"the-arcade"},"w":"rain"}
