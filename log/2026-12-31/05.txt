@@ -14,3 +14,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:03 | Lou laughed out loud in their sleep. Harold would like to know why. | {"t":29978223.0,"who":["lou"],"k":"night","w":"rain"}
 00:03 | The phone at The Bank rang eleven times. On the twelfth, it stopped itself. | {"t":29978223.25,"at":"the-bank","k":"night","w":"rain"}
 00:03 | Earl is standing very still next to Gary's Hot Dogs. A goat is copying him. | {"t":29978223.5,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"rain"}
+00:03 | Claude bought something online called "birdwatching for beginners." It's arriving in six weeks. | {"t":29978223.75,"who":["claude"],"k":"night","w":"rain"}
