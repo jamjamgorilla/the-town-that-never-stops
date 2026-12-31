@@ -145,3 +145,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:35 | James told a goose to act natural. | {"t":29978615.75,"at":"lorraine-s-ice-cream","who":["james"],"k":"small","w":"rain"}
 06:36 | Claude drew a picture of Delphine. Delphine asked why there's a tail. | {"t":29978616.0,"at":"the-park","who":["claude","delphine"],"k":"small","mv":{"bucky":"hazel-house","claude":"the-park","delphine":"the-park"},"w":"rain"}
 06:36 | Gladys did one push-up and told everybody at Gary's Hot Dogs. | {"t":29978616.25,"at":"gary-s-hot-dogs","who":["gladys"],"k":"small","w":"rain"}
+06:36 | Ferris read a whole sign at Duck Pond out loud, slowly. | {"t":29978616.5,"at":"duck-pond","who":["ferris"],"k":"small","mv":{"linda":"cedar-house","claude":"willow-house","ferris":"duck-pond"},"w":"rain"}
