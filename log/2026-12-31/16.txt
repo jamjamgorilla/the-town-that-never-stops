@@ -82,3 +82,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:20 | Big Steve spelled Officer Dan's name wrong on purpose. | {"t":29978900.0,"at":"steve-s-bakery","who":["big-steve","officer-dan"],"k":"small","mv":{"delphine":"the-hospital","claude":"the-fire-station","big-steve":"steve-s-bakery","officer-dan":"steve-s-bakery"},"w":"fog"}
 11:20 | Juniper parked across three spaces. Juniper does not have a car. | {"t":29978900.25,"at":"hank-s-farm","who":["juniper"],"k":"small","mv":{"hank":"the-hospital","big-steve":"train-station"},"w":"fog"}
 11:20 | Mo returned something to Mo's Garage that was never from Mo's Garage. | {"t":29978900.5,"at":"mo-s-garage","who":["mo"],"k":"small","mv":{"small-steve":"the-park","mo":"mo-s-garage"},"w":"fog"}
+11:20 | Lou dropped their keys, picked them up, and dropped them again. | {"t":29978900.75,"at":"town-hall","who":["lou"],"k":"small","mv":{"gary":"the-park","fern":"the-bank"},"w":"fog"}
