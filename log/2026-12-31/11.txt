@@ -44,3 +44,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:10 | Doris and Tobias started a club. The only rule is "soup is just hot weather." | {"t":29978590.5,"at":"the-school","who":["doris","tobias"],"k":"small","fx":"heart","mv":{"doris":"the-school","tobias":"the-school"},"w":"rain"}
 06:10 | Delphine told Linda "we need to talk", then forgot about what. | {"t":29978590.75,"at":"the-hospital","who":["delphine","linda"],"k":"small","mv":{"delphine":"the-hospital","linda":"the-hospital"},"w":"rain"}
 06:11 | Chuck feels confused and won't say why. | {"t":29978591.0,"at":"the-library","who":["chuck"],"k":"small","mv":{"chuck":"the-library"},"w":"rain"}
+06:11 | Coach Reggie asked what's good at Lorraine's Ice Cream. Everybody looked at the floor. | {"t":29978591.25,"at":"lorraine-s-ice-cream","who":["coach-reggie"],"k":"small","mv":{"doris":"pine-house"},"w":"rain"}
