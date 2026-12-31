@@ -190,3 +190,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:47 | Oscar opened the curtains, saw a duck, and closed the curtains. | {"t":29978267.0,"who":["oscar"],"k":"night","w":"rain"}
 00:47 | Walt whispered "a chair is a bed for sitting" to the ceiling. The ceiling has heard it before. | {"t":29978267.25,"who":["walt"],"k":"night","w":"rain"}
 00:47 | Tobias and Beatrix are both awake and don't know it. | {"t":29978267.5,"who":["tobias"],"k":"night","w":"rain"}
+00:47 | Lorraine woke up at the best part: forty identical dogs finally won an argument. | {"t":29978267.75,"who":["lorraine"],"k":"night","w":"rain"}
