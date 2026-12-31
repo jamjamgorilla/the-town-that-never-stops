@@ -77,3 +77,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 09:18 | Agnes opened an umbrella indoors at The Fire Station. Everybody left. | {"t":29978778.75,"at":"the-fire-station","who":["agnes"],"k":"small","mv":{"theo":"hank-s-farm"},"w":"clouds"}
 09:19 | Mrs. Crumb raced a squirrel up a tree at The Park and is still up there. | {"t":29978779.0,"at":"the-park","who":["mrs-crumb"],"k":"small","mv":{"oscar":"suds-laundromat","claude":"town-hall","mrs-crumb":"the-park"},"w":"clouds"}
 09:19 | Small Steve caught a boot at Duck Pond. It fits. | {"t":29978779.25,"at":"duck-pond","who":["small-steve"],"k":"small","mv":{"agnes":"gary-s-hot-dogs","gary":"hank-s-farm","small-steve":"duck-pond"},"w":"clouds"}
+09:19 | Roxy named a goat Beans. The goat did not agree to this. | {"t":29978779.5,"at":"the-school","who":["roxy"],"k":"small","mv":{"delphine":"lorraine-s-ice-cream","fern":"lorraine-s-ice-cream","roxy":"the-school"},"w":"clouds"}
