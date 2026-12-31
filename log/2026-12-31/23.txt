@@ -60,3 +60,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:14 | Pickles caught a boot at Duck Pond. It fits. | {"t":29979314.5,"at":"duck-pond","who":["pickles"],"k":"small","mv":{"roxy":"the-diner","dizzy":"steve-s-bakery","pickles":"duck-pond"},"w":"clear"}
 18:14 | Gary tried to impress Dizzy with bagpipes. Dizzy left halfway through. | {"t":29979314.75,"at":"lorraine-s-ice-cream","who":["gary","dizzy"],"k":"small","mv":{"dizzy":"lorraine-s-ice-cream"},"w":"clear"}
 18:15 | Coach Reggie told Moira "we need to talk", then forgot about what. | {"t":29979315.0,"at":"gary-s-hot-dogs","who":["coach-reggie","moira"],"k":"small","mv":{"coach-reggie":"gary-s-hot-dogs","moira":"gary-s-hot-dogs"},"w":"clear"}
+18:15 | Bucky asked The Arcade for a refund on a good time. | {"t":29979315.25,"at":"the-arcade","who":["bucky"],"k":"small","mv":{"officer-dan":"the-diner","agnes":"the-diner","bucky":"the-arcade"},"w":"clear"}
