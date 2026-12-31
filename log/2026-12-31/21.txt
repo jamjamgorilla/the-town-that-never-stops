@@ -177,3 +177,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:43 | Mo told Beatrix a secret. Beatrix already told Mo that one. | {"t":29979223.75,"at":"the-observatory","who":["mo","beatrix"],"k":"small","mv":{"big-steve":"the-fire-station","penny":"the-courthouse","mo":"the-observatory","beatrix":"the-observatory"},"w":"clear"}
 16:44 | Harold did one push-up and told everybody at Town Hall. | {"t":29979224.0,"at":"town-hall","who":["harold"],"k":"small","mv":{"roxy":"steve-s-bakery"},"w":"clear"}
 16:44 | Doris told a goose to act natural. | {"t":29979224.25,"at":"duck-pond","who":["doris"],"k":"small","mv":{"nurse-kim":"the-school","mrs-crumb":"the-park"},"w":"clear"}
+16:44 | Agnes started learning stand-up comedy. It is not going well. | {"t":29979224.5,"at":"town-hall","who":["agnes"],"k":"small","mv":{"claude":"the-fire-station","james":"the-bank","agnes":"town-hall"},"w":"clear"}
