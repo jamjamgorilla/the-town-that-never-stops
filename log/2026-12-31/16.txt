@@ -89,3 +89,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:21 | Walt is allergic to The Hospital now, apparently. | {"t":29978901.75,"at":"the-hospital","who":["walt"],"k":"small","mv":{"delphine":"lorraine-s-ice-cream","gary":"duck-pond"},"w":"fog"}
 11:22 | Gladys tried on glasses that aren't theirs and saw everything. | {"t":29978902.0,"at":"duck-pond","who":["gladys"],"k":"small","mv":{"gary":"hank-s-farm","fern":"suds-laundromat"},"w":"fog"}
 11:22 | Marge finished Agnes's sentence. It was the wrong sentence. | {"t":29978902.25,"at":"the-arcade","who":["marge","agnes"],"k":"small","mv":{"priya":"the-park","agnes":"the-arcade"},"w":"fog"}
+11:22 | Lou is walking backwards so the day lasts longer. | {"t":29978902.5,"at":"the-library","who":["lou"],"k":"small","mv":{"otis":"gary-s-hot-dogs","linda":"duck-pond","lou":"the-library"},"w":"fog"}
