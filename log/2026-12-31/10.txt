@@ -166,3 +166,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:41 | Somebody whispering "no" came from under Steve's Bakery. | {"t":29978561.0,"at":"steve-s-bakery","k":"night","w":"rain"}
 05:41 | Fog rolled in around Town Hall, stayed a bit, and left without buying anything. | {"t":29978561.25,"at":"town-hall","k":"night","w":"rain"}
 05:41 | The phone at Duck Pond rang eleven times. On the twelfth, it stopped itself. | {"t":29978561.5,"at":"duck-pond","k":"night","w":"rain"}
+05:41 | Earl tapped twice on the wall of Gary's Hot Dogs. The wall tapped back once. | {"t":29978561.75,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"rain"}
