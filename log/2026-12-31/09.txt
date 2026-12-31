@@ -29,3 +29,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:06 | Nurse Kim dreamed about a second town. It had the same people but better parking. | {"t":29978466.75,"who":["nurse-kim"],"k":"night","w":"rain"}
 04:07 | Gladys is eating a melted sundae over the sink so it doesn't count. | {"t":29978467.0,"who":["gladys"],"k":"night","w":"rain"}
 04:07 | Small Steve looked up "can a squirrel hold a grudge" and is reading page nine. | {"t":29978467.25,"who":["small-steve"],"k":"night","w":"rain"}
+04:07 | Theo borrowed a pen from The School three years ago and brought it back today. | {"t":29978467.5,"at":"the-school","who":["theo"],"k":"small","mv":{"theo":"the-school"},"w":"rain"}
