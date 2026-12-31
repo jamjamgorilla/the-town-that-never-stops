@@ -228,3 +228,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:56 | Moira tried to pet a goat that turned out to be a hat. | {"t":29979356.5,"at":"the-park","who":["moira"],"k":"small","mv":{"walt":"steve-s-bakery","hank":"steve-s-bakery"},"w":"clear"}
 18:56 | Fern did a very slow lap around Gary's Hot Dogs. | {"t":29979356.75,"at":"gary-s-hot-dogs","who":["fern"],"k":"small","mv":{"claude":"lorraine-s-ice-cream"},"w":"clear"}
 18:57 | Otis rang the little bell at The Hospital and ran. | {"t":29979357.0,"at":"the-hospital","who":["otis"],"k":"small","mv":{"mrs-crumb":"lorraine-s-ice-cream","otis":"the-hospital"},"w":"clear"}
+18:57 | Gladys got stuck in a chair at The Arcade and acted like it was on purpose. | {"t":29979357.25,"at":"the-arcade","who":["gladys"],"k":"small","mv":{"officer-dan":"steve-s-bakery","marge":"the-diner","gladys":"the-arcade"},"w":"clear"}
