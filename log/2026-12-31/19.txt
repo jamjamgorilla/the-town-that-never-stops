@@ -128,3 +128,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:31 | Tobias is burying something at Hank's Farm and humming. | {"t":29979091.5,"at":"hank-s-farm","who":["tobias"],"k":"small","mv":{"mrs-crumb":"suds-laundromat","brenda":"the-park","tobias":"hank-s-farm"},"w":"snow"}
 14:31 | Nurse Kim slipped on the ice outside Mo's Garage and turned it into a dance. | {"t":29979091.75,"at":"mo-s-garage","who":["nurse-kim"],"k":"small","mv":{"dizzy":"suds-laundromat"},"w":"snow"}
 14:32 | Claude feels betrayed and won't say why. | {"t":29979092.0,"at":"the-park","who":["claude"],"k":"small","mv":{"james":"the-courthouse","mrs-crumb":"hank-s-farm","claude":"the-park"},"w":"snow"}
+14:32 | Wendell works at Suds Laundromat now, because they stood there too long. | {"t":29979092.25,"at":"suds-laundromat","who":["wendell"],"k":"small","mv":{"fern":"the-hospital","wendell":"suds-laundromat"},"w":"snow"}
