@@ -175,3 +175,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:43 | Earl is carrying a ladder away from The Library. They arrived without one. | {"t":29978563.25,"at":"the-library","who":["earl"],"k":"night","mv":{"earl":"the-library"},"w":"rain"}
 05:43 | Mrs. Crumb fell asleep with the TV on. The TV is watching Mrs. Crumb now. | {"t":29978563.5,"who":["mrs-crumb"],"k":"night","w":"rain"}
 05:43 | Hank tried counting sheep and got a raccoon. | {"t":29978563.75,"who":["hank"],"k":"night","w":"rain"}
+05:44 | Coach Reggie started a slow clap at Suds Laundromat. It never got faster. | {"t":29978564.0,"at":"suds-laundromat","who":["coach-reggie"],"k":"small","w":"rain"}
