@@ -165,3 +165,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:40 | Coach Reggie is having a dream where a talking sandwich runs Lorraine's Ice Cream. | {"t":29978260.75,"who":["coach-reggie"],"k":"night","w":"rain"}
 00:41 | James woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29978261.0,"who":["james"],"k":"night","w":"rain"}
 00:41 | Roxy gave directions to Steve's Bakery. They were for a different town. | {"t":29978261.25,"at":"steve-s-bakery","who":["roxy"],"k":"small","w":"rain"}
+00:41 | Marge and Oscar waved at each other from their windows and will never bring it up. | {"t":29978261.5,"who":["marge"],"k":"night","w":"rain"}
