@@ -222,3 +222,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:55 | A very small bell came from the roof of The Observatory, then a pause, then an apology. | {"t":29978335.0,"at":"the-observatory","k":"night","w":"rain"}
 01:55 | Somebody left a chair facing the wall outside Duck Pond. | {"t":29978335.25,"at":"duck-pond","k":"night","w":"rain"}
 01:55 | Oscar dreamed of winning the lottery and spending it all on cereal with orange juice. | {"t":29978335.5,"who":["oscar"],"k":"night","w":"rain"}
+01:55 | Earl is having a dream where a polite shark runs The Observatory. | {"t":29978335.75,"who":["earl"],"k":"night","w":"rain"}
