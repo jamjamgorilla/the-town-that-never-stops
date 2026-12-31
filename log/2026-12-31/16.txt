@@ -207,3 +207,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:51 | Linda pressed every button at The Hospital. | {"t":29978931.25,"at":"the-hospital","who":["linda"],"k":"small","mv":{"rocco":"gary-s-hot-dogs","harold":"the-bank"},"w":"fog"}
 11:51 | Harold ordered gas station sushi at Steve's Bakery and sent it back for being "too loud." | {"t":29978931.5,"at":"steve-s-bakery","who":["harold"],"k":"small","mv":{"harold":"steve-s-bakery","theo":"the-bank"},"w":"fog"}
 11:51 | Marge tried on glasses that aren't theirs and saw everything. | {"t":29978931.75,"at":"town-hall","who":["marge"],"k":"small","mv":{"claude":"the-bank","moira":"the-park"},"w":"fog"}
+11:52 | Moira is burying something at The Park and humming. | {"t":29978932.0,"at":"the-park","who":["moira"],"k":"small","mv":{"roxy":"suds-laundromat","gary":"the-bank"},"w":"fog"}
