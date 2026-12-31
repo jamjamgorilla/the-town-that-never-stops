@@ -47,3 +47,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:11 | Coach Reggie asked what's good at Lorraine's Ice Cream. Everybody looked at the floor. | {"t":29978591.25,"at":"lorraine-s-ice-cream","who":["coach-reggie"],"k":"small","mv":{"doris":"pine-house"},"w":"rain"}
 06:11 | Harold got recognized as "the one who reviews benches" and signed a napkin. | {"t":29978591.5,"at":"mo-s-garage","who":["harold"],"k":"small","mv":{"tobias":"elm-house"},"w":"rain"}
 06:11 | Moira gave the beanbag to Big Steve. Big Steve said "oh" for a long time. | {"t":29978591.75,"at":"gary-s-hot-dogs","who":["moira","big-steve"],"k":"small","fx":"heart","mv":{"fern":"elm-house","big-steve":"gary-s-hot-dogs"},"w":"rain"}
+06:12 | Mrs. Crumb keeps saying "long story short" and then telling all of it. | {"t":29978592.0,"at":"gary-s-hot-dogs","who":["mrs-crumb"],"k":"small","mv":{"linda":"cedar-house","mrs-crumb":"gary-s-hot-dogs"},"w":"rain"}
