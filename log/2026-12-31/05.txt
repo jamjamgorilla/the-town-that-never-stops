@@ -8,3 +8,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:01 | Every light near Lorraine's Ice Cream went off for one second. Then they came back. | {"t":29978221.5,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
 00:01 | A turtle tried the door at The Fire Station. Then the window. Then it knocked. | {"t":29978221.75,"at":"the-fire-station","k":"night","w":"rain"}
 00:02 | Linda got up for water and stepped on something. The town heard about it. | {"t":29978222.0,"who":["linda"],"k":"night","w":"rain"}
+00:02 | A leaf blew all the way from Suds Laundromat to somewhere better. | {"t":29978222.25,"at":"suds-laundromat","k":"night","w":"rain"}
