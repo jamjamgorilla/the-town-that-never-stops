@@ -33,3 +33,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:07 | Bucky beat Marge at rock paper scissors, nine to nothing. | {"t":29979007.75,"at":"the-library","who":["bucky","marge"],"k":"small","mv":{"harold":"lorraine-s-ice-cream","marge":"the-library"},"w":"fog"}
 13:08 | Roxy held a tiny funeral for toast. | {"t":29979008.0,"at":"the-library","who":["roxy"],"k":"small","mv":{"dizzy":"steve-s-bakery","gary":"gary-s-hot-dogs","roxy":"the-library"},"w":"fog"}
 13:08 | Stan got stuck in a chair at Train Station and acted like it was on purpose. | {"t":29979008.25,"at":"train-station","who":["stan"],"k":"small","mv":{"small-steve":"gary-s-hot-dogs","nurse-kim":"steve-s-bakery","stan":"train-station"},"w":"fog"}
+13:08 | Walt is trying to return seven pancakes without a receipt. | {"t":29979008.5,"at":"the-fire-station","who":["walt"],"k":"small","mv":{"walt":"the-fire-station"},"w":"fog"}
