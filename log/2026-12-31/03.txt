@@ -137,3 +137,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:37 | Earl fell asleep at Hank's Farm and woke up with a goose on them. | {"t":29978137.75,"at":"hank-s-farm","who":["earl"],"k":"small","mv":{"tobias":"elm-house","earl":"hank-s-farm"},"w":"rain"}
 22:38 | Coach Reggie pressed every button at The School. | {"t":29978138.0,"at":"the-school","who":["coach-reggie"],"k":"small","w":"rain"}
 22:38 | Earl asked The Arcade for a refund on a good time. | {"t":29978138.25,"at":"the-arcade","who":["earl"],"k":"small","mv":{"earl":"the-arcade"},"w":"rain"}
+22:38 | Brenda and Fern did the thing where you both step the same way. Six times. | {"t":29978138.5,"at":"gary-s-hot-dogs","who":["brenda","fern"],"k":"small","mv":{"brenda":"gary-s-hot-dogs","fern":"gary-s-hot-dogs"},"w":"rain"}
