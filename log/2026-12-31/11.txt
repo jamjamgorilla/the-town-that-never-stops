@@ -133,3 +133,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:32 | Gary told a stranger "you can't un-toast bread" and walked off. | {"t":29978612.75,"at":"suds-laundromat","who":["gary"],"k":"small","w":"rain"}
 06:33 | Lou named a seagull Toast. The seagull did not agree to this. | {"t":29978613.0,"at":"the-bank","who":["lou"],"k":"small","w":"rain"}
 06:33 | Brenda is on a third plate of something at Steve's Bakery. Nobody knows what it is. | {"t":29978613.25,"at":"steve-s-bakery","who":["brenda"],"k":"small","mv":{"brenda":"steve-s-bakery"},"w":"rain"}
+06:33 | Claude beat Nurse Kim at rock paper scissors, nine to nothing. | {"t":29978613.5,"at":"the-observatory","who":["claude","nurse-kim"],"k":"small","mv":{"claude":"the-observatory","nurse-kim":"the-observatory"},"w":"rain"}
