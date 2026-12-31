@@ -147,3 +147,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:36 | Agnes found a very large spoon in a bush near The Bank and kept it. | {"t":29979156.25,"at":"the-bank","who":["agnes"],"k":"small","mv":{"mrs-crumb":"the-diner","agnes":"the-bank"},"w":"clear"}
 15:36 | James gave Wendell a compliment by accident. | {"t":29979156.5,"at":"gary-s-hot-dogs","who":["james","wendell"],"k":"small","mv":{"earl":"pine-house","big-steve":"the-park","wendell":"gary-s-hot-dogs"},"w":"clear"}
 15:36 | Lou and Otis agreed to meet at The Park and waited on opposite sides of it. | {"t":29979156.75,"at":"the-park","who":["lou","otis"],"k":"small","mv":{"priya":"steve-s-bakery","hank":"town-hall","otis":"the-park"},"w":"clear"}
+15:37 | Pickles found a dollar outside The Courthouse and bragged about it. | {"t":29979157.0,"at":"the-courthouse","who":["pickles"],"k":"small","mv":{"doris":"mo-s-garage"},"w":"clear"}
