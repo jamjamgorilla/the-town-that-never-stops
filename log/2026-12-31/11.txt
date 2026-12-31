@@ -41,3 +41,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:09 | Small Steve told Fern a joke. Fern laughed before the ending. | {"t":29978589.75,"at":"train-station","who":["small-steve","fern"],"k":"small","mv":{"fern":"train-station","small-steve":"train-station"},"w":"rain"}
 06:10 | Stan practiced stand-up comedy at The Park until somebody asked them to stop. | {"t":29978590.0,"at":"the-park","who":["stan"],"k":"small","mv":{"gary":"birch-house","stan":"the-park"},"w":"rain"}
 06:10 | Brenda had a picnic alone at Hank's Farm. A raccoon made it two. | {"t":29978590.25,"at":"hank-s-farm","who":["brenda"],"k":"small","mv":{"chuck":"spruce-house","brenda":"hank-s-farm"},"w":"rain"}
+06:10 | Doris and Tobias started a club. The only rule is "soup is just hot weather." | {"t":29978590.5,"at":"the-school","who":["doris","tobias"],"k":"small","fx":"heart","mv":{"doris":"the-school","tobias":"the-school"},"w":"rain"}
