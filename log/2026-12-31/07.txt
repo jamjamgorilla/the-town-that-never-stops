@@ -74,3 +74,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:18 | Coach Reggie texted Beatrix "you up?" by mistake. Beatrix was up. | {"t":29978358.0,"who":["coach-reggie"],"k":"night","w":"rain"}
 02:18 | Ferris is having a dream where a horse in a suit runs The Arcade. | {"t":29978358.25,"who":["ferris"],"k":"night","w":"rain"}
 02:18 | Marge is snoring. Priya can hear it from across town. | {"t":29978358.5,"who":["marge"],"k":"night","w":"rain"}
+02:18 | A paper bag did a full lap around The Park. | {"t":29978358.75,"at":"the-park","k":"night","w":"rain"}
