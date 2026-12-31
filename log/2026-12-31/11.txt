@@ -146,3 +146,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:36 | Claude drew a picture of Delphine. Delphine asked why there's a tail. | {"t":29978616.0,"at":"the-park","who":["claude","delphine"],"k":"small","mv":{"bucky":"hazel-house","claude":"the-park","delphine":"the-park"},"w":"rain"}
 06:36 | Gladys did one push-up and told everybody at Gary's Hot Dogs. | {"t":29978616.25,"at":"gary-s-hot-dogs","who":["gladys"],"k":"small","w":"rain"}
 06:36 | Ferris read a whole sign at Duck Pond out loud, slowly. | {"t":29978616.5,"at":"duck-pond","who":["ferris"],"k":"small","mv":{"linda":"cedar-house","claude":"willow-house","ferris":"duck-pond"},"w":"rain"}
+06:36 | Theo found a cape in a bush near The Park and kept it. | {"t":29978616.75,"at":"the-park","who":["theo"],"k":"small","mv":{"ferris":"walnut-house","theo":"the-park"},"w":"rain"}
