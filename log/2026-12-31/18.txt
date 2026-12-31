@@ -219,3 +219,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:54 | Moira took the long way to Steve's Bakery and is proud of it. | {"t":29979054.25,"at":"steve-s-bakery","who":["moira"],"k":"small","mv":{"dizzy":"lorraine-s-ice-cream","pickles":"gary-s-hot-dogs"},"w":"snow"}
 13:54 | Big Steve got a phone call and just listened. For an hour. | {"t":29979054.5,"at":"the-courthouse","who":["big-steve"],"k":"small","mv":{"harold":"steve-s-bakery","bucky":"gary-s-hot-dogs","big-steve":"the-courthouse"},"w":"snow"}
 13:54 | Oscar asked what's good at Lorraine's Ice Cream. Everybody looked at the floor. | {"t":29979054.75,"at":"lorraine-s-ice-cream","who":["oscar"],"k":"small","mv":{"ferris":"steve-s-bakery","oscar":"lorraine-s-ice-cream"},"w":"snow"}
+13:55 | Rocco trains pigeons, but not today, apparently. | {"t":29979055.0,"at":"steve-s-bakery","who":["rocco"],"k":"small","mv":{"nurse-kim":"gary-s-hot-dogs","rocco":"steve-s-bakery"},"w":"snow"}
