@@ -74,3 +74,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:18 | Big Steve started learning juggling. It is not going well. | {"t":29979078.0,"at":"gary-s-hot-dogs","who":["big-steve"],"k":"small","mv":{"nurse-kim":"the-school","theo":"suds-laundromat"},"w":"snow"}
 14:18 | Chuck applauded a chicken for crossing the road. | {"t":29979078.25,"at":"train-station","who":["chuck"],"k":"small","mv":{"claude":"suds-laundromat","agnes":"duck-pond"},"w":"snow"}
 14:18 | Otis and Agnes started a club. The only rule is "you only drop it once." | {"t":29979078.5,"at":"town-hall","who":["otis","agnes"],"k":"small","fx":"heart","mv":{"walt":"the-fire-station","fern":"the-courthouse","agnes":"town-hall"},"w":"snow"}
+14:18 | Gary finished Earl's sentence. It was the wrong sentence. | {"t":29979078.75,"at":"the-arcade","who":["gary","earl"],"k":"small","mv":{"tobias":"hank-s-farm","walt":"duck-pond","gary":"the-arcade","earl":"the-arcade"},"w":"snow"}
