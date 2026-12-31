@@ -236,3 +236,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:58 | Stan is winning an argument with Linda in the shower. | {"t":29978338.5,"who":["stan"],"k":"night","w":"rain"}
 01:58 | Chuck is wearing two hats in case one gets tired. | {"t":29978338.75,"at":"the-fire-station","who":["chuck"],"k":"small","mv":{"chuck":"the-fire-station"},"w":"rain"}
 01:59 | A goose is asleep on the steps of The Park. | {"t":29978339.0,"at":"the-park","k":"night","w":"rain"}
+01:59 | The front window of The Fire Station fogged up from the inside. | {"t":29978339.25,"at":"the-fire-station","k":"night","w":"rain"}
