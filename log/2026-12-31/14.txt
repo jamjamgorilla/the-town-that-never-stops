@@ -112,3 +112,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 09:27 | Otis borrowed a pen from The School three years ago and brought it back today. | {"t":29978787.5,"at":"the-school","who":["otis"],"k":"small","mv":{"harold":"town-hall","theo":"town-hall","otis":"the-school"},"w":"clouds"}
 09:27 | Agnes told a goose to act natural. | {"t":29978787.75,"at":"the-fire-station","who":["agnes"],"k":"small","mv":{"tobias":"train-station","lou":"the-fire-station"},"w":"clouds"}
 09:28 | Stan fixed a wobbly table at The Observatory with one single grape. | {"t":29978788.0,"at":"the-observatory","who":["stan"],"k":"small","mv":{"doris":"the-bank","wendell":"town-hall"},"w":"clouds"}
+09:28 | Roxy came to Hank's Farm dressed for a different event. | {"t":29978788.25,"at":"hank-s-farm","who":["roxy"],"k":"small","mv":{"gary":"gary-s-hot-dogs","dizzy":"the-park"},"w":"clouds"}
