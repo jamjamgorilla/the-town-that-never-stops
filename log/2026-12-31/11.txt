@@ -117,3 +117,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:28 | James said "watch this" at Lorraine's Ice Cream. Nobody was watching. | {"t":29978608.75,"at":"lorraine-s-ice-cream","who":["james"],"k":"small","mv":{"big-steve":"elm-house","ferris":"walnut-house","james":"lorraine-s-ice-cream"},"w":"rain"}
 06:29 | Otis started learning parkour. It is not going well. | {"t":29978609.0,"at":"hank-s-farm","who":["otis"],"k":"small","w":"rain"}
 06:29 | Wendell pushed a door that says pull. Then again. | {"t":29978609.25,"at":"the-library","who":["wendell"],"k":"small","mv":{"wendell":"the-library"},"w":"rain"}
+06:29 | Juniper asked Beatrix "do I look nostalgic to you?" and Beatrix said yes. | {"t":29978609.5,"at":"gary-s-hot-dogs","who":["juniper","beatrix"],"k":"small","mv":{"beatrix":"gary-s-hot-dogs"},"w":"rain"}
