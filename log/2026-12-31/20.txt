@@ -131,3 +131,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:32 | Lou sat on a bench and told the bench everything. | {"t":29979152.25,"at":"the-courthouse","who":["lou"],"k":"small","mv":{"linda":"gary-s-hot-dogs","delphine":"duck-pond"},"w":"clear"}
 15:32 | Gary said "watch this" at The Arcade. Nobody was watching. | {"t":29979152.5,"at":"the-arcade","who":["gary"],"k":"small","mv":{"big-steve":"steve-s-bakery","priya":"steve-s-bakery","gary":"the-arcade"},"w":"clear"}
 15:32 | Mrs. Crumb flew a kite at Hank's Farm. The kite had other plans. | {"t":29979152.75,"at":"hank-s-farm","who":["mrs-crumb"],"k":"small","mv":{"claude":"town-hall","officer-dan":"lorraine-s-ice-cream","mrs-crumb":"hank-s-farm"},"w":"clear"}
+15:33 | Dizzy asked Suds Laundromat if they had this in blue. It was a wall. | {"t":29979153.0,"at":"suds-laundromat","who":["dizzy"],"k":"small","mv":{"roxy":"duck-pond","theo":"the-bank","dizzy":"suds-laundromat"},"w":"clear"}
