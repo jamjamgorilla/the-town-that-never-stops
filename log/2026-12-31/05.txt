@@ -44,3 +44,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:10 | Earl returned a library book through the mail slot at The Observatory. It isn't the library. | {"t":29978230.5,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"rain"}
 00:10 | Earl paid a chicken in cash. | {"t":29978230.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"lou":"willow-house","earl":"pine-house"},"w":"rain"}
 00:11 | A goose is asleep on the steps of Steve's Bakery. | {"t":29978231.0,"at":"steve-s-bakery","k":"night","w":"rain"}
+00:11 | Oscar fell asleep with the TV on. The TV is watching Oscar now. | {"t":29978231.25,"who":["oscar"],"k":"night","w":"rain"}
