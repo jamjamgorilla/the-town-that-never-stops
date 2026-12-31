@@ -223,3 +223,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:55 | Hank beat Gladys at rock paper scissors, nine to nothing. | {"t":29979175.25,"at":"the-diner","who":["hank","gladys"],"k":"small","mv":{"lou":"mo-s-garage","beatrix":"hank-s-farm","gladys":"the-diner"},"w":"clear"}
 15:55 | Bucky left the traffic cone at Gary's Hot Dogs, ran back, and hugged it. | {"t":29979175.5,"at":"gary-s-hot-dogs","who":["bucky"],"k":"small","mv":{"hank":"the-park"},"w":"clear"}
 15:55 | Lorraine told a stranger "every door is a maybe" and walked off. | {"t":29979175.75,"at":"the-school","who":["lorraine"],"k":"small","mv":{"roxy":"steve-s-bakery"},"w":"clear"}
+15:56 | Stan described Bucky as "fills most of them." Bucky is thinking about it. | {"t":29979176.0,"at":"gary-s-hot-dogs","who":["bucky","stan"],"k":"small","mv":{"beatrix":"suds-laundromat","stan":"gary-s-hot-dogs"},"w":"clear"}
