@@ -97,3 +97,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:23 | Lorraine turned the pillow over to the cold side. Best moment of the week. | {"t":29978183.75,"who":["lorraine"],"k":"night","w":"rain"}
 23:24 | Two frogs ran past Town Hall. One of them had a sandwich. | {"t":29978184.0,"at":"town-hall","k":"night","w":"rain"}
 23:24 | Earl left cold pizza on the steps of Gary's Hot Dogs with a note that says "for later." | {"t":29978184.25,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","w":"rain"}
+23:24 | Harold is having a dream where a polite shark runs Duck Pond. | {"t":29978184.5,"who":["harold"],"k":"night","w":"rain"}
