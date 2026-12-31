@@ -168,3 +168,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:41 | Gary told Doris "we need to talk", then forgot about what. | {"t":29978321.5,"at":"the-bank","who":["gary","doris"],"k":"small","mv":{"gary":"the-bank","doris":"the-bank"},"w":"rain"}
 01:41 | Oscar finished Walt's sentence. It was the wrong sentence. | {"t":29978321.75,"at":"suds-laundromat","who":["oscar","walt"],"k":"small","mv":{"oscar":"suds-laundromat","walt":"suds-laundromat"},"w":"rain"}
 01:42 | Fog rolled in around Steve's Bakery, stayed a bit, and left without buying anything. | {"t":29978322.0,"at":"steve-s-bakery","k":"night","w":"rain"}
+01:42 | The clock at The Arcade struck thirteen. Everyone let it. | {"t":29978322.25,"at":"the-arcade","k":"night","w":"rain"}
