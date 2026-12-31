@@ -207,3 +207,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:51 | Pickles has been "about to go to bed" since nine. | {"t":29978331.25,"who":["pickles"],"k":"night","w":"rain"}
 01:51 | Otis heard a honk from the kitchen and blamed the kitchen. | {"t":29978331.5,"who":["otis"],"k":"night","w":"rain"}
 01:51 | Small Steve woke up, checked the fridge, and went back to bed disappointed. | {"t":29978331.75,"who":["small-steve"],"k":"night","w":"rain"}
+01:52 | Coach Reggie set nine alarms and turned off all of them in advance. | {"t":29978332.0,"who":["coach-reggie"],"k":"night","w":"rain"}
