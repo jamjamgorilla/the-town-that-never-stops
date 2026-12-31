@@ -69,3 +69,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:16 | Rocco looked at The Arcade for a while and felt important. | {"t":29979196.75,"at":"the-arcade","who":["rocco"],"k":"small","mv":{"lou":"train-station","marge":"the-school"},"w":"clear"}
 16:17 | Chuck asked what's good at The Diner. Everybody looked at the floor. | {"t":29979197.0,"at":"the-diner","who":["chuck"],"k":"small","mv":{"theo":"the-hospital","pickles":"the-hospital","chuck":"the-diner"},"w":"clear"}
 16:17 | Roxy and Gary high fived and missed. They are both pretending it was planned. | {"t":29979197.25,"at":"duck-pond","who":["roxy","gary"],"k":"small","mv":{"stan":"mo-s-garage","theo":"the-courthouse","gary":"duck-pond"},"w":"clear"}
+16:17 | Penny tried to pay at The Park with a really good story. | {"t":29979197.5,"at":"the-park","who":["penny"],"k":"small","mv":{"big-steve":"the-school","nurse-kim":"suds-laundromat","penny":"the-park"},"w":"clear"}
