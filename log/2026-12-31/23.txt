@@ -189,3 +189,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:46 | Agnes is carrying one shoe. It isn't theirs. | {"t":29979346.75,"at":"steve-s-bakery","who":["agnes"],"k":"small","mv":{"lou":"steve-s-bakery"},"w":"clear"}
 18:47 | James sat on a bench and told the bench everything. | {"t":29979347.0,"at":"lorraine-s-ice-cream","who":["james"],"k":"small","mv":{"theo":"gary-s-hot-dogs","james":"lorraine-s-ice-cream"},"w":"clear"}
 18:47 | Bucky found a rubber chicken in a bush near The Bank and kept it. | {"t":29979347.25,"at":"the-bank","who":["bucky"],"k":"small","mv":{"linda":"steve-s-bakery","walt":"steve-s-bakery","bucky":"the-bank"},"w":"clear"}
+18:47 | Penny tried to pay at Gary's Hot Dogs with a really good story. | {"t":29979347.5,"at":"gary-s-hot-dogs","who":["penny"],"k":"small","mv":{"roxy":"steve-s-bakery"},"w":"clear"}
