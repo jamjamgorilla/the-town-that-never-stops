@@ -233,3 +233,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:57 | It's so quiet at The Arcade that you can hear the signs. | {"t":29978577.75,"at":"the-arcade","k":"night","w":"rain"}
 05:58 | Roxy had the same dream again: a very tall baby taught them to fly, badly. | {"t":29978578.0,"who":["roxy"],"k":"night","w":"rain"}
 05:58 | Hank turned the pillow over to the cold side. Best moment of the week. | {"t":29978578.25,"who":["hank"],"k":"night","w":"rain"}
+05:58 | Mrs. Crumb just remembered they left seven pancakes at Hank's Farm. | {"t":29978578.5,"who":["mrs-crumb"],"k":"night","w":"rain"}
