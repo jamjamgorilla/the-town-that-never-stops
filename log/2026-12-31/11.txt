@@ -17,3 +17,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:03 | Big Steve and Claude agreed to meet at The Courthouse and waited on opposite sides of it. | {"t":29978583.75,"at":"the-courthouse","who":["big-steve","claude"],"k":"small","mv":{"big-steve":"the-courthouse","claude":"the-courthouse"},"w":"rain"}
 06:04 | Harold bought a typewriter at Mo's Garage. There was no plan. | {"t":29978584.0,"at":"mo-s-garage","who":["harold"],"k":"small","mv":{"claude":"willow-house","delphine":"hazel-house","harold":"mo-s-garage"},"w":"rain"}
 06:04 | Tobias is on a third plate of something at Steve's Bakery. Nobody knows what it is. | {"t":29978584.25,"at":"steve-s-bakery","who":["tobias"],"k":"small","mv":{"tobias":"steve-s-bakery"},"w":"rain"}
+06:04 | Penny fixed a wobbly table at The Arcade with soup. | {"t":29978584.5,"at":"the-arcade","who":["penny"],"k":"small","mv":{"penny":"the-arcade"},"w":"rain"}
