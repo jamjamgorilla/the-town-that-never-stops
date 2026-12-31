@@ -65,3 +65,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:15 | Linda pushed a door that says pull. Then again. | {"t":29979075.75,"at":"the-school","who":["linda"],"k":"small","mv":{"walt":"the-bank","small-steve":"steve-s-bakery"},"w":"snow"}
 14:16 | Agnes did one push-up and told everybody at The Library. | {"t":29979076.0,"at":"the-library","who":["agnes"],"k":"small","mv":{"theo":"lorraine-s-ice-cream","roxy":"the-hospital","agnes":"the-library"},"w":"snow"}
 14:16 | Rocco spelled Penny's name wrong on purpose. | {"t":29979076.25,"at":"hank-s-farm","who":["rocco","penny"],"k":"small","mv":{"priya":"the-hospital","mrs-crumb":"hank-s-farm","penny":"hank-s-farm"},"w":"snow"}
+14:16 | Otis tried on glasses that aren't theirs and saw everything. | {"t":29979076.5,"at":"town-hall","who":["otis"],"k":"small","mv":{"walt":"the-school","coach-reggie":"gary-s-hot-dogs"},"w":"snow"}
