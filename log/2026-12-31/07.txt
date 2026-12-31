@@ -220,3 +220,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:54 | Beatrix dreamed of winning the lottery and spending it all on fried rice. | {"t":29978394.5,"who":["beatrix"],"k":"night","w":"rain"}
 02:54 | Claude rehearsed a phone call to Lorraine's Ice Cream. It went badly even in rehearsal. | {"t":29978394.75,"who":["claude"],"k":"night","w":"rain"}
 02:55 | Earl said "not yet" to Gary's Hot Dogs and left. | {"t":29978395.0,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"rain"}
+02:55 | Otis got up for water and stepped on something. The town heard about it. | {"t":29978395.25,"who":["otis"],"k":"night","w":"rain"}
