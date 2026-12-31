@@ -23,3 +23,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:05 | Harold wrote a strong letter to a chicken. | {"t":29979005.25,"at":"the-school","who":["harold"],"k":"small","mv":{"theo":"gary-s-hot-dogs","harold":"the-school"},"w":"fog"}
 13:05 | Priya and Linda raced to Gary's Hot Dogs. A frog beat both. | {"t":29979005.5,"at":"gary-s-hot-dogs","who":["priya","linda"],"k":"small","mv":{"agnes":"lorraine-s-ice-cream","harold":"gary-s-hot-dogs","priya":"gary-s-hot-dogs"},"w":"fog"}
 13:05 | Wendell polished the grandfather clock again. It's the third time today. | {"t":29979005.75,"at":"steve-s-bakery","who":["wendell"],"k":"small","mv":{"juniper":"lorraine-s-ice-cream","fern":"lorraine-s-ice-cream"},"w":"fog"}
+13:06 | Officer Dan feels important and won't say why. | {"t":29979006.0,"at":"the-bank","who":["officer-dan"],"k":"small","mv":{"claude":"lorraine-s-ice-cream","hank":"gary-s-hot-dogs"},"w":"fog"}
