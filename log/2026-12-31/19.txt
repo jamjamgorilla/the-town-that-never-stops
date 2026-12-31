@@ -180,3 +180,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:44 | Hank raced a squirrel up a tree at Hank's Farm and is still up there. | {"t":29979104.5,"at":"hank-s-farm","who":["hank"],"k":"small","mv":{"dizzy":"duck-pond","gary":"town-hall","hank":"hank-s-farm"},"w":"snow"}
 14:44 | Earl caught a boot at Duck Pond. It fits. | {"t":29979104.75,"at":"duck-pond","who":["earl"],"k":"small","mv":{"big-steve":"the-hospital","fern":"gary-s-hot-dogs","earl":"duck-pond"},"w":"snow"}
 14:45 | Gary is walking backwards so the day lasts longer. | {"t":29979105.0,"at":"town-hall","who":["gary"],"k":"small","mv":{"brenda":"town-hall","delphine":"mo-s-garage"},"w":"snow"}
+14:45 | Rocco told Marge a secret. Marge already told Rocco that one. | {"t":29979105.25,"at":"the-courthouse","who":["rocco","marge"],"k":"small","mv":{"doris":"train-station","big-steve":"mo-s-garage","marge":"the-courthouse"},"w":"snow"}
