@@ -115,3 +115,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:32 | Delphine told a stranger "soup is just hot weather" and walked off. | {"t":29978132.25,"at":"hank-s-farm","who":["delphine"],"k":"small","mv":{"bucky":"hazel-house","delphine":"hank-s-farm"},"w":"rain"}
 22:32 | Delphine and Juniper split waffles and it got awkward. | {"t":29978132.5,"at":"hank-s-farm","who":["delphine","juniper"],"k":"small","mv":{"doris":"pine-house","juniper":"hank-s-farm"},"w":"rain"}
 22:32 | Mo works at Suds Laundromat now, because they stood there too long. | {"t":29978132.75,"at":"suds-laundromat","who":["mo"],"k":"small","mv":{"mo":"suds-laundromat"},"w":"rain"}
+22:33 | Gary has been walking behind Moira for ten minutes and it's too late to say anything. | {"t":29978133.0,"at":"mo-s-garage","who":["gary","moira"],"k":"small","mv":{"gary":"mo-s-garage","moira":"mo-s-garage"},"w":"rain"}
