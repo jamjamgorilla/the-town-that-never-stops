@@ -7,3 +7,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:02 | Hank is a farmer, but not today, apparently. | {"t":29978102.5,"at":"mo-s-garage","who":["hank"],"k":"small","w":"snow"}
 22:03 | Doris stared into The Library's window, then realized people were inside. | {"t":29978103.0,"at":"the-library","who":["doris"],"k":"small","mv":{"dizzy":"maple-house","oscar":"pine-house","theo":"elm-house","doris":"the-library"},"w":"snow"}
 22:03 | Otis pressed every button at Steve's Bakery. | {"t":29978103.5,"at":"steve-s-bakery","who":["otis"],"k":"small","mv":{"mrs-crumb":"birch-house","otis":"steve-s-bakery"},"w":"snow"}
+22:04 | Agnes got lost inside The Library. It is one room. | {"t":29978104.0,"at":"the-library","who":["agnes"],"k":"small","mv":{"penny":"spruce-house","agnes":"the-library"},"w":"snow"}
