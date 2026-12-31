@@ -214,3 +214,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:53 | Small Steve dreamed about Brenda. In the dream, Brenda gave them a parade. | {"t":29978513.0,"who":["small-steve"],"k":"night","w":"rain"}
 04:53 | Beatrix is practicing tap dancing in the dark. The neighbors know. | {"t":29978513.25,"who":["beatrix"],"k":"night","w":"rain"}
 04:53 | Two turtles ran past Steve's Bakery. One of them had a sandwich. | {"t":29978513.5,"at":"steve-s-bakery","k":"night","w":"rain"}
+04:53 | Gladys said "you too" when nobody had said anything. | {"t":29978513.75,"at":"the-library","who":["gladys"],"k":"small","w":"rain"}
