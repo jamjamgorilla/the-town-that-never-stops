@@ -180,3 +180,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:44 | Bucky caught Tobias talking to a cat about them. | {"t":29978924.5,"at":"mo-s-garage","who":["tobias","bucky"],"k":"small","mv":{"chuck":"town-hall","linda":"the-hospital","bucky":"mo-s-garage"},"w":"fog"}
 11:44 | Rocco sat on a bench and told the bench everything. | {"t":29978924.75,"at":"the-arcade","who":["rocco"],"k":"small","mv":{"lou":"the-courthouse","doris":"steve-s-bakery","rocco":"the-arcade"},"w":"fog"}
 11:45 | Lou told a turtle to act natural. | {"t":29978925.0,"at":"the-courthouse","who":["lou"],"k":"small","mv":{"penny":"the-bank","walt":"the-bank"},"w":"fog"}
+11:45 | A possum followed Mo all the way to Suds Laundromat. | {"t":29978925.25,"at":"suds-laundromat","who":["mo"],"k":"small","mv":{"roxy":"the-fire-station","lou":"gary-s-hot-dogs","mo":"suds-laundromat"},"w":"fog"}
