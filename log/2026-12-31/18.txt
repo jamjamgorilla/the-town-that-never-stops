@@ -15,3 +15,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:03 | Doris fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29979003.25,"at":"duck-pond","who":["doris"],"k":"small","mv":{"priya":"steve-s-bakery","doris":"duck-pond"},"w":"fog"}
 13:03 | Harold pushed a door that says pull. Then again. | {"t":29979003.5,"at":"hank-s-farm","who":["harold"],"k":"small","mv":{"chuck":"lorraine-s-ice-cream","harold":"hank-s-farm"},"w":"fog"}
 13:03 | Claude gave directions to Steve's Bakery. They were for a different town. | {"t":29979003.75,"at":"steve-s-bakery","who":["claude"],"k":"small","mv":{"pickles":"lorraine-s-ice-cream"},"w":"fog"}
+13:04 | Delphine tried to high five a street sign. | {"t":29979004.0,"at":"gary-s-hot-dogs","who":["delphine"],"k":"small","mv":{"bucky":"steve-s-bakery","nurse-kim":"lorraine-s-ice-cream"},"w":"fog"}
