@@ -29,3 +29,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:06 | James bowed after sitting down at The School. | {"t":29979126.75,"at":"the-school","who":["james"],"k":"small","mv":{"mrs-crumb":"the-park","claude":"the-bank"},"w":"clear"}
 15:07 | Stan tripped over nothing and blamed Lorraine. | {"t":29979127.0,"at":"the-fire-station","who":["stan","lorraine"],"k":"small","mv":{"juniper":"the-hospital","doris":"the-bank","lorraine":"the-fire-station"},"w":"clear"}
 15:07 | Agnes asked Walt to hold the wooden duck for "one second." It's been an hour. | {"t":29979127.25,"at":"hank-s-farm","who":["agnes","walt"],"k":"small","mv":{"claude":"hank-s-farm","pickles":"the-school","walt":"hank-s-farm"},"w":"clear"}
+15:07 | Moira skipped a rock at Duck Pond. It skipped back. | {"t":29979127.5,"at":"duck-pond","who":["moira"],"k":"small","mv":{"gary":"steve-s-bakery","fern":"the-bank","moira":"duck-pond"},"w":"clear"}
