@@ -171,3 +171,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:42 | Juniper pushed a door that says pull. Then again. | {"t":29978922.25,"at":"the-hospital","who":["juniper"],"k":"small","mv":{"fern":"the-fire-station","juniper":"the-hospital"},"w":"fog"}
 11:42 | Linda read a whole sign at Duck Pond out loud, slowly. | {"t":29978922.5,"at":"duck-pond","who":["linda"],"k":"small","mv":{"fern":"the-bank","rocco":"the-park"},"w":"fog"}
 11:42 | Walt and Coach Reggie did the thing where you both step the same way. Six times. | {"t":29978922.75,"at":"the-arcade","who":["walt","coach-reggie"],"k":"small","mv":{"penny":"town-hall","walt":"the-arcade","coach-reggie":"the-arcade"},"w":"fog"}
+11:43 | Lou and Beatrix argued about whether a corn dog counts as a meal. | {"t":29978923.0,"at":"train-station","who":["lou","beatrix"],"k":"small","mv":{"claude":"hank-s-farm","lou":"train-station","beatrix":"train-station"},"w":"fog"}
