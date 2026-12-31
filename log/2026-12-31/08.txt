@@ -166,3 +166,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:41 | Hank texted Penny "you up?" by mistake. Penny was up. | {"t":29978441.0,"who":["hank"],"k":"night","w":"rain"}
 03:41 | Earl is at The Park. The Park is closed. | {"t":29978441.25,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"rain"}
 03:41 | Bucky is asleep with one eye open. The other one is the problem. | {"t":29978441.5,"who":["bucky"],"k":"night","w":"rain"}
+03:41 | Earl is carrying a ladder away from The Observatory. They arrived without one. | {"t":29978441.75,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"rain"}
