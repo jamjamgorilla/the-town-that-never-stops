@@ -232,3 +232,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:57 | Tobias is grading everybody at The Diner. Highest so far: C plus. | {"t":29979177.5,"at":"the-diner","who":["tobias"],"k":"small","mv":{"roxy":"duck-pond"},"w":"clear"}
 15:57 | Lou made Earl promise not to tell. Earl told Train Station. | {"t":29979177.75,"at":"train-station","who":["lou","earl"],"k":"small","mv":{"agnes":"train-station","pickles":"duck-pond","earl":"train-station"},"w":"clear"}
 15:58 | Roxy flew a kite at The Park. The kite had other plans. | {"t":29979178.0,"at":"the-park","who":["roxy"],"k":"small","mv":{"harold":"steve-s-bakery","roxy":"the-park"},"w":"clear"}
+15:58 | Big Steve yelled "I'm fine" from very far away. | {"t":29979178.25,"at":"lorraine-s-ice-cream","who":["big-steve"],"k":"small","mv":{"priya":"duck-pond","delphine":"steve-s-bakery","big-steve":"lorraine-s-ice-cream"},"w":"clear"}
