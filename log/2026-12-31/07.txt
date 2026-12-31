@@ -232,3 +232,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:57 | Pickles moved a chair at Mo's Garage one inch. Much better. | {"t":29978397.5,"at":"mo-s-garage","who":["pickles"],"k":"small","mv":{"pickles":"mo-s-garage"},"w":"rain"}
 02:57 | Hank tried counting sheep and got a raccoon. | {"t":29978397.75,"who":["hank"],"k":"night","w":"rain"}
 02:58 | Otis and Brenda raced to The Courthouse. A possum beat both. | {"t":29978398.0,"at":"the-courthouse","who":["otis","brenda"],"k":"small","mv":{"otis":"the-courthouse","brenda":"the-courthouse"},"w":"rain"}
+02:58 | Earl ate nachos on a bench and checked the time every ten seconds. | {"t":29978398.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
