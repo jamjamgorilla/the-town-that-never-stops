@@ -58,3 +58,4 @@ start | {"people":{"gary":["Gary","walnut-house",638827],"linda":["Linda","the-h
 20:28 | Mo waved at a mannequin at Lorraine's Ice Cream and waited for an answer. | {"t":29978008.0,"at":"lorraine-s-ice-cream","who":["mo"],"k":"small","mv":{"big-steve":"birch-house","dizzy":"elm-house"},"w":"snow"}
 20:28 | Big Steve is grading everybody at The Park. Highest so far: C plus. | {"t":29978008.5,"at":"the-park","who":["big-steve"],"k":"small","mv":{"claude":"lorraine-s-ice-cream","delphine":"lorraine-s-ice-cream","big-steve":"the-park"},"w":"snow"}
 20:29 | Hank pressed every button at The Arcade. | {"t":29978009.0,"at":"the-arcade","who":["hank"],"k":"small","mv":{"claude":"the-library","tobias":"birch-house"},"w":"snow"}
+20:29 | Officer Dan asked The Arcade for a refund on a good time. | {"t":29978009.5,"at":"the-arcade","who":["officer-dan"],"k":"small","mv":{"rocco":"birch-house","chuck":"willow-house","officer-dan":"the-arcade"},"w":"snow"}
