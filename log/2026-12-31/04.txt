@@ -130,3 +130,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:32 | Somebody left a chair facing the wall outside The Arcade. | {"t":29978192.0,"at":"the-arcade","k":"night","w":"rain"}
 23:32 | Mrs. Crumb opened the curtains, saw a possum, and closed the curtains. | {"t":29978192.25,"who":["mrs-crumb"],"k":"night","w":"rain"}
 23:32 | Moira opened an umbrella indoors at Mo's Garage. Everybody left. | {"t":29978192.5,"at":"mo-s-garage","who":["moira"],"k":"small","mv":{"dizzy":"maple-house"},"w":"rain"}
+23:32 | Hank dreamed of winning the lottery and spending it all on gas station sushi. | {"t":29978192.75,"who":["hank"],"k":"night","w":"rain"}
