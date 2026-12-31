@@ -191,3 +191,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:47 | Gladys is winning an argument with Juniper in the shower. | {"t":29978447.25,"who":["gladys"],"k":"night","mv":{"mrs-crumb":"birch-house"},"w":"rain"}
 03:47 | A paper bag did a full lap around The Observatory. | {"t":29978447.5,"at":"the-observatory","k":"night","w":"rain"}
 03:47 | Gladys sat up, said "a chair is a bed for sitting", and went back to sleep. | {"t":29978447.75,"who":["gladys"],"k":"night","w":"rain"}
+03:48 | Earl walked past The Bank, nodded at nothing, and kept going. | {"t":29978448.0,"at":"the-bank","who":["earl"],"k":"night","mv":{"earl":"the-bank"},"w":"rain"}
