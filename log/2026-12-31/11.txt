@@ -185,3 +185,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:45 | Claude tried to impress Brenda with bird calls. Brenda left halfway through. | {"t":29978625.75,"at":"suds-laundromat","who":["claude","brenda"],"k":"small","mv":{"claude":"suds-laundromat","brenda":"suds-laundromat"},"w":"rain"}
 06:46 | Priya tried to high five a street sign. | {"t":29978626.0,"at":"the-park","who":["priya"],"k":"small","mv":{"priya":"the-park"},"w":"rain"}
 06:46 | Lou is grading everybody at The Hospital. Highest so far: C plus. | {"t":29978626.25,"at":"the-hospital","who":["lou"],"k":"small","mv":{"lou":"the-hospital"},"w":"rain"}
+06:46 | Earl gave directions to The Park. They were for a different town. | {"t":29978626.5,"at":"the-park","who":["earl"],"k":"small","mv":{"gary":"birch-house"},"w":"rain"}
