@@ -133,3 +133,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:32 | Doris asked Suds Laundromat if they had this in blue. It was a wall. | {"t":29979212.75,"at":"suds-laundromat","who":["doris"],"k":"small","mv":{"stan":"the-hospital","doris":"suds-laundromat"},"w":"clear"}
 16:33 | Chuck stood in the wrong line at The Courthouse for forty minutes. | {"t":29979213.0,"at":"the-courthouse","who":["chuck"],"k":"small","mv":{"pickles":"the-diner","officer-dan":"mo-s-garage","chuck":"the-courthouse"},"w":"clear"}
 16:33 | Penny had a picnic alone at The Park. A frog made it two. | {"t":29979213.25,"at":"the-park","who":["penny"],"k":"small","mv":{"coach-reggie":"the-fire-station","stan":"the-diner","penny":"the-park"},"w":"clear"}
+16:33 | Big Steve stared into The Bank's window, then realized people were inside. | {"t":29979213.5,"at":"the-bank","who":["big-steve"],"k":"small","mv":{"doris":"town-hall","priya":"the-courthouse"},"w":"clear"}
