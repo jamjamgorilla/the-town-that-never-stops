@@ -155,3 +155,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:38 | Wendell is whispering to a parking meter. | {"t":29979158.25,"at":"the-park","who":["wendell"],"k":"small","mv":{"delphine":"the-bank","brenda":"the-courthouse","wendell":"the-park"},"w":"clear"}
 15:38 | Fern fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29979158.5,"at":"duck-pond","who":["fern"],"k":"small","mv":{"fern":"duck-pond","marge":"mo-s-garage"},"w":"clear"}
 15:38 | Doris got banned from The Observatory, apologized, and got un-banned. | {"t":29979158.75,"at":"the-observatory","who":["doris"],"k":"small","mv":{"juniper":"mo-s-garage","james":"the-hospital","doris":"the-observatory"},"w":"clear"}
+15:39 | Walt spelled Bucky's name wrong on purpose. | {"t":29979159.0,"at":"town-hall","who":["walt","bucky"],"k":"small","mv":{"hank":"mo-s-garage","coach-reggie":"suds-laundromat","walt":"town-hall","bucky":"town-hall"},"w":"clear"}
