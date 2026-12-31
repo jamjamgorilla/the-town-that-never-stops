@@ -73,3 +73,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:17 | Bucky whispered "soup is just hot weather" to the ceiling. The ceiling has heard it before. | {"t":29978297.75,"who":["bucky"],"k":"night","w":"rain"}
 01:18 | The stars came out over Steve's Bakery. One of them left early. | {"t":29978298.0,"at":"steve-s-bakery","k":"night","w":"rain"}
 01:18 | A chicken tried the door at The Observatory. Then the window. Then it knocked. | {"t":29978298.25,"at":"the-observatory","k":"night","w":"rain"}
+01:18 | Earl swept the path to The Library and then walked on the grass. | {"t":29978298.5,"at":"the-library","who":["earl"],"k":"night","mv":{"earl":"the-library"},"w":"rain"}
