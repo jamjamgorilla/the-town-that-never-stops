@@ -24,3 +24,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:05 | Every light near Mo's Garage went off for one second. Then they came back. | {"t":29978165.5,"at":"mo-s-garage","k":"night","w":"rain"}
 23:05 | Mrs. Crumb dreamed that Tobias was a turtle. Nothing else was different. | {"t":29978165.75,"who":["mrs-crumb"],"k":"night","w":"rain"}
 23:06 | Gladys whispered "you only drop it once" to the ceiling. The ceiling has heard it before. | {"t":29978166.0,"who":["gladys"],"k":"night","w":"rain"}
+23:06 | Marge is sleepwalking near The Fire Station. Very polite about it. | {"t":29978166.25,"at":"the-fire-station","who":["marge"],"k":"night","mv":{"marge":"the-fire-station"},"w":"rain"}
