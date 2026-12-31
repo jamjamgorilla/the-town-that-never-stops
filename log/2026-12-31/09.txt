@@ -142,3 +142,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:35 | Small Steve dreamed of winning the lottery and spending it all on toast. | {"t":29978495.0,"who":["small-steve"],"k":"night","w":"rain"}
 04:35 | Moira dreamed about a second town. It had the same people but better parking. | {"t":29978495.25,"who":["moira"],"k":"night","w":"rain"}
 04:35 | A turtle sat outside Suds Laundromat until the light went off, then left like its shift was over. | {"t":29978495.5,"at":"suds-laundromat","k":"night","mv":{"bucky":"hazel-house"},"w":"rain"}
+04:35 | Mrs. Crumb started one chapter four chapters ago. | {"t":29978495.75,"who":["mrs-crumb"],"k":"night","w":"rain"}
