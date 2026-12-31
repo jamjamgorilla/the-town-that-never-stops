@@ -77,3 +77,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:18 | Nurse Kim and Walt waved at each other from their windows and will never bring it up. | {"t":29978238.75,"who":["nurse-kim"],"k":"night","w":"rain"}
 00:19 | Somebody is playing yoga music far away. Nobody knows what that means. | {"t":29978239.0,"at":"spruce-house","k":"night","w":"rain"}
 00:19 | Two stray dogs had a meeting outside The Bank. | {"t":29978239.25,"at":"the-bank","k":"night","w":"rain"}
+00:19 | Penny and Oscar are both awake and don't know it. | {"t":29978239.5,"who":["penny"],"k":"night","w":"rain"}
