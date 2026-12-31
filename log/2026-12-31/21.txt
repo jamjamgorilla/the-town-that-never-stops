@@ -10,3 +10,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:02 | Marge got lost in The Park, which has one room. | {"t":29979182.0,"at":"the-park","who":["marge"],"k":"small","mv":{"pickles":"steve-s-bakery","penny":"gary-s-hot-dogs"},"w":"clear"}
 16:02 | Mo asked Mo's Garage if they had this in blue. It was a wall. | {"t":29979182.25,"at":"mo-s-garage","who":["mo"],"k":"small","mv":{"juniper":"the-hospital","priya":"the-park","mo":"mo-s-garage"},"w":"clear"}
 16:02 | Small Steve gave Claude a nickname. Claude hates it. | {"t":29979182.5,"at":"mo-s-garage","who":["small-steve","claude"],"k":"small","mv":{"gary":"the-school","claude":"mo-s-garage"},"w":"clear"}
+16:02 | Agnes started learning bonsai. It is not going well. | {"t":29979182.75,"at":"the-bank","who":["agnes"],"k":"small","mv":{"big-steve":"the-hospital","lou":"steve-s-bakery","agnes":"the-bank"},"w":"clear"}
