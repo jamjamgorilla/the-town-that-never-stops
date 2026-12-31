@@ -40,3 +40,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","ga
 19:19 | Brenda slipped on the ice outside Duck Pond and turned it into a dance. | {"t":29977939.0,"at":"duck-pond","who":["brenda"],"k":"small","mv":{"otis":"elm-house","bucky":"the-library"},"w":"snow"}
 19:19 | Claude taught Penny a secret handshake. It takes four minutes. | {"t":29977939.5,"at":"gary-s-hot-dogs","who":["claude","penny"],"k":"small","fx":"heart","mv":{"juniper":"the-observatory","rocco":"the-park","penny":"gary-s-hot-dogs"},"w":"snow"}
 19:20 | Hank caught Lorraine talking to a turtle about them. | {"t":29977940.0,"at":"the-bank","who":["lorraine","hank"],"k":"small","mv":{"linda":"maple-house","gary":"elm-house","hank":"the-bank"},"w":"snow"}
+19:20 | Nurse Kim has a new theory: the bank is out of pens. | {"t":29977940.5,"at":"the-park","who":["nurse-kim"],"k":"small","mv":{"fern":"cedar-house","big-steve":"spruce-house","nurse-kim":"the-park"},"w":"snow"}
