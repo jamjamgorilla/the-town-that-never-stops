@@ -24,3 +24,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:05 | Rocco has decided to only walk in straight lines today. | {"t":29978225.5,"at":"the-library","who":["rocco"],"k":"small","mv":{"rocco":"the-library"},"w":"rain"}
 00:05 | Somebody mopped the sidewalk in front of Train Station and didn't leave a name. | {"t":29978225.75,"at":"train-station","k":"night","mv":{"bucky":"hazel-house"},"w":"rain"}
 00:06 | A cat sat outside The School until the light went off, then left like its shift was over. | {"t":29978226.0,"at":"the-school","k":"night","w":"rain"}
+00:06 | Marbles came from Mo's Garage. Then nothing. | {"t":29978226.25,"at":"mo-s-garage","k":"night","w":"rain"}
