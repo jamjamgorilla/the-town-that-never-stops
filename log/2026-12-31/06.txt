@@ -104,3 +104,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:25 | Earl walked past The Hospital, nodded at nothing, and kept going. | {"t":29978305.5,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"rain"}
 01:25 | A raccoon looked at the moon for a long time. | {"t":29978305.75,"at":"willow-house","k":"night","w":"rain"}
 01:26 | The phone at The Courthouse rang eleven times. On the twelfth, it stopped itself. | {"t":29978306.0,"at":"the-courthouse","k":"night","w":"rain"}
+01:26 | Gladys dreamed about Gary. In the dream, Gary ate the roof. | {"t":29978306.25,"who":["gladys"],"k":"night","w":"rain"}
