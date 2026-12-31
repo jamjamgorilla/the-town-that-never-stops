@@ -151,3 +151,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:37 | Bucky tried to pet a chicken that turned out to be a hat. | {"t":29978917.25,"at":"the-courthouse","who":["bucky"],"k":"small","mv":{"delphine":"the-courthouse","nurse-kim":"suds-laundromat"},"w":"fog"}
 11:37 | Delphine is trying to return fried rice without a receipt. | {"t":29978917.5,"at":"the-courthouse","who":["delphine"],"k":"small","mv":{"hank":"gary-s-hot-dogs"},"w":"fog"}
 11:37 | Otis asked Mo's Garage if they had this in blue. It was a wall. | {"t":29978917.75,"at":"mo-s-garage","who":["otis"],"k":"small","mv":{"agnes":"the-fire-station","nurse-kim":"hank-s-farm","otis":"mo-s-garage"},"w":"fog"}
+11:38 | Delphine bought a cheese wheel for a raccoon. It wanted the receipt. | {"t":29978918.0,"at":"the-courthouse","who":["delphine"],"k":"small","mv":{"claude":"train-station","coach-reggie":"the-hospital"},"w":"fog"}
