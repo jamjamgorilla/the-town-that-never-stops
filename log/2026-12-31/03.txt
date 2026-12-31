@@ -21,3 +21,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:08 | Officer Dan set a record at The Library. Nobody was keeping records. | {"t":29978108.75,"at":"the-library","who":["officer-dan"],"k":"small","mv":{"officer-dan":"the-library"},"w":"snow"}
 22:09 | Gladys lost a thumb war against themselves. | {"t":29978109.0,"at":"suds-laundromat","who":["gladys"],"k":"small","mv":{"agnes":"walnut-house"},"w":"snow"}
 22:09 | Gary put way too much salt on a cheese wheel and ate it out of pride. | {"t":29978109.25,"at":"gary-s-hot-dogs","who":["gary"],"k":"small","mv":{"gary":"gary-s-hot-dogs"},"w":"snow"}
+22:09 | Doris and Wendell agreed to meet at The Library and waited on opposite sides of it. | {"t":29978109.5,"at":"the-library","who":["doris","wendell"],"k":"small","mv":{"doris":"the-library","wendell":"the-library"},"w":"snow"}
