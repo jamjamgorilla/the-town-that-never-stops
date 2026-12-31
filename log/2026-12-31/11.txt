@@ -38,3 +38,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:09 | Fern walked into The Park, forgot why, and left. | {"t":29978589.0,"at":"the-park","who":["fern"],"k":"small","w":"rain"}
 06:09 | Chuck and Doris agreed on something, then checked if they were sick. | {"t":29978589.25,"at":"train-station","who":["chuck","doris"],"k":"small","mv":{"tobias":"elm-house","chuck":"train-station","doris":"train-station"},"w":"rain"}
 06:09 | Coach Reggie proposed a toast at Lorraine's Ice Cream, to toast. | {"t":29978589.5,"at":"lorraine-s-ice-cream","who":["coach-reggie"],"k":"small","mv":{"dizzy":"maple-house","coach-reggie":"lorraine-s-ice-cream"},"w":"rain"}
+06:09 | Small Steve told Fern a joke. Fern laughed before the ending. | {"t":29978589.75,"at":"train-station","who":["small-steve","fern"],"k":"small","mv":{"fern":"train-station","small-steve":"train-station"},"w":"rain"}
