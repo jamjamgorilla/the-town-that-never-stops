@@ -100,3 +100,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 09:24 | Fern pushed a door that says pull. Then again. | {"t":29978784.5,"at":"lorraine-s-ice-cream","who":["fern"],"k":"small","mv":{"claude":"the-park","doris":"train-station"},"w":"clouds"}
 09:24 | Wendell started a slow clap for Pickles. It stayed slow. | {"t":29978784.75,"at":"the-park","who":["wendell","pickles"],"k":"small","mv":{"linda":"the-park","roxy":"duck-pond","pickles":"the-park"},"w":"clouds"}
 09:25 | Earl asked Gary to describe Steve's Bakery in one word. Gary used nine. | {"t":29978785.0,"at":"steve-s-bakery","who":["earl","gary"],"k":"small","mv":{"fern":"suds-laundromat","rocco":"gary-s-hot-dogs"},"w":"clouds"}
+09:25 | Otis sat on a bench and told the bench everything. | {"t":29978785.25,"at":"the-park","who":["otis"],"k":"small","mv":{"hank":"steve-s-bakery","otis":"the-park"},"w":"clouds"}
