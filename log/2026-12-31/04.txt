@@ -197,3 +197,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:48 | Earl returned a library book through the mail slot at Hank's Farm. It isn't the library. | {"t":29978208.75,"at":"hank-s-farm","who":["earl"],"k":"night","mv":{"earl":"hank-s-farm"},"w":"rain"}
 23:49 | Fog rolled in around The Library, stayed a bit, and left without buying anything. | {"t":29978209.0,"at":"the-library","k":"night","w":"rain"}
 23:49 | Nurse Kim rehearsed a phone call to The Library. It went badly even in rehearsal. | {"t":29978209.25,"who":["nurse-kim"],"k":"night","w":"rain"}
+23:49 | Harold texted Gladys "you up?" by mistake. Gladys was up. | {"t":29978209.5,"who":["harold"],"k":"night","w":"rain"}
