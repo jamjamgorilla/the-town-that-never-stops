@@ -162,3 +162,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:40 | Lou ate cereal with orange juice standing up. | {"t":29979100.0,"at":"suds-laundromat","who":["lou"],"k":"small","mv":{"wendell":"the-hospital"},"w":"snow"}
 14:40 | Pickles challenged Nurse Kim to a walk-off. Neither of them knows what that is. | {"t":29979100.25,"at":"train-station","who":["pickles","nurse-kim"],"k":"small","mv":{"coach-reggie":"mo-s-garage","priya":"the-hospital","pickles":"train-station","nurse-kim":"train-station"},"w":"snow"}
 14:40 | Gary rang the little bell at The Courthouse and ran. | {"t":29979100.5,"at":"the-courthouse","who":["gary"],"k":"small","mv":{"brenda":"the-fire-station","doris":"suds-laundromat","gary":"the-courthouse"},"w":"snow"}
+14:40 | Big Steve waved at Stan. Stan was waving at somebody else. | {"t":29979100.75,"at":"town-hall","who":["big-steve","stan"],"k":"small","mv":{"nurse-kim":"steve-s-bakery","stan":"town-hall"},"w":"snow"}
