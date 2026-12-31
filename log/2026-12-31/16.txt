@@ -184,3 +184,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:45 | Marge is walking cereal with orange juice on a leash. Nobody has said anything yet. | {"t":29978925.5,"at":"town-hall","who":["marge"],"k":"small","mv":{"small-steve":"the-park","nurse-kim":"suds-laundromat"},"w":"fog"}
 11:45 | Beatrix did one push-up and told everybody at The Park. | {"t":29978925.75,"at":"the-park","who":["beatrix"],"k":"small","mv":{"walt":"the-courthouse","beatrix":"the-park"},"w":"fog"}
 11:46 | Theo parked across three spaces. Theo does not have a car. | {"t":29978926.0,"at":"hank-s-farm","who":["theo"],"k":"small","mv":{"rocco":"train-station"},"w":"fog"}
+11:46 | Marge stared into Town Hall's window, then realized people were inside. | {"t":29978926.25,"at":"town-hall","who":["marge"],"k":"small","mv":{"claude":"the-fire-station","bucky":"the-park"},"w":"fog"}
