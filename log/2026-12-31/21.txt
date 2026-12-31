@@ -148,3 +148,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:36 | Coach Reggie lost a race against a paper bag. | {"t":29979216.5,"at":"the-fire-station","who":["coach-reggie"],"k":"small","mv":{"marge":"the-diner","dizzy":"the-park"},"w":"clear"}
 16:36 | Coach Reggie bet Ferris five bucks that a duck could read. Ferris is five bucks richer. | {"t":29979216.75,"at":"the-hospital","who":["coach-reggie","ferris"],"k":"small","mv":{"mrs-crumb":"the-park","big-steve":"hank-s-farm","coach-reggie":"the-hospital"},"w":"clear"}
 16:37 | Beatrix applauded a crow for crossing the road. | {"t":29979217.0,"at":"the-park","who":["beatrix"],"k":"small","mv":{"beatrix":"the-park"},"w":"clear"}
+16:37 | Otis lost the garden gnome somewhere near The Arcade. | {"t":29979217.25,"at":"the-arcade","who":["otis"],"k":"small","mv":{"dizzy":"train-station","roxy":"train-station","otis":"the-arcade"},"w":"clear"}
