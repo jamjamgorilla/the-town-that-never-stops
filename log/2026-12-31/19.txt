@@ -205,3 +205,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:50 | Delphine and Wendell both think they invented fried rice. | {"t":29979110.75,"at":"the-courthouse","who":["delphine","wendell"],"k":"small","mv":{"james":"steve-s-bakery","delphine":"the-courthouse","wendell":"the-courthouse"},"w":"snow"}
 14:51 | Pickles tried to high five a street sign. | {"t":29979111.0,"at":"duck-pond","who":["pickles"],"k":"small","mv":{"delphine":"lorraine-s-ice-cream","harold":"duck-pond"},"w":"snow"}
 14:51 | Mrs. Crumb thanked Roxy for something somebody else did. Roxy took it. | {"t":29979111.25,"at":"duck-pond","who":["mrs-crumb","roxy"],"k":"small","mv":{"brenda":"the-school","roxy":"duck-pond"},"w":"snow"}
+14:51 | Nurse Kim tried to pay at The Park with a really good story. | {"t":29979111.5,"at":"the-park","who":["nurse-kim"],"k":"small","mv":{"harold":"hank-s-farm","wendell":"hank-s-farm","nurse-kim":"the-park"},"w":"snow"}
