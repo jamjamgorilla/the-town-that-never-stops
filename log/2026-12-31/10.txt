@@ -126,3 +126,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:31 | Lorraine put on one sock, thought about it, and went back to bed like that. | {"t":29978551.0,"who":["lorraine"],"k":"night","w":"rain"}
 05:31 | Somebody left a chair facing the wall outside The School. | {"t":29978551.25,"at":"the-school","k":"night","w":"rain"}
 05:31 | Somebody is playing bagpipes music far away. Nobody knows what that means. | {"t":29978551.5,"at":"hazel-house","k":"night","w":"rain"}
+05:31 | Dizzy woke up, checked the fridge, and went back to bed disappointed. | {"t":29978551.75,"who":["dizzy"],"k":"night","w":"rain"}
