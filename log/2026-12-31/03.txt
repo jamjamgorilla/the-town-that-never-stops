@@ -42,3 +42,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:14 | Small Steve moved a chair at Mo's Garage one inch. Much better. | {"t":29978114.0,"at":"mo-s-garage","who":["small-steve"],"k":"small","mv":{"gary":"birch-house","small-steve":"mo-s-garage"},"w":"snow"}
 22:14 | James borrowed ten bucks from Moira and said the word "tomorrow." | {"t":29978114.25,"at":"steve-s-bakery","who":["james","moira"],"k":"small","mv":{"priya":"elm-house"},"w":"snow"}
 22:14 | Juniper found a unicycle in a bush near The Bank and kept it. | {"t":29978114.5,"at":"the-bank","who":["juniper"],"k":"small","mv":{"nurse-kim":"maple-house"},"w":"snow"}
+22:14 | Agnes asked Suds Laundromat if they had this in blue. It was a wall. | {"t":29978114.75,"at":"suds-laundromat","who":["agnes"],"k":"small","mv":{"brenda":"hazel-house","walt":"pine-house","agnes":"suds-laundromat"},"w":"snow"}
