@@ -54,3 +54,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:13 | Pickles asked Nurse Kim "do I look sleepy to you?" and Nurse Kim said yes. | {"t":29979313.0,"at":"lorraine-s-ice-cream","who":["pickles","nurse-kim"],"k":"small","mv":{"pickles":"lorraine-s-ice-cream"},"w":"clear"}
 18:13 | Wendell works at Suds Laundromat now, because they stood there too long. | {"t":29979313.25,"at":"suds-laundromat","who":["wendell"],"k":"small","mv":{"fern":"steve-s-bakery","wendell":"suds-laundromat"},"w":"clear"}
 18:13 | Rocco looked at The Arcade for a while and felt betrayed. | {"t":29979313.5,"at":"the-arcade","who":["rocco"],"k":"small","mv":{"doris":"the-diner"},"w":"clear"}
+18:13 | Otis stared into Train Station's window, then realized people were inside. | {"t":29979313.75,"at":"train-station","who":["otis"],"k":"small","mv":{"hank":"gary-s-hot-dogs","otis":"train-station"},"w":"clear"}
