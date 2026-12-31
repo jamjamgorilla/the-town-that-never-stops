@@ -9,3 +9,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:01 | Theo borrowed a pen from The Bank three years ago and brought it back today. | {"t":29979301.75,"at":"the-bank","who":["theo"],"k":"small","mv":{"walt":"lorraine-s-ice-cream","juniper":"the-diner","theo":"the-bank"},"w":"clear"}
 18:02 | Nurse Kim taught Priya a secret handshake. It takes four minutes. | {"t":29979302.0,"at":"the-arcade","who":["nurse-kim","priya"],"k":"small","fx":"heart","mv":{"lou":"gary-s-hot-dogs","otis":"lorraine-s-ice-cream","nurse-kim":"the-arcade","priya":"the-arcade"},"w":"clear"}
 18:02 | Beatrix saved Priya a seat at Steve's Bakery. | {"t":29979302.25,"at":"steve-s-bakery","who":["beatrix","priya"],"k":"small","mv":{"priya":"steve-s-bakery"},"w":"clear"}
+18:02 | Agnes did a very slow lap around The School. | {"t":29979302.5,"at":"the-school","who":["agnes"],"k":"small","mv":{"lou":"lorraine-s-ice-cream","agnes":"the-school"},"w":"clear"}
