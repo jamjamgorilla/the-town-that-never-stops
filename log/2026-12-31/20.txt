@@ -115,3 +115,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:28 | Penny tried to impress Roxy with whittling. Roxy left halfway through. | {"t":29979148.25,"at":"the-park","who":["penny","roxy"],"k":"small","mv":{"lou":"gary-s-hot-dogs","dizzy":"the-park","roxy":"the-park"},"w":"clear"}
 15:28 | Rocco raced a squirrel up a tree at The Park and is still up there. | {"t":29979148.5,"at":"the-park","who":["rocco"],"k":"small","mv":{"agnes":"gary-s-hot-dogs","brenda":"the-school","rocco":"the-park"},"w":"clear"}
 15:28 | James took a picture of The Fire Station. It's mostly thumb. | {"t":29979148.75,"at":"the-fire-station","who":["james"],"k":"small","mv":{"linda":"suds-laundromat"},"w":"clear"}
+15:29 | Roxy bought Juniper a baked potato. Juniper cried a little. | {"t":29979149.0,"at":"the-park","who":["roxy","juniper"],"k":"small","fx":"heart","mv":{"marge":"mo-s-garage","otis":"the-park","juniper":"the-park"},"w":"clear"}
