@@ -138,3 +138,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:38 | Coach Reggie pressed every button at The School. | {"t":29978138.0,"at":"the-school","who":["coach-reggie"],"k":"small","w":"rain"}
 22:38 | Earl asked The Arcade for a refund on a good time. | {"t":29978138.25,"at":"the-arcade","who":["earl"],"k":"small","mv":{"earl":"the-arcade"},"w":"rain"}
 22:38 | Brenda and Fern did the thing where you both step the same way. Six times. | {"t":29978138.5,"at":"gary-s-hot-dogs","who":["brenda","fern"],"k":"small","mv":{"brenda":"gary-s-hot-dogs","fern":"gary-s-hot-dogs"},"w":"rain"}
+22:38 | Oscar is wearing two hats in case one gets tired. | {"t":29978138.75,"at":"suds-laundromat","who":["oscar"],"k":"small","mv":{"oscar":"suds-laundromat"},"w":"rain"}
