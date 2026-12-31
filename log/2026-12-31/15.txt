@@ -56,3 +56,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 10:13 | Doris caught Lorraine talking to a crow about them. | {"t":29978833.5,"at":"the-park","who":["lorraine","doris"],"k":"small","mv":{"priya":"town-hall","doris":"the-park"},"w":"clouds"}
 10:13 | Penny drew Harold as a goat. Harold wants a copy. | {"t":29978833.75,"at":"the-bank","who":["penny","harold"],"k":"small","fx":"heart","mv":{"harold":"the-bank"},"w":"clouds"}
 10:14 | Penny ate seven pancakes and said it tasted like a Wednesday. | {"t":29978834.0,"at":"the-fire-station","who":["penny"],"k":"small","mv":{"small-steve":"the-park","mrs-crumb":"town-hall","penny":"the-fire-station"},"w":"clouds"}
+10:14 | James wrote a strongly worded letter to a possum. | {"t":29978834.25,"at":"duck-pond","who":["james"],"k":"small","mv":{"oscar":"hank-s-farm","dizzy":"train-station","james":"duck-pond"},"w":"clouds"}
