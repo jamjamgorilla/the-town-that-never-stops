@@ -43,3 +43,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:10 | Pickles is allergic to The Fire Station now, apparently. | {"t":29978530.25,"at":"the-fire-station","who":["pickles"],"k":"small","mv":{"theo":"elm-house"},"w":"rain"}
 05:10 | The streetlight by Lorraine's Ice Cream went pink for a second, then acted normal. | {"t":29978530.5,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
 05:10 | Fern keeps hearing distant accordion music. It's the pipes. It's probably the pipes. | {"t":29978530.75,"who":["fern"],"k":"night","w":"rain"}
+05:11 | Doris rehearsed a phone call to Steve's Bakery. It went badly even in rehearsal. | {"t":29978531.0,"who":["doris"],"k":"night","w":"rain"}
