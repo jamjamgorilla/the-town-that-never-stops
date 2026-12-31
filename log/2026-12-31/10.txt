@@ -206,3 +206,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:51 | A stray dog walked down the middle of the road like it owns Lorraine's Ice Cream. | {"t":29978571.0,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
 05:51 | A goose looked at the moon for a long time. | {"t":29978571.25,"at":"hazel-house","k":"night","mv":{"gary":"birch-house"},"w":"rain"}
 05:51 | A cat is asleep on the steps of The Observatory. | {"t":29978571.5,"at":"the-observatory","k":"night","w":"rain"}
+05:51 | Marge talked in their sleep. It was mostly the word "soup." | {"t":29978571.75,"who":["marge"],"k":"night","w":"rain"}
