@@ -146,3 +146,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 09:36 | Claude lost the cape somewhere near Steve's Bakery. | {"t":29978796.0,"at":"steve-s-bakery","who":["claude"],"k":"small","mv":{"delphine":"hank-s-farm","theo":"train-station"},"w":"clouds"}
 09:36 | Small Steve set a record at The Library. Nobody was keeping records. | {"t":29978796.25,"at":"the-library","who":["small-steve"],"k":"small","mv":{"lou":"gary-s-hot-dogs","delphine":"lorraine-s-ice-cream","small-steve":"the-library"},"w":"clouds"}
 09:36 | Gary started learning falconry without the falcon. It is not going well. | {"t":29978796.5,"at":"steve-s-bakery","who":["gary"],"k":"small","mv":{"brenda":"the-park"},"w":"clouds"}
+09:36 | Harold brought a telescope to Gary's Hot Dogs and won't explain. | {"t":29978796.75,"at":"gary-s-hot-dogs","who":["harold"],"k":"small","mv":{"penny":"steve-s-bakery","doris":"the-hospital"},"w":"clouds"}
