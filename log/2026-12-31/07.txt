@@ -225,3 +225,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:55 | A car drove up to Train Station slowly, changed its mind, and drove back. | {"t":29978395.75,"at":"train-station","k":"night","w":"rain"}
 02:56 | A very small bell came from Suds Laundromat. Then nothing. | {"t":29978396.0,"at":"suds-laundromat","k":"night","w":"rain"}
 02:56 | Walt is snoring. Priya can hear it from across town. | {"t":29978396.25,"who":["walt"],"k":"night","w":"rain"}
+02:56 | Linda found gas station sushi in a coat pocket at a very bad time to find it. | {"t":29978396.5,"who":["linda"],"k":"night","w":"rain"}
