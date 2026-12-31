@@ -137,3 +137,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:33 | Chuck and Priya sat at The Diner and said nothing. It was nice. | {"t":29979153.75,"at":"the-diner","who":["chuck","priya"],"k":"small","fx":"heart","mv":{"coach-reggie":"duck-pond","officer-dan":"town-hall","priya":"the-diner"},"w":"clear"}
 15:34 | Earl ate leftover cake standing up. | {"t":29979154.0,"at":"the-park","who":["earl"],"k":"small","mv":{"dizzy":"the-school","gary":"lorraine-s-ice-cream","earl":"the-park"},"w":"clear"}
 15:34 | Big Steve wrote a strong letter to a crow. | {"t":29979154.25,"at":"duck-pond","who":["big-steve"],"k":"small","mv":{"agnes":"steve-s-bakery","big-steve":"duck-pond"},"w":"clear"}
+15:34 | Otis fell asleep at Hank's Farm and woke up with a pigeon on them. | {"t":29979154.5,"at":"hank-s-farm","who":["otis"],"k":"small","mv":{"fern":"duck-pond","harold":"town-hall","otis":"hank-s-farm"},"w":"clear"}
