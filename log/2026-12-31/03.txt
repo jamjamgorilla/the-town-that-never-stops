@@ -11,3 +11,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:04 | Mo has decided to only walk in straight lines today. | {"t":29978104.5,"at":"mo-s-garage","who":["mo"],"k":"small","mv":{"brenda":"hazel-house","delphine":"hazel-house","mo":"mo-s-garage"},"w":"snow"}
 22:05 | James gave Moira a compliment by accident. | {"t":29978105.0,"at":"steve-s-bakery","who":["james","moira"],"k":"small","mv":{"big-steve":"elm-house","moira":"steve-s-bakery"},"w":"snow"}
 22:05 | Gary is whispering to a parking meter. | {"t":29978105.5,"at":"train-station","who":["gary"],"k":"small","mv":{"priya":"elm-house","gary":"train-station"},"w":"snow"}
+22:06 | Brenda tried to impress Wendell with yoga. Wendell left halfway through. | {"t":29978106.0,"at":"the-hospital","who":["brenda","wendell"],"k":"small","mv":{"linda":"cedar-house","brenda":"the-hospital","wendell":"the-hospital"},"w":"snow"}
