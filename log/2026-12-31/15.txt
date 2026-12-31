@@ -208,3 +208,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 10:51 | Officer Dan is wearing two hats in case one gets tired. | {"t":29978871.5,"at":"train-station","who":["officer-dan"],"k":"small","mv":{"nurse-kim":"mo-s-garage","bucky":"town-hall"},"w":"fog"}
 10:51 | Mrs. Crumb is allergic to The Bank now, apparently. | {"t":29978871.75,"at":"the-bank","who":["mrs-crumb"],"k":"small","mv":{"nurse-kim":"the-school","otis":"steve-s-bakery"},"w":"fog"}
 10:52 | Dizzy fell in at Duck Pond and said it was on purpose. | {"t":29978872.0,"at":"duck-pond","who":["dizzy"],"k":"small","mv":{"walt":"town-hall","chuck":"steve-s-bakery","dizzy":"duck-pond"},"w":"fog"}
+10:52 | Harold asked Small Steve to describe Duck Pond in one word. Small Steve used nine. | {"t":29978872.25,"at":"duck-pond","who":["harold","small-steve"],"k":"small","mv":{"claude":"mo-s-garage","otis":"suds-laundromat","small-steve":"duck-pond"},"w":"fog"}
