@@ -147,3 +147,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:36 | Gladys wrote a strongly worded letter to a duck. | {"t":29978916.25,"at":"the-courthouse","who":["gladys"],"k":"small","mv":{"gary":"gary-s-hot-dogs","otis":"duck-pond"},"w":"fog"}
 11:36 | Juniper lost a thumb war against themselves. | {"t":29978916.5,"at":"hank-s-farm","who":["juniper"],"k":"small","mv":{"wendell":"town-hall","otis":"the-courthouse"},"w":"fog"}
 11:36 | Gary found a note that says "a chair is a bed for sitting." It's in their own handwriting. | {"t":29978916.75,"at":"gary-s-hot-dogs","who":["gary"],"k":"small","mv":{"priya":"lorraine-s-ice-cream","wendell":"the-school"},"w":"fog"}
+11:37 | Moira spent an hour at Mo's Garage and bought one screw. | {"t":29978917.0,"at":"mo-s-garage","who":["moira"],"k":"small","mv":{"doris":"the-hospital","wendell":"suds-laundromat","moira":"mo-s-garage"},"w":"fog"}
