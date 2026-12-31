@@ -174,3 +174,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:43 | Earl paid a duck in cash. | {"t":29978443.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 03:43 | Earl said "not yet" to The School and left. | {"t":29978443.25,"at":"the-school","who":["earl"],"k":"night","mv":{"earl":"the-school"},"w":"rain"}
 03:43 | Somebody is playing bird calls music far away. Nobody knows what that means. | {"t":29978443.5,"at":"hazel-house","k":"night","w":"rain"}
+03:43 | Chuck woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29978443.75,"who":["chuck"],"k":"night","w":"rain"}
