@@ -174,3 +174,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:47 | Claude looked at The Fire Station for a while and felt hungry. | {"t":29978147.0,"at":"the-fire-station","who":["claude"],"k":"small","mv":{"claude":"the-fire-station"},"w":"rain"}
 22:47 | Gary and Brenda started a club. The only rule is "never trust a quiet goose." | {"t":29978147.25,"at":"the-courthouse","who":["gary","brenda"],"k":"small","fx":"heart","mv":{"gary":"the-courthouse","brenda":"the-courthouse"},"w":"rain"}
 22:47 | Ferris and Otis are sharing one umbrella and both are wet. | {"t":29978147.5,"at":"the-fire-station","who":["ferris","otis"],"k":"small","mv":{"otis":"the-fire-station"},"w":"rain"}
+22:47 | Officer Dan rang the little bell at The Fire Station and ran. | {"t":29978147.75,"at":"the-fire-station","who":["officer-dan"],"k":"small","mv":{"brenda":"hazel-house","theo":"elm-house","officer-dan":"the-fire-station"},"w":"rain"}
