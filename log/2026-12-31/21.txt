@@ -167,3 +167,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:41 | Bucky spent an hour at Mo's Garage and bought one screw. | {"t":29979221.25,"at":"mo-s-garage","who":["bucky"],"k":"small","mv":{"priya":"the-diner","officer-dan":"the-diner","bucky":"mo-s-garage"},"w":"clear"}
 16:41 | Agnes and Priya started a club. The only rule is "the moon owes me money." | {"t":29979221.5,"at":"the-diner","who":["agnes","priya"],"k":"small","fx":"heart","mv":{"lou":"suds-laundromat"},"w":"clear"}
 16:41 | A tourist asked Walt if it's true that the town ran out of lemons. Walt charged them two bucks. | {"t":29979221.75,"at":"the-bank","who":["walt"],"k":"small","mv":{"fern":"the-school","mrs-crumb":"duck-pond"},"w":"clear"}
+16:42 | Marge started a slow clap at Duck Pond. It never got faster. | {"t":29979222.0,"at":"duck-pond","who":["marge"],"k":"small","mv":{"stan":"gary-s-hot-dogs","marge":"duck-pond"},"w":"clear"}
