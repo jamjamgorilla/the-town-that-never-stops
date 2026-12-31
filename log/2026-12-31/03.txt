@@ -176,3 +176,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:47 | Ferris and Otis are sharing one umbrella and both are wet. | {"t":29978147.5,"at":"the-fire-station","who":["ferris","otis"],"k":"small","mv":{"otis":"the-fire-station"},"w":"rain"}
 22:47 | Officer Dan rang the little bell at The Fire Station and ran. | {"t":29978147.75,"at":"the-fire-station","who":["officer-dan"],"k":"small","mv":{"brenda":"hazel-house","theo":"elm-house","officer-dan":"the-fire-station"},"w":"rain"}
 22:48 | Brenda wrote a strongly worded letter to a turtle. | {"t":29978148.0,"at":"the-arcade","who":["brenda"],"k":"small","mv":{"fern":"elm-house","brenda":"the-arcade"},"w":"rain"}
+22:48 | Lorraine borrowed ten bucks from Coach Reggie and said the word "tomorrow." | {"t":29978148.25,"at":"gary-s-hot-dogs","who":["lorraine","coach-reggie"],"k":"small","mv":{"lorraine":"gary-s-hot-dogs","coach-reggie":"gary-s-hot-dogs"},"w":"rain"}
