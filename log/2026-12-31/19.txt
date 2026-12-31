@@ -197,3 +197,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:48 | Ferris is whispering to a parking meter. | {"t":29979108.75,"at":"the-fire-station","who":["ferris"],"k":"small","mv":{"roxy":"lorraine-s-ice-cream","lou":"lorraine-s-ice-cream","ferris":"the-fire-station"},"w":"snow"}
 14:49 | Mrs. Crumb finished Coach Reggie's sentence. It was the wrong sentence. | {"t":29979109.0,"at":"duck-pond","who":["mrs-crumb","coach-reggie"],"k":"small","mv":{"pickles":"duck-pond","harold":"mo-s-garage","mrs-crumb":"duck-pond","coach-reggie":"duck-pond"},"w":"snow"}
 14:49 | Marge laughed at something from last week. | {"t":29979109.25,"at":"suds-laundromat","who":["marge"],"k":"small","mv":{"linda":"gary-s-hot-dogs"},"w":"snow"}
+14:49 | Otis fell in at Duck Pond and said it was on purpose. | {"t":29979109.5,"at":"duck-pond","who":["otis"],"k":"small","mv":{"linda":"duck-pond","officer-dan":"suds-laundromat"},"w":"snow"}
