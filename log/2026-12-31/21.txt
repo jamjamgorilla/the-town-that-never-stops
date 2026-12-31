@@ -34,3 +34,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:08 | Earl counted the windows at The Courthouse twice and got two answers. | {"t":29979188.0,"at":"the-courthouse","who":["earl"],"k":"small","mv":{"fern":"hank-s-farm","lou":"train-station"},"w":"clear"}
 16:08 | Small Steve proposed a toast at Steve's Bakery, to toast. | {"t":29979188.25,"at":"steve-s-bakery","who":["small-steve"],"k":"small","mv":{"wendell":"duck-pond","delphine":"the-fire-station","small-steve":"steve-s-bakery"},"w":"clear"}
 16:08 | Nurse Kim tried on glasses that aren't theirs and saw everything. | {"t":29979188.5,"at":"gary-s-hot-dogs","who":["nurse-kim"],"k":"small","mv":{"theo":"the-diner","nurse-kim":"gary-s-hot-dogs"},"w":"clear"}
+16:08 | Small Steve found a dollar outside Steve's Bakery and bragged about it. | {"t":29979188.75,"at":"steve-s-bakery","who":["small-steve"],"k":"small","mv":{"claude":"town-hall","theo":"suds-laundromat"},"w":"clear"}
