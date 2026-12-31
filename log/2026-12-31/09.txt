@@ -138,3 +138,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:34 | Earl paid a possum in cash. | {"t":29978494.0,"at":"pine-house","who":["earl"],"k":"night","w":"rain"}
 04:34 | The phone at The Courthouse rang eleven times. On the twelfth, it stopped itself. | {"t":29978494.25,"at":"the-courthouse","k":"night","w":"rain"}
 04:34 | Pickles and Big Steve had the same dream and will never find out. | {"t":29978494.5,"who":["pickles"],"k":"night","w":"rain"}
+04:34 | Bucky got lost in The Park, which has one room. | {"t":29978494.75,"at":"the-park","who":["bucky"],"k":"small","mv":{"bucky":"the-park"},"w":"rain"}
