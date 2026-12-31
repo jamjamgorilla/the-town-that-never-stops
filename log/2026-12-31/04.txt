@@ -5,3 +5,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:00 | Stan is looking out the window at a cat. The cat is looking in. | {"t":29978160.75,"who":["stan"],"k":"night","w":"rain"}
 23:01 | Walt is telling people that the laundromat never closes because it can't. | {"t":29978161.0,"at":"steve-s-bakery","who":["walt"],"k":"small","mv":{"mrs-crumb":"birch-house","walt":"steve-s-bakery"},"w":"rain"}
 23:01 | A seagull sat outside Duck Pond until the light went off, then left like its shift was over. | {"t":29978161.25,"at":"duck-pond","k":"night","mv":{"chuck":"spruce-house"},"w":"rain"}
+23:01 | Oscar had the same dream again: a very tall baby owed them nine dollars. | {"t":29978161.5,"who":["oscar"],"k":"night","w":"rain"}
