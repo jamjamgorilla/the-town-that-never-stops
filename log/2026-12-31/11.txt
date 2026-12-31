@@ -15,3 +15,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:03 | Lorraine asked The Park for the wifi password and got a life story. | {"t":29978583.25,"at":"the-park","who":["lorraine"],"k":"small","w":"rain"}
 06:03 | Chuck asked Gary's Hot Dogs for a menu and read it like a novel. | {"t":29978583.5,"at":"gary-s-hot-dogs","who":["chuck"],"k":"small","mv":{"chuck":"gary-s-hot-dogs"},"w":"rain"}
 06:03 | Big Steve and Claude agreed to meet at The Courthouse and waited on opposite sides of it. | {"t":29978583.75,"at":"the-courthouse","who":["big-steve","claude"],"k":"small","mv":{"big-steve":"the-courthouse","claude":"the-courthouse"},"w":"rain"}
+06:04 | Harold bought a typewriter at Mo's Garage. There was no plan. | {"t":29978584.0,"at":"mo-s-garage","who":["harold"],"k":"small","mv":{"claude":"willow-house","delphine":"hazel-house","harold":"mo-s-garage"},"w":"rain"}
