@@ -172,3 +172,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:46 | Roxy lost a thumb war against themselves. | {"t":29978146.5,"at":"the-courthouse","who":["roxy"],"k":"small","mv":{"roxy":"the-courthouse"},"w":"rain"}
 22:46 | Fern is carrying one shoe. It isn't theirs. | {"t":29978146.75,"at":"hank-s-farm","who":["fern"],"k":"small","mv":{"fern":"hank-s-farm","claude":"willow-house"},"w":"rain"}
 22:47 | Claude looked at The Fire Station for a while and felt hungry. | {"t":29978147.0,"at":"the-fire-station","who":["claude"],"k":"small","mv":{"claude":"the-fire-station"},"w":"rain"}
+22:47 | Gary and Brenda started a club. The only rule is "never trust a quiet goose." | {"t":29978147.25,"at":"the-courthouse","who":["gary","brenda"],"k":"small","fx":"heart","mv":{"gary":"the-courthouse","brenda":"the-courthouse"},"w":"rain"}
