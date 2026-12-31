@@ -5,3 +5,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:00 | Theo dreamed about a burrito the size of a boot. It dreamed back. | {"t":29978400.75,"who":["theo"],"k":"night","w":"rain"}
 03:01 | A microwave finishing came from under Mo's Garage. | {"t":29978401.0,"at":"mo-s-garage","k":"night","w":"rain"}
 03:01 | Hank turned the pillow over to the cold side. Best moment of the week. | {"t":29978401.25,"who":["hank"],"k":"night","w":"rain"}
+03:01 | The wind moved a chair outside The Observatory. It looks better there. | {"t":29978401.5,"at":"the-observatory","k":"night","w":"rain"}
