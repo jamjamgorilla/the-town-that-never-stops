@@ -237,3 +237,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:58 | Stan showed Agnes a jar of buttons. Agnes was not ready. | {"t":29978638.75,"at":"mo-s-garage","who":["stan","agnes"],"k":"small","mv":{"bucky":"hazel-house","agnes":"mo-s-garage"},"w":"rain"}
 06:59 | Agnes has decided to only walk in straight lines today. | {"t":29978639.0,"at":"mo-s-garage","who":["agnes"],"k":"small","w":"rain"}
 06:59 | Juniper pushed a door that says pull. Then again. | {"t":29978639.25,"at":"lorraine-s-ice-cream","who":["juniper"],"k":"small","mv":{"small-steve":"maple-house","delphine":"hazel-house","juniper":"lorraine-s-ice-cream"},"w":"rain"}
+06:59 | Ferris got a phone call and just listened. For an hour. | {"t":29978639.5,"at":"the-hospital","who":["ferris"],"k":"small","mv":{"ferris":"the-hospital"},"w":"rain"}
