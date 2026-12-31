@@ -67,3 +67,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:16 | Gladys remembered Moira's birthday. It was in the spring. | {"t":29978416.25,"who":["gladys"],"k":"night","w":"rain"}
 03:16 | Wendell is eating seven pancakes over the sink so it doesn't count. | {"t":29978416.5,"who":["wendell"],"k":"night","w":"rain"}
 03:16 | Earl is at The Courthouse. The Courthouse is closed. | {"t":29978416.75,"at":"the-courthouse","who":["earl"],"k":"night","mv":{"earl":"the-courthouse"},"w":"rain"}
+03:17 | Earl paid a goose in cash. | {"t":29978417.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
