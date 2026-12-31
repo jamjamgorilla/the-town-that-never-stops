@@ -225,3 +225,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:55 | Marge asked The School if it does birthdays. It does not matter what The School is. | {"t":29979115.75,"at":"the-school","who":["marge"],"k":"small","mv":{"nurse-kim":"the-fire-station","doris":"steve-s-bakery"},"w":"snow"}
 14:56 | Moira dropped their keys, picked them up, and dropped them again. | {"t":29979116.0,"at":"the-library","who":["moira"],"k":"small","mv":{"delphine":"duck-pond","moira":"the-library"},"w":"snow"}
 14:56 | James is walking a pickle on a leash. Nobody has said anything yet. | {"t":29979116.25,"at":"steve-s-bakery","who":["james"],"k":"small","mv":{"harold":"suds-laundromat","roxy":"the-courthouse"},"w":"clear"}
+14:56 | Gladys asked Mo's Garage if they had this in blue. It was a wall. | {"t":29979116.5,"at":"mo-s-garage","who":["gladys"],"k":"small","mv":{"roxy":"train-station","brenda":"duck-pond","gladys":"mo-s-garage"},"w":"clear"}
