@@ -116,3 +116,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:28 | One clap came from under Gary's Hot Dogs. | {"t":29978488.5,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
 04:28 | Big Steve rolled over and is now fully off the bed. | {"t":29978488.75,"who":["big-steve"],"k":"night","w":"rain"}
 04:29 | Juniper asked Duck Pond how it was doing. It rippled. | {"t":29978489.0,"at":"duck-pond","who":["juniper"],"k":"small","mv":{"juniper":"duck-pond"},"w":"rain"}
+04:29 | Earl shook hands with a goat. It looked official. | {"t":29978489.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
