@@ -179,3 +179,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 09:44 | Earl wrote a strongly worded letter to a frog. | {"t":29978804.25,"at":"the-bank","who":["earl"],"k":"small","mv":{"priya":"the-hospital","earl":"the-bank"},"w":"clouds"}
 09:44 | Gladys asked a cat for advice and seems happy with it. | {"t":29978804.5,"at":"duck-pond","who":["gladys"],"k":"small","mv":{"mrs-crumb":"the-fire-station","tobias":"the-bank","gladys":"duck-pond"},"w":"clouds"}
 09:44 | Doris and Dizzy agreed on something, then checked if they were sick. | {"t":29978804.75,"at":"gary-s-hot-dogs","who":["doris","dizzy"],"k":"small","mv":{"walt":"the-park","doris":"gary-s-hot-dogs"},"w":"clouds"}
+09:45 | Harold is grading everybody at Lorraine's Ice Cream. Highest so far: C plus. | {"t":29978805.0,"at":"lorraine-s-ice-cream","who":["harold"],"k":"small","mv":{"agnes":"the-fire-station","juniper":"lorraine-s-ice-cream"},"w":"clouds"}
