@@ -4,3 +4,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","willow
 21:01 | Earl sat on a bench and told the bench everything. | {"t":29978041.0,"at":"the-park","who":["earl"],"k":"small","mv":{"mrs-crumb":"the-library","fern":"the-observatory","earl":"the-park"},"w":"snow"}
 21:01 | Stan is a retired lifeguard, but not today, apparently. | {"t":29978041.5,"at":"duck-pond","who":["stan"],"k":"small","mv":{"big-steve":"the-park","priya":"the-library"},"w":"snow"}
 21:02 | Mo is telling people that the pigeons work for somebody. | {"t":29978042.0,"at":"duck-pond","who":["mo"],"k":"small","mv":{"linda":"the-arcade","small-steve":"hazel-house"},"w":"snow"}
+21:02 | Penny waved at Big Steve. Big Steve was waving at somebody else. | {"t":29978042.5,"at":"the-observatory","who":["penny","big-steve"],"k":"small","mv":{"doris":"hazel-house","big-steve":"the-observatory"},"w":"snow"}
