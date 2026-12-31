@@ -195,3 +195,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:48 | Beatrix dreamed that the town was built on a different town. | {"t":29978568.25,"who":["beatrix"],"k":"night","w":"rain"}
 05:48 | All the birds on the roof of Lorraine's Ice Cream moved over by one. | {"t":29978568.5,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
 05:48 | Small Steve remembered Gladys's birthday. It was in the spring. | {"t":29978568.75,"who":["small-steve"],"k":"night","w":"rain"}
+05:49 | Gary is sleepwalking near The Courthouse. Very polite about it. | {"t":29978569.0,"at":"the-courthouse","who":["gary"],"k":"night","mv":{"gary":"the-courthouse"},"w":"rain"}
