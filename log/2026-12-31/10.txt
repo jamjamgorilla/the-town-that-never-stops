@@ -171,3 +171,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:42 | A microwave finishing came from The School. Then nothing. | {"t":29978562.25,"at":"the-school","k":"night","w":"rain"}
 05:42 | Moira laughed out loud in their sleep. Rocco would like to know why. | {"t":29978562.5,"who":["moira"],"k":"night","w":"rain"}
 05:42 | Hank found a bun with no hot dog in a coat pocket at a very bad time to find it. | {"t":29978562.75,"who":["hank"],"k":"night","w":"rain"}
+05:43 | Mo beat Small Steve at rock paper scissors, nine to nothing. | {"t":29978563.0,"at":"train-station","who":["mo","small-steve"],"k":"small","mv":{"small-steve":"train-station"},"w":"rain"}
