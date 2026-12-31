@@ -185,3 +185,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:49 | A tourist asked Otis if it's true that Gary got stuck on the roof of Train Station. Otis charged them two bucks. | {"t":29978149.75,"at":"the-park","who":["otis"],"k":"small","mv":{"otis":"the-park"},"w":"rain"}
 22:50 | Theo got into a staring contest with a stray dog. The stray dog won. | {"t":29978150.0,"at":"the-bank","who":["theo"],"k":"small","mv":{"gary":"birch-house","theo":"the-bank"},"w":"rain"}
 22:50 | Doris is retired, but not today, apparently. | {"t":29978150.25,"at":"the-bank","who":["doris"],"k":"small","mv":{"doris":"the-bank"},"w":"rain"}
+22:50 | James got lost in Suds Laundromat, which has one room. | {"t":29978150.5,"at":"suds-laundromat","who":["james"],"k":"small","w":"rain"}
