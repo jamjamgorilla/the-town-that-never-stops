@@ -199,3 +199,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:49 | Earl swept the path to Duck Pond and then walked on the grass. | {"t":29978509.25,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"rain"}
 04:49 | Lorraine is winning an argument with Small Steve in the shower. | {"t":29978509.5,"who":["lorraine"],"k":"night","w":"rain"}
 04:49 | Somebody left the door at Gary's Hot Dogs open. The frog is inside. | {"t":29978509.75,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
+04:50 | A duck is asleep on the steps of The Courthouse. | {"t":29978510.0,"at":"the-courthouse","k":"night","w":"rain"}
