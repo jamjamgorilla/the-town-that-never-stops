@@ -200,3 +200,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 09:49 | Small Steve asked The Bank if it does birthdays. It does not matter what The Bank is. | {"t":29978809.5,"at":"the-bank","who":["small-steve"],"k":"small","mv":{"small-steve":"the-bank","claude":"hank-s-farm"},"w":"clouds"}
 09:49 | Stan moved a chair at Town Hall one inch. Much better. | {"t":29978809.75,"at":"town-hall","who":["stan"],"k":"small","mv":{"linda":"steve-s-bakery","doris":"the-fire-station"},"w":"clouds"}
 09:50 | Nurse Kim had a picnic alone at Hank's Farm. A goat made it two. | {"t":29978810.0,"at":"hank-s-farm","who":["nurse-kim"],"k":"small","mv":{"fern":"the-bank","linda":"the-courthouse","nurse-kim":"hank-s-farm"},"w":"clouds"}
+09:50 | Tobias practiced their signature on a napkin and then autographed Town Hall. | {"t":29978810.25,"at":"town-hall","who":["tobias"],"k":"small","mv":{"bucky":"the-park","hank":"suds-laundromat"},"w":"clouds"}
