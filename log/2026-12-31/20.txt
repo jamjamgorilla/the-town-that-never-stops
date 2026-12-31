@@ -164,3 +164,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:40 | Otis gave a long speech about being somebody who delivers mail. | {"t":29979160.5,"at":"the-fire-station","who":["otis"],"k":"small","mv":{"earl":"pine-house","fern":"hank-s-farm","otis":"the-fire-station"},"w":"clear"}
 15:40 | Dizzy feels calm and won't say why. | {"t":29979160.75,"at":"the-courthouse","who":["dizzy"],"k":"small","mv":{"priya":"duck-pond","dizzy":"the-courthouse"},"w":"clear"}
 15:41 | Gary whistled the same four notes for half an hour. | {"t":29979161.0,"at":"lorraine-s-ice-cream","who":["gary"],"k":"small","mv":{"dizzy":"the-fire-station","roxy":"steve-s-bakery","gary":"lorraine-s-ice-cream"},"w":"clear"}
+15:41 | Pickles sold Stan a map of The Diner. It's a drawing of a door. | {"t":29979161.25,"at":"the-diner","who":["pickles","stan"],"k":"small","mv":{"nurse-kim":"the-courthouse","lou":"the-courthouse","stan":"the-diner"},"w":"clear"}
