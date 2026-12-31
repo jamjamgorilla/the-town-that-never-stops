@@ -56,3 +56,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","willow
 21:27 | Penny borrowed ten bucks from Big Steve and said the word "tomorrow." | {"t":29978067.0,"at":"the-bank","who":["penny","big-steve"],"k":"small","mv":{"gary":"the-arcade","otis":"birch-house","big-steve":"the-bank"},"w":"snow"}
 21:27 | Mrs. Crumb looked at Steve's Bakery for a while and felt hopeful. | {"t":29978067.5,"at":"steve-s-bakery","who":["mrs-crumb"],"k":"small","mv":{"small-steve":"gary-s-hot-dogs"},"w":"snow"}
 21:28 | Earl found a dollar outside The Park and bragged about it. | {"t":29978068.0,"at":"the-park","who":["earl"],"k":"small","mv":{"bucky":"maple-house","big-steve":"the-library"},"w":"snow"}
+21:28 | Otis told Delphine a joke. Delphine laughed before the ending. | {"t":29978068.5,"at":"hank-s-farm","who":["otis","delphine"],"k":"small","mv":{"tobias":"steve-s-bakery","theo":"walnut-house","otis":"hank-s-farm","delphine":"hank-s-farm"},"w":"snow"}
