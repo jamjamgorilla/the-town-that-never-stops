@@ -48,3 +48,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:11 | The moon came out over Train Station for exactly one minute. | {"t":29978411.5,"at":"train-station","k":"night","w":"rain"}
 03:11 | A leaf blew all the way from Lorraine's Ice Cream to somewhere better. | {"t":29978411.75,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
 03:12 | Doris raced a squirrel up a tree at Hank's Farm and is still up there. | {"t":29978412.0,"at":"hank-s-farm","who":["doris"],"k":"small","mv":{"doris":"hank-s-farm"},"w":"rain"}
+03:12 | Roxy tried sleeping on the other side of the bed. It's a different country over there. | {"t":29978412.25,"who":["roxy"],"k":"night","w":"rain"}
