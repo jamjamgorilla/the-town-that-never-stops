@@ -85,3 +85,4 @@ start | {"people":{"gary":["Gary","walnut-house",638827],"linda":["Linda","the-h
 20:41 | Roxy saved Moira a seat at The Library. | {"t":29978021.5,"at":"the-library","who":["roxy","moira"],"k":"small","mv":{"walt":"the-observatory","gary":"walnut-house","moira":"the-library"},"w":"snow"}
 20:42 | Agnes asked what's good at Gary's Hot Dogs. Everybody looked at the floor. | {"t":29978022.0,"at":"gary-s-hot-dogs","who":["agnes"],"k":"small","mv":{"penny":"the-observatory","agnes":"gary-s-hot-dogs"},"w":"snow"}
 20:42 | Wendell caught Rocco talking to a pigeon about them. | {"t":29978022.5,"at":"the-library","who":["rocco","wendell"],"k":"small","mv":{"wendell":"the-library","small-steve":"cedar-house"},"w":"snow"}
+20:43 | Otis proposed a toast at Lorraine's Ice Cream, to toast. | {"t":29978023.0,"at":"lorraine-s-ice-cream","who":["otis"],"k":"small","mv":{"nurse-kim":"steve-s-bakery","dizzy":"willow-house","otis":"lorraine-s-ice-cream"},"w":"snow"}
