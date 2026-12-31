@@ -193,3 +193,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:47 | Earl wrote something down, looked at Train Station, and crossed it out. | {"t":29978507.75,"at":"train-station","who":["earl"],"k":"night","mv":{"earl":"train-station"},"w":"rain"}
 04:48 | Doris turned the pillow over to the cold side. Best moment of the week. | {"t":29978508.0,"who":["doris"],"k":"night","w":"rain"}
 04:48 | Tobias had a nightmare about knitting. There was a judge. | {"t":29978508.25,"who":["tobias"],"k":"night","w":"rain"}
+04:48 | The vending machine near The Fire Station hummed a song. | {"t":29978508.5,"at":"the-fire-station","k":"night","w":"rain"}
