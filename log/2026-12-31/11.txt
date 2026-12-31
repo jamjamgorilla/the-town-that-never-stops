@@ -113,3 +113,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:27 | Moira put a sign outside Gary's Hot Dogs that just says "soon." | {"t":29978607.75,"at":"gary-s-hot-dogs","who":["moira"],"k":"small","w":"rain"}
 06:28 | Marge bought a burrito the size of a boot for a duck. It wanted the receipt. | {"t":29978608.0,"at":"the-arcade","who":["marge"],"k":"small","w":"rain"}
 06:28 | Beatrix wrote a strongly worded letter to a pigeon. | {"t":29978608.25,"at":"the-courthouse","who":["beatrix"],"k":"small","w":"rain"}
+06:28 | Roxy asked Mo's Garage if they had this in blue. It was a wall. | {"t":29978608.5,"at":"mo-s-garage","who":["roxy"],"k":"small","mv":{"chuck":"spruce-house","brenda":"hazel-house","roxy":"mo-s-garage"},"w":"rain"}
