@@ -89,3 +89,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:21 | Earl counted the windows on Mo's Garage and got a different number than last night. | {"t":29978301.75,"at":"mo-s-garage","who":["earl"],"k":"night","w":"rain"}
 01:22 | The awning at The Park let go of all its water at once. | {"t":29978302.0,"at":"the-park","k":"night","w":"rain"}
 01:22 | Fern and Delphine had the same dream and will never find out. | {"t":29978302.25,"who":["fern"],"k":"night","mv":{"claude":"willow-house"},"w":"rain"}
+01:22 | Dizzy tried counting sheep and got a goose. | {"t":29978302.5,"who":["dizzy"],"k":"night","w":"rain"}
