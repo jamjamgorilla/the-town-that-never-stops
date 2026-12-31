@@ -126,3 +126,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:31 | Doris yelled "I'm fine" from very far away. | {"t":29979151.0,"at":"lorraine-s-ice-cream","who":["doris"],"k":"small","mv":{"linda":"steve-s-bakery","claude":"the-bank"},"w":"clear"}
 15:31 | Agnes is trying to return gas station sushi without a receipt. | {"t":29979151.25,"at":"lorraine-s-ice-cream","who":["agnes"],"k":"small","mv":{"harold":"lorraine-s-ice-cream","dizzy":"lorraine-s-ice-cream","agnes":"lorraine-s-ice-cream"},"w":"clear"}
 15:31 | Lou got lost inside The Observatory. It is one room. | {"t":29979151.5,"at":"the-observatory","who":["lou"],"k":"small","mv":{"stan":"the-park","lou":"the-observatory"},"w":"clear"}
+15:31 | Otis read a whole sign at The Park out loud, slowly. | {"t":29979151.75,"at":"the-park","who":["otis"],"k":"small","mv":{"lou":"the-courthouse","officer-dan":"steve-s-bakery"},"w":"clear"}
