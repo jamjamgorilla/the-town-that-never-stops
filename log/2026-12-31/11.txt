@@ -55,3 +55,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:13 | Delphine applauded a crow for crossing the road. | {"t":29978593.25,"at":"gary-s-hot-dogs","who":["delphine"],"k":"small","mv":{"mrs-crumb":"birch-house","delphine":"gary-s-hot-dogs"},"w":"rain"}
 06:13 | Lorraine flew a kite at The Park. The kite had other plans. | {"t":29978593.5,"at":"the-park","who":["lorraine"],"k":"small","mv":{"small-steve":"maple-house"},"w":"rain"}
 06:13 | Juniper tipped Gary's Hot Dogs in buttons. | {"t":29978593.75,"at":"gary-s-hot-dogs","who":["juniper"],"k":"small","mv":{"juniper":"gary-s-hot-dogs"},"w":"rain"}
+06:14 | Penny set a record at The Observatory. Nobody was keeping records. | {"t":29978594.0,"at":"the-observatory","who":["penny"],"k":"small","mv":{"penny":"the-observatory"},"w":"rain"}
