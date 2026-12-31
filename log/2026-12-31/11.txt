@@ -235,3 +235,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:58 | Penny borrowed the beanbag from Big Steve. Big Steve will never see it again. | {"t":29978638.25,"at":"the-arcade","who":["big-steve","penny"],"k":"small","mv":{"big-steve":"the-arcade","penny":"the-arcade"},"w":"rain"}
 06:58 | Beatrix sent spaghetti to Mrs. Crumb's table at Steve's Bakery. With a note. The note says "eat it." | {"t":29978638.5,"at":"steve-s-bakery","who":["beatrix","mrs-crumb"],"k":"small","mv":{"claude":"willow-house","beatrix":"steve-s-bakery","mrs-crumb":"steve-s-bakery"},"w":"rain"}
 06:58 | Stan showed Agnes a jar of buttons. Agnes was not ready. | {"t":29978638.75,"at":"mo-s-garage","who":["stan","agnes"],"k":"small","mv":{"bucky":"hazel-house","agnes":"mo-s-garage"},"w":"rain"}
+06:59 | Agnes has decided to only walk in straight lines today. | {"t":29978639.0,"at":"mo-s-garage","who":["agnes"],"k":"small","w":"rain"}
