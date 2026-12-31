@@ -68,3 +68,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:16 | Big Steve is having a dream where an owl named Greg runs Lorraine's Ice Cream. | {"t":29978536.5,"who":["big-steve"],"k":"night","w":"rain"}
 05:16 | A squirrel tried the door at The Library. Then the window. Then it knocked. | {"t":29978536.75,"at":"the-library","k":"night","w":"rain"}
 05:17 | Ferris is practicing bonsai in the dark. The neighbors know. | {"t":29978537.0,"who":["ferris"],"k":"night","w":"rain"}
+05:17 | Hank checked if the door was locked. It was. It still is. Checking again. | {"t":29978537.25,"who":["hank"],"k":"night","w":"rain"}
