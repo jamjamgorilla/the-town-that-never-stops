@@ -117,3 +117,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:28 | A chicken sat outside The School until the light went off, then left like its shift was over. | {"t":29978248.75,"at":"the-school","k":"night","w":"rain"}
 00:29 | Earl wrote something down, looked at The Fire Station, and crossed it out. | {"t":29978249.0,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"rain"}
 00:29 | Earl took the long way to The Fire Station and is proud of it. | {"t":29978249.25,"at":"the-fire-station","who":["earl"],"k":"small","w":"rain"}
+00:29 | Earl swept the path to The Hospital and then walked on the grass. | {"t":29978249.5,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"rain"}
