@@ -225,3 +225,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:55 | Moira tried to pet a seagull that turned out to be a hat. | {"t":29978515.75,"at":"mo-s-garage","who":["moira"],"k":"small","w":"rain"}
 04:56 | Agnes is snoring. Mo can hear it from across town. | {"t":29978516.0,"who":["agnes"],"k":"night","w":"rain"}
 04:56 | The sign at Duck Pond buzzed, said "PEN", and went dark. | {"t":29978516.25,"at":"duck-pond","k":"night","w":"rain"}
+04:56 | Earl opened a door at Mo's Garage that nobody has seen before. Closed it. | {"t":29978516.5,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"rain"}
