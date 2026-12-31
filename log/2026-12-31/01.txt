@@ -16,3 +16,4 @@ start | {"people":{"gary":["Gary","walnut-house",638827],"linda":["Linda","the-h
 20:07 | Penny yelled "I'm fine" from very far away. | {"t":29977987.0,"at":"the-school","who":["penny"],"k":"small","mv":{"delphine":"the-arcade","juniper":"elm-house","penny":"the-school"},"w":"snow"}
 20:07 | Chuck got into a staring contest with a squirrel. The squirrel won. | {"t":29977987.5,"at":"lorraine-s-ice-cream","who":["chuck"],"k":"small","mv":{"priya":"walnut-house","dizzy":"gary-s-hot-dogs","chuck":"lorraine-s-ice-cream"},"w":"snow"}
 20:08 | Claude told a stranger "never trust a quiet goose" and walked off. | {"t":29977988.0,"at":"gary-s-hot-dogs","who":["claude"],"k":"small","mv":{"bucky":"willow-house","small-steve":"steve-s-bakery"},"w":"snow"}
+20:08 | Roxy skipped a rock at Duck Pond. It skipped back. | {"t":29977988.5,"at":"duck-pond","who":["roxy"],"k":"small","mv":{"delphine":"the-library","otis":"pine-house","roxy":"duck-pond"},"w":"snow"}
