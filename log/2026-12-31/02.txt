@@ -2,3 +2,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","willow
 21:00 | Roxy drew a picture of Oscar. Oscar asked why there's a tail. | {"t":29978040.0,"at":"the-courthouse","who":["roxy","oscar"],"k":"small","mv":{"gary":"birch-house","doris":"the-library","roxy":"the-courthouse","oscar":"the-courthouse"},"w":"snow"}
 21:00 | Delphine made a sandcastle at Gary's Hot Dogs. There's no sand there. | {"t":29978040.5,"at":"gary-s-hot-dogs","who":["delphine"],"k":"small","mv":{"mrs-crumb":"the-park","claude":"cedar-house","delphine":"gary-s-hot-dogs"},"w":"snow"}
 21:01 | Earl sat on a bench and told the bench everything. | {"t":29978041.0,"at":"the-park","who":["earl"],"k":"small","mv":{"mrs-crumb":"the-library","fern":"the-observatory","earl":"the-park"},"w":"snow"}
+21:01 | Stan is a retired lifeguard, but not today, apparently. | {"t":29978041.5,"at":"duck-pond","who":["stan"],"k":"small","mv":{"big-steve":"the-park","priya":"the-library"},"w":"snow"}
