@@ -115,3 +115,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:28 | Beatrix dreamed about a pickle. It dreamed back. | {"t":29978548.25,"who":["beatrix"],"k":"night","w":"rain"}
 05:28 | A car drove up to The Bank slowly, changed its mind, and drove back. | {"t":29978548.5,"at":"the-bank","k":"night","w":"rain"}
 05:28 | A shopping cart rolled past Hank's Farm on its own. | {"t":29978548.75,"at":"hank-s-farm","k":"night","w":"rain"}
+05:29 | Earl sat up, said "every door is a maybe", and went back to sleep. | {"t":29978549.0,"who":["earl"],"k":"night","w":"rain"}
