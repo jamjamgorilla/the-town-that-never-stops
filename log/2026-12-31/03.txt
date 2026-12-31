@@ -155,3 +155,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:42 | Rocco found a note that says "a chair is a bed for sitting." It's in their own handwriting. | {"t":29978142.25,"at":"the-arcade","who":["rocco"],"k":"small","mv":{"gary":"birch-house","fern":"elm-house","rocco":"the-arcade"},"w":"rain"}
 22:42 | Pickles got lost inside The Arcade. It is one room. | {"t":29978142.5,"at":"the-arcade","who":["pickles"],"k":"small","mv":{"pickles":"the-arcade"},"w":"rain"}
 22:42 | Oscar fell in at Duck Pond and said it was on purpose. | {"t":29978142.75,"at":"duck-pond","who":["oscar"],"k":"small","mv":{"rocco":"hazel-house","oscar":"duck-pond"},"w":"rain"}
+22:43 | James sat on a bench and told the bench everything. | {"t":29978143.0,"at":"suds-laundromat","who":["james"],"k":"small","mv":{"james":"suds-laundromat"},"w":"rain"}
