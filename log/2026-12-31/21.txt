@@ -8,3 +8,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:01 | James pushed a door that says pull. Then again. | {"t":29979181.5,"at":"mo-s-garage","who":["james"],"k":"small","mv":{"pickles":"suds-laundromat","earl":"pine-house"},"w":"clear"}
 16:01 | Agnes traded the very large spoon for spaghetti. Worth it. | {"t":29979181.75,"at":"suds-laundromat","who":["agnes"],"k":"small","mv":{"doris":"suds-laundromat","lou":"the-hospital"},"w":"clear"}
 16:02 | Marge got lost in The Park, which has one room. | {"t":29979182.0,"at":"the-park","who":["marge"],"k":"small","mv":{"pickles":"steve-s-bakery","penny":"gary-s-hot-dogs"},"w":"clear"}
+16:02 | Mo asked Mo's Garage if they had this in blue. It was a wall. | {"t":29979182.25,"at":"mo-s-garage","who":["mo"],"k":"small","mv":{"juniper":"the-hospital","priya":"the-park","mo":"mo-s-garage"},"w":"clear"}
