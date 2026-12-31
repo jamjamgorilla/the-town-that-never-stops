@@ -80,3 +80,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:19 | Hank tried to haggle at Suds Laundromat and somehow paid more. | {"t":29979139.5,"at":"suds-laundromat","who":["hank"],"k":"small","mv":{"coach-reggie":"hank-s-farm","fern":"the-diner"},"w":"clear"}
 15:19 | Big Steve pressed every button at Hank's Farm. | {"t":29979139.75,"at":"hank-s-farm","who":["big-steve"],"k":"small","mv":{"dizzy":"the-diner"},"w":"clear"}
 15:20 | Rocco caught Lou talking to a chicken about them. | {"t":29979140.0,"at":"suds-laundromat","who":["lou","rocco"],"k":"small","mv":{"coach-reggie":"mo-s-garage","delphine":"mo-s-garage","lou":"suds-laundromat","rocco":"suds-laundromat"},"w":"clear"}
+15:20 | Mo took the long way to The School and is proud of it. | {"t":29979140.25,"at":"the-school","who":["mo"],"k":"small","mv":{"juniper":"the-bank","claude":"suds-laundromat"},"w":"clear"}
