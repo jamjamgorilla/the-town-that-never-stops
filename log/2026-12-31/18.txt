@@ -14,3 +14,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:03 | Theo asked a stray dog for advice and seems happy with it. | {"t":29979003.0,"at":"lorraine-s-ice-cream","who":["theo"],"k":"small","mv":{"bucky":"gary-s-hot-dogs","juniper":"steve-s-bakery"},"w":"fog"}
 13:03 | Doris fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29979003.25,"at":"duck-pond","who":["doris"],"k":"small","mv":{"priya":"steve-s-bakery","doris":"duck-pond"},"w":"fog"}
 13:03 | Harold pushed a door that says pull. Then again. | {"t":29979003.5,"at":"hank-s-farm","who":["harold"],"k":"small","mv":{"chuck":"lorraine-s-ice-cream","harold":"hank-s-farm"},"w":"fog"}
+13:03 | Claude gave directions to Steve's Bakery. They were for a different town. | {"t":29979003.75,"at":"steve-s-bakery","who":["claude"],"k":"small","mv":{"pickles":"lorraine-s-ice-cream"},"w":"fog"}
