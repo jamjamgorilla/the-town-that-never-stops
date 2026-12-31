@@ -157,3 +157,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:38 | A goat followed Chuck all the way to Duck Pond. | {"t":29978618.75,"at":"duck-pond","who":["chuck"],"k":"small","mv":{"theo":"elm-house"},"w":"rain"}
 06:39 | Claude spelled Gary's name wrong on purpose. | {"t":29978619.0,"at":"lorraine-s-ice-cream","who":["claude","gary"],"k":"small","mv":{"claude":"lorraine-s-ice-cream","gary":"lorraine-s-ice-cream"},"w":"rain"}
 06:39 | Chuck found a dollar outside Duck Pond and bragged about it. | {"t":29978619.25,"at":"duck-pond","who":["chuck"],"k":"small","mv":{"gary":"birch-house"},"w":"rain"}
+06:39 | James forgot an umbrella and is using a cheese wheel. | {"t":29978619.5,"at":"lorraine-s-ice-cream","who":["james"],"k":"small","w":"rain"}
