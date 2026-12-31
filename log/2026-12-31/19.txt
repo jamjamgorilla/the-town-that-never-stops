@@ -184,3 +184,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:45 | Claude waved at a mannequin at Gary's Hot Dogs and waited for an answer. | {"t":29979105.5,"at":"gary-s-hot-dogs","who":["claude"],"k":"small","mv":{"dizzy":"the-bank","pickles":"the-courthouse"},"w":"snow"}
 14:45 | Mo told Fern "we need to talk", then forgot about what. | {"t":29979105.75,"at":"gary-s-hot-dogs","who":["mo","fern"],"k":"small","mv":{"claude":"mo-s-garage","beatrix":"suds-laundromat"},"w":"snow"}
 14:46 | Nurse Kim named the bowling ball Biscuit. | {"t":29979106.0,"at":"steve-s-bakery","who":["nurse-kim"],"k":"small","mv":{"delphine":"steve-s-bakery","wendell":"suds-laundromat"},"w":"snow"}
+14:46 | Marge made a sandcastle at Suds Laundromat. There's no sand there. | {"t":29979106.25,"at":"suds-laundromat","who":["marge"],"k":"small","mv":{"nurse-kim":"mo-s-garage","officer-dan":"hank-s-farm","marge":"suds-laundromat"},"w":"snow"}
