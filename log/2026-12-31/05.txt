@@ -131,3 +131,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:32 | Agnes woke up, checked the fridge, and went back to bed disappointed. | {"t":29978252.25,"who":["agnes"],"k":"night","w":"rain"}
 00:32 | It's so quiet at The Park that you can hear the signs. | {"t":29978252.5,"at":"the-park","k":"night","w":"rain"}
 00:32 | Small Steve dreamed that an owl named Greg sold them a bridge. | {"t":29978252.75,"who":["small-steve"],"k":"night","w":"rain"}
+00:33 | Earl waved up at the roof of The School. Something waved back. | {"t":29978253.0,"at":"the-school","who":["earl"],"k":"night","mv":{"earl":"the-school"},"w":"rain"}
