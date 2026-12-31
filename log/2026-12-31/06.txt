@@ -166,3 +166,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:41 | Gladys woke up at the best part: a librarian made of fog finally asked for directions. | {"t":29978321.0,"who":["gladys"],"k":"night","w":"rain"}
 01:41 | The wind moved a chair outside The Fire Station. It looks better there. | {"t":29978321.25,"at":"the-fire-station","k":"night","w":"rain"}
 01:41 | Gary told Doris "we need to talk", then forgot about what. | {"t":29978321.5,"at":"the-bank","who":["gary","doris"],"k":"small","mv":{"gary":"the-bank","doris":"the-bank"},"w":"rain"}
+01:41 | Oscar finished Walt's sentence. It was the wrong sentence. | {"t":29978321.75,"at":"suds-laundromat","who":["oscar","walt"],"k":"small","mv":{"oscar":"suds-laundromat","walt":"suds-laundromat"},"w":"rain"}
