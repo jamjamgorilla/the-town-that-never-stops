@@ -49,3 +49,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:11 | Moira gave the beanbag to Big Steve. Big Steve said "oh" for a long time. | {"t":29978591.75,"at":"gary-s-hot-dogs","who":["moira","big-steve"],"k":"small","fx":"heart","mv":{"fern":"elm-house","big-steve":"gary-s-hot-dogs"},"w":"rain"}
 06:12 | Mrs. Crumb keeps saying "long story short" and then telling all of it. | {"t":29978592.0,"at":"gary-s-hot-dogs","who":["mrs-crumb"],"k":"small","mv":{"linda":"cedar-house","mrs-crumb":"gary-s-hot-dogs"},"w":"rain"}
 06:12 | Tobias pressed every button at Duck Pond. | {"t":29978592.25,"at":"duck-pond","who":["tobias"],"k":"small","mv":{"hank":"cedar-house","tobias":"duck-pond"},"w":"rain"}
+06:12 | Otis challenged Lou to a walk-off. Neither of them knows what that is. | {"t":29978592.5,"at":"the-library","who":["otis","lou"],"k":"small","mv":{"tobias":"elm-house","lou":"the-library"},"w":"rain"}
