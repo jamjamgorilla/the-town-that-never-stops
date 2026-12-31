@@ -20,3 +20,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 09:04 | Roxy gave directions to Train Station. They were for a different town. | {"t":29978764.5,"at":"train-station","who":["roxy"],"k":"small","mv":{"roxy":"train-station"},"w":"clouds"}
 09:04 | Marge said "you too" when nobody had said anything. | {"t":29978764.75,"at":"gary-s-hot-dogs","who":["marge"],"k":"small","mv":{"otis":"town-hall","coach-reggie":"train-station"},"w":"clouds"}
 09:05 | Bucky is walking a hot dog with no bun on a leash. Nobody has said anything yet. | {"t":29978765.0,"at":"town-hall","who":["bucky"],"k":"small","mv":{"pickles":"the-courthouse","delphine":"steve-s-bakery"},"w":"clouds"}
+09:05 | Tobias sold Coach Reggie a map of The School. It's a drawing of a door. | {"t":29978765.25,"at":"the-school","who":["tobias","coach-reggie"],"k":"small","mv":{"rocco":"steve-s-bakery","big-steve":"gary-s-hot-dogs","coach-reggie":"the-school"},"w":"clouds"}
