@@ -145,3 +145,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:35 | Penny just remembered they left a baked potato at The Bank. | {"t":29978435.75,"who":["penny"],"k":"night","w":"rain"}
 03:36 | Quiet. Even the raccoons are asleep. | {"t":29978436.0,"at":"cedar-house","k":"night","w":"rain"}
 03:36 | A honk came from under Steve's Bakery. | {"t":29978436.25,"at":"steve-s-bakery","k":"night","w":"rain"}
+03:36 | Otis is sleepwalking near The Library. Very polite about it. | {"t":29978436.5,"at":"the-library","who":["otis"],"k":"night","mv":{"otis":"the-library"},"w":"rain"}
