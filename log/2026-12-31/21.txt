@@ -128,3 +128,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:31 | Beatrix wrote a strongly worded letter to a goat. | {"t":29979211.5,"at":"the-hospital","who":["beatrix"],"k":"small","mv":{"roxy":"town-hall","dizzy":"hank-s-farm","beatrix":"the-hospital"},"w":"clear"}
 16:31 | Lorraine is trying to return fried rice without a receipt. | {"t":29979211.75,"at":"lorraine-s-ice-cream","who":["lorraine"],"k":"small","mv":{"priya":"the-fire-station","nurse-kim":"the-park"},"w":"clear"}
 16:32 | Moira whistled the same four notes for half an hour. | {"t":29979212.0,"at":"the-courthouse","who":["moira"],"k":"small","mv":{"wendell":"the-courthouse","marge":"the-park","moira":"the-courthouse"},"w":"clear"}
+16:32 | Big Steve said "you too" when nobody had said anything. | {"t":29979212.25,"at":"the-bank","who":["big-steve"],"k":"small","mv":{"brenda":"the-hospital"},"w":"clear"}
