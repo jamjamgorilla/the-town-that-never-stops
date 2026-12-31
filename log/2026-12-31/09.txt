@@ -73,3 +73,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:17 | Earl waved up at the roof of Lorraine's Ice Cream. Something waved back. | {"t":29978477.75,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"rain"}
 04:18 | Wendell thanked Pickles for something somebody else did. Pickles took it. | {"t":29978478.0,"at":"the-bank","who":["wendell","pickles"],"k":"small","mv":{"wendell":"the-bank","pickles":"the-bank"},"w":"rain"}
 04:18 | Priya ate a baked potato and said it tasted like a Wednesday. | {"t":29978478.25,"at":"suds-laundromat","who":["priya"],"k":"small","mv":{"priya":"suds-laundromat"},"w":"rain"}
+04:18 | A paper bag did a full lap around The Observatory. | {"t":29978478.5,"at":"the-observatory","k":"night","mv":{"priya":"elm-house","wendell":"maple-house"},"w":"rain"}
