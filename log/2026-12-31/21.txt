@@ -75,3 +75,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:18 | Gary is wearing their shirt backwards. It's been hours. | {"t":29979198.25,"at":"duck-pond","who":["gary"],"k":"small","mv":{"brenda":"duck-pond"},"w":"clear"}
 16:18 | Claude got into a staring contest with a chicken. The chicken won. | {"t":29979198.5,"at":"the-library","who":["claude"],"k":"small","mv":{"agnes":"hank-s-farm","penny":"steve-s-bakery","claude":"the-library"},"w":"clear"}
 16:18 | Gladys bought Earl a pickle. Earl cried a little. | {"t":29979198.75,"at":"the-fire-station","who":["gladys","earl"],"k":"small","fx":"heart","mv":{"beatrix":"the-fire-station","officer-dan":"hank-s-farm","earl":"the-fire-station"},"w":"clear"}
+16:19 | Claude lost a thumb war against themselves. | {"t":29979199.0,"at":"the-arcade","who":["claude"],"k":"small","mv":{"coach-reggie":"lorraine-s-ice-cream","brenda":"town-hall","claude":"the-arcade"},"w":"clear"}
