@@ -441,7 +441,12 @@ class Town:
         # stories keep to a pace, so a busy hour still has small moments in it
         chance = (.0012 if night else .0045) * step
         room = sum((W.STORIES[x["k"]][0] == "night") == night for x in s["stories"]) < (1 if night else 7)
-        if news:
+        today = W.CALENDAR.get(f"{now:%m-%d %H:%M}") if now.second == 0 else None
+        if today:
+            a, b = r.sample(sorted(s["people"]), 2)
+            at = "town-hall" if "Town Hall" in today and "town-hall" in s["places"] else self.place(("food", "shop", "fun", "work", "park", "water"))
+            out = (self.fill(today, {"a": a, "b": b, "p": at}), [i for i, k in ((a, "{a}"), (b, "{b}")) if k in today], at, {"big": 1, "fx": "party"}, "news")
+        elif news:
             text, at = news.pop(0)                 # waits in state.json, so nobody's welcome gets lost
             at = at if at in s["places"] else self.place()
             out = (text, [], at, {"big": 1, "fx": "party"}, "news")

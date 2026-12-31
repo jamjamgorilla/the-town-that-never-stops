@@ -208,6 +208,30 @@ E|any|{a} and {b} made eye contact at {p}. A {animal} left the area. -1
 2|any|{a} finished {b}'s sentence. It was the wrong sentence. -2
 """
 
+# Things that happen at one exact time every year, in the town's own time: month-day hour:minute.
+# {a} and {b} are two different people, {p} is a place that's open.
+CALENDAR = {
+    "12-31 18:00": "It's New Year's Eve. {a} is already wearing the hat.",
+    "12-31 20:00": "{a} wrote ten resolutions and lost the list by the time they stood up.",
+    "12-31 21:30": "Everybody is walking to Town Hall for the countdown. {b} brought the wrong kind of chips.",
+    "12-31 23:00": "{a} started the countdown an hour early and refuses to stop.",
+    "12-31 23:50": "{a} climbed up to fix the big clock at Town Hall. It was right before.",
+    "12-31 23:59": "The whole town is counting at Town Hall. Nobody agrees on the number.",
+    "01-01 00:00": "HAPPY NEW YEAR! The whole town cheered at Town Hall. The geese cheered later, on their own time.",
+    "01-01 00:15": "{a} hugged {b} for the new year and it went on a little too long.",
+    "01-01 08:00": "It's a new year. {a} went for a run, which nobody has ever seen before.",
+    "01-01 12:00": "{a} gave up on the running at noon. It was a good year for it.",
+    "02-02 07:30": "{a} asked a groundhog about the weather. It asked for a lawyer.",
+    "02-14 09:00": "{a} got a card that just says \"you know who this is.\" {a} does not.",
+    "03-14 15:14": "Free pie at {p} for exactly one minute. {a} got eleven slices.",
+    "04-01 08:00": "Every sign in town was swapped overnight. {a} has been shopping at the wrong place for an hour.",
+    "07-04 21:00": "The fireworks went off over {p}. {a} clapped for every single one.",
+    "10-31 18:30": "{a} is dressed as {b} for Halloween. {b} doesn't think it looks like them. It does.",
+    "11-01 08:00": "{a} is buying all the leftover candy at {p} and making no eye contact.",
+    "12-24 20:00": "It got very quiet and very cozy at {p}. {a} fell asleep in a chair with a hat on.",
+    "12-25 09:00": "{a} got a ladder from {b}. {b} got a ladder from {a}. Best morning of the year.",
+}
+
 NIGHT = """
 {a} dreamed that {dwho} {dwhat}.
 {a} talked in their sleep. It was mostly the word "soup".
