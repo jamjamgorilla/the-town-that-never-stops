@@ -84,3 +84,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 10:20 | Stan is a retired lifeguard, but not today, apparently. | {"t":29978840.5,"at":"gary-s-hot-dogs","who":["stan"],"k":"small","mv":{"fern":"hank-s-farm"},"w":"clouds"}
 10:20 | Dizzy opened an umbrella indoors at Train Station. Everybody left. | {"t":29978840.75,"at":"train-station","who":["dizzy"],"k":"small","mv":{"gary":"mo-s-garage","doris":"lorraine-s-ice-cream"},"w":"clouds"}
 10:21 | Priya is trying to return a bun with no hot dog without a receipt. | {"t":29978841.0,"at":"the-hospital","who":["priya"],"k":"small","mv":{"harold":"lorraine-s-ice-cream","chuck":"duck-pond","priya":"the-hospital"},"w":"clouds"}
+10:21 | Stan tried to high five a street sign. | {"t":29978841.25,"at":"gary-s-hot-dogs","who":["stan"],"k":"small","mv":{"rocco":"town-hall","tobias":"the-courthouse"},"w":"clouds"}
