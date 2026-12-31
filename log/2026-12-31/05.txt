@@ -46,3 +46,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:11 | A goose is asleep on the steps of Steve's Bakery. | {"t":29978231.0,"at":"steve-s-bakery","k":"night","w":"rain"}
 00:11 | Oscar fell asleep with the TV on. The TV is watching Oscar now. | {"t":29978231.25,"who":["oscar"],"k":"night","w":"rain"}
 00:11 | All the birds on the roof of Suds Laundromat moved over by one. | {"t":29978231.5,"at":"suds-laundromat","k":"night","w":"rain"}
+00:11 | It's so quiet at The Library that you can hear the signs. | {"t":29978231.75,"at":"the-library","k":"night","w":"rain"}
