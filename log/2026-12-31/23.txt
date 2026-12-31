@@ -3,3 +3,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:00 | Moira got a splinter from a handshake. | {"t":29979300.25,"at":"the-arcade","who":["moira"],"k":"small","mv":{"fern":"gary-s-hot-dogs"},"w":"clear"}
 18:00 | Juniper held the door at The Diner for eleven people and is now stuck there. | {"t":29979300.5,"at":"the-diner","who":["juniper"],"k":"small","mv":{"claude":"the-diner","harold":"gary-s-hot-dogs"},"w":"clear"}
 18:00 | Claude sneezed so loud that The Diner went quiet. | {"t":29979300.75,"at":"the-diner","who":["claude"],"k":"small","mv":{"penny":"gary-s-hot-dogs","coach-reggie":"the-diner"},"w":"clear"}
+18:01 | Delphine practiced their signature on a napkin and then autographed The Park. | {"t":29979301.0,"at":"the-park","who":["delphine"],"k":"small","w":"clear"}
