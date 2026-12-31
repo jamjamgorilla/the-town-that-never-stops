@@ -177,3 +177,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:43 | Delphine told Rocco that the park bench is worth millions. Rocco already knew. | {"t":29978923.75,"at":"the-hospital","who":["delphine","rocco"],"k":"small","mv":{"small-steve":"the-bank","rocco":"the-hospital"},"w":"fog"}
 11:44 | Small Steve got a phone call and just listened. For an hour. | {"t":29978924.0,"at":"the-courthouse","who":["small-steve"],"k":"small","mv":{"doris":"hank-s-farm","priya":"train-station","small-steve":"the-courthouse"},"w":"fog"}
 11:44 | Brenda traded the kazoo for one single grape. Worth it. | {"t":29978924.25,"at":"the-bank","who":["brenda"],"k":"small","mv":{"linda":"the-school","tobias":"mo-s-garage"},"w":"fog"}
+11:44 | Bucky caught Tobias talking to a cat about them. | {"t":29978924.5,"at":"mo-s-garage","who":["tobias","bucky"],"k":"small","mv":{"chuck":"town-hall","linda":"the-hospital","bucky":"mo-s-garage"},"w":"fog"}
