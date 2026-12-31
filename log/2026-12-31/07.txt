@@ -215,3 +215,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:53 | Coach Reggie has been "about to go to bed" since nine. | {"t":29978393.25,"who":["coach-reggie"],"k":"night","w":"rain"}
 02:53 | Earl shook hands with a goose. It looked official. | {"t":29978393.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 02:53 | Delphine set nine alarms and turned off all of them in advance. | {"t":29978393.75,"who":["delphine"],"k":"night","w":"rain"}
+02:54 | Somebody mopped the sidewalk in front of The Hospital and didn't leave a name. | {"t":29978394.0,"at":"the-hospital","k":"night","w":"rain"}
