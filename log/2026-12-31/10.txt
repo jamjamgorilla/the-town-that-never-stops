@@ -110,3 +110,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:27 | Penny dreamed The Arcade was underwater and everybody was fine with it. | {"t":29978547.0,"who":["penny"],"k":"night","w":"rain"}
 05:27 | Gary found a note that says "the best time was 3:15." It's in their own handwriting. | {"t":29978547.25,"at":"the-courthouse","who":["gary"],"k":"small","w":"rain"}
 05:27 | A leaf blew all the way from Gary's Hot Dogs to somewhere better. | {"t":29978547.5,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
+05:27 | Mrs. Crumb remembered Claude's birthday. It was in the spring. | {"t":29978547.75,"who":["mrs-crumb"],"k":"night","w":"rain"}
