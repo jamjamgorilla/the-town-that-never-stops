@@ -2,3 +2,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:00 | Rocco feels hopeful and won't say why. | {"t":29979120.0,"at":"the-courthouse","who":["rocco"],"k":"small","mv":{"lou":"steve-s-bakery","james":"the-fire-station"},"w":"clear"}
 15:00 | Hank told Roxy that the bakery uses store-bought bread. Roxy already knew. | {"t":29979120.25,"at":"gary-s-hot-dogs","who":["hank","roxy"],"k":"small","mv":{"delphine":"mo-s-garage","claude":"the-park","roxy":"gary-s-hot-dogs"},"w":"clear"}
 15:00 | James held a tiny funeral for a cheese wheel. | {"t":29979120.5,"at":"the-fire-station","who":["james"],"k":"small","mv":{"beatrix":"the-courthouse","hank":"duck-pond"},"w":"clear"}
+15:00 | Big Steve spent an hour at Suds Laundromat and bought one screw. | {"t":29979120.75,"at":"suds-laundromat","who":["big-steve"],"k":"small","mv":{"lou":"the-school","big-steve":"suds-laundromat"},"w":"clear"}
