@@ -158,3 +158,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:39 | Earl swept the path to Gary's Hot Dogs and then walked on the grass. | {"t":29978379.0,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"rain"}
 02:39 | Marge heard somebody whispering "no" from the kitchen and blamed the kitchen. | {"t":29978379.25,"who":["marge"],"k":"night","w":"rain"}
 02:39 | Somebody is playing yoga music far away. Nobody knows what that means. | {"t":29978379.5,"at":"birch-house","k":"night","w":"rain"}
+02:39 | A door that isn't there closing came from under Mo's Garage. | {"t":29978379.75,"at":"mo-s-garage","k":"night","w":"rain"}
