@@ -49,3 +49,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:11 | Officer Dan and Pickles are both awake and don't know it. | {"t":29978291.75,"who":["officer-dan"],"k":"night","w":"rain"}
 01:12 | Linda saved Harold a seat at The School. | {"t":29978292.0,"at":"the-school","who":["linda","harold"],"k":"small","mv":{"linda":"the-school","harold":"the-school"},"w":"rain"}
 01:12 | Earl left a mystery sandwich on the steps of Train Station with a note that says "for later." | {"t":29978292.25,"at":"train-station","who":["earl"],"k":"night","mv":{"earl":"train-station"},"w":"rain"}
+01:12 | Officer Dan and Priya waved at each other from their windows and will never bring it up. | {"t":29978292.5,"who":["officer-dan"],"k":"night","w":"rain"}
