@@ -65,3 +65,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:15 | Small Steve heard a long, slow creak from the kitchen and blamed the kitchen. | {"t":29978415.75,"who":["small-steve"],"k":"night","w":"rain"}
 03:16 | Earl walked past The Park, nodded at nothing, and kept going. | {"t":29978416.0,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"rain"}
 03:16 | Gladys remembered Moira's birthday. It was in the spring. | {"t":29978416.25,"who":["gladys"],"k":"night","w":"rain"}
+03:16 | Wendell is eating seven pancakes over the sink so it doesn't count. | {"t":29978416.5,"who":["wendell"],"k":"night","w":"rain"}
