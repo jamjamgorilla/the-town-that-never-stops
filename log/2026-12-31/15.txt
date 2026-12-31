@@ -184,3 +184,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 10:45 | Tobias bought Bucky egg salad. Bucky cried a little. | {"t":29978865.5,"at":"the-park","who":["tobias","bucky"],"k":"small","fx":"heart","mv":{"dizzy":"suds-laundromat","agnes":"hank-s-farm","bucky":"the-park"},"w":"fog"}
 10:45 | Nurse Kim pressed every button at The Bank. | {"t":29978865.75,"at":"the-bank","who":["nurse-kim"],"k":"small","mv":{"oscar":"town-hall","juniper":"hank-s-farm"},"w":"fog"}
 10:46 | Roxy is grading everybody at The Park. Highest so far: C plus. | {"t":29978866.0,"at":"the-park","who":["roxy"],"k":"small","mv":{"nurse-kim":"hank-s-farm","doris":"the-bank","roxy":"the-park"},"w":"fog"}
+10:46 | Pickles fixed a wobbly table at Suds Laundromat with a mystery sandwich. | {"t":29978866.25,"at":"suds-laundromat","who":["pickles"],"k":"small","mv":{"chuck":"lorraine-s-ice-cream","big-steve":"duck-pond"},"w":"fog"}
