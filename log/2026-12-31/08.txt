@@ -187,3 +187,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:46 | Coach Reggie whispered "rain is free" to the ceiling. The ceiling has heard it before. | {"t":29978446.25,"who":["coach-reggie"],"k":"night","w":"rain"}
 03:46 | Dizzy started one chapter four chapters ago. | {"t":29978446.5,"who":["dizzy"],"k":"night","w":"rain"}
 03:46 | The cooler at Hank's Farm turned itself on and is very proud of it. | {"t":29978446.75,"at":"hank-s-farm","k":"night","w":"rain"}
+03:47 | Lorraine fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29978447.0,"at":"duck-pond","who":["lorraine"],"k":"small","mv":{"lorraine":"duck-pond"},"w":"rain"}
