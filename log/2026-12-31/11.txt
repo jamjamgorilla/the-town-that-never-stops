@@ -189,3 +189,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:46 | Lou sneezed so loud that The Hospital went quiet. | {"t":29978626.75,"at":"the-hospital","who":["lou"],"k":"small","mv":{"brenda":"hazel-house"},"w":"rain"}
 06:47 | Agnes put way too much salt on one single grape and ate it out of pride. | {"t":29978627.0,"at":"steve-s-bakery","who":["agnes"],"k":"small","mv":{"agnes":"steve-s-bakery"},"w":"rain"}
 06:47 | Pickles opened an umbrella indoors at Hank's Farm. Everybody left. | {"t":29978627.25,"at":"hank-s-farm","who":["pickles"],"k":"small","mv":{"pickles":"hank-s-farm"},"w":"rain"}
+06:47 | Chuck spent an hour at Suds Laundromat and bought one screw. | {"t":29978627.5,"at":"suds-laundromat","who":["chuck"],"k":"small","mv":{"claude":"willow-house","chuck":"suds-laundromat"},"w":"rain"}
