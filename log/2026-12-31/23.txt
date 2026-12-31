@@ -75,3 +75,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:18 | Mo borrowed ten bucks from Agnes and said the word "tomorrow." | {"t":29979318.25,"at":"the-arcade","who":["mo","agnes"],"k":"small","mv":{"mo":"the-arcade","agnes":"the-arcade"},"w":"clear"}
 18:18 | Fern is carrying one shoe. It isn't theirs. | {"t":29979318.5,"at":"gary-s-hot-dogs","who":["fern"],"k":"small","mv":{"priya":"lorraine-s-ice-cream"},"w":"clear"}
 18:18 | Mrs. Crumb drew a picture of Earl. Earl asked why there's a tail. | {"t":29979318.75,"at":"gary-s-hot-dogs","who":["mrs-crumb","earl"],"k":"small","mv":{"gary":"lorraine-s-ice-cream","dizzy":"steve-s-bakery","earl":"gary-s-hot-dogs"},"w":"clear"}
+18:19 | Lou dropped their keys, picked them up, and dropped them again. | {"t":29979319.0,"at":"the-diner","who":["lou"],"k":"small","mv":{"walt":"gary-s-hot-dogs"},"w":"clear"}
