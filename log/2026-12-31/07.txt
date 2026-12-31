@@ -33,3 +33,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:07 | The wind moved a chair outside Gary's Hot Dogs. It looks better there. | {"t":29978347.75,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
 02:08 | Earl swept the path to Suds Laundromat and then walked on the grass. | {"t":29978348.0,"at":"suds-laundromat","who":["earl"],"k":"night","mv":{"earl":"suds-laundromat"},"w":"rain"}
 02:08 | Doris put on one sock, thought about it, and went back to bed like that. | {"t":29978348.25,"who":["doris"],"k":"night","w":"rain"}
+02:08 | It's so quiet at Train Station that you can hear the signs. | {"t":29978348.5,"at":"train-station","k":"night","w":"rain"}
