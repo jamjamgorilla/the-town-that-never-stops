@@ -224,3 +224,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 09:55 | Big Steve and Penny sat at The Hospital and said nothing. It was nice. | {"t":29978815.5,"at":"the-hospital","who":["big-steve","penny"],"k":"small","fx":"heart","mv":{"claude":"the-courthouse","ferris":"the-courthouse","penny":"the-hospital"},"w":"clouds"}
 09:55 | Brenda raced a squirrel up a tree at The Park and is still up there. | {"t":29978815.75,"at":"the-park","who":["brenda"],"k":"small","mv":{"dizzy":"town-hall","bucky":"the-bank","brenda":"the-park"},"w":"clouds"}
 09:56 | Theo told a turtle to act natural. | {"t":29978816.0,"at":"the-arcade","who":["theo"],"k":"small","mv":{"moira":"duck-pond","ferris":"the-hospital"},"w":"clouds"}
+09:56 | Moira tipped Lorraine's Ice Cream in buttons. | {"t":29978816.25,"at":"lorraine-s-ice-cream","who":["moira"],"k":"small","mv":{"agnes":"the-school","dizzy":"lorraine-s-ice-cream","moira":"lorraine-s-ice-cream"},"w":"clouds"}
