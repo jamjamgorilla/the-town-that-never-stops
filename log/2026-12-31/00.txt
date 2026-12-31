@@ -57,3 +57,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","ga
 19:27 | Hank is teaching Pickles bird calls. Pickles is already better at it. | {"t":29977947.5,"at":"lorraine-s-ice-cream","who":["hank","pickles"],"k":"small","mv":{"brenda":"the-park","walt":"the-observatory","hank":"lorraine-s-ice-cream","pickles":"lorraine-s-ice-cream"},"w":"snow"}
 19:28 | Theo rang the little bell at Town Hall and ran. | {"t":29977948.0,"at":"town-hall","who":["theo"],"k":"small","mv":{"wendell":"walnut-house","oscar":"maple-house","theo":"town-hall"},"w":"snow"}
 19:28 | Wendell is wearing two hats in case one gets tired. | {"t":29977948.5,"at":"hank-s-farm","who":["wendell"],"k":"small","mv":{"chuck":"spruce-house","wendell":"hank-s-farm"},"w":"snow"}
+19:29 | Rocco asked The Library for a refund on a good time. | {"t":29977949.0,"at":"the-library","who":["rocco"],"k":"small","mv":{"theo":"hazel-house","brenda":"the-arcade","rocco":"the-library"},"w":"snow"}
