@@ -104,3 +104,4 @@ start | {"people":{"gary":["Gary","walnut-house",638827],"linda":["Linda","the-h
 20:51 | Priya found a note that says "a wet sock teaches twice." It's in their own handwriting. | {"t":29978031.0,"at":"lorraine-s-ice-cream","who":["priya"],"k":"small","mv":{"doris":"hazel-house","priya":"lorraine-s-ice-cream"},"w":"snow"}
 20:51 | Claude tried to pet a crow that turned out to be a hat. | {"t":29978031.5,"at":"the-arcade","who":["claude"],"k":"small","mv":{"nurse-kim":"hank-s-farm","priya":"spruce-house"},"w":"snow"}
 20:52 | Juniper told Gary a secret. Gary already told Juniper that one. | {"t":29978032.0,"at":"hank-s-farm","who":["juniper","gary"],"k":"small","mv":{"claude":"lorraine-s-ice-cream","gary":"hank-s-farm"},"w":"snow"}
+20:52 | Agnes said "watch this" at Suds Laundromat. Nobody was watching. | {"t":29978032.5,"at":"suds-laundromat","who":["agnes"],"k":"small","mv":{"fern":"maple-house","agnes":"suds-laundromat"},"w":"snow"}
