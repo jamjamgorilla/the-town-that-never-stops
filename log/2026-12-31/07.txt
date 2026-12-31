@@ -11,3 +11,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:02 | Ferris dreamed The Courthouse was underwater and everybody was fine with it. | {"t":29978342.25,"who":["ferris"],"k":"night","w":"rain"}
 02:02 | Stan is practicing puppetry in the dark. The neighbors know. | {"t":29978342.5,"who":["stan"],"k":"night","w":"rain"}
 02:02 | Marge is asleep with one eye open. The other one is the problem. | {"t":29978342.75,"who":["marge"],"k":"night","w":"rain"}
+02:03 | Big Steve looked up "can a raccoon hold a grudge" and is reading page nine. | {"t":29978343.0,"who":["big-steve"],"k":"night","w":"rain"}
