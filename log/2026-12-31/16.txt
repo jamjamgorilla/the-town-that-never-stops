@@ -56,3 +56,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:13 | Dizzy is still practicing the trumpet at The Bank. | {"t":29978893.5,"at":"the-bank","k":"trumpet","fx":"music","mv":{"delphine":"the-school","otis":"duck-pond"},"w":"fog"}
 11:13 | Roxy filled out a form at The Bank about losing a form. | {"t":29978893.75,"at":"the-bank","who":["roxy"],"k":"small","mv":{"lou":"gary-s-hot-dogs","walt":"the-fire-station","roxy":"the-bank"},"w":"fog"}
 11:14 | Gladys bowed after sitting down at Duck Pond. | {"t":29978894.0,"at":"duck-pond","who":["gladys"],"k":"small","mv":{"gary":"the-park","coach-reggie":"gary-s-hot-dogs"},"w":"fog"}
+11:14 | Roxy is burying something at The Park and humming. | {"t":29978894.25,"at":"the-park","who":["roxy"],"k":"small","mv":{"theo":"the-bank","hank":"steve-s-bakery","roxy":"the-park"},"w":"fog"}
