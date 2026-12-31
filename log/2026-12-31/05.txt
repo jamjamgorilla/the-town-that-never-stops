@@ -75,3 +75,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:18 | Doris ate leftover cake in the dark at 100 percent speed. | {"t":29978238.25,"who":["doris"],"k":"night","w":"rain"}
 00:18 | The awning at The Park let go of all its water at once. | {"t":29978238.5,"at":"the-park","k":"night","w":"rain"}
 00:18 | Nurse Kim and Walt waved at each other from their windows and will never bring it up. | {"t":29978238.75,"who":["nurse-kim"],"k":"night","w":"rain"}
+00:19 | Somebody is playing yoga music far away. Nobody knows what that means. | {"t":29978239.0,"at":"spruce-house","k":"night","w":"rain"}
