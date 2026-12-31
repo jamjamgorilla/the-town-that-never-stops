@@ -228,3 +228,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:56 | Somebody left a chair facing the wall outside The Observatory. | {"t":29978456.5,"at":"the-observatory","k":"night","w":"rain"}
 03:56 | Hank tried counting sheep and got a stray dog. | {"t":29978456.75,"who":["hank"],"k":"night","w":"rain"}
 03:57 | Dizzy fell asleep with the TV on. The TV is watching Dizzy now. | {"t":29978457.0,"who":["dizzy"],"k":"night","w":"rain"}
+03:57 | Lorraine is lying completely still and being hungry about it. | {"t":29978457.25,"who":["lorraine"],"k":"night","w":"rain"}
