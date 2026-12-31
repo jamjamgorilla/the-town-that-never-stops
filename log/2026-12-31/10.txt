@@ -103,3 +103,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:25 | Theo and Pickles had the same dream and will never find out. | {"t":29978545.25,"who":["theo"],"k":"night","w":"rain"}
 05:25 | Oscar started one chapter four chapters ago. | {"t":29978545.5,"who":["oscar"],"k":"night","w":"rain"}
 05:25 | Earl walked past Steve's Bakery, nodded at nothing, and kept going. | {"t":29978545.75,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"rain"}
+05:26 | Juniper dreamed about Rocco. In the dream, Rocco was driving the bus. | {"t":29978546.0,"who":["juniper"],"k":"night","w":"rain"}
