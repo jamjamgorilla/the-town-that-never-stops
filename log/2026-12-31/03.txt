@@ -64,3 +64,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:19 | James tipped Steve's Bakery in buttons. | {"t":29978119.5,"at":"steve-s-bakery","who":["james"],"k":"small","mv":{"gary":"birch-house"},"w":"rain"}
 22:19 | Tobias wrote a strong letter to a possum. | {"t":29978119.75,"at":"the-arcade","who":["tobias"],"k":"small","mv":{"tobias":"the-arcade"},"w":"rain"}
 22:20 | Wendell asked for a baked potato "but make it sad." Steve's Bakery knew exactly what that meant. | {"t":29978120.0,"at":"steve-s-bakery","who":["wendell"],"k":"small","mv":{"wendell":"steve-s-bakery"},"w":"rain"}
+22:20 | Moira is grading everybody at The Arcade. Highest so far: C plus. | {"t":29978120.25,"at":"the-arcade","who":["moira"],"k":"small","mv":{"tobias":"elm-house"},"w":"rain"}
