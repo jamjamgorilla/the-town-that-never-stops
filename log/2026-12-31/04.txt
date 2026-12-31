@@ -235,3 +235,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:58 | The front window of Duck Pond fogged up from the inside. | {"t":29978218.25,"at":"duck-pond","k":"night","w":"rain"}
 23:58 | Laughing, then coughing came from the roof of The Bank, then a pause, then an apology. | {"t":29978218.5,"at":"the-bank","k":"night","w":"rain"}
 23:58 | Bucky tripped over nothing and blamed Rocco. | {"t":29978218.75,"at":"the-library","who":["bucky","rocco"],"k":"small","mv":{"bucky":"the-library","rocco":"the-library"},"w":"rain"}
+23:59 | Earl is carrying a ladder away from Gary's Hot Dogs. They arrived without one. | {"t":29978219.0,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"rain"}
