@@ -94,3 +94,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:23 | Walt remembered Big Steve's birthday. It was in the spring. | {"t":29978363.0,"who":["walt"],"k":"night","mv":{"claude":"willow-house"},"w":"rain"}
 02:23 | The sign at The School buzzed, said "PEN", and went dark. | {"t":29978363.25,"at":"the-school","k":"night","w":"rain"}
 02:23 | A leaf blew all the way from The Courthouse to somewhere better. | {"t":29978363.5,"at":"the-courthouse","k":"night","mv":{"dizzy":"maple-house"},"w":"rain"}
+02:23 | Brenda dreamed about Rocco. In the dream, Rocco was driving the bus. | {"t":29978363.75,"who":["brenda"],"k":"night","w":"rain"}
