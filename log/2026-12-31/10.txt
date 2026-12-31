@@ -63,3 +63,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:15 | Linda opened the curtains, saw a possum, and closed the curtains. | {"t":29978535.25,"who":["linda"],"k":"night","w":"rain"}
 05:15 | Mrs. Crumb talked in their sleep. It was mostly the word "soup." | {"t":29978535.5,"who":["mrs-crumb"],"k":"night","w":"rain"}
 05:15 | A turtle got into the trash behind The Arcade. It has a system. | {"t":29978535.75,"at":"the-arcade","k":"night","w":"rain"}
+05:16 | Coach Reggie dreamed that Lou was a duck. Nothing else was different. | {"t":29978536.0,"who":["coach-reggie"],"k":"night","w":"rain"}
