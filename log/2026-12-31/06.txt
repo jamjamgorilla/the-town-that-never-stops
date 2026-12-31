@@ -114,3 +114,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:28 | Stan rolled over and is now fully off the bed. | {"t":29978308.0,"who":["stan"],"k":"night","w":"rain"}
 01:28 | Hank is eating soup over the sink so it doesn't count. | {"t":29978308.25,"who":["hank"],"k":"night","w":"rain"}
 01:28 | The cooler at Lorraine's Ice Cream turned itself on and is very proud of it. | {"t":29978308.5,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
+01:28 | Small Steve asked a goat for advice and seems happy with it. | {"t":29978308.75,"at":"the-observatory","who":["small-steve"],"k":"small","mv":{"small-steve":"the-observatory"},"w":"rain"}
