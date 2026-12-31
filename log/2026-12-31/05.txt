@@ -70,3 +70,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:17 | Tobias sat up, said "bees have meetings", and went back to sleep. | {"t":29978237.0,"who":["tobias"],"k":"night","w":"rain"}
 00:17 | Small Steve tried sleeping on the other side of the bed. It's a different country over there. | {"t":29978237.25,"who":["small-steve"],"k":"night","w":"rain"}
 00:17 | Ferris opened the curtains, saw a raccoon, and closed the curtains. | {"t":29978237.5,"who":["ferris"],"k":"night","w":"rain"}
+00:17 | Claude whispered "rain is free" to the ceiling. The ceiling has heard it before. | {"t":29978237.75,"who":["claude"],"k":"night","w":"rain"}
