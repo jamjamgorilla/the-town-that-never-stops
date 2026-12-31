@@ -6,3 +6,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:01 | Dizzy and Gary are both awake and don't know it. | {"t":29978341.0,"who":["dizzy"],"k":"night","w":"rain"}
 02:01 | Earl is standing very still next to Steve's Bakery. A squirrel is copying him. | {"t":29978341.25,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"rain"}
 02:01 | The mannequin in the window of Mo's Garage is facing the other way now. | {"t":29978341.5,"at":"mo-s-garage","k":"night","w":"rain"}
+02:01 | Chuck is eating chili over the sink so it doesn't count. | {"t":29978341.75,"who":["chuck"],"k":"night","w":"rain"}
