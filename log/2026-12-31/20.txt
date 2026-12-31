@@ -172,3 +172,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:42 | Oscar said "a chair is a bed for sitting" to a full room at The School. Silence. | {"t":29979162.5,"at":"the-school","who":["oscar"],"k":"small","mv":{"otis":"mo-s-garage","oscar":"the-school"},"w":"clear"}
 15:42 | Earl said "you too" when nobody had said anything. | {"t":29979162.75,"at":"mo-s-garage","who":["earl"],"k":"small","mv":{"otis":"the-park","mrs-crumb":"hank-s-farm","earl":"mo-s-garage"},"w":"clear"}
 15:43 | Otis drew Wendell as a duck. Wendell wants a copy. | {"t":29979163.0,"at":"suds-laundromat","who":["otis","wendell"],"k":"small","fx":"heart","mv":{"mrs-crumb":"the-hospital","james":"the-courthouse","otis":"suds-laundromat","wendell":"suds-laundromat"},"w":"clear"}
+15:43 | Delphine is walking backwards so the day lasts longer. | {"t":29979163.25,"at":"mo-s-garage","who":["delphine"],"k":"small","mv":{"lou":"the-park","delphine":"mo-s-garage"},"w":"clear"}
