@@ -210,3 +210,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:52 | Coach Reggie set nine alarms and turned off all of them in advance. | {"t":29978332.0,"who":["coach-reggie"],"k":"night","w":"rain"}
 01:52 | James dreamed about a second town. It had the same people but better parking. | {"t":29978332.25,"who":["james"],"k":"night","w":"rain"}
 01:52 | Harold dreamed about Small Steve. In the dream, Small Steve gave them a parade. | {"t":29978332.5,"who":["harold"],"k":"night","w":"rain"}
+01:52 | James is snoring. Gary can hear it from across town. | {"t":29978332.75,"who":["james"],"k":"night","w":"rain"}
