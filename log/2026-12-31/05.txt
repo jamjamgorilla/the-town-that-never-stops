@@ -206,3 +206,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:51 | Earl asked Steve's Bakery if it does birthdays. It does not matter what Steve's Bakery is. | {"t":29978271.0,"at":"steve-s-bakery","who":["earl"],"k":"small","w":"rain"}
 00:51 | Priya and Agnes had the same dream and will never find out. | {"t":29978271.25,"who":["priya"],"k":"night","w":"rain"}
 00:51 | Chuck texted Linda "you up?" by mistake. Linda was up. | {"t":29978271.5,"who":["chuck"],"k":"night","w":"rain"}
+00:51 | The moon came out over The Observatory for exactly one minute. | {"t":29978271.75,"at":"the-observatory","k":"night","w":"rain"}
