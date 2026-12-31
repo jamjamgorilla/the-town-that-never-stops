@@ -112,3 +112,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:27 | Bucky looked up "can a goat hold a grudge" and is reading page nine. | {"t":29978427.5,"who":["bucky"],"k":"night","w":"rain"}
 03:27 | Juniper and Big Steve had the same dream and will never find out. | {"t":29978427.75,"who":["juniper"],"k":"night","w":"rain"}
 03:28 | Earl left cold pizza on the steps of The Courthouse with a note that says "for later." | {"t":29978428.0,"at":"the-courthouse","who":["earl"],"k":"night","mv":{"claude":"willow-house","earl":"the-courthouse"},"w":"rain"}
+03:28 | Chuck talked in their sleep. It was mostly the word "soup." | {"t":29978428.25,"who":["chuck"],"k":"night","w":"rain"}
