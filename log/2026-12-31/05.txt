@@ -147,3 +147,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:36 | Moira dreamed about a baked potato. It dreamed back. | {"t":29978256.25,"who":["moira"],"k":"night","w":"rain"}
 00:36 | Stan wrote down a dream. In the morning it'll just say "nachos." | {"t":29978256.5,"who":["stan"],"k":"night","w":"rain"}
 00:36 | The light at The Hospital flickered twice. Nobody was there to see it. | {"t":29978256.75,"at":"the-hospital","k":"night","w":"rain"}
+00:37 | Earl is standing very still next to Train Station. A raccoon is copying him. | {"t":29978257.0,"at":"train-station","who":["earl"],"k":"night","mv":{"earl":"train-station"},"w":"rain"}
