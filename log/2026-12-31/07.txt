@@ -191,3 +191,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:47 | Gary dreamed about a second town. It had the same people but better parking. | {"t":29978387.25,"who":["gary"],"k":"night","w":"rain"}
 02:47 | Claude laughed out loud in their sleep. Stan would like to know why. | {"t":29978387.5,"who":["claude"],"k":"night","w":"rain"}
 02:47 | Brenda dreamed that Marge was a turtle. Nothing else was different. | {"t":29978387.75,"who":["brenda"],"k":"night","w":"rain"}
+02:48 | Gary texted Roxy "you up?" by mistake. Roxy was up. | {"t":29978388.0,"who":["gary"],"k":"night","w":"rain"}
