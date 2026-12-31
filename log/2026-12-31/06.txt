@@ -144,3 +144,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:35 | Earl wrote something down, looked at The Park, and crossed it out. | {"t":29978315.5,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"rain"}
 01:35 | Earl is at The School. The School is closed. | {"t":29978315.75,"at":"the-school","who":["earl"],"k":"night","mv":{"earl":"the-school"},"w":"rain"}
 01:36 | The streetlight by The Courthouse went pink for a second, then acted normal. | {"t":29978316.0,"at":"the-courthouse","k":"night","w":"rain"}
+01:36 | The vending machine near Hank's Farm hummed a song. | {"t":29978316.25,"at":"hank-s-farm","k":"night","w":"rain"}
