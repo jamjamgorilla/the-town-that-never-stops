@@ -86,3 +86,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:25 | Pickles is on a third plate of something at Lorraine's Ice Cream. Nobody knows what it is. | {"t":29978125.0,"at":"lorraine-s-ice-cream","who":["pickles"],"k":"small","mv":{"priya":"elm-house","pickles":"lorraine-s-ice-cream"},"w":"rain"}
 22:25 | Nurse Kim gave a long speech about being somebody who is a nurse. | {"t":29978125.25,"at":"town-hall","who":["nurse-kim"],"k":"small","mv":{"bucky":"hazel-house","nurse-kim":"town-hall"},"w":"rain"}
 22:25 | Officer Dan is burying something at Hank's Farm and humming. | {"t":29978125.5,"at":"hank-s-farm","who":["officer-dan"],"k":"small","mv":{"officer-dan":"hank-s-farm"},"w":"rain"}
+22:25 | Bucky caught Walt talking to a cat about them. | {"t":29978125.75,"at":"the-hospital","who":["walt","bucky"],"k":"small","mv":{"walt":"the-hospital","bucky":"the-hospital"},"w":"rain"}
