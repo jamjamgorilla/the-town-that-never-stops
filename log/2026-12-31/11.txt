@@ -123,3 +123,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:30 | Gary tried to haggle at Suds Laundromat and somehow paid more. | {"t":29978610.25,"at":"suds-laundromat","who":["gary"],"k":"small","mv":{"tobias":"elm-house","gary":"suds-laundromat"},"w":"rain"}
 06:30 | Wendell asked Train Station for the wifi password and got a life story. | {"t":29978610.5,"at":"train-station","who":["wendell"],"k":"small","mv":{"wendell":"train-station"},"w":"rain"}
 06:30 | Wendell returned something to Mo's Garage that was never from Mo's Garage. | {"t":29978610.75,"at":"mo-s-garage","who":["wendell"],"k":"small","mv":{"wendell":"mo-s-garage"},"w":"rain"}
+06:31 | Earl raced a squirrel up a tree at The Park and is still up there. | {"t":29978611.0,"at":"the-park","who":["earl"],"k":"small","mv":{"earl":"the-park"},"w":"rain"}
