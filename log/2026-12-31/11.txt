@@ -93,3 +93,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:22 | Theo lost a race against a paper bag. | {"t":29978602.75,"at":"gary-s-hot-dogs","who":["theo"],"k":"small","w":"rain"}
 06:23 | Gary drew Rocco as a cat. Rocco wants a copy. | {"t":29978603.0,"at":"steve-s-bakery","who":["gary","rocco"],"k":"small","fx":"heart","mv":{"rocco":"steve-s-bakery"},"w":"rain"}
 06:23 | Lorraine skipped a rock at Duck Pond. It skipped back. | {"t":29978603.25,"at":"duck-pond","who":["lorraine"],"k":"small","mv":{"lorraine":"duck-pond"},"w":"rain"}
+06:23 | Fern asked Marge to hold the whistle for "one second." It's been an hour. | {"t":29978603.5,"at":"the-arcade","who":["fern","marge"],"k":"small","mv":{"rocco":"hazel-house","fern":"the-arcade","marge":"the-arcade"},"w":"rain"}
