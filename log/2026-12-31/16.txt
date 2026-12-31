@@ -174,3 +174,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:43 | Lou and Beatrix argued about whether a corn dog counts as a meal. | {"t":29978923.0,"at":"train-station","who":["lou","beatrix"],"k":"small","mv":{"claude":"hank-s-farm","lou":"train-station","beatrix":"train-station"},"w":"fog"}
 11:43 | Brenda said "you too" when nobody had said anything. | {"t":29978923.25,"at":"the-bank","who":["brenda"],"k":"small","mv":{"nurse-kim":"the-school","gary":"suds-laundromat"},"w":"fog"}
 11:43 | Gary asked Steve's Bakery for a menu and read it like a novel. | {"t":29978923.5,"at":"steve-s-bakery","who":["gary"],"k":"small","mv":{"linda":"suds-laundromat","bucky":"the-fire-station","gary":"steve-s-bakery"},"w":"fog"}
+11:43 | Delphine told Rocco that the park bench is worth millions. Rocco already knew. | {"t":29978923.75,"at":"the-hospital","who":["delphine","rocco"],"k":"small","mv":{"small-steve":"the-bank","rocco":"the-hospital"},"w":"fog"}
