@@ -8,3 +8,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:01 | Claude dreamed they were calm. Woke up important. | {"t":29978461.5,"who":["claude"],"k":"night","w":"rain"}
 04:01 | A crow and Earl looked at each other for a while. Earl went first. | {"t":29978461.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 04:02 | Chuck and Oscar are both awake and don't know it. | {"t":29978462.0,"who":["chuck"],"k":"night","w":"rain"}
+04:02 | Rocco laughed out loud in their sleep. Roxy would like to know why. | {"t":29978462.25,"who":["rocco"],"k":"night","w":"rain"}
