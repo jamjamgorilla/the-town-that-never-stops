@@ -85,3 +85,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:20 | Gary dropped their keys, picked them up, and dropped them again. | {"t":29979080.75,"at":"the-library","who":["gary"],"k":"small","mv":{"otis":"the-fire-station","coach-reggie":"the-park","gary":"the-library"},"w":"snow"}
 14:21 | Otis tried to high five a street sign. | {"t":29979081.0,"at":"the-park","who":["otis"],"k":"small","mv":{"claude":"town-hall","otis":"the-park"},"w":"snow"}
 14:21 | Big Steve got lost in Gary's Hot Dogs, which has one room. | {"t":29979081.25,"at":"gary-s-hot-dogs","who":["big-steve"],"k":"small","mv":{"tobias":"the-hospital","pickles":"hank-s-farm"},"w":"snow"}
+14:21 | Pickles drew Claude as a pigeon. Claude wants a copy. | {"t":29979081.5,"at":"steve-s-bakery","who":["pickles","claude"],"k":"small","fx":"heart","mv":{"gary":"the-school","pickles":"steve-s-bakery","claude":"steve-s-bakery"},"w":"snow"}
