@@ -25,3 +25,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:05 | Brenda counted the windows at The Arcade twice and got two answers. | {"t":29979305.75,"at":"the-arcade","who":["brenda"],"k":"small","mv":{"gary":"gary-s-hot-dogs","earl":"pine-house","brenda":"the-arcade"},"w":"clear"}
 18:06 | Lorraine gave Oscar a compliment by accident. | {"t":29979306.0,"at":"lorraine-s-ice-cream","who":["lorraine","oscar"],"k":"small","mv":{"otis":"lorraine-s-ice-cream","nurse-kim":"lorraine-s-ice-cream"},"w":"clear"}
 18:06 | Claude left the disco ball at The Diner, ran back, and hugged it. | {"t":29979306.25,"at":"the-diner","who":["claude"],"k":"small","mv":{"mrs-crumb":"lorraine-s-ice-cream","big-steve":"steve-s-bakery"},"w":"clear"}
+18:06 | Priya fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29979306.5,"at":"duck-pond","who":["priya"],"k":"small","mv":{"priya":"duck-pond"},"w":"clear"}
