@@ -94,3 +94,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:23 | Priya texted Delphine "you up?" by mistake. Delphine was up. | {"t":29978543.0,"who":["priya"],"k":"night","w":"rain"}
 05:23 | Penny is looking out the window at a seagull. The seagull is looking in. | {"t":29978543.25,"who":["penny"],"k":"night","w":"rain"}
 05:23 | A goose walked down the middle of the road like it owns Train Station. | {"t":29978543.5,"at":"train-station","k":"night","w":"rain"}
+05:23 | Gary is sleepwalking near The Courthouse. Very polite about it. | {"t":29978543.75,"at":"the-courthouse","who":["gary"],"k":"night","mv":{"gary":"the-courthouse"},"w":"rain"}
