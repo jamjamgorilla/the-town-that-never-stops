@@ -230,3 +230,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:57 | Lou whispered "never trust a quiet goose" to the ceiling. The ceiling has heard it before. | {"t":29978337.0,"who":["lou"],"k":"night","w":"rain"}
 01:57 | Earl wrote something down, looked at Mo's Garage, and crossed it out. | {"t":29978337.25,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"rain"}
 01:57 | Theo fell in at Duck Pond and said it was on purpose. | {"t":29978337.5,"at":"duck-pond","who":["theo"],"k":"small","mv":{"theo":"duck-pond"},"w":"rain"}
+01:57 | A goat sat outside The Bank until the light went off, then left like its shift was over. | {"t":29978337.75,"at":"the-bank","k":"night","w":"rain"}
