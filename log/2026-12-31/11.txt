@@ -12,3 +12,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:02 | Lorraine took the long way to The Park and is proud of it. | {"t":29978582.5,"at":"the-park","who":["lorraine"],"k":"small","w":"rain"}
 06:02 | Delphine made a sandcastle at The Park. There's no sand there. | {"t":29978582.75,"at":"the-park","who":["delphine"],"k":"small","w":"rain"}
 06:03 | Officer Dan works at Suds Laundromat now, because they stood there too long. | {"t":29978583.0,"at":"suds-laundromat","who":["officer-dan"],"k":"small","mv":{"gary":"birch-house","officer-dan":"suds-laundromat"},"w":"rain"}
+06:03 | Lorraine asked The Park for the wifi password and got a life story. | {"t":29978583.25,"at":"the-park","who":["lorraine"],"k":"small","w":"rain"}
