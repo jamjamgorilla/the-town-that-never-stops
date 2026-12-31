@@ -200,3 +200,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:49 | Harold texted Gladys "you up?" by mistake. Gladys was up. | {"t":29978209.5,"who":["harold"],"k":"night","w":"rain"}
 23:49 | Earl ate egg salad on a bench and checked the time every ten seconds. | {"t":29978209.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 23:50 | Earl is at Steve's Bakery. Steve's Bakery is closed. | {"t":29978210.0,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"rain"}
+23:50 | The cooler at Train Station turned itself on and is very proud of it. | {"t":29978210.25,"at":"train-station","k":"night","w":"rain"}
