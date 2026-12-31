@@ -232,3 +232,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:57 | Lou had a nightmare about pottery. There was a judge. | {"t":29978457.5,"who":["lou"],"k":"night","w":"rain"}
 03:57 | Chuck ate a burrito the size of a boot in the dark at 100 percent speed. | {"t":29978457.75,"who":["chuck"],"k":"night","w":"rain"}
 03:58 | Stan woke up, said "The Library" very clearly, and has no memory of it. | {"t":29978458.0,"who":["stan"],"k":"night","w":"rain"}
+03:58 | Claude and Harold had the same dream and will never find out. | {"t":29978458.25,"who":["claude"],"k":"night","w":"rain"}
