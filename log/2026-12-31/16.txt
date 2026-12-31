@@ -132,3 +132,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:32 | Lorraine tried to high five a street sign. | {"t":29978912.5,"at":"lorraine-s-ice-cream","who":["lorraine"],"k":"small","mv":{"claude":"duck-pond","priya":"the-courthouse"},"w":"fog"}
 11:32 | Ferris beat Gladys at rock paper scissors, nine to nothing. | {"t":29978912.75,"at":"the-courthouse","who":["ferris","gladys"],"k":"small","mv":{"linda":"the-courthouse","gladys":"the-courthouse"},"w":"fog"}
 11:33 | Priya took a picture of The Courthouse. It's mostly thumb. | {"t":29978913.0,"at":"the-courthouse","who":["priya"],"k":"small","mv":{"ferris":"duck-pond","oscar":"town-hall"},"w":"fog"}
+11:33 | Brenda came to The Courthouse dressed for a different event. | {"t":29978913.25,"at":"the-courthouse","who":["brenda"],"k":"small","mv":{"bucky":"the-school","big-steve":"steve-s-bakery"},"w":"fog"}
