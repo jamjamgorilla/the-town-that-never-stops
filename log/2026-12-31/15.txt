@@ -127,3 +127,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 10:31 | Rocco pushed a door that says pull. Then again. | {"t":29978851.25,"at":"train-station","who":["rocco"],"k":"small","mv":{"big-steve":"the-hospital","otis":"the-fire-station"},"w":"clouds"}
 10:31 | Lou asked Train Station if it does birthdays. It does not matter what Train Station is. | {"t":29978851.5,"at":"train-station","who":["lou"],"k":"small","mv":{"bucky":"the-courthouse","walt":"lorraine-s-ice-cream","lou":"train-station"},"w":"clouds"}
 10:31 | Hank got lost inside The Arcade. It is one room. | {"t":29978851.75,"at":"the-arcade","who":["hank"],"k":"small","mv":{"pickles":"the-courthouse","hank":"the-arcade"},"w":"clouds"}
+10:32 | Pickles said "you only drop it once" to a full room at Hank's Farm. Silence. | {"t":29978852.0,"at":"hank-s-farm","who":["pickles"],"k":"small","mv":{"oscar":"mo-s-garage","pickles":"hank-s-farm"},"w":"clouds"}
