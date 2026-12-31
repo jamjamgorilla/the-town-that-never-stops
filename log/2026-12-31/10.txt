@@ -192,3 +192,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:47 | Otis is practicing magic tricks in the dark. The neighbors know. | {"t":29978567.5,"who":["otis"],"k":"night","w":"rain"}
 05:47 | A crow got into the trash behind Mo's Garage. It has a system. | {"t":29978567.75,"at":"mo-s-garage","k":"night","w":"rain"}
 05:48 | Juniper is asleep with one eye open. The other one is the problem. | {"t":29978568.0,"who":["juniper"],"k":"night","w":"rain"}
+05:48 | Beatrix dreamed that the town was built on a different town. | {"t":29978568.25,"who":["beatrix"],"k":"night","w":"rain"}
