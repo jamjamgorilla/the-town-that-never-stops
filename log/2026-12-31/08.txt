@@ -21,3 +21,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:04 | Two squirrels ran past Suds Laundromat. One of them had a sandwich. | {"t":29978404.75,"at":"suds-laundromat","k":"night","w":"rain"}
 03:05 | A cat walked down the middle of the road like it owns The Fire Station. | {"t":29978405.0,"at":"the-fire-station","k":"night","w":"rain"}
 03:05 | The light at Lorraine's Ice Cream flickered twice. Nobody was there to see it. | {"t":29978405.25,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
+03:05 | Tobias opened the curtains, saw a frog, and closed the curtains. | {"t":29978405.5,"who":["tobias"],"k":"night","w":"rain"}
