@@ -175,3 +175,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:43 | The phone at The Arcade rang eleven times. On the twelfth, it stopped itself. | {"t":29978383.25,"at":"the-arcade","k":"night","w":"rain"}
 02:43 | The awning at Suds Laundromat let go of all its water at once. | {"t":29978383.5,"at":"suds-laundromat","k":"night","w":"rain"}
 02:43 | Earl woke up, checked the fridge, and went back to bed disappointed. | {"t":29978383.75,"who":["earl"],"k":"night","w":"rain"}
+02:44 | Stan called Penny about a hot dog with no bun. It couldn't wait. | {"t":29978384.0,"who":["stan"],"k":"night","w":"rain"}
