@@ -19,3 +19,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:04 | Earl returned a library book through the mail slot at Duck Pond. It isn't the library. | {"t":29978464.25,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"rain"}
 04:04 | Doris and Theo argued about whether nachos counts as a meal. | {"t":29978464.5,"at":"town-hall","who":["doris","theo"],"k":"small","mv":{"doris":"town-hall","theo":"town-hall"},"w":"rain"}
 04:04 | Claude entered the lava lamp in a contest at Mo's Garage. It came in third. | {"t":29978464.75,"at":"mo-s-garage","who":["claude"],"k":"small","mv":{"theo":"elm-house","claude":"mo-s-garage"},"w":"rain"}
+04:05 | A long, slow creak came from under Hank's Farm. | {"t":29978465.0,"at":"hank-s-farm","k":"night","w":"rain"}
