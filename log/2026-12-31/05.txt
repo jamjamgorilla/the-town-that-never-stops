@@ -140,3 +140,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:34 | Tobias has been "about to go to bed" since nine. | {"t":29978254.5,"who":["tobias"],"k":"night","w":"rain"}
 00:34 | The mannequin in the window of The Fire Station is facing the other way now. | {"t":29978254.75,"at":"the-fire-station","k":"night","mv":{"oscar":"pine-house"},"w":"rain"}
 00:35 | Somebody mopped the sidewalk in front of Suds Laundromat and didn't leave a name. | {"t":29978255.0,"at":"suds-laundromat","k":"night","w":"rain"}
+00:35 | The sign at Train Station buzzed, said "PEN", and went dark. | {"t":29978255.25,"at":"train-station","k":"night","w":"rain"}
