@@ -182,3 +182,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:45 | Lou told a turtle to act natural. | {"t":29978925.0,"at":"the-courthouse","who":["lou"],"k":"small","mv":{"penny":"the-bank","walt":"the-bank"},"w":"fog"}
 11:45 | A possum followed Mo all the way to Suds Laundromat. | {"t":29978925.25,"at":"suds-laundromat","who":["mo"],"k":"small","mv":{"roxy":"the-fire-station","lou":"gary-s-hot-dogs","mo":"suds-laundromat"},"w":"fog"}
 11:45 | Marge is walking cereal with orange juice on a leash. Nobody has said anything yet. | {"t":29978925.5,"at":"town-hall","who":["marge"],"k":"small","mv":{"small-steve":"the-park","nurse-kim":"suds-laundromat"},"w":"fog"}
+11:45 | Beatrix did one push-up and told everybody at The Park. | {"t":29978925.75,"at":"the-park","who":["beatrix"],"k":"small","mv":{"walt":"the-courthouse","beatrix":"the-park"},"w":"fog"}
