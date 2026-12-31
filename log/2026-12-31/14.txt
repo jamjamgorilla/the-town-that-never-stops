@@ -234,3 +234,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 09:58 | Roxy asked The Hospital for the wifi password and got a life story. | {"t":29978818.0,"at":"the-hospital","who":["roxy"],"k":"small","mv":{"harold":"the-school","roxy":"the-hospital"},"w":"clouds"}
 09:58 | Earl pushed a door that says pull. Then again. | {"t":29978818.25,"at":"the-school","who":["earl"],"k":"small","mv":{"roxy":"the-courthouse"},"w":"clouds"}
 09:58 | Penny started a slow clap at The School. It never got faster. | {"t":29978818.5,"at":"the-school","who":["penny"],"k":"small","mv":{"juniper":"steve-s-bakery","priya":"the-fire-station"},"w":"clouds"}
+09:58 | A stray dog followed Roxy all the way to The School. | {"t":29978818.75,"at":"the-school","who":["roxy"],"k":"small","mv":{"fern":"hank-s-farm","priya":"the-park","roxy":"the-school"},"w":"clouds"}
