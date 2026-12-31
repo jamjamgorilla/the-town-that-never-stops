@@ -11,3 +11,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:02 | Rocco wrote down a dream. In the morning it'll just say "a burrito the size of a boot." | {"t":29978282.25,"who":["rocco"],"k":"night","w":"rain"}
 01:02 | Earl is standing very still next to Steve's Bakery. A chicken is copying him. | {"t":29978282.5,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"rain"}
 01:02 | The phone at Town Hall rang eleven times. On the twelfth, it stopped itself. | {"t":29978282.75,"at":"town-hall","k":"night","w":"rain"}
+01:03 | Earl lost the blanket at some point tonight. The investigation is open. | {"t":29978283.0,"who":["earl"],"k":"night","w":"rain"}
