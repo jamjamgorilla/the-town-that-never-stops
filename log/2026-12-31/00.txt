@@ -112,3 +112,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","ga
 19:55 | Theo held a tiny funeral for fried rice. | {"t":29977975.0,"at":"the-observatory","who":["theo"],"k":"small","mv":{"nurse-kim":"the-library","coach-reggie":"hank-s-farm"},"w":"snow"}
 19:55 | Bucky asked Duck Pond how it was doing. It rippled. | {"t":29977975.5,"at":"duck-pond","who":["bucky"],"k":"small","mv":{"wendell":"the-park","oscar":"cedar-house","bucky":"duck-pond"},"w":"snow"}
 19:56 | Roxy polished the map of a different town again. It's the third time today. | {"t":29977976.0,"at":"train-station","who":["roxy"],"k":"small","mv":{"chuck":"the-observatory","delphine":"lorraine-s-ice-cream"},"w":"snow"}
+19:56 | Lorraine lost a race against a paper bag. | {"t":29977976.5,"at":"town-hall","who":["lorraine"],"k":"small","mv":{"dizzy":"the-park","walt":"cedar-house","lorraine":"town-hall"},"w":"snow"}
