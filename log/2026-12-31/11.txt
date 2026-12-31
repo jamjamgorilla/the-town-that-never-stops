@@ -162,3 +162,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:40 | Walt and Mo are sharing one umbrella and both are wet. | {"t":29978620.0,"at":"gary-s-hot-dogs","who":["walt","mo"],"k":"small","mv":{"chuck":"spruce-house","walt":"gary-s-hot-dogs","mo":"gary-s-hot-dogs"},"w":"rain"}
 06:40 | Lorraine parked across three spaces. Lorraine does not have a car. | {"t":29978620.25,"at":"the-courthouse","who":["lorraine"],"k":"small","w":"rain"}
 06:40 | Earl and Officer Dan high fived and missed. They are both pretending it was planned. | {"t":29978620.5,"at":"the-park","who":["earl","officer-dan"],"k":"small","mv":{"officer-dan":"the-park"},"w":"rain"}
+06:40 | Ferris gave Dizzy a nickname. Dizzy hates it. | {"t":29978620.75,"at":"the-hospital","who":["ferris","dizzy"],"k":"small","mv":{"fern":"elm-house","ferris":"the-hospital","dizzy":"the-hospital"},"w":"rain"}
