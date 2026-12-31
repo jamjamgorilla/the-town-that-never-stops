@@ -57,3 +57,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:13 | Earl opened a door at The Hospital that nobody has seen before. Closed it. | {"t":29978413.75,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"rain"}
 03:14 | A raccoon looked at the moon for a long time. | {"t":29978414.0,"at":"cedar-house","k":"night","w":"rain"}
 03:14 | The front window of Town Hall fogged up from the inside. | {"t":29978414.25,"at":"town-hall","k":"night","w":"rain"}
+03:14 | Roxy wrote down a dream. In the morning it'll just say "a melted sundae." | {"t":29978414.5,"who":["roxy"],"k":"night","w":"rain"}
