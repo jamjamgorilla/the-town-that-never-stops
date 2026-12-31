@@ -102,3 +102,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:25 | Rocco has been "about to go to bed" since nine. | {"t":29978485.0,"who":["rocco"],"k":"night","w":"rain"}
 04:25 | Bucky keeps hearing marbles. It's the pipes. It's probably the pipes. | {"t":29978485.25,"who":["bucky"],"k":"night","w":"rain"}
 04:25 | Roxy heard distant accordion music outside and decided it was none of their business. | {"t":29978485.5,"who":["roxy"],"k":"night","w":"rain"}
+04:25 | Gary put on one sock, thought about it, and went back to bed like that. | {"t":29978485.75,"who":["gary"],"k":"night","w":"rain"}
