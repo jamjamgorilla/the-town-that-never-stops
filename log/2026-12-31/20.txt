@@ -227,3 +227,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:56 | Beatrix keeps saying "long story short" and then telling all of it. | {"t":29979176.25,"at":"lorraine-s-ice-cream","who":["beatrix"],"k":"small","mv":{"doris":"the-bank","gary":"steve-s-bakery","beatrix":"lorraine-s-ice-cream"},"w":"clear"}
 15:56 | Linda is trying to return a plain bagel without a receipt. | {"t":29979176.5,"at":"the-school","who":["linda"],"k":"small","mv":{"lou":"train-station","beatrix":"the-hospital"},"w":"clear"}
 15:56 | Marge pressed every button at Mo's Garage. | {"t":29979176.75,"at":"mo-s-garage","who":["marge"],"k":"small","mv":{"penny":"the-courthouse","officer-dan":"town-hall"},"w":"clear"}
+15:57 | Tobias got recognized as "the one who is a mime" and signed a napkin. | {"t":29979177.0,"at":"the-diner","who":["tobias"],"k":"small","mv":{"harold":"suds-laundromat","tobias":"the-diner"},"w":"clear"}
