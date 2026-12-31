@@ -81,3 +81,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:23 | Dizzy sold Stan a map of The Park. It's a drawing of a door. | {"t":29978123.75,"at":"the-park","who":["dizzy","stan"],"k":"small","mv":{"brenda":"hazel-house","dizzy":"the-park","stan":"the-park"},"w":"rain"}
 22:24 | Delphine got lost in The Observatory, which has one room. | {"t":29978124.0,"at":"the-observatory","who":["delphine"],"k":"small","mv":{"lou":"willow-house","delphine":"the-observatory"},"w":"rain"}
 22:24 | Priya did a very slow lap around Duck Pond. | {"t":29978124.25,"at":"duck-pond","who":["priya"],"k":"small","mv":{"mrs-crumb":"birch-house","priya":"duck-pond"},"w":"rain"}
+22:24 | Wendell parked across three spaces. Wendell does not have a car. | {"t":29978124.5,"at":"the-library","who":["wendell"],"k":"small","mv":{"wendell":"the-library"},"w":"rain"}
