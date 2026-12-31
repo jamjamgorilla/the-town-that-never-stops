@@ -154,3 +154,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:38 | Earl said "not yet" to The Park and left. | {"t":29978498.0,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"rain"}
 04:38 | Agnes rehearsed a phone call to The Observatory. It went badly even in rehearsal. | {"t":29978498.25,"who":["agnes"],"k":"night","w":"rain"}
 04:38 | Earl ate one single grape in the dark at 100 percent speed. | {"t":29978498.5,"who":["earl"],"k":"night","w":"rain"}
+04:38 | Priya dreamed they were unstoppable. Woke up sleepy. | {"t":29978498.75,"who":["priya"],"k":"night","w":"rain"}
