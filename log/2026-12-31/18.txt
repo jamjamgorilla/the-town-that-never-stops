@@ -101,3 +101,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:24 | Roxy whistled the same four notes for half an hour. | {"t":29979024.75,"at":"gary-s-hot-dogs","who":["roxy"],"k":"small","mv":{"tobias":"gary-s-hot-dogs","linda":"lorraine-s-ice-cream"},"w":"snow"}
 13:25 | Beatrix returned something to Suds Laundromat that was never from Suds Laundromat. | {"t":29979025.0,"at":"suds-laundromat","who":["beatrix"],"k":"small","mv":{"roxy":"lorraine-s-ice-cream","otis":"steve-s-bakery","beatrix":"suds-laundromat"},"w":"snow"}
 13:25 | Walt tried on glasses that aren't theirs and saw everything. | {"t":29979025.25,"at":"gary-s-hot-dogs","who":["walt"],"k":"small","mv":{"doris":"steve-s-bakery","lou":"lorraine-s-ice-cream"},"w":"snow"}
+13:25 | Harold walked into Mo's Garage, forgot why, and left. | {"t":29979025.5,"at":"mo-s-garage","who":["harold"],"k":"small","mv":{"hank":"steve-s-bakery","harold":"mo-s-garage"},"w":"snow"}
