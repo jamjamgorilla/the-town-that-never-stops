@@ -139,3 +139,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","suds-laun
 12:34 | Priya is a lawyer, but not today, apparently. | {"t":29978974.25,"at":"town-hall","who":["priya"],"k":"small","mv":{"wendell":"gary-s-hot-dogs","priya":"town-hall"},"w":"fog"}
 12:34 | Lou got a splinter from a handshake. | {"t":29978974.5,"at":"town-hall","who":["lou"],"k":"small","mv":{"agnes":"gary-s-hot-dogs","bucky":"lorraine-s-ice-cream","mrs-crumb":"steve-s-bakery","penny":"lorraine-s-ice-cream"},"w":"fog"}
 12:34 | Rocco is grading everybody at Gary's Hot Dogs. Highest so far: C plus. | {"t":29978974.75,"at":"gary-s-hot-dogs","who":["rocco"],"k":"small","mv":{"gary":"steve-s-bakery"},"w":"fog"}
+12:35 | Lorraine polished the bowling ball again. It's the third time today. | {"t":29978975.0,"at":"train-station","who":["lorraine"],"k":"small","mv":{"linda":"gary-s-hot-dogs","priya":"gary-s-hot-dogs","lou":"steve-s-bakery","wendell":"steve-s-bakery"},"w":"fog"}
