@@ -101,3 +101,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:24 | A shopping cart rolled past Hank's Farm on its own. | {"t":29978244.75,"at":"hank-s-farm","k":"night","w":"rain"}
 00:25 | Pickles called Mrs. Crumb about a corn dog. It couldn't wait. | {"t":29978245.0,"who":["pickles"],"k":"night","w":"rain"}
 00:25 | Lou dreamed of winning the lottery and spending it all on cold pizza. | {"t":29978245.25,"who":["lou"],"k":"night","w":"rain"}
+00:25 | Quiet. Even the frogs are asleep. | {"t":29978245.5,"at":"walnut-house","k":"night","w":"rain"}
