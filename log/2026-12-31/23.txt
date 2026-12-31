@@ -72,3 +72,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:17 | Stan rang the little bell at Train Station and ran. | {"t":29979317.5,"at":"train-station","who":["stan"],"k":"small","mv":{"hank":"lorraine-s-ice-cream","stan":"train-station"},"w":"clear"}
 18:17 | Fern tried on glasses that aren't theirs and saw everything. | {"t":29979317.75,"at":"gary-s-hot-dogs","who":["fern"],"k":"small","mv":{"dizzy":"the-diner","lou":"the-diner"},"w":"clear"}
 18:18 | A tourist asked Lou if it's true that Gary got stuck on the roof of Train Station. Lou charged them two bucks. | {"t":29979318.0,"at":"the-diner","who":["lou"],"k":"small","mv":{"beatrix":"steve-s-bakery"},"w":"clear"}
+18:18 | Mo borrowed ten bucks from Agnes and said the word "tomorrow." | {"t":29979318.25,"at":"the-arcade","who":["mo","agnes"],"k":"small","mv":{"mo":"the-arcade","agnes":"the-arcade"},"w":"clear"}
