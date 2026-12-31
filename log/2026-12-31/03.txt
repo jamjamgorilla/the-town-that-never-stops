@@ -5,3 +5,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:01 | Delphine is teaching Priya parkour. Priya is already better at it. | {"t":29978101.5,"at":"the-school","who":["delphine","priya"],"k":"small","mv":{"chuck":"spruce-house","tobias":"elm-house","bucky":"hazel-house","delphine":"the-school","priya":"the-school"},"w":"snow"}
 22:02 | Big Steve bought Lorraine fried rice. Lorraine cried a little. | {"t":29978102.0,"at":"gary-s-hot-dogs","who":["big-steve","lorraine"],"k":"small","fx":"heart","mv":{"lorraine":"gary-s-hot-dogs"},"w":"snow"}
 22:02 | Hank is a farmer, but not today, apparently. | {"t":29978102.5,"at":"mo-s-garage","who":["hank"],"k":"small","w":"snow"}
+22:03 | Doris stared into The Library's window, then realized people were inside. | {"t":29978103.0,"at":"the-library","who":["doris"],"k":"small","mv":{"dizzy":"maple-house","oscar":"pine-house","theo":"elm-house","doris":"the-library"},"w":"snow"}
