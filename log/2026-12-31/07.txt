@@ -196,3 +196,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:48 | A crow looked at the moon for a long time. | {"t":29978388.5,"at":"maple-house","k":"night","w":"rain"}
 02:48 | Penny dreamed that the pigeons work for somebody. | {"t":29978388.75,"who":["penny"],"k":"night","w":"rain"}
 02:49 | Brenda wrote down a dream. In the morning it'll just say "one single grape." | {"t":29978389.0,"who":["brenda"],"k":"night","w":"rain"}
+02:49 | Mrs. Crumb dreamed about Pickles. In the dream, Pickles gave them a parade. | {"t":29978389.25,"who":["mrs-crumb"],"k":"night","w":"rain"}
