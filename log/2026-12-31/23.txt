@@ -62,3 +62,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:15 | Coach Reggie told Moira "we need to talk", then forgot about what. | {"t":29979315.0,"at":"gary-s-hot-dogs","who":["coach-reggie","moira"],"k":"small","mv":{"coach-reggie":"gary-s-hot-dogs","moira":"gary-s-hot-dogs"},"w":"clear"}
 18:15 | Bucky asked The Arcade for a refund on a good time. | {"t":29979315.25,"at":"the-arcade","who":["bucky"],"k":"small","mv":{"officer-dan":"the-diner","agnes":"the-diner","bucky":"the-arcade"},"w":"clear"}
 18:15 | Fern raced a squirrel up a tree at The Park and is still up there. | {"t":29979315.5,"at":"the-park","who":["fern"],"k":"small","mv":{"gary":"the-diner","pickles":"steve-s-bakery","fern":"the-park"},"w":"clear"}
+18:15 | Dizzy did a cartwheel at Lorraine's Ice Cream. Most of one. | {"t":29979315.75,"at":"lorraine-s-ice-cream","who":["dizzy"],"k":"small","mv":{"juniper":"gary-s-hot-dogs","linda":"the-diner"},"w":"clear"}
