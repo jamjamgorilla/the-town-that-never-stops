@@ -65,3 +65,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","willow
 21:31 | Wendell pressed every button at Steve's Bakery. | {"t":29978071.5,"at":"steve-s-bakery","who":["wendell"],"k":"small","mv":{"gary":"willow-house"},"w":"snow"}
 21:32 | Chuck did a very slow lap around The Library. | {"t":29978072.0,"at":"the-library","who":["chuck"],"k":"small","mv":{"bucky":"the-observatory","mrs-crumb":"the-arcade"},"w":"snow"}
 21:32 | Fern lost a thumb war against themselves. | {"t":29978072.5,"at":"gary-s-hot-dogs","who":["fern"],"k":"small","mv":{"penny":"walnut-house","priya":"walnut-house","fern":"gary-s-hot-dogs"},"w":"snow"}
+21:33 | Wendell and Marge raced to Lorraine's Ice Cream. A goose beat both. | {"t":29978073.0,"at":"lorraine-s-ice-cream","who":["wendell","marge"],"k":"small","mv":{"rocco":"elm-house","gary":"hazel-house","wendell":"lorraine-s-ice-cream","marge":"lorraine-s-ice-cream"},"w":"snow"}
