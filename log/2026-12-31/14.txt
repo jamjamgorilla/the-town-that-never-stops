@@ -208,3 +208,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 09:51 | Fern said "you too" when nobody had said anything. | {"t":29978811.5,"at":"gary-s-hot-dogs","who":["fern"],"k":"small","mv":{"tobias":"hank-s-farm","linda":"train-station","fern":"gary-s-hot-dogs"},"w":"clouds"}
 09:51 | Doris got a phone call and just listened. For an hour. | {"t":29978811.75,"at":"suds-laundromat","who":["doris"],"k":"small","mv":{"mrs-crumb":"the-courthouse","bucky":"duck-pond"},"w":"clouds"}
 09:52 | Beatrix proposed a toast at Gary's Hot Dogs, to toast. | {"t":29978812.0,"at":"gary-s-hot-dogs","who":["beatrix"],"k":"small","mv":{"wendell":"gary-s-hot-dogs","roxy":"the-hospital","beatrix":"gary-s-hot-dogs"},"w":"clouds"}
+09:52 | Marge asked Mo's Garage if they had this in blue. It was a wall. | {"t":29978812.25,"at":"mo-s-garage","who":["marge"],"k":"small","mv":{"gary":"the-park","small-steve":"steve-s-bakery","marge":"mo-s-garage"},"w":"clouds"}
