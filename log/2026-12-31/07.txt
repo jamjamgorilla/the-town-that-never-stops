@@ -150,3 +150,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:37 | Nurse Kim dreamed that an owl named Greg sold them a bridge. | {"t":29978377.0,"who":["nurse-kim"],"k":"night","w":"rain"}
 02:37 | Quiet. Even the raccoons are asleep. | {"t":29978377.25,"at":"cedar-house","k":"night","w":"rain"}
 02:37 | The mannequin in the window of Train Station is facing the other way now. | {"t":29978377.5,"at":"train-station","k":"night","w":"rain"}
+02:37 | Earl paid a seagull in cash. | {"t":29978377.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
