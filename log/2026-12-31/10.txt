@@ -22,3 +22,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:05 | Theo lost a race against a paper bag. | {"t":29978525.0,"at":"suds-laundromat","who":["theo"],"k":"small","mv":{"theo":"suds-laundromat"},"w":"rain"}
 05:05 | Walt dreamed Duck Pond was underwater and everybody was fine with it. | {"t":29978525.25,"who":["walt"],"k":"night","w":"rain"}
 05:05 | Brenda called Juniper about gas station sushi. It couldn't wait. | {"t":29978525.5,"who":["brenda"],"k":"night","w":"rain"}
+05:05 | Marge heard a microwave finishing outside and decided it was none of their business. | {"t":29978525.75,"who":["marge"],"k":"night","w":"rain"}
