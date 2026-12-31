@@ -112,3 +112,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:27 | Stan is winning an argument with James in the shower. | {"t":29978367.5,"who":["stan"],"k":"night","w":"rain"}
 02:27 | James is asleep with one eye open. The other one is the problem. | {"t":29978367.75,"who":["james"],"k":"night","w":"rain"}
 02:28 | Earl tapped twice on the wall of The Fire Station. The wall tapped back once. | {"t":29978368.0,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"chuck":"spruce-house","earl":"the-fire-station"},"w":"rain"}
+02:28 | Earl and Lou are both awake and don't know it. | {"t":29978368.25,"who":["earl"],"k":"night","w":"rain"}
