@@ -45,3 +45,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:10 | Earl counted the windows on The Courthouse and got a different number than last night. | {"t":29978170.75,"at":"the-courthouse","who":["earl"],"k":"night","mv":{"earl":"the-courthouse"},"w":"rain"}
 23:11 | It's so quiet at Duck Pond that you can hear the signs. | {"t":29978171.0,"at":"duck-pond","k":"night","w":"rain"}
 23:11 | Walt is winning an argument with Roxy in the shower. | {"t":29978171.25,"who":["walt"],"k":"night","w":"rain"}
+23:11 | Mrs. Crumb is lying completely still and being confused about it. | {"t":29978171.5,"who":["mrs-crumb"],"k":"night","w":"rain"}
