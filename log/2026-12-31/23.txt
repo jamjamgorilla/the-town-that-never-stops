@@ -223,3 +223,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:55 | Bucky ate egg salad standing up. | {"t":29979355.25,"at":"the-bank","who":["bucky"],"k":"small","mv":{"harold":"steve-s-bakery"},"w":"clear"}
 18:55 | Beatrix asked Big Steve to describe The Diner in one word. Big Steve used nine. | {"t":29979355.5,"at":"the-diner","who":["beatrix","big-steve"],"k":"small","mv":{"harold":"the-diner","big-steve":"the-diner"},"w":"clear"}
 18:55 | Officer Dan returned something to Mo's Garage that was never from Mo's Garage. | {"t":29979355.75,"at":"mo-s-garage","who":["officer-dan"],"k":"small","mv":{"doris":"steve-s-bakery","juniper":"lorraine-s-ice-cream","officer-dan":"mo-s-garage"},"w":"clear"}
+18:56 | Earl and Doris agreed on something, then checked if they were sick. | {"t":29979356.0,"at":"duck-pond","who":["earl","doris"],"k":"small","mv":{"harold":"gary-s-hot-dogs","penny":"the-diner","doris":"duck-pond"},"w":"clear"}
