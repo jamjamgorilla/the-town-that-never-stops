@@ -39,3 +39,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:09 | Bucky dreamed about a second town. It had the same people but better parking. | {"t":29978229.25,"who":["bucky"],"k":"night","w":"rain"}
 00:09 | Dizzy set nine alarms and turned off all of them in advance. | {"t":29978229.5,"who":["dizzy"],"k":"night","w":"rain"}
 00:09 | The sign at The Fire Station buzzed, said "PEN", and went dark. | {"t":29978229.75,"at":"the-fire-station","k":"night","w":"rain"}
+00:10 | Brenda is winning an argument with Claude in the shower. | {"t":29978230.0,"who":["brenda"],"k":"night","w":"rain"}
