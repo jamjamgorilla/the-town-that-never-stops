@@ -204,3 +204,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:50 | A paper bag did a full lap around The Park. | {"t":29978330.5,"at":"the-park","k":"night","w":"rain"}
 01:50 | Earl waved up at the roof of Gary's Hot Dogs. Something waved back. | {"t":29978330.75,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"rain"}
 01:51 | Earl ate gas station sushi on a bench and checked the time every ten seconds. | {"t":29978331.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
+01:51 | Pickles has been "about to go to bed" since nine. | {"t":29978331.25,"who":["pickles"],"k":"night","w":"rain"}
