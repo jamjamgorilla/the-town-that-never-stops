@@ -139,3 +139,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:34 | Coach Reggie dreamed that the pond is deeper than it looks. | {"t":29978314.25,"who":["coach-reggie"],"k":"night","w":"rain"}
 01:34 | Otis is awake thinking about something they said in 2009. | {"t":29978314.5,"who":["otis"],"k":"night","w":"rain"}
 01:34 | Every light near Duck Pond went off for one second. Then they came back. | {"t":29978314.75,"at":"duck-pond","k":"night","w":"rain"}
+01:35 | Penny is winning an argument with Small Steve in the shower. | {"t":29978315.0,"who":["penny"],"k":"night","w":"rain"}
