@@ -162,3 +162,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:40 | Rocco tried sleeping on the other side of the bed. It's a different country over there. | {"t":29978500.0,"who":["rocco"],"k":"night","w":"rain"}
 04:40 | Earl set his watch to the clock at The School, then set the clock to his watch. | {"t":29978500.25,"at":"the-school","who":["earl"],"k":"night","mv":{"earl":"the-school"},"w":"rain"}
 04:40 | Harold just remembered they left soup at Duck Pond. | {"t":29978500.5,"who":["harold"],"k":"night","w":"rain"}
+04:40 | A shopping cart rolled past The Arcade on its own. | {"t":29978500.75,"at":"the-arcade","k":"night","w":"rain"}
