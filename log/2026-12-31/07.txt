@@ -123,3 +123,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:30 | Penny set nine alarms and turned off all of them in advance. | {"t":29978370.25,"who":["penny"],"k":"night","w":"rain"}
 02:30 | A bus nobody has a schedule for stopped at Hank's Farm. No one got off. | {"t":29978370.5,"at":"hank-s-farm","k":"night","w":"rain"}
 02:30 | The front window of Gary's Hot Dogs fogged up from the inside. | {"t":29978370.75,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
+02:31 | Mo bought something online called "stand-up comedy for beginners." It's arriving in six weeks. | {"t":29978371.0,"who":["mo"],"k":"night","w":"rain"}
