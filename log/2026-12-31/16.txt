@@ -160,3 +160,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:39 | Delphine filled out a form at The Hospital about losing a form. | {"t":29978919.5,"at":"the-hospital","who":["delphine"],"k":"small","mv":{"claude":"duck-pond","delphine":"the-hospital"},"w":"fog"}
 11:39 | Wendell got lost inside The Observatory. It is one room. | {"t":29978919.75,"at":"the-observatory","who":["wendell"],"k":"small","mv":{"juniper":"duck-pond","wendell":"the-observatory"},"w":"fog"}
 11:40 | Otis named a goat Gravy. The goat did not agree to this. | {"t":29978920.0,"at":"mo-s-garage","who":["otis"],"k":"small","mv":{"chuck":"hank-s-farm","nurse-kim":"steve-s-bakery"},"w":"fog"}
+11:40 | Small Steve walked into Hank's Farm, forgot why, and left. | {"t":29978920.25,"at":"hank-s-farm","who":["small-steve"],"k":"small","mv":{"juniper":"lorraine-s-ice-cream","harold":"the-hospital","small-steve":"hank-s-farm"},"w":"fog"}
