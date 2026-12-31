@@ -110,3 +110,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:27 | Somebody left the door at The Arcade open. The crow is inside. | {"t":29978427.0,"at":"the-arcade","k":"night","w":"rain"}
 03:27 | Dizzy made Stan promise not to tell. Stan told The Arcade. | {"t":29978427.25,"at":"the-arcade","who":["dizzy","stan"],"k":"small","mv":{"dizzy":"the-arcade","stan":"the-arcade"},"w":"rain"}
 03:27 | Bucky looked up "can a goat hold a grudge" and is reading page nine. | {"t":29978427.5,"who":["bucky"],"k":"night","w":"rain"}
+03:27 | Juniper and Big Steve had the same dream and will never find out. | {"t":29978427.75,"who":["juniper"],"k":"night","w":"rain"}
