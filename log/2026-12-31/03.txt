@@ -33,3 +33,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:11 | Roxy fell asleep at Hank's Farm and woke up with a frog on them. | {"t":29978111.75,"at":"hank-s-farm","who":["roxy"],"k":"small","mv":{"small-steve":"maple-house","roxy":"hank-s-farm"},"w":"snow"}
 22:12 | Agnes named the fog machine Greg. | {"t":29978112.0,"at":"the-bank","who":["agnes"],"k":"small","mv":{"agnes":"the-bank"},"w":"snow"}
 22:12 | Priya practiced magic tricks at Hank's Farm until somebody asked them to stop. | {"t":29978112.25,"at":"hank-s-farm","who":["priya"],"k":"small","mv":{"gary":"birch-house","priya":"hank-s-farm"},"w":"snow"}
+22:12 | Gary saved Otis a seat at The Hospital. | {"t":29978112.5,"at":"the-hospital","who":["gary","otis"],"k":"small","mv":{"agnes":"walnut-house","gary":"the-hospital","otis":"the-hospital"},"w":"snow"}
