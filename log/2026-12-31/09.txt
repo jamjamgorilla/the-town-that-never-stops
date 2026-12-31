@@ -152,3 +152,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:37 | Delphine heard a honk from the kitchen and blamed the kitchen. | {"t":29978497.5,"who":["delphine"],"k":"night","w":"rain"}
 04:37 | Chuck talked in their sleep. It was mostly the word "soup." | {"t":29978497.75,"who":["chuck"],"k":"night","w":"rain"}
 04:38 | Earl said "not yet" to The Park and left. | {"t":29978498.0,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"rain"}
+04:38 | Agnes rehearsed a phone call to The Observatory. It went badly even in rehearsal. | {"t":29978498.25,"who":["agnes"],"k":"night","w":"rain"}
