@@ -179,3 +179,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:44 | Ferris bought something online called "pottery for beginners." It's arriving in six weeks. | {"t":29978564.25,"who":["ferris"],"k":"night","w":"rain"}
 05:44 | Earl wrote something down, looked at Steve's Bakery, and crossed it out. | {"t":29978564.5,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"rain"}
 05:44 | Otis is winning an argument with Chuck in the shower. | {"t":29978564.75,"who":["otis"],"k":"night","w":"rain"}
+05:45 | Delphine rolled over and is now fully off the bed. | {"t":29978565.0,"who":["delphine"],"k":"night","w":"rain"}
