@@ -120,3 +120,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:29 | Marge talked in their sleep. It was mostly the word "soup." | {"t":29978189.5,"who":["marge"],"k":"night","w":"rain"}
 23:29 | A duck tried the door at Train Station. Then the window. Then it knocked. | {"t":29978189.75,"at":"train-station","k":"night","w":"rain"}
 23:30 | A pigeon and Earl looked at each other for a while. Earl went first. | {"t":29978190.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
+23:30 | Stan returned something to Mo's Garage that was never from Mo's Garage. | {"t":29978190.25,"at":"mo-s-garage","who":["stan"],"k":"small","mv":{"stan":"mo-s-garage"},"w":"rain"}
