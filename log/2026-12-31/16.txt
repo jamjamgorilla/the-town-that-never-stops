@@ -233,3 +233,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:57 | Moira gave Penny a nickname. Penny hates it. | {"t":29978937.75,"at":"the-park","who":["moira","penny"],"k":"small","mv":{"priya":"the-bank","penny":"the-park"},"w":"fog"}
 11:58 | Nurse Kim got banned from The Arcade, apologized, and got un-banned. | {"t":29978938.0,"at":"the-arcade","who":["nurse-kim"],"k":"small","mv":{"mrs-crumb":"duck-pond","big-steve":"mo-s-garage","nurse-kim":"the-arcade"},"w":"fog"}
 11:58 | James made a sandcastle at The Hospital. There's no sand there. | {"t":29978938.25,"at":"the-hospital","who":["james"],"k":"small","mv":{"chuck":"the-bank","hank":"train-station"},"w":"fog"}
+11:58 | Linda challenged Hank to a walk-off. Neither of them knows what that is. | {"t":29978938.5,"at":"suds-laundromat","who":["linda","hank"],"k":"small","mv":{"agnes":"the-courthouse","wendell":"town-hall","hank":"suds-laundromat"},"w":"fog"}
