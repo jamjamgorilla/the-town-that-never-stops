@@ -71,3 +71,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:17 | Tobias named the inflatable dolphin Princess. | {"t":29978897.25,"at":"gary-s-hot-dogs","who":["tobias"],"k":"small","mv":{"chuck":"duck-pond","tobias":"gary-s-hot-dogs"},"w":"fog"}
 11:17 | Small Steve opened an umbrella indoors at Mo's Garage. Everybody left. | {"t":29978897.5,"at":"mo-s-garage","who":["small-steve"],"k":"small","mv":{"coach-reggie":"lorraine-s-ice-cream","pickles":"the-park"},"w":"fog"}
 11:17 | Earl asked a seagull for advice and seems happy with it. | {"t":29978897.75,"at":"the-school","who":["earl"],"k":"small","mv":{"nurse-kim":"suds-laundromat","earl":"the-school"},"w":"fog"}
+11:18 | A turtle followed Brenda all the way to The Bank. | {"t":29978898.0,"at":"the-bank","who":["brenda"],"k":"small","mv":{"nurse-kim":"town-hall","lou":"suds-laundromat"},"w":"fog"}
