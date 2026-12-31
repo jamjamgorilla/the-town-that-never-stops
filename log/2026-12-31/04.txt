@@ -218,3 +218,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:54 | Marge checked if the door was locked. It was. It still is. Checking again. | {"t":29978214.0,"who":["marge"],"k":"night","w":"rain"}
 23:54 | Earl is awake thinking about something they said in 2009. | {"t":29978214.25,"who":["earl"],"k":"night","w":"rain"}
 23:54 | Theo found a melted sundae in a coat pocket at a very bad time to find it. | {"t":29978214.5,"who":["theo"],"k":"night","w":"rain"}
+23:54 | Stan remembered Theo's birthday. It was in the spring. | {"t":29978214.75,"who":["stan"],"k":"night","w":"rain"}
