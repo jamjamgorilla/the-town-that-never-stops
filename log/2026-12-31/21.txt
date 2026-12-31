@@ -16,3 +16,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:03 | Linda asked Bucky "do I look nostalgic to you?" and Bucky said yes. | {"t":29979183.5,"at":"lorraine-s-ice-cream","who":["linda","bucky"],"k":"small","mv":{"fern":"town-hall","claude":"gary-s-hot-dogs","bucky":"lorraine-s-ice-cream"},"w":"clear"}
 16:03 | Rocco asked The Observatory for a refund on a good time. | {"t":29979183.75,"at":"the-observatory","who":["rocco"],"k":"small","mv":{"theo":"suds-laundromat","gary":"the-park","rocco":"the-observatory"},"w":"clear"}
 16:04 | James and Walt both think they invented seven pancakes. | {"t":29979184.0,"at":"mo-s-garage","who":["james","walt"],"k":"small","mv":{"delphine":"steve-s-bakery","walt":"mo-s-garage"},"w":"clear"}
+16:04 | Otis polished the garden gnome again. It's the third time today. | {"t":29979184.25,"at":"hank-s-farm","who":["otis"],"k":"small","mv":{"hank":"gary-s-hot-dogs"},"w":"clear"}
