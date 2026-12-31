@@ -31,3 +31,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:07 | Nurse Kim asked a goat for advice and seems happy with it. | {"t":29978587.25,"at":"mo-s-garage","who":["nurse-kim"],"k":"small","mv":{"walt":"pine-house"},"w":"rain"}
 06:07 | Roxy has been walking behind Moira for ten minutes and it's too late to say anything. | {"t":29978587.5,"at":"gary-s-hot-dogs","who":["roxy","moira"],"k":"small","mv":{"agnes":"walnut-house","roxy":"gary-s-hot-dogs","moira":"gary-s-hot-dogs"},"w":"rain"}
 06:07 | Coach Reggie found a single roller skate in a bush near Hank's Farm and kept it. | {"t":29978587.75,"at":"hank-s-farm","who":["coach-reggie"],"k":"small","mv":{"coach-reggie":"hank-s-farm"},"w":"rain"}
+06:08 | Coach Reggie asked to speak to whoever is in charge at The Bank. It was them. | {"t":29978588.0,"at":"the-bank","who":["coach-reggie"],"k":"small","mv":{"nurse-kim":"maple-house","coach-reggie":"the-bank"},"w":"rain"}
