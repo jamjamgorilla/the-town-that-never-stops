@@ -191,3 +191,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:51 | Roxy sent a corn dog to Claude's table at Steve's Bakery. With a note. The note says "eat it." | {"t":29978151.25,"at":"steve-s-bakery","who":["roxy","claude"],"k":"small","mv":{"roxy":"steve-s-bakery","claude":"steve-s-bakery"},"w":"rain"}
 22:51 | Lorraine beat Otis at rock paper scissors, nine to nothing. | {"t":29978151.5,"at":"mo-s-garage","who":["lorraine","otis"],"k":"small","mv":{"doris":"pine-house","lorraine":"mo-s-garage","otis":"mo-s-garage"},"w":"rain"}
 22:51 | Marge thanked Delphine for something somebody else did. Delphine took it. | {"t":29978151.75,"at":"the-park","who":["marge","delphine"],"k":"small","mv":{"delphine":"the-park"},"w":"rain"}
+22:52 | Agnes spent an hour at Mo's Garage and bought one screw. | {"t":29978152.0,"at":"mo-s-garage","who":["agnes"],"k":"small","mv":{"agnes":"mo-s-garage"},"w":"rain"}
