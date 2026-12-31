@@ -17,3 +17,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:03 | Rocco asked The Observatory for a refund on a good time. | {"t":29979183.75,"at":"the-observatory","who":["rocco"],"k":"small","mv":{"theo":"suds-laundromat","gary":"the-park","rocco":"the-observatory"},"w":"clear"}
 16:04 | James and Walt both think they invented seven pancakes. | {"t":29979184.0,"at":"mo-s-garage","who":["james","walt"],"k":"small","mv":{"delphine":"steve-s-bakery","walt":"mo-s-garage"},"w":"clear"}
 16:04 | Otis polished the garden gnome again. It's the third time today. | {"t":29979184.25,"at":"hank-s-farm","who":["otis"],"k":"small","mv":{"hank":"gary-s-hot-dogs"},"w":"clear"}
+16:04 | Officer Dan is still talking about the time Stan sued a fire and won. | {"t":29979184.5,"at":"the-school","who":["officer-dan"],"k":"small","mv":{"stan":"hank-s-farm","brenda":"hank-s-farm","officer-dan":"the-school"},"w":"clear"}
