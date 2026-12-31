@@ -38,3 +38,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:13 | Dizzy is walking backwards so the day lasts longer. | {"t":29978113.0,"at":"the-hospital","who":["dizzy"],"k":"small","mv":{"dizzy":"the-hospital"},"w":"snow"}
 22:13 | Roxy raced a squirrel up a tree at The Park and is still up there. | {"t":29978113.25,"at":"the-park","who":["roxy"],"k":"small","mv":{"dizzy":"maple-house","roxy":"the-park"},"w":"snow"}
 22:13 | Brenda spent an hour at Suds Laundromat and bought one screw. | {"t":29978113.5,"at":"suds-laundromat","who":["brenda"],"k":"small","mv":{"brenda":"suds-laundromat"},"w":"snow"}
+22:13 | Nurse Kim asked The Arcade for the wifi password and got a life story. | {"t":29978113.75,"at":"the-arcade","who":["nurse-kim"],"k":"small","mv":{"nurse-kim":"the-arcade"},"w":"snow"}
