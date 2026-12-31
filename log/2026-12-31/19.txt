@@ -234,3 +234,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:58 | Big Steve bought waffles for a squirrel. It wanted the receipt. | {"t":29979118.0,"at":"the-observatory","who":["big-steve"],"k":"small","mv":{"hank":"gary-s-hot-dogs","roxy":"town-hall","big-steve":"the-observatory"},"w":"clear"}
 14:58 | Earl is telling people that somebody is hiding a pony. | {"t":29979118.25,"at":"duck-pond","who":["earl"],"k":"small","mv":{"theo":"the-school","agnes":"the-school"},"w":"clear"}
 14:58 | Theo got lost inside The Library. It is one room. | {"t":29979118.5,"at":"the-library","who":["theo"],"k":"small","mv":{"claude":"the-bank","coach-reggie":"town-hall","theo":"the-library"},"w":"clear"}
+14:58 | Stan held the door at Duck Pond for eleven people and is now stuck there. | {"t":29979118.75,"at":"duck-pond","who":["stan"],"k":"small","mv":{"doris":"mo-s-garage","roxy":"the-fire-station","stan":"duck-pond"},"w":"clear"}
