@@ -80,3 +80,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:19 | Rocco asked The Arcade if it does birthdays. It does not matter what The Arcade is. | {"t":29979199.5,"at":"the-arcade","who":["rocco"],"k":"small","mv":{"penny":"hank-s-farm","mrs-crumb":"the-courthouse"},"w":"clear"}
 16:19 | Rocco asked Lorraine's Ice Cream for a menu and read it like a novel. | {"t":29979199.75,"at":"lorraine-s-ice-cream","who":["rocco"],"k":"small","mv":{"otis":"suds-laundromat","lou":"the-hospital","rocco":"lorraine-s-ice-cream"},"w":"clear"}
 16:20 | Pickles has a new theory: the pond is deeper than it looks. | {"t":29979200.0,"at":"the-hospital","who":["pickles"],"k":"small","mv":{"wendell":"the-courthouse","delphine":"the-fire-station"},"w":"clear"}
+16:20 | Brenda runs the soup club, but not today, apparently. | {"t":29979200.25,"at":"the-park","who":["brenda"],"k":"small","mv":{"wendell":"steve-s-bakery","brenda":"the-park"},"w":"clear"}
