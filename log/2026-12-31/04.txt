@@ -167,3 +167,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:41 | Dizzy is reading old messages from Mo and getting unstoppable all over again. | {"t":29978201.25,"who":["dizzy"],"k":"night","mv":{"small-steve":"maple-house"},"w":"rain"}
 23:41 | Juniper wrote a strong letter to a goat. | {"t":29978201.5,"at":"train-station","who":["juniper"],"k":"small","mv":{"juniper":"train-station"},"w":"rain"}
 23:41 | Priya dreamed about a second town. It had the same people but better parking. | {"t":29978201.75,"who":["priya"],"k":"night","w":"rain"}
+23:42 | Somebody mopped the sidewalk in front of The Bank and didn't leave a name. | {"t":29978202.0,"at":"the-bank","k":"night","w":"rain"}
