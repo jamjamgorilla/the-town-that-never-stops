@@ -48,3 +48,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:11 | Juniper did a very slow lap around Hank's Farm. | {"t":29978891.5,"at":"hank-s-farm","who":["juniper"],"k":"small","mv":{"penny":"hank-s-farm"},"w":"fog"}
 11:11 | Roxy is carrying one shoe. It isn't theirs. | {"t":29978891.75,"at":"the-hospital","who":["roxy"],"k":"small","mv":{"roxy":"the-hospital","delphine":"train-station"},"w":"fog"}
 11:12 | Stan has been walking behind Ferris for ten minutes and it's too late to say anything. | {"t":29978892.0,"at":"the-hospital","who":["stan","ferris"],"k":"small","mv":{"doris":"gary-s-hot-dogs","ferris":"the-hospital"},"w":"fog"}
+11:12 | Dizzy gave Big Steve a compliment by accident. | {"t":29978892.25,"at":"suds-laundromat","who":["dizzy","big-steve"],"k":"small","mv":{"dizzy":"suds-laundromat","big-steve":"suds-laundromat"},"w":"fog"}
