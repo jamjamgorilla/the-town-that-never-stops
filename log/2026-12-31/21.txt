@@ -144,3 +144,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:35 | Pickles told Dizzy a joke. Dizzy laughed before the ending. | {"t":29979215.5,"at":"steve-s-bakery","who":["pickles","dizzy"],"k":"small","mv":{"juniper":"the-hospital","doris":"the-courthouse","dizzy":"steve-s-bakery"},"w":"clear"}
 16:35 | Beatrix gave Doris a compliment by accident. | {"t":29979215.75,"at":"steve-s-bakery","who":["beatrix","doris"],"k":"small","mv":{"fern":"steve-s-bakery","beatrix":"steve-s-bakery","doris":"steve-s-bakery"},"w":"clear"}
 16:36 | Walt is telling people that the park bench is worth millions. | {"t":29979216.0,"at":"the-bank","who":["walt"],"k":"small","mv":{"hank":"train-station"},"w":"clear"}
+16:36 | Officer Dan set a record at The Observatory. Nobody was keeping records. | {"t":29979216.25,"at":"the-observatory","who":["officer-dan"],"k":"small","mv":{"penny":"mo-s-garage","officer-dan":"the-observatory"},"w":"clear"}
