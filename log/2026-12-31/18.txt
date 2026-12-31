@@ -176,3 +176,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:43 | Otis borrowed ten bucks from Tobias and said the word "tomorrow." | {"t":29979043.5,"at":"train-station","who":["otis","tobias"],"k":"small","mv":{"mrs-crumb":"steve-s-bakery","tobias":"train-station"},"w":"snow"}
 13:43 | Agnes got banned from The Arcade, apologized, and got un-banned. | {"t":29979043.75,"at":"the-arcade","who":["agnes"],"k":"small","mv":{"oscar":"gary-s-hot-dogs","tobias":"lorraine-s-ice-cream","agnes":"the-arcade"},"w":"snow"}
 13:44 | Wendell got recognized as "the one who collects fog" and signed a napkin. | {"t":29979044.0,"at":"duck-pond","who":["wendell"],"k":"small","mv":{"brenda":"lorraine-s-ice-cream","fern":"gary-s-hot-dogs","wendell":"duck-pond"},"w":"snow"}
+13:44 | Coach Reggie wrote a strongly worded letter to a crow. | {"t":29979044.25,"at":"lorraine-s-ice-cream","who":["coach-reggie"],"k":"small","mv":{"juniper":"gary-s-hot-dogs"},"w":"snow"}
