@@ -165,3 +165,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:40 | Gary gave a long speech about being somebody who sells hot dogs. | {"t":29979220.75,"at":"lorraine-s-ice-cream","who":["gary"],"k":"small","mv":{"coach-reggie":"the-park","marge":"hank-s-farm","gary":"lorraine-s-ice-cream"},"w":"clear"}
 16:41 | Moira found a map, followed it, and ended up at The Courthouse again. | {"t":29979221.0,"at":"the-courthouse","who":["moira"],"k":"small","mv":{"juniper":"the-fire-station","agnes":"the-diner"},"w":"clear"}
 16:41 | Bucky spent an hour at Mo's Garage and bought one screw. | {"t":29979221.25,"at":"mo-s-garage","who":["bucky"],"k":"small","mv":{"priya":"the-diner","officer-dan":"the-diner","bucky":"mo-s-garage"},"w":"clear"}
+16:41 | Agnes and Priya started a club. The only rule is "the moon owes me money." | {"t":29979221.5,"at":"the-diner","who":["agnes","priya"],"k":"small","fx":"heart","mv":{"lou":"suds-laundromat"},"w":"clear"}
