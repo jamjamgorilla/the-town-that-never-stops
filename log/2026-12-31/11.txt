@@ -45,3 +45,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:10 | Delphine told Linda "we need to talk", then forgot about what. | {"t":29978590.75,"at":"the-hospital","who":["delphine","linda"],"k":"small","mv":{"delphine":"the-hospital","linda":"the-hospital"},"w":"rain"}
 06:11 | Chuck feels confused and won't say why. | {"t":29978591.0,"at":"the-library","who":["chuck"],"k":"small","mv":{"chuck":"the-library"},"w":"rain"}
 06:11 | Coach Reggie asked what's good at Lorraine's Ice Cream. Everybody looked at the floor. | {"t":29978591.25,"at":"lorraine-s-ice-cream","who":["coach-reggie"],"k":"small","mv":{"doris":"pine-house"},"w":"rain"}
+06:11 | Harold got recognized as "the one who reviews benches" and signed a napkin. | {"t":29978591.5,"at":"mo-s-garage","who":["harold"],"k":"small","mv":{"tobias":"elm-house"},"w":"rain"}
