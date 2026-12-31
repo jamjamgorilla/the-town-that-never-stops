@@ -114,3 +114,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:28 | Earl left cold pizza on the steps of The Courthouse with a note that says "for later." | {"t":29978428.0,"at":"the-courthouse","who":["earl"],"k":"night","mv":{"claude":"willow-house","earl":"the-courthouse"},"w":"rain"}
 03:28 | Chuck talked in their sleep. It was mostly the word "soup." | {"t":29978428.25,"who":["chuck"],"k":"night","w":"rain"}
 03:28 | All the birds on the roof of Lorraine's Ice Cream moved over by one. | {"t":29978428.5,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
+03:28 | The clock at The Arcade struck thirteen. Everyone let it. | {"t":29978428.75,"at":"the-arcade","k":"night","w":"rain"}
