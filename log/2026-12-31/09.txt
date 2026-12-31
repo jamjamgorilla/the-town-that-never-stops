@@ -90,3 +90,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:22 | Marge checked if the door was locked. It was. It still is. Checking again. | {"t":29978482.0,"who":["marge"],"k":"night","w":"rain"}
 04:22 | Doris found a mystery sandwich in a coat pocket at a very bad time to find it. | {"t":29978482.25,"who":["doris"],"k":"night","w":"rain"}
 04:22 | Stan remembered Hank's birthday. It was in the spring. | {"t":29978482.5,"who":["stan"],"k":"night","w":"rain"}
+04:22 | The clock at The Library struck thirteen. Everyone let it. | {"t":29978482.75,"at":"the-library","k":"night","w":"rain"}
