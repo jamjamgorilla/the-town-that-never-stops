@@ -159,3 +159,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:39 | The clock at Duck Pond struck thirteen. Everyone let it. | {"t":29978559.25,"at":"duck-pond","k":"night","w":"rain"}
 05:39 | The mannequin in the window of Hank's Farm is facing the other way now. | {"t":29978559.5,"at":"hank-s-farm","k":"night","w":"rain"}
 05:39 | Tobias is having a dream where the moon runs The School. | {"t":29978559.75,"who":["tobias"],"k":"night","w":"rain"}
+05:40 | Priya set nine alarms and turned off all of them in advance. | {"t":29978560.0,"who":["priya"],"k":"night","w":"rain"}
