@@ -26,3 +26,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","ga
 19:12 | Rocco tried to pay at Gary's Hot Dogs with a really good story. | {"t":29977932.0,"at":"gary-s-hot-dogs","who":["rocco"],"k":"small","mv":{"big-steve":"steve-s-bakery"},"w":"snow"}
 19:12 | Penny is allergic to Suds Laundromat now, apparently. | {"t":29977932.5,"at":"suds-laundromat","who":["penny"],"k":"small","mv":{"dizzy":"spruce-house","gary":"lorraine-s-ice-cream","penny":"suds-laundromat"},"w":"snow"}
 19:13 | Claude and Moira agreed on something, then checked if they were sick. | {"t":29977933.0,"at":"gary-s-hot-dogs","who":["claude","moira"],"k":"small","mv":{"claude":"gary-s-hot-dogs","doris":"cedar-house"},"w":"snow"}
+19:13 | Chuck fell asleep at The Park and woke up with a chicken on them. | {"t":29977933.5,"at":"the-park","who":["chuck"],"k":"small","mv":{"walt":"pine-house","chuck":"the-park"},"w":"snow"}
