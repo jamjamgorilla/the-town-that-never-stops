@@ -15,3 +15,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:03 | Dizzy is awake thinking about something they said in 2009. | {"t":29978283.25,"who":["dizzy"],"k":"night","w":"rain"}
 01:03 | Rocco can't sleep and has sorted every sock by how hopeful it looks. | {"t":29978283.5,"who":["rocco"],"k":"night","w":"rain"}
 01:03 | Small Steve heard a very small bell from the kitchen and blamed the kitchen. | {"t":29978283.75,"who":["small-steve"],"k":"night","w":"rain"}
+01:04 | Earl tapped twice on the wall of The School. The wall tapped back once. | {"t":29978284.0,"at":"the-school","who":["earl"],"k":"night","mv":{"earl":"the-school"},"w":"rain"}
