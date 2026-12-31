@@ -54,3 +54,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 09:13 | Gladys tipped Lorraine's Ice Cream in buttons. | {"t":29978773.0,"at":"lorraine-s-ice-cream","who":["gladys"],"k":"small","mv":{"rocco":"the-bank","wendell":"town-hall","gladys":"lorraine-s-ice-cream"},"w":"clouds"}
 09:13 | Dizzy has a new theory: the bakery uses store-bought bread. | {"t":29978773.25,"at":"the-arcade","who":["dizzy"],"k":"small","mv":{"claude":"steve-s-bakery","juniper":"the-bank","dizzy":"the-arcade"},"w":"clouds"}
 09:13 | Agnes fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29978773.5,"at":"duck-pond","who":["agnes"],"k":"small","mv":{"harold":"the-courthouse","agnes":"duck-pond"},"w":"clouds"}
+09:13 | A cat followed Moira all the way to Duck Pond. | {"t":29978773.75,"at":"duck-pond","who":["moira"],"k":"small","mv":{"agnes":"the-fire-station","coach-reggie":"mo-s-garage"},"w":"clouds"}
