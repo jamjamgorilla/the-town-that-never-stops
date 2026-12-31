@@ -28,3 +28,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:06 | Theo and Penny waved at each other from their windows and will never bring it up. | {"t":29978166.5,"who":["theo"],"k":"night","w":"rain"}
 23:06 | Juniper laughed out loud in their sleep. James would like to know why. | {"t":29978166.75,"who":["juniper"],"k":"night","w":"rain"}
 23:07 | Otis heard a very small bell from the kitchen and blamed the kitchen. | {"t":29978167.0,"who":["otis"],"k":"night","w":"rain"}
+23:07 | The wind moved a chair outside The Bank. It looks better there. | {"t":29978167.25,"at":"the-bank","k":"night","w":"rain"}
