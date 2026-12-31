@@ -184,3 +184,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:45 | Fern found a whole onion in a coat pocket at a very bad time to find it. | {"t":29978505.5,"who":["fern"],"k":"night","w":"rain"}
 04:45 | Earl walked past Duck Pond, nodded at nothing, and kept going. | {"t":29978505.75,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"rain"}
 04:46 | Ferris held the door at The Library for eleven people and is now stuck there. | {"t":29978506.0,"at":"the-library","who":["ferris"],"k":"small","mv":{"ferris":"the-library"},"w":"rain"}
+04:46 | Harold texted Dizzy "you up?" by mistake. Dizzy was up. | {"t":29978506.25,"who":["harold"],"k":"night","w":"rain"}
