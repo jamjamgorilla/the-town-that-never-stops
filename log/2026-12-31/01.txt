@@ -80,3 +80,4 @@ start | {"people":{"gary":["Gary","walnut-house",638827],"linda":["Linda","the-h
 20:39 | Mo gave directions to The School. They were for a different town. | {"t":29978019.0,"at":"the-school","who":["mo"],"k":"small","mv":{"brenda":"pine-house","nurse-kim":"gary-s-hot-dogs","mo":"the-school"},"w":"snow"}
 20:39 | Marge stood in the wrong line at The Courthouse for forty minutes. | {"t":29978019.5,"at":"the-courthouse","who":["marge"],"k":"small","mv":{"chuck":"the-library","walt":"lorraine-s-ice-cream","marge":"the-courthouse"},"w":"snow"}
 20:40 | Delphine lost a race against a paper bag. | {"t":29978020.0,"at":"the-bank","who":["delphine"],"k":"small","mv":{"walt":"hank-s-farm","juniper":"hank-s-farm","delphine":"the-bank"},"w":"snow"}
+20:40 | Otis tipped Steve's Bakery in buttons. | {"t":29978020.5,"at":"steve-s-bakery","who":["otis"],"k":"small","mv":{"coach-reggie":"willow-house","priya":"elm-house","otis":"steve-s-bakery"},"w":"snow"}
