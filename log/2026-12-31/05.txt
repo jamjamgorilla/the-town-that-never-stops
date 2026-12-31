@@ -144,3 +144,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:35 | Pickles found fried rice in a coat pocket at a very bad time to find it. | {"t":29978255.5,"who":["pickles"],"k":"night","w":"rain"}
 00:35 | Coach Reggie is snoring. Dizzy can hear it from across town. | {"t":29978255.75,"who":["coach-reggie"],"k":"night","w":"rain"}
 00:36 | A duck and Earl looked at each other for a while. Earl went first. | {"t":29978256.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
+00:36 | Moira dreamed about a baked potato. It dreamed back. | {"t":29978256.25,"who":["moira"],"k":"night","w":"rain"}
