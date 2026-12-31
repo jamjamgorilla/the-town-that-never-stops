@@ -183,3 +183,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:49 | Officer Dan ate nachos standing up. | {"t":29978149.25,"at":"the-fire-station","who":["officer-dan"],"k":"small","mv":{"brenda":"hazel-house"},"w":"rain"}
 22:49 | Juniper ate a melted sundae and said it tasted like a Wednesday. | {"t":29978149.5,"at":"train-station","who":["juniper"],"k":"small","mv":{"priya":"elm-house"},"w":"rain"}
 22:49 | A tourist asked Otis if it's true that Gary got stuck on the roof of Train Station. Otis charged them two bucks. | {"t":29978149.75,"at":"the-park","who":["otis"],"k":"small","mv":{"otis":"the-park"},"w":"rain"}
+22:50 | Theo got into a staring contest with a stray dog. The stray dog won. | {"t":29978150.0,"at":"the-bank","who":["theo"],"k":"small","mv":{"gary":"birch-house","theo":"the-bank"},"w":"rain"}
