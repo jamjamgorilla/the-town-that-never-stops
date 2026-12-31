@@ -120,3 +120,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:29 | Juniper lost a race against a paper bag. | {"t":29979149.5,"at":"the-fire-station","who":["juniper"],"k":"small","mv":{"james":"gary-s-hot-dogs","coach-reggie":"the-bank","juniper":"the-fire-station"},"w":"clear"}
 15:29 | Pickles held a tiny funeral for toast. | {"t":29979149.75,"at":"the-school","who":["pickles"],"k":"small","mv":{"harold":"hank-s-farm","stan":"the-courthouse"},"w":"clear"}
 15:30 | Mrs. Crumb challenged Penny to a walk-off. Neither of them knows what that is. | {"t":29979150.0,"at":"gary-s-hot-dogs","who":["mrs-crumb","penny"],"k":"small","mv":{"priya":"hank-s-farm","james":"lorraine-s-ice-cream","penny":"gary-s-hot-dogs"},"w":"clear"}
+15:30 | Beatrix opened an umbrella indoors at Hank's Farm. Everybody left. | {"t":29979150.25,"at":"hank-s-farm","who":["beatrix"],"k":"small","mv":{"nurse-kim":"the-park","fern":"lorraine-s-ice-cream"},"w":"clear"}
