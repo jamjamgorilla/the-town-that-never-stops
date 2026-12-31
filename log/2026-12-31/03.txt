@@ -200,3 +200,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:53 | Rocco got recognized as "the one who trains pigeons" and signed a napkin. | {"t":29978153.5,"at":"town-hall","who":["rocco"],"k":"small","mv":{"lou":"willow-house","rocco":"town-hall"},"w":"rain"}
 22:53 | Stan found a jar of buttons in a bush near The Arcade and kept it. | {"t":29978153.75,"at":"the-arcade","who":["stan"],"k":"small","mv":{"nurse-kim":"maple-house","stan":"the-arcade"},"w":"rain"}
 22:54 | Officer Dan gave Stan a nickname. Stan hates it. | {"t":29978154.0,"at":"the-fire-station","who":["officer-dan","stan"],"k":"small","mv":{"agnes":"walnut-house","stan":"the-fire-station"},"w":"rain"}
+22:54 | Bucky borrowed a pen from The Bank three years ago and brought it back today. | {"t":29978154.25,"at":"the-bank","who":["bucky"],"k":"small","mv":{"bucky":"the-bank"},"w":"rain"}
