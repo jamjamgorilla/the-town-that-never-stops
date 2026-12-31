@@ -83,3 +83,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:20 | Brenda runs the soup club, but not today, apparently. | {"t":29979200.25,"at":"the-park","who":["brenda"],"k":"small","mv":{"wendell":"steve-s-bakery","brenda":"the-park"},"w":"clear"}
 16:20 | Bucky is carrying one shoe. It isn't theirs. | {"t":29979200.5,"at":"town-hall","who":["bucky"],"k":"small","mv":{"lou":"suds-laundromat","brenda":"duck-pond"},"w":"clear"}
 16:20 | James held a tiny funeral for ice cream in the rain. | {"t":29979200.75,"at":"the-bank","who":["james"],"k":"small","mv":{"brenda":"town-hall","claude":"the-school","james":"the-bank"},"w":"clear"}
+16:21 | Fern dropped their keys, picked them up, and dropped them again. | {"t":29979201.0,"at":"steve-s-bakery","who":["fern"],"k":"small","mv":{"earl":"pine-house","pickles":"steve-s-bakery"},"w":"clear"}
