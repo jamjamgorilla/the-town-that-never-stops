@@ -134,3 +134,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:33 | Lorraine opened the curtains, saw a chicken, and closed the curtains. | {"t":29978313.0,"who":["lorraine"],"k":"night","w":"rain"}
 01:33 | Small Steve and Claude carried a couch past The Observatory. Neither of them owns a couch. | {"t":29978313.25,"at":"the-observatory","who":["small-steve","claude"],"k":"small","mv":{"claude":"the-observatory"},"w":"rain"}
 01:33 | Somebody mopped the sidewalk in front of The Library and didn't leave a name. | {"t":29978313.5,"at":"the-library","k":"night","w":"rain"}
+01:33 | Earl said "not yet" to The Fire Station and left. | {"t":29978313.75,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"rain"}
