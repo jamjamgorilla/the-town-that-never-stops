@@ -51,3 +51,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:12 | Roxy tried sleeping on the other side of the bed. It's a different country over there. | {"t":29978412.25,"who":["roxy"],"k":"night","w":"rain"}
 03:12 | Dizzy woke up, checked the fridge, and went back to bed disappointed. | {"t":29978412.5,"who":["dizzy"],"k":"night","w":"rain"}
 03:12 | Penny dreamed that the gym teacher can't swim. | {"t":29978412.75,"who":["penny"],"k":"night","w":"rain"}
+03:13 | A possum is on the roof of Town Hall. It got there somehow. | {"t":29978413.0,"at":"town-hall","k":"night","w":"rain"}
