@@ -179,3 +179,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:44 | Dizzy put on one sock, thought about it, and went back to bed like that. | {"t":29978204.25,"who":["dizzy"],"k":"night","w":"rain"}
 23:44 | Small Steve called Wendell about a hot dog with no bun. It couldn't wait. | {"t":29978204.5,"who":["small-steve"],"k":"night","w":"rain"}
 23:44 | A goose is asleep on the steps of Duck Pond. | {"t":29978204.75,"at":"duck-pond","k":"night","w":"rain"}
+23:45 | Lou woke up, said "The Library" very clearly, and has no memory of it. | {"t":29978205.0,"who":["lou"],"k":"night","w":"rain"}
