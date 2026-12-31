@@ -92,3 +92,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:22 | Lou is walking backwards so the day lasts longer. | {"t":29978902.5,"at":"the-library","who":["lou"],"k":"small","mv":{"otis":"gary-s-hot-dogs","linda":"duck-pond","lou":"the-library"},"w":"fog"}
 11:22 | Coach Reggie raced a squirrel up a tree at Hank's Farm and is still up there. | {"t":29978902.75,"at":"hank-s-farm","who":["coach-reggie"],"k":"small","mv":{"coach-reggie":"hank-s-farm"},"w":"fog"}
 11:23 | Pickles tried to pay at Suds Laundromat with a really good story. | {"t":29978903.0,"at":"suds-laundromat","who":["pickles"],"k":"small","mv":{"nurse-kim":"the-courthouse","claude":"train-station","pickles":"suds-laundromat"},"w":"fog"}
+11:23 | Chuck borrowed ten bucks from Bucky and said the word "tomorrow." | {"t":29978903.25,"at":"the-hospital","who":["chuck","bucky"],"k":"small","mv":{"fern":"mo-s-garage","otis":"suds-laundromat","bucky":"the-hospital"},"w":"fog"}
