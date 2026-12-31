@@ -76,3 +76,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:22 | Lou told Gladys the story of how Gary got stuck on the roof of Train Station. Gladys was there. | {"t":29978122.5,"at":"gary-s-hot-dogs","who":["lou","gladys"],"k":"small","mv":{"mrs-crumb":"birch-house","doris":"pine-house","lou":"gary-s-hot-dogs","gladys":"gary-s-hot-dogs"},"w":"rain"}
 22:22 | Marge tried to high five a street sign. | {"t":29978122.75,"at":"the-school","who":["marge"],"k":"small","mv":{"marge":"the-school"},"w":"rain"}
 22:23 | Lorraine started learning juggling. It is not going well. | {"t":29978123.0,"at":"the-courthouse","who":["lorraine"],"k":"small","mv":{"bucky":"hazel-house","lorraine":"the-courthouse"},"w":"rain"}
+22:23 | Mrs. Crumb spelled Ferris's name wrong on purpose. | {"t":29978123.25,"at":"the-fire-station","who":["mrs-crumb","ferris"],"k":"small","mv":{"mrs-crumb":"the-fire-station","ferris":"the-fire-station"},"w":"rain"}
