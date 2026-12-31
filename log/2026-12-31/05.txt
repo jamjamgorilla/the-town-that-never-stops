@@ -168,3 +168,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:41 | Marge and Oscar waved at each other from their windows and will never bring it up. | {"t":29978261.5,"who":["marge"],"k":"night","w":"rain"}
 00:41 | Earl returned a library book through the mail slot at The Fire Station. It isn't the library. | {"t":29978261.75,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"rain"}
 00:42 | Earl shook hands with a goat. It looked official. | {"t":29978262.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
+00:42 | The wind moved a chair outside Town Hall. It looks better there. | {"t":29978262.25,"at":"town-hall","k":"night","w":"rain"}
