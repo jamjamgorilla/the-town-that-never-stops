@@ -129,3 +129,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:31 | Dizzy woke up, checked the fridge, and went back to bed disappointed. | {"t":29978551.75,"who":["dizzy"],"k":"night","w":"rain"}
 05:32 | Earl paid a crow in cash. | {"t":29978552.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 05:32 | Wendell heard laughing, then coughing from the kitchen and blamed the kitchen. | {"t":29978552.25,"who":["wendell"],"k":"night","mv":{"gary":"birch-house"},"w":"rain"}
+05:32 | Somebody mopped the sidewalk in front of The Arcade and didn't leave a name. | {"t":29978552.5,"at":"the-arcade","k":"night","w":"rain"}
