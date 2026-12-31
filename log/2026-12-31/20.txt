@@ -184,3 +184,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:45 | Stan bought a cowboy hat at Gary's Hot Dogs. There was no plan. | {"t":29979165.5,"at":"gary-s-hot-dogs","who":["stan"],"k":"small","mv":{"gary":"mo-s-garage","claude":"duck-pond","stan":"gary-s-hot-dogs"},"w":"clear"}
 15:45 | Big Steve caught Wendell talking to a squirrel about them. | {"t":29979165.75,"at":"duck-pond","who":["wendell","big-steve"],"k":"small","mv":{"gary":"hank-s-farm","wendell":"duck-pond","big-steve":"duck-pond"},"w":"clear"}
 15:46 | Lorraine is teaching Claude lifting medium weights. Claude is already better at it. | {"t":29979166.0,"at":"the-school","who":["lorraine","claude"],"k":"small","mv":{"roxy":"town-hall","claude":"the-school"},"w":"clear"}
+15:46 | Claude is allergic to The School now, apparently. | {"t":29979166.25,"at":"the-school","who":["claude"],"k":"small","mv":{"james":"the-fire-station","agnes":"the-bank"},"w":"clear"}
