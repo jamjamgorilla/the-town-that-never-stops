@@ -214,3 +214,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 09:53 | Agnes is burying something at The Park and humming. | {"t":29978813.0,"at":"the-park","who":["agnes"],"k":"small","mv":{"moira":"the-fire-station","brenda":"steve-s-bakery","agnes":"the-park"},"w":"clouds"}
 09:53 | James tried to haggle at Suds Laundromat and somehow paid more. | {"t":29978813.25,"at":"suds-laundromat","who":["james"],"k":"small","mv":{"claude":"duck-pond","fern":"the-park","james":"suds-laundromat"},"w":"clouds"}
 09:53 | Theo paints things, but not today, apparently. | {"t":29978813.5,"at":"the-arcade","who":["theo"],"k":"small","mv":{"nurse-kim":"suds-laundromat","dizzy":"the-hospital","theo":"the-arcade"},"w":"clouds"}
+09:53 | Oscar spent an hour at Suds Laundromat and bought one screw. | {"t":29978813.75,"at":"suds-laundromat","who":["oscar"],"k":"small","mv":{"juniper":"the-courthouse","priya":"the-courthouse","oscar":"suds-laundromat"},"w":"clouds"}
