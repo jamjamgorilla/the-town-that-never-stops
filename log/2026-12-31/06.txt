@@ -41,3 +41,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:09 | A balloon came down behind Town Hall. It's from a party nobody remembers. | {"t":29978289.75,"at":"town-hall","k":"night","w":"rain"}
 01:10 | Earl has been walking behind Roxy for ten minutes and it's too late to say anything. | {"t":29978290.0,"at":"duck-pond","who":["earl","roxy"],"k":"small","mv":{"earl":"duck-pond","roxy":"duck-pond"},"w":"rain"}
 01:10 | Every light near The Library went off for one second. Then they came back. | {"t":29978290.25,"at":"the-library","k":"night","w":"rain"}
+01:10 | Penny woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29978290.5,"who":["penny"],"k":"night","w":"rain"}
