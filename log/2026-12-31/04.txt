@@ -51,3 +51,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:12 | Earl waved up at the roof of Duck Pond. Something waved back. | {"t":29978172.25,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"rain"}
 23:12 | Stan started one chapter four chapters ago. | {"t":29978172.5,"who":["stan"],"k":"night","w":"rain"}
 23:12 | A possum is asleep on the steps of Train Station. | {"t":29978172.75,"at":"train-station","k":"night","w":"rain"}
+23:13 | Wendell started learning chess. It is not going well. | {"t":29978173.0,"at":"gary-s-hot-dogs","who":["wendell"],"k":"small","mv":{"wendell":"gary-s-hot-dogs"},"w":"rain"}
