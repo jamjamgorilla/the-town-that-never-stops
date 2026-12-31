@@ -53,3 +53,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:12 | A possum is asleep on the steps of Train Station. | {"t":29978172.75,"at":"train-station","k":"night","w":"rain"}
 23:13 | Wendell started learning chess. It is not going well. | {"t":29978173.0,"at":"gary-s-hot-dogs","who":["wendell"],"k":"small","mv":{"wendell":"gary-s-hot-dogs"},"w":"rain"}
 23:13 | Earl is standing very still next to The Arcade. A raccoon is copying him. | {"t":29978173.25,"at":"the-arcade","who":["earl"],"k":"night","mv":{"earl":"the-arcade"},"w":"rain"}
+23:13 | Agnes is eating soup over the sink so it doesn't count. | {"t":29978173.5,"who":["agnes"],"k":"night","w":"rain"}
