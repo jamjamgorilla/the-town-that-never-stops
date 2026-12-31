@@ -137,3 +137,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:33 | Mo woke up, said "The Library" very clearly, and has no memory of it. | {"t":29978553.75,"who":["mo"],"k":"night","w":"rain"}
 05:34 | Wendell had the same dream again: a librarian made of fog had their face. | {"t":29978554.0,"who":["wendell"],"k":"night","w":"rain"}
 05:34 | Earl fell asleep at Hank's Farm and woke up with a stray dog on them. | {"t":29978554.25,"at":"hank-s-farm","who":["earl"],"k":"small","mv":{"earl":"hank-s-farm"},"w":"rain"}
+05:34 | Stan looked up "can a chicken hold a grudge" and is reading page nine. | {"t":29978554.5,"who":["stan"],"k":"night","w":"rain"}
