@@ -58,3 +58,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","willow
 21:28 | Earl found a dollar outside The Park and bragged about it. | {"t":29978068.0,"at":"the-park","who":["earl"],"k":"small","mv":{"bucky":"maple-house","big-steve":"the-library"},"w":"snow"}
 21:28 | Otis told Delphine a joke. Delphine laughed before the ending. | {"t":29978068.5,"at":"hank-s-farm","who":["otis","delphine"],"k":"small","mv":{"tobias":"steve-s-bakery","theo":"walnut-house","otis":"hank-s-farm","delphine":"hank-s-farm"},"w":"snow"}
 21:29 | Gary took the long way to Duck Pond and is proud of it. | {"t":29978069.0,"at":"duck-pond","who":["gary"],"k":"small","mv":{"otis":"spruce-house","agnes":"maple-house","gary":"duck-pond"},"w":"snow"}
+21:29 | Mrs. Crumb said "rain is free" to a full room at Steve's Bakery. Silence. | {"t":29978069.5,"at":"steve-s-bakery","who":["mrs-crumb"],"k":"small","mv":{"fern":"maple-house","linda":"cedar-house"},"w":"snow"}
