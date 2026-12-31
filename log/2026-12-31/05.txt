@@ -37,3 +37,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:08 | Marge lost the blanket at some point tonight. The investigation is open. | {"t":29978228.75,"who":["marge"],"k":"night","w":"rain"}
 00:09 | Juniper dreamed that the bank is out of pens. | {"t":29978229.0,"who":["juniper"],"k":"night","w":"rain"}
 00:09 | Bucky dreamed about a second town. It had the same people but better parking. | {"t":29978229.25,"who":["bucky"],"k":"night","w":"rain"}
+00:09 | Dizzy set nine alarms and turned off all of them in advance. | {"t":29978229.5,"who":["dizzy"],"k":"night","w":"rain"}
