@@ -9,3 +9,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:01 | Chuck is eating chili over the sink so it doesn't count. | {"t":29978341.75,"who":["chuck"],"k":"night","w":"rain"}
 02:02 | Brenda dreamed about spaghetti. It dreamed back. | {"t":29978342.0,"who":["brenda"],"k":"night","w":"rain"}
 02:02 | Ferris dreamed The Courthouse was underwater and everybody was fine with it. | {"t":29978342.25,"who":["ferris"],"k":"night","w":"rain"}
+02:02 | Stan is practicing puppetry in the dark. The neighbors know. | {"t":29978342.5,"who":["stan"],"k":"night","w":"rain"}
