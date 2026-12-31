@@ -138,3 +138,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:34 | A turtle tried the door at Mo's Garage. Then the window. Then it knocked. | {"t":29978254.0,"at":"mo-s-garage","k":"night","w":"rain"}
 00:34 | Theo had a nightmare about whittling. There was a judge. | {"t":29978254.25,"who":["theo"],"k":"night","w":"rain"}
 00:34 | Tobias has been "about to go to bed" since nine. | {"t":29978254.5,"who":["tobias"],"k":"night","w":"rain"}
+00:34 | The mannequin in the window of The Fire Station is facing the other way now. | {"t":29978254.75,"at":"the-fire-station","k":"night","mv":{"oscar":"pine-house"},"w":"rain"}
