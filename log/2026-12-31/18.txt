@@ -113,3 +113,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:27 | Chuck sat on a bench and told the bench everything. | {"t":29979027.75,"at":"the-observatory","who":["chuck"],"k":"small","mv":{"brenda":"steve-s-bakery","otis":"gary-s-hot-dogs"},"w":"snow"}
 13:28 | Lorraine has a new theory: the mayor is two kids in a coat. | {"t":29979028.0,"at":"suds-laundromat","who":["lorraine"],"k":"small","mv":{"otis":"steve-s-bakery"},"w":"snow"}
 13:28 | Linda has been walking behind Earl for ten minutes and it's too late to say anything. | {"t":29979028.25,"at":"lorraine-s-ice-cream","who":["linda","earl"],"k":"small","mv":{"juniper":"lorraine-s-ice-cream","earl":"lorraine-s-ice-cream"},"w":"snow"}
+13:28 | James got lost inside The Library. It is one room. | {"t":29979028.5,"at":"the-library","who":["james"],"k":"small","mv":{"nurse-kim":"steve-s-bakery","coach-reggie":"steve-s-bakery","james":"the-library"},"w":"snow"}
