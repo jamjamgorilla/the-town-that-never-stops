@@ -168,3 +168,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:41 | It's so quiet at Train Station that you can hear the signs. | {"t":29978501.5,"at":"train-station","k":"night","w":"rain"}
 04:41 | Roxy woke up, checked the fridge, and went back to bed disappointed. | {"t":29978501.75,"who":["roxy"],"k":"night","w":"rain"}
 04:42 | Pickles is asleep with one eye open. The other one is the problem. | {"t":29978502.0,"who":["pickles"],"k":"night","w":"rain"}
+04:42 | Roxy sat on a bench and told the bench everything. | {"t":29978502.25,"at":"suds-laundromat","who":["roxy"],"k":"small","mv":{"roxy":"suds-laundromat"},"w":"rain"}
