@@ -156,3 +156,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:38 | Earl ate one single grape in the dark at 100 percent speed. | {"t":29978498.5,"who":["earl"],"k":"night","w":"rain"}
 04:38 | Priya dreamed they were unstoppable. Woke up sleepy. | {"t":29978498.75,"who":["priya"],"k":"night","w":"rain"}
 04:39 | Somebody mopped the sidewalk in front of The Courthouse and didn't leave a name. | {"t":29978499.0,"at":"the-courthouse","k":"night","w":"rain"}
+04:39 | Beatrix sat up, said "never trust a quiet goose", and went back to sleep. | {"t":29978499.25,"who":["beatrix"],"k":"night","w":"rain"}
