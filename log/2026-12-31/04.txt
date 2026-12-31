@@ -145,3 +145,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:35 | Earl tapped twice on the wall of Hank's Farm. The wall tapped back once. | {"t":29978195.75,"at":"hank-s-farm","who":["earl"],"k":"night","mv":{"earl":"hank-s-farm"},"w":"rain"}
 23:36 | Bucky ate a baked potato in the dark at 100 percent speed. | {"t":29978196.0,"who":["bucky"],"k":"night","w":"rain"}
 23:36 | Officer Dan heard somebody whispering "no" from the kitchen and blamed the kitchen. | {"t":29978196.25,"who":["officer-dan"],"k":"night","w":"rain"}
+23:36 | Linda bought something online called "stand-up comedy for beginners." It's arriving in six weeks. | {"t":29978196.5,"who":["linda"],"k":"night","mv":{"gary":"birch-house"},"w":"rain"}
