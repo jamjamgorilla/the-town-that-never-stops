@@ -212,3 +212,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:52 | Earl swept the path to The Hospital and then walked on the grass. | {"t":29978452.5,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"rain"}
 03:52 | The wind moved a chair outside The Park. It looks better there. | {"t":29978452.75,"at":"the-park","k":"night","w":"rain"}
 03:53 | Gladys woke up, checked the fridge, and went back to bed disappointed. | {"t":29978453.0,"who":["gladys"],"k":"night","w":"rain"}
+03:53 | The clock at Hank's Farm struck thirteen. Everyone let it. | {"t":29978453.25,"at":"hank-s-farm","k":"night","w":"rain"}
