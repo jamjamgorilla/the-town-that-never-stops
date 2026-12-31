@@ -60,3 +60,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:14 | The stars came out over Suds Laundromat. One of them left early. | {"t":29978474.5,"at":"suds-laundromat","k":"night","w":"rain"}
 04:14 | Earl set his watch to the clock at The Observatory, then set the clock to his watch. | {"t":29978474.75,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"rain"}
 04:15 | James rehearsed a phone call to The Observatory. It went badly even in rehearsal. | {"t":29978475.0,"who":["james"],"k":"night","w":"rain"}
+04:15 | Chuck is winning an argument with Rocco in the shower. | {"t":29978475.25,"who":["chuck"],"k":"night","w":"rain"}
