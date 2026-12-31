@@ -177,3 +177,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:43 | Doris is snoring. Linda can hear it from across town. | {"t":29978203.75,"who":["doris"],"k":"night","w":"rain"}
 23:44 | The clock at Hank's Farm struck thirteen. Everyone let it. | {"t":29978204.0,"at":"hank-s-farm","k":"night","w":"rain"}
 23:44 | Dizzy put on one sock, thought about it, and went back to bed like that. | {"t":29978204.25,"who":["dizzy"],"k":"night","w":"rain"}
+23:44 | Small Steve called Wendell about a hot dog with no bun. It couldn't wait. | {"t":29978204.5,"who":["small-steve"],"k":"night","w":"rain"}
