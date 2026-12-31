@@ -36,3 +36,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:08 | Earl counted the windows on The Observatory and got a different number than last night. | {"t":29978228.5,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"rain"}
 00:08 | Marge lost the blanket at some point tonight. The investigation is open. | {"t":29978228.75,"who":["marge"],"k":"night","w":"rain"}
 00:09 | Juniper dreamed that the bank is out of pens. | {"t":29978229.0,"who":["juniper"],"k":"night","w":"rain"}
+00:09 | Bucky dreamed about a second town. It had the same people but better parking. | {"t":29978229.25,"who":["bucky"],"k":"night","w":"rain"}
