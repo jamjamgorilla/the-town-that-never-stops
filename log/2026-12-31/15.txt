@@ -181,3 +181,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 10:44 | Big Steve took a picture of Steve's Bakery. It's mostly thumb. | {"t":29978864.75,"at":"steve-s-bakery","who":["big-steve"],"k":"small","mv":{"theo":"the-hospital","harold":"town-hall"},"w":"fog"}
 10:45 | Bucky found a map, followed it, and ended up at The Bank again. | {"t":29978865.0,"at":"the-bank","who":["bucky"],"k":"small","mv":{"bucky":"the-bank","big-steve":"the-hospital"},"w":"fog"}
 10:45 | Rocco is whispering to a parking meter. | {"t":29978865.25,"at":"mo-s-garage","who":["rocco"],"k":"small","mv":{"priya":"duck-pond","theo":"the-school"},"w":"fog"}
+10:45 | Tobias bought Bucky egg salad. Bucky cried a little. | {"t":29978865.5,"at":"the-park","who":["tobias","bucky"],"k":"small","fx":"heart","mv":{"dizzy":"suds-laundromat","agnes":"hank-s-farm","bucky":"the-park"},"w":"fog"}
