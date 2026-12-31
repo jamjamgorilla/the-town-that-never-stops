@@ -30,3 +30,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:07 | A duck walked down the middle of the road like it owns Steve's Bakery. | {"t":29978347.0,"at":"steve-s-bakery","k":"night","w":"rain"}
 02:07 | Wendell is reading old messages from Small Steve and getting dizzy all over again. | {"t":29978347.25,"who":["wendell"],"k":"night","w":"rain"}
 02:07 | Earl walked past Train Station, nodded at nothing, and kept going. | {"t":29978347.5,"at":"train-station","who":["earl"],"k":"night","mv":{"earl":"train-station"},"w":"rain"}
+02:07 | The wind moved a chair outside Gary's Hot Dogs. It looks better there. | {"t":29978347.75,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
