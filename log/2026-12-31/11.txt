@@ -6,3 +6,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:01 | The statue at Walnut House is facing the other way now. | {"t":29978581.0,"at":"walnut-house","k":"statue","w":"rain"}
 06:01 | Mo asked Gary to describe The Courthouse in one word. Gary used nine. | {"t":29978581.25,"at":"the-courthouse","who":["mo","gary"],"k":"small","mv":{"mo":"the-courthouse","gary":"the-courthouse"},"w":"rain"}
 06:01 | Delphine started a slow clap for Lorraine. It stayed slow. | {"t":29978581.5,"at":"the-park","who":["delphine","lorraine"],"k":"small","mv":{"delphine":"the-park","lorraine":"the-park"},"w":"rain"}
+06:01 | Roxy got stuck in a chair at Town Hall and acted like it was on purpose. | {"t":29978581.75,"at":"town-hall","who":["roxy"],"k":"small","w":"rain"}
