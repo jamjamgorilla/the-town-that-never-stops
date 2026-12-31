@@ -170,3 +170,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:42 | Pickles is asleep with one eye open. The other one is the problem. | {"t":29978502.0,"who":["pickles"],"k":"night","w":"rain"}
 04:42 | Roxy sat on a bench and told the bench everything. | {"t":29978502.25,"at":"suds-laundromat","who":["roxy"],"k":"small","mv":{"roxy":"suds-laundromat"},"w":"rain"}
 04:42 | Gary looked up "can a squirrel hold a grudge" and is reading page nine. | {"t":29978502.5,"who":["gary"],"k":"night","w":"rain"}
+04:42 | Hank ate spaghetti standing up. | {"t":29978502.75,"at":"the-hospital","who":["hank"],"k":"small","w":"rain"}
