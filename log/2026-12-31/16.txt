@@ -118,3 +118,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:29 | Oscar counted the windows at The Bank twice and got two answers. | {"t":29978909.0,"at":"the-bank","who":["oscar"],"k":"small","mv":{"priya":"town-hall","fern":"the-school"},"w":"fog"}
 11:29 | Dizzy and Gary raced to Duck Pond. A pigeon beat both. | {"t":29978909.25,"at":"duck-pond","who":["dizzy","gary"],"k":"small","mv":{"gary":"duck-pond","wendell":"hank-s-farm"},"w":"fog"}
 11:29 | Wendell tipped Lorraine's Ice Cream in buttons. | {"t":29978909.5,"at":"lorraine-s-ice-cream","who":["wendell"],"k":"small","mv":{"small-steve":"lorraine-s-ice-cream","big-steve":"the-bank","wendell":"lorraine-s-ice-cream"},"w":"fog"}
+11:29 | Pickles applauded a stray dog for crossing the road. | {"t":29978909.75,"at":"duck-pond","who":["pickles"],"k":"small","mv":{"doris":"hank-s-farm"},"w":"fog"}
