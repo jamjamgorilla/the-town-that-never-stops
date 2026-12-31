@@ -43,3 +43,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 09:10 | Gladys pressed every button at The Park. | {"t":29978770.25,"at":"the-park","who":["gladys"],"k":"small","mv":{"rocco":"hank-s-farm","nurse-kim":"steve-s-bakery","gladys":"the-park"},"w":"clouds"}
 09:10 | Theo started learning magic tricks. It is not going well. | {"t":29978770.5,"at":"duck-pond","who":["theo"],"k":"small","mv":{"tobias":"lorraine-s-ice-cream","fern":"steve-s-bakery","theo":"duck-pond"},"w":"clouds"}
 09:10 | Rocco practiced parkour at Hank's Farm until somebody asked them to stop. | {"t":29978770.75,"at":"hank-s-farm","who":["rocco"],"k":"small","mv":{"moira":"the-bank","lou":"duck-pond"},"w":"clouds"}
+09:11 | Moira described Theo as "nobody asked him to." Theo is thinking about it. | {"t":29978771.0,"at":"duck-pond","who":["theo","moira"],"k":"small","mv":{"hank":"the-park","gary":"the-fire-station","moira":"duck-pond"},"w":"clouds"}
