@@ -165,3 +165,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:40 | Penny woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29978380.75,"who":["penny"],"k":"night","w":"rain"}
 02:41 | A thud came from the roof of Town Hall, then a pause, then an apology. | {"t":29978381.0,"at":"town-hall","k":"night","w":"rain"}
 02:41 | Walt and Theo had the same dream and will never find out. | {"t":29978381.25,"who":["walt"],"k":"night","w":"rain"}
+02:41 | Earl walked past The Library, nodded at nothing, and kept going. | {"t":29978381.5,"at":"the-library","who":["earl"],"k":"night","mv":{"earl":"the-library"},"w":"rain"}
