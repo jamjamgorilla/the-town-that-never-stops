@@ -161,3 +161,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:39 | A door that isn't there closing came from under Mo's Garage. | {"t":29978379.75,"at":"mo-s-garage","k":"night","w":"rain"}
 02:40 | A paper bag did a full lap around The School. | {"t":29978380.0,"at":"the-school","k":"night","w":"rain"}
 02:40 | Walt and Gladys waved at each other from their windows and will never bring it up. | {"t":29978380.25,"who":["walt"],"k":"night","w":"rain"}
+02:40 | Earl returned a library book through the mail slot at The School. It isn't the library. | {"t":29978380.5,"at":"the-school","who":["earl"],"k":"night","mv":{"earl":"the-school"},"w":"rain"}
