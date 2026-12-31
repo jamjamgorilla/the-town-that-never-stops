@@ -100,3 +100,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:24 | The stars came out over Suds Laundromat. One of them left early. | {"t":29978424.5,"at":"suds-laundromat","k":"night","w":"rain"}
 03:24 | A shopping cart rolled past The Park on its own. | {"t":29978424.75,"at":"the-park","k":"night","w":"rain"}
 03:25 | Earl counted the windows on The Fire Station and got a different number than last night. | {"t":29978425.0,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"rain"}
+03:25 | Agnes fell asleep with the TV on. The TV is watching Agnes now. | {"t":29978425.25,"who":["agnes"],"k":"night","w":"rain"}
