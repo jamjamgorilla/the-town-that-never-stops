@@ -152,3 +152,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:37 | Pickles told Fern a secret. Fern already told Pickles that one. | {"t":29978197.5,"at":"the-park","who":["pickles","fern"],"k":"small","mv":{"pickles":"the-park","fern":"the-park"},"w":"rain"}
 23:37 | Every light near Duck Pond went off for one second. Then they came back. | {"t":29978197.75,"at":"duck-pond","k":"night","w":"rain"}
 23:38 | Rocco dreamed they were nostalgic. Woke up betrayed. | {"t":29978198.0,"who":["rocco"],"k":"night","mv":{"fern":"elm-house"},"w":"rain"}
+23:38 | A car drove up to Train Station slowly, changed its mind, and drove back. | {"t":29978198.25,"at":"train-station","k":"night","w":"rain"}
