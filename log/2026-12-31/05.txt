@@ -170,3 +170,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:42 | Earl shook hands with a goat. It looked official. | {"t":29978262.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 00:42 | The wind moved a chair outside Town Hall. It looks better there. | {"t":29978262.25,"at":"town-hall","k":"night","w":"rain"}
 00:42 | Roxy tried to haggle at Suds Laundromat and somehow paid more. | {"t":29978262.5,"at":"suds-laundromat","who":["roxy"],"k":"small","mv":{"roxy":"suds-laundromat"},"w":"rain"}
+00:42 | Earl opened a door at The Observatory that nobody has seen before. Closed it. | {"t":29978262.75,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"rain"}
