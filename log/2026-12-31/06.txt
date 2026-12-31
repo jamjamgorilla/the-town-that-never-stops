@@ -91,3 +91,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:22 | Fern and Delphine had the same dream and will never find out. | {"t":29978302.25,"who":["fern"],"k":"night","mv":{"claude":"willow-house"},"w":"rain"}
 01:22 | Dizzy tried counting sheep and got a goose. | {"t":29978302.5,"who":["dizzy"],"k":"night","w":"rain"}
 01:22 | Moira called Harold about a bun with no hot dog. It couldn't wait. | {"t":29978302.75,"who":["moira"],"k":"night","w":"rain"}
+01:23 | Earl ate one single grape on a bench and checked the time every ten seconds. | {"t":29978303.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
