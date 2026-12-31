@@ -68,3 +68,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:16 | A leaf blew all the way from The Bank to somewhere better. | {"t":29978296.5,"at":"the-bank","k":"night","w":"rain"}
 01:16 | Dizzy laughed out loud in their sleep. Agnes would like to know why. | {"t":29978296.75,"who":["dizzy"],"k":"night","w":"rain"}
 01:17 | Two turtles had a meeting outside The Library. | {"t":29978297.0,"at":"the-library","k":"night","w":"rain"}
+01:17 | Lou dreamed they were important. Woke up suspicious. | {"t":29978297.25,"who":["lou"],"k":"night","mv":{"wendell":"maple-house"},"w":"rain"}
