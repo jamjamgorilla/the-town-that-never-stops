@@ -105,3 +105,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:25 | Earl flew a kite at The Park. The kite had other plans. | {"t":29979025.75,"at":"the-park","who":["earl"],"k":"small","mv":{"claude":"lorraine-s-ice-cream","doris":"gary-s-hot-dogs","earl":"the-park"},"w":"snow"}
 13:26 | Hank counted the windows at Steve's Bakery twice and got two answers. | {"t":29979026.0,"at":"steve-s-bakery","who":["hank"],"k":"small","mv":{"wendell":"steve-s-bakery","brenda":"steve-s-bakery"},"w":"snow"}
 13:26 | Coach Reggie had a picnic alone at Hank's Farm. A seagull made it two. | {"t":29979026.25,"at":"hank-s-farm","who":["coach-reggie"],"k":"small","mv":{"coach-reggie":"hank-s-farm"},"w":"snow"}
+13:26 | Mrs. Crumb works at Mo's Garage now, because they stood there too long. | {"t":29979026.5,"at":"mo-s-garage","who":["mrs-crumb"],"k":"small","mv":{"oscar":"steve-s-bakery","brenda":"gary-s-hot-dogs","mrs-crumb":"mo-s-garage"},"w":"snow"}
