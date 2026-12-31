@@ -157,3 +157,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:38 | A car drove up to Mo's Garage slowly, changed its mind, and drove back. | {"t":29978438.75,"at":"mo-s-garage","k":"night","w":"rain"}
 03:39 | The front window of Suds Laundromat fogged up from the inside. | {"t":29978439.0,"at":"suds-laundromat","k":"night","w":"rain"}
 03:39 | Two geese had a meeting outside Steve's Bakery. | {"t":29978439.25,"at":"steve-s-bakery","k":"night","w":"rain"}
+03:39 | A chicken and Earl looked at each other for a while. Earl went first. | {"t":29978439.5,"at":"pine-house","who":["earl"],"k":"night","w":"rain"}
