@@ -186,3 +186,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:46 | Bucky laughed at something from last week. | {"t":29979046.0,"at":"steve-s-bakery","who":["bucky"],"k":"small","mv":{"linda":"lorraine-s-ice-cream"},"w":"snow"}
 13:46 | Bucky started learning tap dancing. It is not going well. | {"t":29979046.25,"at":"steve-s-bakery","who":["bucky"],"k":"small","mv":{"juniper":"lorraine-s-ice-cream"},"w":"snow"}
 13:46 | Harold sent a baked potato to Agnes's table at Steve's Bakery. With a note. The note says "eat it." | {"t":29979046.5,"at":"steve-s-bakery","who":["harold","agnes"],"k":"small","mv":{"juniper":"gary-s-hot-dogs","pickles":"steve-s-bakery","harold":"steve-s-bakery","agnes":"steve-s-bakery"},"w":"snow"}
+13:46 | Fern told a raccoon to act natural. | {"t":29979046.75,"at":"gary-s-hot-dogs","who":["fern"],"k":"small","mv":{"gary":"steve-s-bakery","roxy":"lorraine-s-ice-cream"},"w":"snow"}
