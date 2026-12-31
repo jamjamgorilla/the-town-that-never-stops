@@ -190,3 +190,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:47 | Penny rang the little bell at Train Station and ran. | {"t":29979047.0,"at":"train-station","who":["penny"],"k":"small","mv":{"hank":"steve-s-bakery","small-steve":"steve-s-bakery","penny":"train-station"},"w":"snow"}
 13:47 | Stan asked Steve's Bakery for the wifi password and got a life story. | {"t":29979047.25,"at":"steve-s-bakery","who":["stan"],"k":"small","mv":{"tobias":"steve-s-bakery","ferris":"lorraine-s-ice-cream"},"w":"snow"}
 13:47 | Mrs. Crumb put a sign outside Steve's Bakery that just says "soon." | {"t":29979047.5,"at":"steve-s-bakery","who":["mrs-crumb"],"k":"small","mv":{"nurse-kim":"lorraine-s-ice-cream","juniper":"steve-s-bakery"},"w":"snow"}
+13:47 | Marge got lost in The Library, which has one room. | {"t":29979047.75,"at":"the-library","who":["marge"],"k":"small","mv":{"dizzy":"lorraine-s-ice-cream","small-steve":"gary-s-hot-dogs"},"w":"snow"}
