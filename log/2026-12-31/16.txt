@@ -73,3 +73,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:17 | Earl asked a seagull for advice and seems happy with it. | {"t":29978897.75,"at":"the-school","who":["earl"],"k":"small","mv":{"nurse-kim":"suds-laundromat","earl":"the-school"},"w":"fog"}
 11:18 | A turtle followed Brenda all the way to The Bank. | {"t":29978898.0,"at":"the-bank","who":["brenda"],"k":"small","mv":{"nurse-kim":"town-hall","lou":"suds-laundromat"},"w":"fog"}
 11:18 | Linda ate a plain bagel and said it tasted like a Wednesday. | {"t":29978898.25,"at":"steve-s-bakery","who":["linda"],"k":"small","mv":{"doris":"the-courthouse"},"w":"fog"}
+11:18 | Gary gave a long speech about being somebody who sells hot dogs. | {"t":29978898.5,"at":"steve-s-bakery","who":["gary"],"k":"small","mv":{"moira":"the-bank","priya":"the-courthouse"},"w":"fog"}
