@@ -62,3 +62,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:15 | James rehearsed a phone call to The Observatory. It went badly even in rehearsal. | {"t":29978475.0,"who":["james"],"k":"night","w":"rain"}
 04:15 | Chuck is winning an argument with Rocco in the shower. | {"t":29978475.25,"who":["chuck"],"k":"night","w":"rain"}
 04:15 | Rocco stared into Gary's Hot Dogs's window, then realized people were inside. | {"t":29978475.5,"at":"gary-s-hot-dogs","who":["rocco"],"k":"small","mv":{"rocco":"gary-s-hot-dogs"},"w":"rain"}
+04:15 | Rocco tried sleeping on the other side of the bed. It's a different country over there. | {"t":29978475.75,"who":["rocco"],"k":"night","w":"rain"}
