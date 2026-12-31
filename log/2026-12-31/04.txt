@@ -14,3 +14,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:03 | A bus nobody has a schedule for stopped at Lorraine's Ice Cream. No one got off. | {"t":29978163.0,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
 23:03 | The stars came out over Mo's Garage. One of them left early. | {"t":29978163.25,"at":"mo-s-garage","k":"night","w":"rain"}
 23:03 | A goose tried the door at The School. Then the window. Then it knocked. | {"t":29978163.5,"at":"the-school","k":"night","w":"rain"}
+23:03 | Lou woke up, said "The Observatory" very clearly, and has no memory of it. | {"t":29978163.75,"who":["lou"],"k":"night","w":"rain"}
