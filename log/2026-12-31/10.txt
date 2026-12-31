@@ -112,3 +112,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:27 | A leaf blew all the way from Gary's Hot Dogs to somewhere better. | {"t":29978547.5,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
 05:27 | Mrs. Crumb remembered Claude's birthday. It was in the spring. | {"t":29978547.75,"who":["mrs-crumb"],"k":"night","w":"rain"}
 05:28 | Mrs. Crumb took a picture of The Arcade. It's mostly thumb. | {"t":29978548.0,"at":"the-arcade","who":["mrs-crumb"],"k":"small","mv":{"mrs-crumb":"the-arcade"},"w":"rain"}
+05:28 | Beatrix dreamed about a pickle. It dreamed back. | {"t":29978548.25,"who":["beatrix"],"k":"night","w":"rain"}
