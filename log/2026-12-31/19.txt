@@ -63,3 +63,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:15 | Gary fixed a wobbly table at Train Station with a cheese wheel. | {"t":29979075.25,"at":"train-station","who":["gary"],"k":"small","mv":{"fern":"hank-s-farm","gary":"train-station"},"w":"snow"}
 14:15 | Big Steve found a map, followed it, and ended up at The School again. | {"t":29979075.5,"at":"the-school","who":["big-steve"],"k":"small","mv":{"delphine":"the-school","gary":"steve-s-bakery","big-steve":"the-school"},"w":"snow"}
 14:15 | Linda pushed a door that says pull. Then again. | {"t":29979075.75,"at":"the-school","who":["linda"],"k":"small","mv":{"walt":"the-bank","small-steve":"steve-s-bakery"},"w":"snow"}
+14:16 | Agnes did one push-up and told everybody at The Library. | {"t":29979076.0,"at":"the-library","who":["agnes"],"k":"small","mv":{"theo":"lorraine-s-ice-cream","roxy":"the-hospital","agnes":"the-library"},"w":"snow"}
