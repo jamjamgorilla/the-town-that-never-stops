@@ -28,3 +28,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:06 | Walt is grading everybody at Lorraine's Ice Cream. Highest so far: C plus. | {"t":29978586.5,"at":"lorraine-s-ice-cream","who":["walt"],"k":"small","mv":{"walt":"lorraine-s-ice-cream"},"w":"rain"}
 06:06 | Lorraine tried to impress Fern with puppetry. Fern left halfway through. | {"t":29978586.75,"at":"the-park","who":["lorraine","fern"],"k":"small","mv":{"wendell":"maple-house","chuck":"spruce-house","fern":"the-park"},"w":"rain"}
 06:07 | Dizzy is walking backwards so the day lasts longer. | {"t":29978587.0,"at":"the-hospital","who":["dizzy"],"k":"small","w":"rain"}
+06:07 | Nurse Kim asked a goat for advice and seems happy with it. | {"t":29978587.25,"at":"mo-s-garage","who":["nurse-kim"],"k":"small","mv":{"walt":"pine-house"},"w":"rain"}
