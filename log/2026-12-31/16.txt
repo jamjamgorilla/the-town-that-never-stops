@@ -197,3 +197,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:48 | Theo told Dizzy a joke. Dizzy laughed before the ending. | {"t":29978928.75,"at":"suds-laundromat","who":["theo","dizzy"],"k":"small","mv":{"theo":"suds-laundromat","nurse-kim":"lorraine-s-ice-cream","dizzy":"suds-laundromat"},"w":"fog"}
 11:49 | Coach Reggie fixed a wobbly table at Town Hall with egg salad. | {"t":29978929.0,"at":"town-hall","who":["coach-reggie"],"k":"small","mv":{"penny":"steve-s-bakery","wendell":"the-courthouse"},"w":"fog"}
 11:49 | Hank spelled Earl's name wrong on purpose. | {"t":29978929.25,"at":"suds-laundromat","who":["hank","earl"],"k":"small","mv":{"bucky":"gary-s-hot-dogs","pickles":"town-hall","earl":"suds-laundromat"},"w":"fog"}
+11:49 | Bucky is whispering to a parking meter. | {"t":29978929.5,"at":"the-park","who":["bucky"],"k":"small","mv":{"otis":"mo-s-garage","wendell":"the-park","bucky":"the-park"},"w":"fog"}
