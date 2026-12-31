@@ -195,3 +195,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:48 | Beatrix keeps hearing distant accordion music. It's the pipes. It's probably the pipes. | {"t":29978208.25,"who":["beatrix"],"k":"night","w":"rain"}
 23:48 | Oscar has been "about to go to bed" since nine. | {"t":29978208.5,"who":["oscar"],"k":"night","w":"rain"}
 23:48 | Earl returned a library book through the mail slot at Hank's Farm. It isn't the library. | {"t":29978208.75,"at":"hank-s-farm","who":["earl"],"k":"night","mv":{"earl":"hank-s-farm"},"w":"rain"}
+23:49 | Fog rolled in around The Library, stayed a bit, and left without buying anything. | {"t":29978209.0,"at":"the-library","k":"night","w":"rain"}
