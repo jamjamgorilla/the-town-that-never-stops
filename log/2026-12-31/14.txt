@@ -204,3 +204,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 09:50 | Lorraine fell in at Duck Pond and said it was on purpose. | {"t":29978810.5,"at":"duck-pond","who":["lorraine"],"k":"small","mv":{"priya":"gary-s-hot-dogs","moira":"town-hall","lorraine":"duck-pond"},"w":"clouds"}
 09:50 | Earl sat on a bench and told the bench everything. | {"t":29978810.75,"at":"lorraine-s-ice-cream","who":["earl"],"k":"small","mv":{"ferris":"the-school","rocco":"steve-s-bakery"},"w":"clouds"}
 09:51 | Big Steve caught a boot at Duck Pond. It fits. | {"t":29978811.0,"at":"duck-pond","who":["big-steve"],"k":"small","mv":{"claude":"suds-laundromat","mrs-crumb":"gary-s-hot-dogs","big-steve":"duck-pond"},"w":"clouds"}
+09:51 | Officer Dan got lost inside The Arcade. It is one room. | {"t":29978811.25,"at":"the-arcade","who":["officer-dan"],"k":"small","mv":{"doris":"suds-laundromat","chuck":"hank-s-farm","officer-dan":"the-arcade"},"w":"clouds"}
