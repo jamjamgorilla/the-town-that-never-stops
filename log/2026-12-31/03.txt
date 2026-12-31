@@ -221,3 +221,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:58 | Dizzy asked Claude for help. Claude said "I'm wearing a hat." | {"t":29978158.75,"at":"mo-s-garage","who":["claude","dizzy"],"k":"small","mv":{"fern":"elm-house","claude":"mo-s-garage","dizzy":"mo-s-garage"},"w":"rain"}
 22:59 | Mrs. Crumb and Ferris split a mystery sandwich and it got awkward. | {"t":29978159.0,"at":"hank-s-farm","who":["mrs-crumb","ferris"],"k":"small","mv":{"doris":"pine-house","mrs-crumb":"hank-s-farm","ferris":"hank-s-farm"},"w":"rain"}
 22:59 | Doris did a very slow lap around The Library. | {"t":29978159.25,"at":"the-library","who":["doris"],"k":"small","mv":{"oscar":"pine-house","doris":"the-library"},"w":"rain"}
+22:59 | Juniper is on a third plate of something at Gary's Hot Dogs. Nobody knows what it is. | {"t":29978159.5,"at":"gary-s-hot-dogs","who":["juniper"],"k":"small","mv":{"juniper":"gary-s-hot-dogs"},"w":"rain"}
