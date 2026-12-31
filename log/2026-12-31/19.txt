@@ -174,3 +174,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:43 | Stan put a sign outside The Observatory that just says "soon." | {"t":29979103.0,"at":"the-observatory","who":["stan"],"k":"small","mv":{"delphine":"the-school","coach-reggie":"town-hall","stan":"the-observatory"},"w":"snow"}
 14:43 | Claude came to Hank's Farm dressed for a different event. | {"t":29979103.25,"at":"hank-s-farm","who":["claude"],"k":"small","mv":{"lou":"the-school","doris":"duck-pond"},"w":"snow"}
 14:43 | Bucky gave Harold a nickname. Harold hates it. | {"t":29979103.5,"at":"the-observatory","who":["bucky","harold"],"k":"small","mv":{"roxy":"the-courthouse","priya":"gary-s-hot-dogs","bucky":"the-observatory","harold":"the-observatory"},"w":"snow"}
+14:43 | Lorraine said "you too" when nobody had said anything. | {"t":29979103.75,"at":"town-hall","who":["lorraine"],"k":"small","mv":{"lou":"lorraine-s-ice-cream","wendell":"lorraine-s-ice-cream"},"w":"snow"}
