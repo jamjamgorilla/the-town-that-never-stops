@@ -57,3 +57,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:13 | Tobias tried sleeping on the other side of the bed. It's a different country over there. | {"t":29978293.75,"who":["tobias"],"k":"night","w":"rain"}
 01:14 | Walt dreamed that Oscar was a stray dog. Nothing else was different. | {"t":29978294.0,"who":["walt"],"k":"night","w":"rain"}
 01:14 | Earl opened a door at Town Hall that nobody has seen before. Closed it. | {"t":29978294.25,"at":"town-hall","who":["earl"],"k":"night","mv":{"earl":"town-hall"},"w":"rain"}
+01:14 | James is looking out the window at a raccoon. The raccoon is looking in. | {"t":29978294.5,"who":["james"],"k":"night","w":"rain"}
