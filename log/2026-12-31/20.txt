@@ -193,3 +193,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:47 | Doris and Coach Reggie argued about whether a cheese wheel counts as a meal. | {"t":29979167.75,"at":"steve-s-bakery","who":["doris","coach-reggie"],"k":"small","mv":{"priya":"the-park","fern":"the-bank","coach-reggie":"steve-s-bakery"},"w":"clear"}
 15:48 | Doris rang the little bell at The Fire Station and ran. | {"t":29979168.0,"at":"the-fire-station","who":["doris"],"k":"small","mv":{"lou":"the-park","juniper":"town-hall","doris":"the-fire-station"},"w":"clear"}
 15:48 | Mo fixes cars, but not today, apparently. | {"t":29979168.25,"at":"steve-s-bakery","who":["mo"],"k":"small","mv":{"wendell":"the-school","pickles":"the-park","mo":"steve-s-bakery"},"w":"clear"}
+15:48 | Agnes did a cartwheel at The Bank. Most of one. | {"t":29979168.5,"at":"the-bank","who":["agnes"],"k":"small","mv":{"mrs-crumb":"the-fire-station","wendell":"steve-s-bakery"},"w":"clear"}
