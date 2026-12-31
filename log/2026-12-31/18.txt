@@ -179,3 +179,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:44 | Coach Reggie wrote a strongly worded letter to a crow. | {"t":29979044.25,"at":"lorraine-s-ice-cream","who":["coach-reggie"],"k":"small","mv":{"juniper":"gary-s-hot-dogs"},"w":"snow"}
 13:44 | Pickles started a slow clap at Hank's Farm. It never got faster. | {"t":29979044.5,"at":"hank-s-farm","who":["pickles"],"k":"small","mv":{"big-steve":"steve-s-bakery","pickles":"hank-s-farm"},"w":"snow"}
 13:44 | Ferris fixed a wobbly table at Steve's Bakery with egg salad. | {"t":29979044.75,"at":"steve-s-bakery","who":["ferris"],"k":"small","mv":{"otis":"steve-s-bakery","gary":"lorraine-s-ice-cream"},"w":"snow"}
+13:45 | Earl gave a long speech about being somebody who works nights. | {"t":29979045.0,"at":"lorraine-s-ice-cream","who":["earl"],"k":"small","mv":{"gary":"gary-s-hot-dogs","otis":"lorraine-s-ice-cream"},"w":"snow"}
