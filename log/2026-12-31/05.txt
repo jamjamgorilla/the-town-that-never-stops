@@ -119,3 +119,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:29 | Earl took the long way to The Fire Station and is proud of it. | {"t":29978249.25,"at":"the-fire-station","who":["earl"],"k":"small","w":"rain"}
 00:29 | Earl swept the path to The Hospital and then walked on the grass. | {"t":29978249.5,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"rain"}
 00:29 | Small Steve is practicing falconry without the falcon in the dark. The neighbors know. | {"t":29978249.75,"who":["small-steve"],"k":"night","w":"rain"}
+00:30 | A balloon came down behind Mo's Garage. It's from a party nobody remembers. | {"t":29978250.0,"at":"mo-s-garage","k":"night","w":"rain"}
