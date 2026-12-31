@@ -157,3 +157,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:38 | Earl walked past Lorraine's Ice Cream, nodded at nothing, and kept going. | {"t":29978258.75,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"rain"}
 00:39 | Wendell keeps hearing somebody whispering "no." It's the pipes. It's probably the pipes. | {"t":29978259.0,"who":["wendell"],"k":"night","w":"rain"}
 00:39 | Earl set his watch to the clock at The Library, then set the clock to his watch. | {"t":29978259.25,"at":"the-library","who":["earl"],"k":"night","mv":{"earl":"the-library"},"w":"rain"}
+00:39 | Earl paid a stray dog in cash. | {"t":29978259.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
