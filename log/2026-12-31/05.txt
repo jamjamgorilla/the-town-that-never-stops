@@ -106,3 +106,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:26 | Earl is sleepwalking near Gary's Hot Dogs. Very polite about it. | {"t":29978246.0,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"rain"}
 00:26 | Big Steve bought something online called "pottery for beginners." It's arriving in six weeks. | {"t":29978246.25,"who":["big-steve"],"k":"night","w":"rain"}
 00:26 | A honk came from The Hospital. Then nothing. | {"t":29978246.5,"at":"the-hospital","k":"night","w":"rain"}
+00:26 | Earl tapped twice on the wall of Steve's Bakery. The wall tapped back once. | {"t":29978246.75,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"rain"}
