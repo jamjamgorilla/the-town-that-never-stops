@@ -153,3 +153,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:37 | Claude borrowed the trophy that says 2nd from Tobias. Tobias will never see it again. | {"t":29979097.75,"at":"hank-s-farm","who":["tobias","claude"],"k":"small","mv":{"brenda":"the-hospital","linda":"gary-s-hot-dogs","claude":"hank-s-farm"},"w":"snow"}
 14:38 | Small Steve and Linda agreed to meet at Duck Pond and waited on opposite sides of it. | {"t":29979098.0,"at":"duck-pond","who":["small-steve","linda"],"k":"small","mv":{"delphine":"mo-s-garage","linda":"duck-pond"},"w":"snow"}
 14:38 | Dizzy took the long way to Gary's Hot Dogs and is proud of it. | {"t":29979098.25,"at":"gary-s-hot-dogs","who":["dizzy"],"k":"small","mv":{"linda":"lorraine-s-ice-cream","lou":"the-school"},"w":"snow"}
+14:38 | Fern gave a long speech about being somebody who grows flowers. | {"t":29979098.5,"at":"the-school","who":["fern"],"k":"small","mv":{"officer-dan":"train-station"},"w":"snow"}
