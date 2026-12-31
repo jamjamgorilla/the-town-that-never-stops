@@ -37,3 +37,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:08 | The front window of Duck Pond fogged up from the inside. | {"t":29978468.75,"at":"duck-pond","k":"night","w":"rain"}
 04:09 | A stray dog is asleep on the steps of The Hospital. | {"t":29978469.0,"at":"the-hospital","k":"night","w":"rain"}
 04:09 | Earl tapped twice on the wall of Steve's Bakery. The wall tapped back once. | {"t":29978469.25,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"rain"}
+04:09 | Earl said "not yet" to Duck Pond and left. | {"t":29978469.5,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"rain"}
