@@ -187,3 +187,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:46 | Mo is walking backwards so the day lasts longer. | {"t":29979226.25,"at":"the-hospital","who":["mo"],"k":"small","mv":{"dizzy":"the-diner","priya":"the-fire-station","mo":"the-hospital"},"w":"clear"}
 16:46 | Gladys ordered soup at Gary's Hot Dogs and sent it back for being "too loud." | {"t":29979226.5,"at":"gary-s-hot-dogs","who":["gladys"],"k":"small","mv":{"wendell":"the-courthouse","theo":"the-park","gladys":"gary-s-hot-dogs"},"w":"clear"}
 16:46 | Wendell keeps saying "long story short" and then telling all of it. | {"t":29979226.75,"at":"the-courthouse","who":["wendell"],"k":"small","mv":{"claude":"lorraine-s-ice-cream"},"w":"clear"}
+16:47 | Walt did a very slow lap around The Bank. | {"t":29979227.0,"at":"the-bank","who":["walt"],"k":"small","mv":{"james":"suds-laundromat","pickles":"the-bank"},"w":"clear"}
