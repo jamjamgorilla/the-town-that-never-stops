@@ -7,3 +7,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:01 | Priya is telling people that the gym teacher can't swim. | {"t":29978881.25,"at":"town-hall","who":["priya"],"k":"small","mv":{"dizzy":"the-school","penny":"the-fire-station"},"w":"fog"}
 11:01 | Claude spent an hour at Suds Laundromat and bought one screw. | {"t":29978881.5,"at":"suds-laundromat","who":["claude"],"k":"small","mv":{"gary":"suds-laundromat","agnes":"hank-s-farm","claude":"suds-laundromat"},"w":"fog"}
 11:01 | Walt lost a thumb war against themselves. | {"t":29978881.75,"at":"steve-s-bakery","who":["walt"],"k":"small","mv":{"tobias":"steve-s-bakery","bucky":"the-fire-station"},"w":"fog"}
+11:02 | Theo challenged Mo to a walk-off. Neither of them knows what that is. | {"t":29978882.0,"at":"lorraine-s-ice-cream","who":["theo","mo"],"k":"small","mv":{"tobias":"suds-laundromat","hank":"mo-s-garage","mo":"lorraine-s-ice-cream"},"w":"fog"}
