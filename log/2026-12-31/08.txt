@@ -130,3 +130,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:32 | Hank opened the curtains, saw a pigeon, and closed the curtains. | {"t":29978432.0,"who":["hank"],"k":"night","w":"rain"}
 03:32 | Somebody left a chair facing the wall outside The School. | {"t":29978432.25,"at":"the-school","k":"night","w":"rain"}
 03:32 | Agnes turned the pillow over to the cold side. Best moment of the week. | {"t":29978432.5,"who":["agnes"],"k":"night","w":"rain"}
+03:32 | Linda lost the map of a different town somewhere near Duck Pond. | {"t":29978432.75,"at":"duck-pond","who":["linda"],"k":"small","mv":{"linda":"duck-pond"},"w":"rain"}
