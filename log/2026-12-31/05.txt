@@ -19,3 +19,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:04 | Hank is reading old messages from Wendell and getting damp all over again. | {"t":29978224.25,"who":["hank"],"k":"night","w":"rain"}
 00:04 | Earl set his watch to the clock at The Park, then set the clock to his watch. | {"t":29978224.5,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"rain"}
 00:04 | Lou is sleepwalking near The School. Very polite about it. | {"t":29978224.75,"at":"the-school","who":["lou"],"k":"night","mv":{"lou":"the-school"},"w":"rain"}
+00:05 | Somebody left a chair facing the wall outside The Hospital. | {"t":29978225.0,"at":"the-hospital","k":"night","w":"rain"}
