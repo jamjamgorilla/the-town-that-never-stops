@@ -175,3 +175,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:43 | Gladys had a picnic alone at Hank's Farm. A frog made it two. | {"t":29978623.25,"at":"hank-s-farm","who":["gladys"],"k":"small","mv":{"hank":"cedar-house","gladys":"hank-s-farm"},"w":"rain"}
 06:43 | Stan and Mo split a hot dog with no bun and it got awkward. | {"t":29978623.5,"at":"mo-s-garage","who":["stan","mo"],"k":"small","mv":{"fern":"elm-house","stan":"mo-s-garage","mo":"mo-s-garage"},"w":"rain"}
 06:43 | Gladys caught Small Steve talking to a cat about them. | {"t":29978623.75,"at":"the-hospital","who":["small-steve","gladys"],"k":"small","mv":{"lou":"willow-house","small-steve":"the-hospital","gladys":"the-hospital"},"w":"rain"}
+06:44 | Chuck is carrying one shoe. It isn't theirs. | {"t":29978624.0,"at":"the-fire-station","who":["chuck"],"k":"small","mv":{"chuck":"the-fire-station"},"w":"rain"}
