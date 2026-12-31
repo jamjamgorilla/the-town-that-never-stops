@@ -67,3 +67,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:16 | Moira can't sleep and has sorted every sock by how confused it looks. | {"t":29978236.25,"who":["moira"],"k":"night","w":"rain"}
 00:16 | A long, slow creak came from under The Park. | {"t":29978236.5,"at":"the-park","k":"night","w":"rain"}
 00:16 | Fog rolled in around The Library, stayed a bit, and left without buying anything. | {"t":29978236.75,"at":"the-library","k":"night","w":"rain"}
+00:17 | Tobias sat up, said "bees have meetings", and went back to sleep. | {"t":29978237.0,"who":["tobias"],"k":"night","w":"rain"}
