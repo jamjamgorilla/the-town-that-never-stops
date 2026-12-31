@@ -62,3 +62,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","willow
 21:30 | Tobias fell asleep at Hank's Farm and woke up with a raccoon on them. | {"t":29978070.0,"at":"hank-s-farm","who":["tobias"],"k":"small","mv":{"chuck":"the-library","tobias":"hank-s-farm"},"w":"snow"}
 21:30 | Marge bought Lorraine a melted sundae. Lorraine cried a little. | {"t":29978070.5,"at":"the-fire-station","who":["marge","lorraine"],"k":"small","fx":"heart","mv":{"doris":"pine-house","gary":"elm-house","marge":"the-fire-station","lorraine":"the-fire-station"},"w":"snow"}
 21:31 | Penny is grading everybody at The Bank. Highest so far: C plus. | {"t":29978071.0,"at":"the-bank","who":["penny"],"k":"small","mv":{"big-steve":"cedar-house","small-steve":"elm-house"},"w":"snow"}
+21:31 | Wendell pressed every button at Steve's Bakery. | {"t":29978071.5,"at":"steve-s-bakery","who":["wendell"],"k":"small","mv":{"gary":"willow-house"},"w":"snow"}
