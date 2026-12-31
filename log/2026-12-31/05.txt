@@ -194,3 +194,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:48 | Earl left cereal with orange juice on the steps of Train Station with a note that says "for later." | {"t":29978268.0,"at":"train-station","who":["earl"],"k":"night","mv":{"earl":"train-station"},"w":"rain"}
 00:48 | The awning at The School let go of all its water at once. | {"t":29978268.25,"at":"the-school","k":"night","w":"rain"}
 00:48 | Somebody is playing competitive napping music far away. Nobody knows what that means. | {"t":29978268.5,"at":"elm-house","k":"night","w":"rain"}
+00:48 | Juniper and Big Steve agreed on something, then checked if they were sick. | {"t":29978268.75,"at":"train-station","who":["juniper","big-steve"],"k":"small","mv":{"big-steve":"train-station"},"w":"rain"}
