@@ -217,3 +217,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:53 | Beatrix had the same dream again: their own elbow won an argument. | {"t":29978333.75,"who":["beatrix"],"k":"night","w":"rain"}
 01:54 | Fern is looking out the window at a turtle. The turtle is looking in. | {"t":29978334.0,"who":["fern"],"k":"night","w":"rain"}
 01:54 | The phone at Town Hall rang eleven times. On the twelfth, it stopped itself. | {"t":29978334.25,"at":"town-hall","k":"night","w":"rain"}
+01:54 | Big Steve dreamed they were betrayed. Woke up confused. | {"t":29978334.5,"who":["big-steve"],"k":"night","w":"rain"}
