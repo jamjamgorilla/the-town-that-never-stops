@@ -220,3 +220,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:54 | Bucky checked if the door was locked. It was. It still is. Checking again. | {"t":29978514.5,"who":["bucky"],"k":"night","w":"rain"}
 04:54 | The moon came out over The Observatory for exactly one minute. | {"t":29978514.75,"at":"the-observatory","k":"night","w":"rain"}
 04:55 | A possum is on the roof of Duck Pond. It got there somehow. | {"t":29978515.0,"at":"duck-pond","k":"night","w":"rain"}
+04:55 | Pickles and Roxy are both awake and don't know it. | {"t":29978515.25,"who":["pickles"],"k":"night","w":"rain"}
