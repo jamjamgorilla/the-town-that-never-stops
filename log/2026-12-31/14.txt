@@ -49,3 +49,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 09:11 | Agnes asked to speak to whoever is in charge at Train Station. It was them. | {"t":29978771.75,"at":"train-station","who":["agnes"],"k":"small","mv":{"moira":"suds-laundromat","claude":"suds-laundromat","agnes":"train-station"},"w":"clouds"}
 09:12 | Hank took the long way to The Bank and is proud of it. | {"t":29978772.0,"at":"the-bank","who":["hank"],"k":"small","mv":{"tobias":"the-park","penny":"train-station","hank":"the-bank"},"w":"clouds"}
 09:12 | Big Steve did a very slow lap around The Fire Station. | {"t":29978772.25,"at":"the-fire-station","who":["big-steve"],"k":"small","mv":{"hank":"mo-s-garage"},"w":"clouds"}
+09:12 | Moira lost a race against a paper bag. | {"t":29978772.5,"at":"duck-pond","who":["moira"],"k":"small","mv":{"small-steve":"the-fire-station","mrs-crumb":"suds-laundromat","moira":"duck-pond"},"w":"clouds"}
