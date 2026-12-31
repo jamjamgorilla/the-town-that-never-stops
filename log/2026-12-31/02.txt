@@ -89,3 +89,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","willow
 21:43 | Walt spelled James's name wrong on purpose. | {"t":29978083.5,"at":"steve-s-bakery","who":["walt","james"],"k":"small","mv":{"lou":"spruce-house","otis":"steve-s-bakery","walt":"steve-s-bakery","james":"steve-s-bakery"},"w":"snow"}
 21:44 | Rocco laughed at something from last week. | {"t":29978084.0,"at":"lorraine-s-ice-cream","who":["rocco"],"k":"small","mv":{"brenda":"gary-s-hot-dogs","dizzy":"willow-house"},"w":"snow"}
 21:44 | Roxy put a sign outside The Bank that just says "soon." | {"t":29978084.5,"at":"the-bank","who":["roxy"],"k":"small","mv":{"gary":"elm-house","oscar":"hank-s-farm","roxy":"the-bank"},"w":"snow"}
+21:45 | Fern practiced their signature on a napkin and then autographed Gary's Hot Dogs. | {"t":29978085.0,"at":"gary-s-hot-dogs","who":["fern"],"k":"small","mv":{"doris":"walnut-house","mrs-crumb":"willow-house"},"w":"snow"}
