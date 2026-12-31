@@ -136,3 +136,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","suds-laun
 12:33 | Chuck asked a frog for advice and seems happy with it. | {"t":29978973.5,"at":"gary-s-hot-dogs","who":["chuck"],"k":"small","mv":{"theo":"lorraine-s-ice-cream","linda":"steve-s-bakery"},"w":"fog"}
 12:33 | Lou waved at a mannequin at Town Hall and waited for an answer. | {"t":29978973.75,"at":"town-hall","who":["lou"],"k":"small","mv":{"ferris":"steve-s-bakery","lou":"town-hall","fern":"gary-s-hot-dogs"},"w":"fog"}
 12:34 | James asked what's good at Gary's Hot Dogs. Everybody looked at the floor. | {"t":29978974.0,"at":"gary-s-hot-dogs","who":["james"],"k":"small","mv":{"otis":"lorraine-s-ice-cream","mrs-crumb":"gary-s-hot-dogs","nurse-kim":"steve-s-bakery","james":"gary-s-hot-dogs"},"w":"fog"}
+12:34 | Priya is a lawyer, but not today, apparently. | {"t":29978974.25,"at":"town-hall","who":["priya"],"k":"small","mv":{"wendell":"gary-s-hot-dogs","priya":"town-hall"},"w":"fog"}
