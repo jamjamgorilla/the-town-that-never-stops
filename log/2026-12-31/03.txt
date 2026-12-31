@@ -30,3 +30,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:11 | Earl found a note that says "every door is a maybe." It's in their own handwriting. | {"t":29978111.0,"at":"gary-s-hot-dogs","who":["earl"],"k":"small","w":"snow"}
 22:11 | Small Steve tried to pet a crow that turned out to be a hat. | {"t":29978111.25,"at":"the-observatory","who":["small-steve"],"k":"small","mv":{"small-steve":"the-observatory"},"w":"snow"}
 22:11 | Lorraine is still talking about the time one bench was two countries. | {"t":29978111.5,"at":"gary-s-hot-dogs","who":["lorraine"],"k":"small","w":"snow"}
+22:11 | Roxy fell asleep at Hank's Farm and woke up with a frog on them. | {"t":29978111.75,"at":"hank-s-farm","who":["roxy"],"k":"small","mv":{"small-steve":"maple-house","roxy":"hank-s-farm"},"w":"snow"}
