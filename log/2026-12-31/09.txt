@@ -45,3 +45,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:10 | The mannequin in the window of The School is facing the other way now. | {"t":29978470.75,"at":"the-school","k":"night","w":"rain"}
 04:11 | The cooler at The Library turned itself on and is very proud of it. | {"t":29978471.0,"at":"the-library","k":"night","mv":{"theo":"elm-house"},"w":"rain"}
 04:11 | Mrs. Crumb dreamed about ice cream in the rain. It dreamed back. | {"t":29978471.25,"who":["mrs-crumb"],"k":"night","w":"rain"}
+04:11 | Big Steve held a tiny funeral for seven pancakes. | {"t":29978471.5,"at":"the-school","who":["big-steve"],"k":"small","mv":{"big-steve":"the-school"},"w":"rain"}
