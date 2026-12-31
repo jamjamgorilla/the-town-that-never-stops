@@ -15,3 +15,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:03 | A goat followed James all the way to The Courthouse. | {"t":29979063.25,"at":"the-courthouse","who":["james"],"k":"small","mv":{"wendell":"train-station","gary":"gary-s-hot-dogs","james":"the-courthouse"},"w":"snow"}
 14:03 | Moira borrowed a pen from The Bank three years ago and brought it back today. | {"t":29979063.5,"at":"the-bank","who":["moira"],"k":"small","mv":{"small-steve":"suds-laundromat","moira":"the-bank"},"w":"snow"}
 14:03 | Priya tipped Gary's Hot Dogs in buttons. | {"t":29979063.75,"at":"gary-s-hot-dogs","who":["priya"],"k":"small","mv":{"lou":"the-fire-station","walt":"steve-s-bakery","priya":"gary-s-hot-dogs"},"w":"snow"}
+14:04 | Lou keeps saying "long story short" and then telling all of it. | {"t":29979064.0,"at":"the-fire-station","who":["lou"],"k":"small","mv":{"coach-reggie":"the-hospital","pickles":"train-station"},"w":"snow"}
