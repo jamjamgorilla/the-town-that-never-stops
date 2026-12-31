@@ -170,3 +170,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:42 | Somebody mopped the sidewalk in front of The Bank and didn't leave a name. | {"t":29978202.0,"at":"the-bank","k":"night","w":"rain"}
 23:42 | Dizzy fell asleep with the TV on. The TV is watching Dizzy now. | {"t":29978202.25,"who":["dizzy"],"k":"night","w":"rain"}
 23:42 | Oscar is sleepwalking near Train Station. Very polite about it. | {"t":29978202.5,"at":"train-station","who":["oscar"],"k":"night","mv":{"oscar":"train-station"},"w":"rain"}
+23:42 | Fern woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29978202.75,"who":["fern"],"k":"night","w":"rain"}
