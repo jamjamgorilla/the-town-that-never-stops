@@ -206,3 +206,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:51 | Coach Reggie is wearing their shirt backwards. It's been hours. | {"t":29979171.0,"at":"steve-s-bakery","who":["coach-reggie"],"k":"small","mv":{"brenda":"the-fire-station","priya":"train-station"},"w":"clear"}
 15:51 | A stray dog followed Lou all the way to Train Station. | {"t":29979171.25,"at":"train-station","who":["lou"],"k":"small","mv":{"big-steve":"mo-s-garage","lou":"train-station"},"w":"clear"}
 15:51 | Dizzy and James high fived and missed. They are both pretending it was planned. | {"t":29979171.5,"at":"the-fire-station","who":["dizzy","james"],"k":"small","mv":{"priya":"the-hospital","fern":"the-diner","james":"the-fire-station"},"w":"clear"}
+15:51 | Walt practiced their signature on a napkin and then autographed Steve's Bakery. | {"t":29979171.75,"at":"steve-s-bakery","who":["walt"],"k":"small","mv":{"doris":"gary-s-hot-dogs","earl":"pine-house"},"w":"clear"}
