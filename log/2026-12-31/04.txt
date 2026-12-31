@@ -3,3 +3,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:00 | The awning at Hank's Farm let go of all its water at once. | {"t":29978160.25,"at":"hank-s-farm","k":"night","w":"rain"}
 23:00 | Walt found a dollar outside The Courthouse and bragged about it. | {"t":29978160.5,"at":"the-courthouse","who":["walt"],"k":"small","mv":{"walt":"the-courthouse"},"w":"rain"}
 23:00 | Stan is looking out the window at a cat. The cat is looking in. | {"t":29978160.75,"who":["stan"],"k":"night","w":"rain"}
+23:01 | Walt is telling people that the laundromat never closes because it can't. | {"t":29978161.0,"at":"steve-s-bakery","who":["walt"],"k":"small","mv":{"mrs-crumb":"birch-house","walt":"steve-s-bakery"},"w":"rain"}
