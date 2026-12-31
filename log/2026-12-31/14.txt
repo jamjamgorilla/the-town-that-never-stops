@@ -61,3 +61,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 09:14 | Big Steve asked The Fire Station for the wifi password and got a life story. | {"t":29978774.75,"at":"the-fire-station","who":["big-steve"],"k":"small","mv":{"chuck":"town-hall","doris":"hank-s-farm"},"w":"clouds"}
 09:15 | Coach Reggie is allergic to The Hospital now, apparently. | {"t":29978775.0,"at":"the-hospital","who":["coach-reggie"],"k":"small","mv":{"mrs-crumb":"train-station","coach-reggie":"the-hospital"},"w":"clouds"}
 09:15 | Mrs. Crumb asked Steve's Bakery for a menu and read it like a novel. | {"t":29978775.25,"at":"steve-s-bakery","who":["mrs-crumb"],"k":"small","mv":{"linda":"the-school","penny":"hank-s-farm","mrs-crumb":"steve-s-bakery"},"w":"clouds"}
+09:15 | Brenda practiced their signature on a napkin and then autographed Town Hall. | {"t":29978775.5,"at":"town-hall","who":["brenda"],"k":"small","mv":{"juniper":"the-park"},"w":"clouds"}
