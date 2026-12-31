@@ -73,3 +73,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:17 | Claude whispered "rain is free" to the ceiling. The ceiling has heard it before. | {"t":29978237.75,"who":["claude"],"k":"night","w":"rain"}
 00:18 | Earl is at Suds Laundromat. Suds Laundromat is closed. | {"t":29978238.0,"at":"suds-laundromat","who":["earl"],"k":"night","mv":{"earl":"suds-laundromat"},"w":"rain"}
 00:18 | Doris ate leftover cake in the dark at 100 percent speed. | {"t":29978238.25,"who":["doris"],"k":"night","w":"rain"}
+00:18 | The awning at The Park let go of all its water at once. | {"t":29978238.5,"at":"the-park","k":"night","w":"rain"}
