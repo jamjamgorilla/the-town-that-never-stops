@@ -40,3 +40,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","willow
 21:19 | James got a splinter from a handshake. | {"t":29978059.0,"at":"the-school","who":["james"],"k":"small","mv":{"gary":"elm-house","tobias":"the-park"},"w":"snow"}
 21:19 | Pickles saved Moira a seat at The Fire Station. | {"t":29978059.5,"at":"the-fire-station","who":["pickles","moira"],"k":"small","mv":{"rocco":"willow-house","big-steve":"elm-house","pickles":"the-fire-station","moira":"the-fire-station"},"w":"snow"}
 21:20 | Otis got stuck in a chair at Town Hall and acted like it was on purpose. | {"t":29978060.0,"at":"town-hall","who":["otis"],"k":"small","mv":{"lou":"cedar-house","juniper":"lorraine-s-ice-cream"},"w":"snow"}
+21:20 | Hank works at Mo's Garage now, because they stood there too long. | {"t":29978060.5,"at":"mo-s-garage","who":["hank"],"k":"small","mv":{"mrs-crumb":"cedar-house","gary":"the-observatory","hank":"mo-s-garage"},"w":"snow"}
