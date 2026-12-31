@@ -143,3 +143,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:35 | Fern is reading old messages from Theo and getting hungry all over again. | {"t":29978555.25,"who":["fern"],"k":"night","w":"rain"}
 05:35 | Earl said "not yet" to The Library and left. | {"t":29978555.5,"at":"the-library","who":["earl"],"k":"night","mv":{"earl":"the-library"},"w":"rain"}
 05:35 | Fern did one push-up and told everybody at The Arcade. | {"t":29978555.75,"at":"the-arcade","who":["fern"],"k":"small","mv":{"fern":"the-arcade"},"w":"rain"}
+05:36 | Earl is standing very still next to The Observatory. A seagull is copying him. | {"t":29978556.0,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"rain"}
