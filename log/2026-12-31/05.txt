@@ -114,3 +114,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:28 | Officer Dan is reading old messages from Juniper and getting electric all over again. | {"t":29978248.0,"who":["officer-dan"],"k":"night","w":"rain"}
 00:28 | Harold just remembered they left waffles at Train Station. | {"t":29978248.25,"who":["harold"],"k":"night","w":"rain"}
 00:28 | Two seagulls ran past The Observatory. One of them had a sandwich. | {"t":29978248.5,"at":"the-observatory","k":"night","w":"rain"}
+00:28 | A chicken sat outside The School until the light went off, then left like its shift was over. | {"t":29978248.75,"at":"the-school","k":"night","w":"rain"}
