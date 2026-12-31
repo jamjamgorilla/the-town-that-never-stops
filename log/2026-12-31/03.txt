@@ -117,3 +117,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:32 | Mo works at Suds Laundromat now, because they stood there too long. | {"t":29978132.75,"at":"suds-laundromat","who":["mo"],"k":"small","mv":{"mo":"suds-laundromat"},"w":"rain"}
 22:33 | Gary has been walking behind Moira for ten minutes and it's too late to say anything. | {"t":29978133.0,"at":"mo-s-garage","who":["gary","moira"],"k":"small","mv":{"gary":"mo-s-garage","moira":"mo-s-garage"},"w":"rain"}
 22:33 | Wendell caught a boot at Duck Pond. It fits. | {"t":29978133.25,"at":"duck-pond","who":["wendell"],"k":"small","mv":{"delphine":"hazel-house","wendell":"duck-pond"},"w":"rain"}
+22:33 | Linda asked a squirrel for advice and seems happy with it. | {"t":29978133.5,"at":"the-observatory","who":["linda"],"k":"small","mv":{"wendell":"maple-house","linda":"the-observatory"},"w":"rain"}
