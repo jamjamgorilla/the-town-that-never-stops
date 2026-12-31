@@ -46,3 +46,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:11 | Moira told Theo a joke. Theo laughed before the ending. | {"t":29979131.0,"at":"the-diner","who":["moira","theo"],"k":"small","mv":{"gary":"the-park","roxy":"train-station","moira":"the-diner","theo":"the-diner"},"w":"clear"}
 15:11 | Hank gave James a compliment by accident. | {"t":29979131.25,"at":"the-hospital","who":["hank","james"],"k":"small","mv":{"nurse-kim":"lorraine-s-ice-cream","mrs-crumb":"gary-s-hot-dogs","james":"the-hospital"},"w":"clear"}
 15:11 | Harold found a dollar outside Steve's Bakery and bragged about it. | {"t":29979131.5,"at":"steve-s-bakery","who":["harold"],"k":"small","mv":{"linda":"the-school","james":"mo-s-garage"},"w":"clear"}
+15:11 | Harold named the accordion Speed. | {"t":29979131.75,"at":"gary-s-hot-dogs","who":["harold"],"k":"small","mv":{"gary":"gary-s-hot-dogs","beatrix":"mo-s-garage","harold":"gary-s-hot-dogs"},"w":"clear"}
