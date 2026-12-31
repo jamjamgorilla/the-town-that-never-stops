@@ -198,3 +198,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:53 | Lou tried to high five a street sign. | {"t":29978153.0,"at":"the-bank","who":["lou"],"k":"small","mv":{"lou":"the-bank"},"w":"rain"}
 22:53 | Coach Reggie took a picture of The Courthouse. It's mostly thumb. | {"t":29978153.25,"at":"the-courthouse","who":["coach-reggie"],"k":"small","w":"rain"}
 22:53 | Rocco got recognized as "the one who trains pigeons" and signed a napkin. | {"t":29978153.5,"at":"town-hall","who":["rocco"],"k":"small","mv":{"lou":"willow-house","rocco":"town-hall"},"w":"rain"}
+22:53 | Stan found a jar of buttons in a bush near The Arcade and kept it. | {"t":29978153.75,"at":"the-arcade","who":["stan"],"k":"small","mv":{"nurse-kim":"maple-house","stan":"the-arcade"},"w":"rain"}
