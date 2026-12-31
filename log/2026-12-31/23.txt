@@ -220,3 +220,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:54 | Roxy made Penny promise not to tell. Penny told Suds Laundromat. | {"t":29979354.5,"at":"suds-laundromat","who":["roxy","penny"],"k":"small","mv":{"priya":"gary-s-hot-dogs","gary":"steve-s-bakery","penny":"suds-laundromat"},"w":"clear"}
 18:54 | Linda got lost inside The Arcade. It is one room. | {"t":29979354.75,"at":"the-arcade","who":["linda"],"k":"small","mv":{"linda":"the-arcade","delphine":"lorraine-s-ice-cream"},"w":"clear"}
 18:55 | Coach Reggie has decided to only walk in straight lines today. | {"t":29979355.0,"at":"gary-s-hot-dogs","who":["coach-reggie"],"k":"small","mv":{"fern":"gary-s-hot-dogs"},"w":"clear"}
+18:55 | Bucky ate egg salad standing up. | {"t":29979355.25,"at":"the-bank","who":["bucky"],"k":"small","mv":{"harold":"steve-s-bakery"},"w":"clear"}
