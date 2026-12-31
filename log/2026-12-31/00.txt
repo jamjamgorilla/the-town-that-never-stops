@@ -97,3 +97,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","ga
 19:47 | Gary and Penny both think they invented gas station sushi. | {"t":29977967.5,"at":"the-park","who":["gary","penny"],"k":"small","mv":{"gary":"the-park","chuck":"willow-house","penny":"the-park"},"w":"snow"}
 19:48 | Otis tried on glasses that aren't theirs and saw everything. | {"t":29977968.0,"at":"steve-s-bakery","who":["otis"],"k":"small","mv":{"fern":"spruce-house","brenda":"the-arcade"},"w":"snow"}
 19:48 | Hank fixed a wobbly table at The Arcade with a baked potato. | {"t":29977968.5,"at":"the-arcade","who":["hank"],"k":"small","mv":{"dizzy":"gary-s-hot-dogs","penny":"hank-s-farm"},"w":"snow"}
+19:49 | Small Steve looked at Steve's Bakery for a while and felt suspicious. | {"t":29977969.0,"at":"steve-s-bakery","who":["small-steve"],"k":"small","mv":{"penny":"spruce-house","gary":"pine-house"},"w":"snow"}
