@@ -16,3 +16,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:03 | Harold can't sleep and has sorted every sock by how betrayed it looks. | {"t":29978463.5,"who":["harold"],"k":"night","w":"rain"}
 04:03 | Fog rolled in around Train Station, stayed a bit, and left without buying anything. | {"t":29978463.75,"at":"train-station","k":"night","w":"rain"}
 04:04 | Fern is practicing magic tricks in the dark. The neighbors know. | {"t":29978464.0,"who":["fern"],"k":"night","w":"rain"}
+04:04 | Earl returned a library book through the mail slot at Duck Pond. It isn't the library. | {"t":29978464.25,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"rain"}
