@@ -211,3 +211,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:52 | A cat is on the roof of The Park. It got there somehow. | {"t":29978272.25,"at":"the-park","k":"night","w":"rain"}
 00:52 | Brenda just remembered they left chili at Hank's Farm. | {"t":29978272.5,"who":["brenda"],"k":"night","w":"rain"}
 00:52 | The front window of Mo's Garage fogged up from the inside. | {"t":29978272.75,"at":"mo-s-garage","k":"night","w":"rain"}
+00:53 | Lou told Walt a joke. Walt laughed before the ending. | {"t":29978273.0,"at":"the-arcade","who":["lou","walt"],"k":"small","mv":{"lou":"the-arcade","walt":"the-arcade"},"w":"rain"}
