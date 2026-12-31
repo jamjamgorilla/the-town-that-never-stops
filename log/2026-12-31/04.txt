@@ -19,3 +19,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:04 | Distant accordion music came from Gary's Hot Dogs. Then nothing. | {"t":29978164.25,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
 23:04 | The mannequin in the window of Duck Pond is facing the other way now. | {"t":29978164.5,"at":"duck-pond","k":"night","w":"rain"}
 23:04 | Earl set his watch to the clock at The School, then set the clock to his watch. | {"t":29978164.75,"at":"the-school","who":["earl"],"k":"night","mv":{"earl":"the-school"},"w":"rain"}
+23:05 | Big Steve opened the curtains, saw a squirrel, and closed the curtains. | {"t":29978165.0,"who":["big-steve"],"k":"night","w":"rain"}
