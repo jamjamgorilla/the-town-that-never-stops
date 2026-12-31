@@ -128,3 +128,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:31 | Harold is looking out the window at a chicken. The chicken is looking in. | {"t":29978491.5,"who":["harold"],"k":"night","w":"rain"}
 04:31 | A seagull looked at the moon for a long time. | {"t":29978491.75,"at":"pine-house","k":"night","w":"rain"}
 04:32 | Earl returned a library book through the mail slot at Train Station. It isn't the library. | {"t":29978492.0,"at":"train-station","who":["earl"],"k":"night","mv":{"earl":"train-station"},"w":"rain"}
+04:32 | Somebody left a chair facing the wall outside Hank's Farm. | {"t":29978492.25,"at":"hank-s-farm","k":"night","w":"rain"}
