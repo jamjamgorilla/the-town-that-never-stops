@@ -95,3 +95,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:23 | Rocco rehearsed a phone call to Suds Laundromat. It went badly even in rehearsal. | {"t":29978423.25,"who":["rocco"],"k":"night","w":"rain"}
 03:23 | The cooler at The Park turned itself on and is very proud of it. | {"t":29978423.5,"at":"the-park","k":"night","w":"rain"}
 03:23 | Juniper called Otis about a bun with no hot dog. It couldn't wait. | {"t":29978423.75,"who":["juniper"],"k":"night","w":"rain"}
+03:24 | Fern tried counting sheep and got a duck. | {"t":29978424.0,"who":["fern"],"k":"night","w":"rain"}
