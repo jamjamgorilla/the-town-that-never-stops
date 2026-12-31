@@ -129,3 +129,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:35 | Otis started a slow clap at The Hospital. It never got faster. | {"t":29978135.75,"at":"the-hospital","who":["otis"],"k":"small","mv":{"bucky":"hazel-house","gary":"birch-house"},"w":"rain"}
 22:36 | Tobias proposed a toast at Lorraine's Ice Cream, to toast. | {"t":29978136.0,"at":"lorraine-s-ice-cream","who":["tobias"],"k":"small","mv":{"tobias":"lorraine-s-ice-cream"},"w":"rain"}
 22:36 | Priya started a slow clap for Delphine. It stayed slow. | {"t":29978136.25,"at":"lorraine-s-ice-cream","who":["priya","delphine"],"k":"small","mv":{"priya":"lorraine-s-ice-cream","delphine":"lorraine-s-ice-cream"},"w":"rain"}
+22:36 | Agnes gave directions to The Observatory. They were for a different town. | {"t":29978136.5,"at":"the-observatory","who":["agnes"],"k":"small","mv":{"dizzy":"maple-house","agnes":"the-observatory"},"w":"rain"}
