@@ -5,3 +5,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:00 | Claude sneezed so loud that The Diner went quiet. | {"t":29979300.75,"at":"the-diner","who":["claude"],"k":"small","mv":{"penny":"gary-s-hot-dogs","coach-reggie":"the-diner"},"w":"clear"}
 18:01 | Delphine practiced their signature on a napkin and then autographed The Park. | {"t":29979301.0,"at":"the-park","who":["delphine"],"k":"small","w":"clear"}
 18:01 | Doris laughed at something from last week. | {"t":29979301.25,"at":"the-observatory","who":["doris"],"k":"small","mv":{"coach-reggie":"steve-s-bakery","doris":"the-observatory"},"w":"clear"}
+18:01 | James and Juniper did the thing where you both step the same way. Six times. | {"t":29979301.5,"at":"steve-s-bakery","who":["james","juniper"],"k":"small","mv":{"marge":"gary-s-hot-dogs","james":"steve-s-bakery","juniper":"steve-s-bakery"},"w":"clear"}
