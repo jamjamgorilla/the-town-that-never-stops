@@ -37,3 +37,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:08 | Dizzy borrowed ten bucks from Theo and said the word "tomorrow." | {"t":29979128.75,"at":"the-hospital","who":["dizzy","theo"],"k":"small","mv":{"mrs-crumb":"train-station","theo":"the-hospital","dizzy":"the-hospital"},"w":"clear"}
 15:09 | Big Steve is a firefighter, but not today, apparently. | {"t":29979129.0,"at":"the-bank","who":["big-steve"],"k":"small","mv":{"penny":"lorraine-s-ice-cream","roxy":"hank-s-farm"},"w":"clear"}
 15:09 | Marge told a raccoon to act natural. | {"t":29979129.25,"at":"lorraine-s-ice-cream","who":["marge"],"k":"small","mv":{"theo":"lorraine-s-ice-cream","marge":"lorraine-s-ice-cream"},"w":"clear"}
+15:09 | Harold fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29979129.5,"at":"duck-pond","who":["harold"],"k":"small","mv":{"fern":"suds-laundromat","agnes":"the-school","harold":"duck-pond"},"w":"clear"}
