@@ -123,3 +123,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:30 | Beatrix opened an umbrella indoors at Hank's Farm. Everybody left. | {"t":29979150.25,"at":"hank-s-farm","who":["beatrix"],"k":"small","mv":{"nurse-kim":"the-park","fern":"lorraine-s-ice-cream"},"w":"clear"}
 15:30 | Claude did one push-up and told everybody at Train Station. | {"t":29979150.5,"at":"train-station","who":["claude"],"k":"small","mv":{"marge":"the-courthouse","doris":"lorraine-s-ice-cream"},"w":"clear"}
 15:30 | Beatrix is grading everybody at Hank's Farm. Highest so far: C plus. | {"t":29979150.75,"at":"hank-s-farm","who":["beatrix"],"k":"small","mv":{"brenda":"train-station","harold":"town-hall"},"w":"clear"}
+15:31 | Doris yelled "I'm fine" from very far away. | {"t":29979151.0,"at":"lorraine-s-ice-cream","who":["doris"],"k":"small","mv":{"linda":"steve-s-bakery","claude":"the-bank"},"w":"clear"}
