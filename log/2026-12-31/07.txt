@@ -102,3 +102,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:25 | Small Steve dreamed that Earl is actually three people. | {"t":29978365.0,"who":["small-steve"],"k":"night","w":"rain"}
 02:25 | Fern rolled over and is now fully off the bed. | {"t":29978365.25,"who":["fern"],"k":"night","w":"rain"}
 02:25 | The cooler at The School turned itself on and is very proud of it. | {"t":29978365.5,"at":"the-school","k":"night","w":"rain"}
+02:25 | Moira is awake thinking about something they said in 2009. | {"t":29978365.75,"who":["moira"],"k":"night","w":"rain"}
