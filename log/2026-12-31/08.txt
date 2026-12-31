@@ -149,3 +149,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:36 | Small Steve dreamed of winning the lottery and spending it all on leftover cake. | {"t":29978436.75,"who":["small-steve"],"k":"night","w":"rain"}
 03:37 | Earl ate a mystery sandwich on a bench and checked the time every ten seconds. | {"t":29978437.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 03:37 | Priya got up for water and stepped on something. The town heard about it. | {"t":29978437.25,"who":["priya"],"k":"night","w":"rain"}
+03:37 | Bucky dreamed that the geese are organized. | {"t":29978437.5,"who":["bucky"],"k":"night","w":"rain"}
