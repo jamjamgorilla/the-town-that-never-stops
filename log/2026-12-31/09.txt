@@ -47,3 +47,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:11 | Mrs. Crumb dreamed about ice cream in the rain. It dreamed back. | {"t":29978471.25,"who":["mrs-crumb"],"k":"night","w":"rain"}
 04:11 | Big Steve held a tiny funeral for seven pancakes. | {"t":29978471.5,"at":"the-school","who":["big-steve"],"k":"small","mv":{"big-steve":"the-school"},"w":"rain"}
 04:11 | Marge sat up, said "you can't un-toast bread", and went back to sleep. | {"t":29978471.75,"who":["marge"],"k":"night","w":"rain"}
+04:12 | The light at Gary's Hot Dogs flickered twice. Nobody was there to see it. | {"t":29978472.0,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
