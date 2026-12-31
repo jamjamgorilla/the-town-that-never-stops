@@ -80,3 +80,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","ga
 19:39 | Wendell saved Theo a seat at The Park. | {"t":29977959.0,"at":"the-park","who":["wendell","theo"],"k":"small","mv":{"penny":"pine-house","delphine":"the-observatory","theo":"the-park"},"w":"snow"}
 19:39 | Marge and Moira raced to Duck Pond. A duck beat both. | {"t":29977959.5,"at":"duck-pond","who":["marge","moira"],"k":"small","mv":{"linda":"the-library","chuck":"elm-house","moira":"duck-pond"},"w":"snow"}
 19:40 | Officer Dan told a stray dog to act natural. | {"t":29977960.0,"at":"the-bank","who":["officer-dan"],"k":"small","mv":{"coach-reggie":"pine-house","officer-dan":"the-bank"},"w":"snow"}
+19:40 | Otis practiced beatboxing at Steve's Bakery until somebody asked them to stop. | {"t":29977960.5,"at":"steve-s-bakery","who":["otis"],"k":"small","mv":{"mrs-crumb":"pine-house","lou":"maple-house"},"w":"snow"}
