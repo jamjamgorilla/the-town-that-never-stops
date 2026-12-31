@@ -217,3 +217,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:53 | The light at The Fire Station flickered twice. Nobody was there to see it. | {"t":29978573.75,"at":"the-fire-station","k":"night","w":"rain"}
 05:54 | Earl swept the path to The Library and then walked on the grass. | {"t":29978574.0,"at":"the-library","who":["earl"],"k":"night","mv":{"earl":"the-library"},"w":"rain"}
 05:54 | Earl dreamed about Dizzy. In the dream, Dizzy won an argument. | {"t":29978574.25,"who":["earl"],"k":"night","w":"rain"}
+05:54 | Somebody left a chair facing the wall outside The Hospital. | {"t":29978574.5,"at":"the-hospital","k":"night","w":"rain"}
