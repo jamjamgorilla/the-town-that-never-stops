@@ -21,3 +21,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:04 | Tobias told a raccoon to act natural. | {"t":29979004.75,"at":"gary-s-hot-dogs","who":["tobias"],"k":"small","w":"fog"}
 13:05 | Chuck and Rocco are starting a band. Neither one owns an instrument. | {"t":29979005.0,"at":"mo-s-garage","who":["chuck","rocco"],"k":"band","mv":{"chuck":"mo-s-garage","rocco":"mo-s-garage"},"w":"fog"}
 13:05 | Harold wrote a strong letter to a chicken. | {"t":29979005.25,"at":"the-school","who":["harold"],"k":"small","mv":{"theo":"gary-s-hot-dogs","harold":"the-school"},"w":"fog"}
+13:05 | Priya and Linda raced to Gary's Hot Dogs. A frog beat both. | {"t":29979005.5,"at":"gary-s-hot-dogs","who":["priya","linda"],"k":"small","mv":{"agnes":"lorraine-s-ice-cream","harold":"gary-s-hot-dogs","priya":"gary-s-hot-dogs"},"w":"fog"}
