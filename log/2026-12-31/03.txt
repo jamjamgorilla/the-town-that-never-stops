@@ -98,3 +98,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:28 | Gladys bet Coach Reggie five bucks that a pigeon could read. Coach Reggie is five bucks richer. | {"t":29978128.0,"at":"the-school","who":["gladys","coach-reggie"],"k":"small","mv":{"coach-reggie":"the-school"},"w":"rain"}
 22:28 | Stan yelled "I'm fine" from very far away. | {"t":29978128.25,"at":"the-park","who":["stan"],"k":"small","w":"rain"}
 22:28 | Doris told Delphine "we need to talk", then forgot about what. | {"t":29978128.5,"at":"steve-s-bakery","who":["doris","delphine"],"k":"small","mv":{"doris":"steve-s-bakery","delphine":"steve-s-bakery"},"w":"rain"}
+22:28 | Gary applauded a duck for crossing the road. | {"t":29978128.75,"at":"suds-laundromat","who":["gary"],"k":"small","mv":{"gary":"suds-laundromat"},"w":"rain"}
