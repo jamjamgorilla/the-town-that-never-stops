@@ -49,3 +49,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 10:11 | Juniper found a ladder in a bush near Suds Laundromat and kept it. | {"t":29978831.75,"at":"suds-laundromat","who":["juniper"],"k":"small","mv":{"lou":"gary-s-hot-dogs","dizzy":"gary-s-hot-dogs"},"w":"clouds"}
 10:12 | James got stuck in a chair at The Bank and acted like it was on purpose. | {"t":29978832.0,"at":"the-bank","who":["james"],"k":"small","mv":{"chuck":"the-fire-station","hank":"the-bank","james":"the-bank"},"w":"clouds"}
 10:12 | Big Steve started a slow clap for Priya. It stayed slow. | {"t":29978832.25,"at":"train-station","who":["big-steve","priya"],"k":"small","mv":{"linda":"duck-pond","mrs-crumb":"steve-s-bakery","priya":"train-station"},"w":"clouds"}
+10:12 | Nurse Kim lost a race against a paper bag. | {"t":29978832.5,"at":"mo-s-garage","who":["nurse-kim"],"k":"small","mv":{"coach-reggie":"the-fire-station","tobias":"lorraine-s-ice-cream"},"w":"clouds"}
