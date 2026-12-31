@@ -186,3 +186,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:46 | Earl is carrying a ladder away from Gary's Hot Dogs. They arrived without one. | {"t":29978326.0,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"rain"}
 01:46 | Somebody is playing bird calls music far away. Nobody knows what that means. | {"t":29978326.25,"at":"birch-house","k":"night","w":"rain"}
 01:46 | Linda fell asleep with the TV on. The TV is watching Linda now. | {"t":29978326.5,"who":["linda"],"k":"night","w":"rain"}
+01:46 | Earl returned a library book through the mail slot at The Courthouse. It isn't the library. | {"t":29978326.75,"at":"the-courthouse","who":["earl"],"k":"night","mv":{"earl":"the-courthouse"},"w":"rain"}
