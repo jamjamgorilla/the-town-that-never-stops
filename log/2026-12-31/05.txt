@@ -40,3 +40,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:09 | Dizzy set nine alarms and turned off all of them in advance. | {"t":29978229.5,"who":["dizzy"],"k":"night","w":"rain"}
 00:09 | The sign at The Fire Station buzzed, said "PEN", and went dark. | {"t":29978229.75,"at":"the-fire-station","k":"night","w":"rain"}
 00:10 | Brenda is winning an argument with Claude in the shower. | {"t":29978230.0,"who":["brenda"],"k":"night","w":"rain"}
+00:10 | Earl shook hands with a frog. It looked official. | {"t":29978230.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
