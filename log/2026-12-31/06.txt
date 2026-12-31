@@ -191,3 +191,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:47 | Delphine bought something online called "beatboxing for beginners." It's arriving in six weeks. | {"t":29978327.25,"who":["delphine"],"k":"night","w":"rain"}
 01:47 | Roxy just remembered they left a baked potato at The Park. | {"t":29978327.5,"who":["roxy"],"k":"night","w":"rain"}
 01:47 | Earl shook hands with a raccoon. It looked official. | {"t":29978327.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
+01:48 | All the birds on the roof of The Hospital moved over by one. | {"t":29978328.0,"at":"the-hospital","k":"night","w":"rain"}
