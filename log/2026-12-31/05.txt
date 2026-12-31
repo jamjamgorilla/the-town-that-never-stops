@@ -111,3 +111,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:27 | Beatrix got up for water and stepped on something. The town heard about it. | {"t":29978247.25,"who":["beatrix"],"k":"night","w":"rain"}
 00:27 | Theo dreamed they were important. Woke up suspicious. | {"t":29978247.5,"who":["theo"],"k":"night","w":"rain"}
 00:27 | A car drove up to Steve's Bakery slowly, changed its mind, and drove back. | {"t":29978247.75,"at":"steve-s-bakery","k":"night","w":"rain"}
+00:28 | Officer Dan is reading old messages from Juniper and getting electric all over again. | {"t":29978248.0,"who":["officer-dan"],"k":"night","w":"rain"}
