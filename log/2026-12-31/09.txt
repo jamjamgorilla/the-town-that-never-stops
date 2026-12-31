@@ -2,3 +2,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:00 | The phone at The Fire Station rang eleven times. On the twelfth, it stopped itself. | {"t":29978460.0,"at":"the-fire-station","k":"night","w":"rain"}
 04:00 | Moira has been "about to go to bed" since nine. | {"t":29978460.25,"who":["moira"],"k":"night","w":"rain"}
 04:00 | Bucky had the same dream again: a librarian made of fog asked for directions. | {"t":29978460.5,"who":["bucky"],"k":"night","w":"rain"}
+04:00 | Juniper opened the curtains, saw a cat, and closed the curtains. | {"t":29978460.75,"who":["juniper"],"k":"night","w":"rain"}
