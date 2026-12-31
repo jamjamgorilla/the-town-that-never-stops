@@ -25,3 +25,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:05 | Pickles bought something online called "puppetry for beginners." It's arriving in six weeks. | {"t":29978465.75,"who":["pickles"],"k":"night","w":"rain"}
 04:06 | Earl is carrying a ladder away from Lorraine's Ice Cream. They arrived without one. | {"t":29978466.0,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"rain"}
 04:06 | A balloon came down behind The Park. It's from a party nobody remembers. | {"t":29978466.25,"at":"the-park","k":"night","w":"rain"}
+04:06 | Officer Dan rolled over and is now fully off the bed. | {"t":29978466.5,"who":["officer-dan"],"k":"night","w":"rain"}
