@@ -78,3 +78,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:19 | Lou dropped their keys, picked them up, and dropped them again. | {"t":29979319.0,"at":"the-diner","who":["lou"],"k":"small","mv":{"walt":"gary-s-hot-dogs"},"w":"clear"}
 18:19 | Penny came to The Bank dressed for a different event. | {"t":29979319.25,"at":"the-bank","who":["penny"],"k":"small","mv":{"walt":"the-diner","penny":"the-bank"},"w":"clear"}
 18:19 | Theo told Mo a joke. Mo laughed before the ending. | {"t":29979319.5,"at":"gary-s-hot-dogs","who":["theo","mo"],"k":"small","mv":{"wendell":"lorraine-s-ice-cream","mo":"gary-s-hot-dogs"},"w":"clear"}
+18:19 | Theo got a phone call and just listened. For an hour. | {"t":29979319.75,"at":"the-bank","who":["theo"],"k":"small","mv":{"mrs-crumb":"lorraine-s-ice-cream","theo":"the-bank"},"w":"clear"}
