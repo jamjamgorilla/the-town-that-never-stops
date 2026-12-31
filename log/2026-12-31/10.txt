@@ -106,3 +106,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:26 | Juniper dreamed about Rocco. In the dream, Rocco was driving the bus. | {"t":29978546.0,"who":["juniper"],"k":"night","w":"rain"}
 05:26 | It's so quiet at The Fire Station that you can hear the signs. | {"t":29978546.25,"at":"the-fire-station","k":"night","w":"rain"}
 05:26 | Earl returned a library book through the mail slot at The Hospital. It isn't the library. | {"t":29978546.5,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"rain"}
+05:26 | Earl opened a door at The Hospital that nobody has seen before. Closed it. | {"t":29978546.75,"at":"the-hospital","who":["earl"],"k":"night","w":"rain"}
