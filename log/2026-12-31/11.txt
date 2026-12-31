@@ -196,3 +196,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:48 | Wendell made Marge promise not to tell. Marge told Mo's Garage. | {"t":29978628.5,"at":"mo-s-garage","who":["wendell","marge"],"k":"small","mv":{"agnes":"walnut-house","marge":"mo-s-garage"},"w":"rain"}
 06:48 | Gary laughed at something from last week. | {"t":29978628.75,"at":"the-hospital","who":["gary"],"k":"small","mv":{"gary":"the-hospital"},"w":"rain"}
 06:49 | Harold is teaching Priya tap dancing. Priya is already better at it. | {"t":29978629.0,"at":"the-observatory","who":["harold","priya"],"k":"small","mv":{"chuck":"spruce-house","harold":"the-observatory","priya":"the-observatory"},"w":"rain"}
+06:49 | Tobias has been walking behind Delphine for ten minutes and it's too late to say anything. | {"t":29978629.25,"at":"the-observatory","who":["tobias","delphine"],"k":"small","mv":{"lou":"willow-house","tobias":"the-observatory","delphine":"the-observatory"},"w":"rain"}
