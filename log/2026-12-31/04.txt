@@ -189,3 +189,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:46 | Two pigeons had a meeting outside The School. | {"t":29978206.75,"at":"the-school","k":"night","w":"rain"}
 23:47 | A crow got into the trash behind Train Station. It has a system. | {"t":29978207.0,"at":"train-station","k":"night","w":"rain"}
 23:47 | The light at The Library flickered twice. Nobody was there to see it. | {"t":29978207.25,"at":"the-library","k":"night","w":"rain"}
+23:47 | Doris is winning an argument with Small Steve in the shower. | {"t":29978207.5,"who":["doris"],"k":"night","w":"rain"}
