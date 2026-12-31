@@ -122,3 +122,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:30 | Coach Reggie asked Suds Laundromat if they had this in blue. It was a wall. | {"t":29978490.0,"at":"suds-laundromat","who":["coach-reggie"],"k":"small","mv":{"big-steve":"elm-house","coach-reggie":"suds-laundromat"},"w":"rain"}
 04:30 | Rocco woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29978490.25,"who":["rocco"],"k":"night","w":"rain"}
 04:30 | A squirrel got into the trash behind Duck Pond. It has a system. | {"t":29978490.5,"at":"duck-pond","k":"night","w":"rain"}
+04:30 | Wendell woke up at the best part: a polite shark finally won an argument. | {"t":29978490.75,"who":["wendell"],"k":"night","w":"rain"}
