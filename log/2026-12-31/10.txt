@@ -184,3 +184,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:45 | Linda checked if the door was locked. It was. It still is. Checking again. | {"t":29978565.5,"who":["linda"],"k":"night","w":"rain"}
 05:45 | The streetlight by The Arcade went pink for a second, then acted normal. | {"t":29978565.75,"at":"the-arcade","k":"night","w":"rain"}
 05:46 | Priya and Small Steve waved at each other from their windows and will never bring it up. | {"t":29978566.0,"who":["priya"],"k":"night","w":"rain"}
+05:46 | A bus nobody has a schedule for stopped at The Courthouse. No one got off. | {"t":29978566.25,"at":"the-courthouse","k":"night","mv":{"small-steve":"maple-house"},"w":"rain"}
