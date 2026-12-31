@@ -195,3 +195,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:48 | A leaf blew all the way from The School to somewhere better. | {"t":29978328.25,"at":"the-school","k":"night","w":"rain"}
 01:48 | Moira and Mo had the same dream and will never find out. | {"t":29978328.5,"who":["moira"],"k":"night","w":"rain"}
 01:48 | A chicken is on the roof of The School. It got there somehow. | {"t":29978328.75,"at":"the-school","k":"night","w":"rain"}
+01:49 | Doris wrote down a dream. In the morning it'll just say "a plain bagel." | {"t":29978329.0,"who":["doris"],"k":"night","w":"rain"}
