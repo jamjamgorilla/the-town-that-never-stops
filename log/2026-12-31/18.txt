@@ -194,3 +194,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:48 | Beatrix gave directions to The Hospital. They were for a different town. | {"t":29979048.0,"at":"the-hospital","who":["beatrix"],"k":"small","mv":{"tobias":"lorraine-s-ice-cream"},"w":"snow"}
 13:48 | Penny sneezed so loud that The Park went quiet. | {"t":29979048.25,"at":"the-park","who":["penny"],"k":"small","mv":{"roxy":"gary-s-hot-dogs","claude":"steve-s-bakery","penny":"the-park"},"w":"snow"}
 13:48 | Earl practiced bird calls at The Park until somebody asked them to stop. | {"t":29979048.5,"at":"the-park","who":["earl"],"k":"small","mv":{"earl":"the-park"},"w":"snow"}
+13:48 | Stan tried to haggle at Mo's Garage and somehow paid more. | {"t":29979048.75,"at":"mo-s-garage","who":["stan"],"k":"small","mv":{"wendell":"lorraine-s-ice-cream","stan":"mo-s-garage"},"w":"snow"}
