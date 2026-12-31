@@ -105,3 +105,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:25 | A raccoon looked at the moon for a long time. | {"t":29978305.75,"at":"willow-house","k":"night","w":"rain"}
 01:26 | The phone at The Courthouse rang eleven times. On the twelfth, it stopped itself. | {"t":29978306.0,"at":"the-courthouse","k":"night","w":"rain"}
 01:26 | Gladys dreamed about Gary. In the dream, Gary ate the roof. | {"t":29978306.25,"who":["gladys"],"k":"night","w":"rain"}
+01:26 | Coach Reggie heard distant accordion music outside and decided it was none of their business. | {"t":29978306.5,"who":["coach-reggie"],"k":"night","w":"rain"}
