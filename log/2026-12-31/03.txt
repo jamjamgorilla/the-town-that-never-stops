@@ -181,3 +181,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:48 | Hank tipped Steve's Bakery in buttons. | {"t":29978148.75,"at":"steve-s-bakery","who":["hank"],"k":"small","mv":{"priya":"elm-house","doris":"pine-house","hank":"steve-s-bakery"},"w":"rain"}
 22:49 | Priya asked Duck Pond how it was doing. It rippled. | {"t":29978149.0,"at":"duck-pond","who":["priya"],"k":"small","mv":{"priya":"duck-pond"},"w":"rain"}
 22:49 | Officer Dan ate nachos standing up. | {"t":29978149.25,"at":"the-fire-station","who":["officer-dan"],"k":"small","mv":{"brenda":"hazel-house"},"w":"rain"}
+22:49 | Juniper ate a melted sundae and said it tasted like a Wednesday. | {"t":29978149.5,"at":"train-station","who":["juniper"],"k":"small","mv":{"priya":"elm-house"},"w":"rain"}
