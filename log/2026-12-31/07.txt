@@ -67,3 +67,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:16 | Priya dreamed that Chuck was a seagull. Nothing else was different. | {"t":29978356.25,"who":["priya"],"k":"night","w":"rain"}
 02:16 | Linda woke up, checked the fridge, and went back to bed disappointed. | {"t":29978356.5,"who":["linda"],"k":"night","w":"rain"}
 02:16 | Somebody is playing knitting music far away. Nobody knows what that means. | {"t":29978356.75,"at":"spruce-house","k":"night","w":"rain"}
+02:17 | Otis called Coach Reggie about a cheese wheel. It couldn't wait. | {"t":29978357.0,"who":["otis"],"k":"night","w":"rain"}
