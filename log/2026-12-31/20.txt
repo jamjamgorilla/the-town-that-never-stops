@@ -117,3 +117,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:28 | James took a picture of The Fire Station. It's mostly thumb. | {"t":29979148.75,"at":"the-fire-station","who":["james"],"k":"small","mv":{"linda":"suds-laundromat"},"w":"clear"}
 15:29 | Roxy bought Juniper a baked potato. Juniper cried a little. | {"t":29979149.0,"at":"the-park","who":["roxy","juniper"],"k":"small","fx":"heart","mv":{"marge":"mo-s-garage","otis":"the-park","juniper":"the-park"},"w":"clear"}
 15:29 | Mo got lost in The Park, which has one room. | {"t":29979149.25,"at":"the-park","who":["mo"],"k":"small","mv":{"agnes":"the-park","theo":"train-station"},"w":"clear"}
+15:29 | Juniper lost a race against a paper bag. | {"t":29979149.5,"at":"the-fire-station","who":["juniper"],"k":"small","mv":{"james":"gary-s-hot-dogs","coach-reggie":"the-bank","juniper":"the-fire-station"},"w":"clear"}
