@@ -63,3 +63,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 09:15 | Mrs. Crumb asked Steve's Bakery for a menu and read it like a novel. | {"t":29978775.25,"at":"steve-s-bakery","who":["mrs-crumb"],"k":"small","mv":{"linda":"the-school","penny":"hank-s-farm","mrs-crumb":"steve-s-bakery"},"w":"clouds"}
 09:15 | Brenda practiced their signature on a napkin and then autographed Town Hall. | {"t":29978775.5,"at":"town-hall","who":["brenda"],"k":"small","mv":{"juniper":"the-park"},"w":"clouds"}
 09:15 | Moira is teaching Coach Reggie knitting. Coach Reggie is already better at it. | {"t":29978775.75,"at":"duck-pond","who":["moira","coach-reggie"],"k":"small","mv":{"coach-reggie":"duck-pond"},"w":"clouds"}
+09:16 | Harold named the canoe Tiny. | {"t":29978776.0,"at":"the-courthouse","who":["harold"],"k":"small","mv":{"fern":"the-school","theo":"mo-s-garage"},"w":"clouds"}
