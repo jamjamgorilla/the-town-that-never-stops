@@ -81,3 +81,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","willow
 21:39 | Coach Reggie tipped Gary's Hot Dogs in buttons. | {"t":29978079.5,"at":"gary-s-hot-dogs","who":["coach-reggie"],"k":"small","mv":{"coach-reggie":"gary-s-hot-dogs","linda":"hank-s-farm"},"w":"snow"}
 21:40 | Small Steve asked a chicken for advice and seems happy with it. | {"t":29978080.0,"at":"lorraine-s-ice-cream","who":["small-steve"],"k":"small","mv":{"claude":"the-observatory","juniper":"the-arcade"},"w":"snow"}
 21:40 | Ferris made a sandcastle at The Fire Station. There's no sand there. | {"t":29978080.5,"at":"the-fire-station","who":["ferris"],"k":"small","mv":{"penny":"elm-house","oscar":"willow-house","ferris":"the-fire-station"},"w":"snow"}
+21:41 | Agnes started learning knitting. It is not going well. | {"t":29978081.0,"at":"gary-s-hot-dogs","who":["agnes"],"k":"small","mv":{"claude":"the-arcade","wendell":"the-library","agnes":"gary-s-hot-dogs"},"w":"snow"}
