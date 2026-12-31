@@ -66,3 +66,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:16 | A goat is on the roof of Gary's Hot Dogs. It got there somehow. | {"t":29978296.0,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
 01:16 | A shopping cart rolled past The Courthouse on its own. | {"t":29978296.25,"at":"the-courthouse","k":"night","w":"rain"}
 01:16 | A leaf blew all the way from The Bank to somewhere better. | {"t":29978296.5,"at":"the-bank","k":"night","w":"rain"}
+01:16 | Dizzy laughed out loud in their sleep. Agnes would like to know why. | {"t":29978296.75,"who":["dizzy"],"k":"night","w":"rain"}
