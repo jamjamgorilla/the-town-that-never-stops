@@ -107,3 +107,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:26 | Gary is wearing their shirt backwards. It's been hours. | {"t":29979086.25,"at":"the-school","who":["gary"],"k":"small","mv":{"theo":"gary-s-hot-dogs","gary":"the-school"},"w":"snow"}
 14:26 | Moira fell asleep at Hank's Farm and woke up with a crow on them. | {"t":29979086.5,"at":"hank-s-farm","who":["moira"],"k":"small","mv":{"priya":"steve-s-bakery","lou":"hank-s-farm","moira":"hank-s-farm"},"w":"snow"}
 14:26 | Marge is allergic to Train Station now, apparently. | {"t":29979086.75,"at":"train-station","who":["marge"],"k":"small","mv":{"theo":"the-fire-station","doris":"suds-laundromat","marge":"train-station"},"w":"snow"}
+14:27 | Juniper got a splinter from a handshake. | {"t":29979087.0,"at":"the-park","who":["juniper"],"k":"small","mv":{"pickles":"hank-s-farm","hank":"the-school","juniper":"the-park"},"w":"snow"}
