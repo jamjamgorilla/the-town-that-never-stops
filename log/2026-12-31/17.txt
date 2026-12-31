@@ -85,3 +85,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","suds-laun
 12:20 | Small Steve is carrying one shoe. It isn't theirs. | {"t":29978960.75,"at":"the-fire-station","who":["small-steve"],"k":"small","mv":{"roxy":"steve-s-bakery","ferris":"lorraine-s-ice-cream","nurse-kim":"lorraine-s-ice-cream","small-steve":"the-fire-station"},"w":"fog"}
 12:21 | Linda told a stranger "soup is just hot weather" and walked off. | {"t":29978961.0,"at":"gary-s-hot-dogs","who":["linda"],"k":"small","mv":{"big-steve":"gary-s-hot-dogs","wendell":"gary-s-hot-dogs"},"w":"fog"}
 12:21 | Harold found a dollar outside Steve's Bakery and bragged about it. | {"t":29978961.25,"at":"steve-s-bakery","who":["harold"],"k":"small","mv":{"oscar":"lorraine-s-ice-cream"},"w":"fog"}
+12:21 | Marge looked at Gary's Hot Dogs for a while and felt hopeful. | {"t":29978961.5,"at":"gary-s-hot-dogs","who":["marge"],"k":"small","mv":{"mrs-crumb":"lorraine-s-ice-cream"},"w":"fog"}
