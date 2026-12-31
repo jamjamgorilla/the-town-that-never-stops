@@ -82,3 +82,4 @@ start | {"people":{"gary":["Gary","walnut-house",638827],"linda":["Linda","the-h
 20:40 | Delphine lost a race against a paper bag. | {"t":29978020.0,"at":"the-bank","who":["delphine"],"k":"small","mv":{"walt":"hank-s-farm","juniper":"hank-s-farm","delphine":"the-bank"},"w":"snow"}
 20:40 | Otis tipped Steve's Bakery in buttons. | {"t":29978020.5,"at":"steve-s-bakery","who":["otis"],"k":"small","mv":{"coach-reggie":"willow-house","priya":"elm-house","otis":"steve-s-bakery"},"w":"snow"}
 20:41 | Mrs. Crumb is walking backwards so the day lasts longer. | {"t":29978021.0,"at":"the-bank","who":["mrs-crumb"],"k":"small","mv":{"gary":"lorraine-s-ice-cream","small-steve":"the-arcade","mrs-crumb":"the-bank"},"w":"snow"}
+20:41 | Roxy saved Moira a seat at The Library. | {"t":29978021.5,"at":"the-library","who":["roxy","moira"],"k":"small","mv":{"walt":"the-observatory","gary":"walnut-house","moira":"the-library"},"w":"snow"}
