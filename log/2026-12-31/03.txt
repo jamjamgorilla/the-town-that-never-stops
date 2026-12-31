@@ -218,3 +218,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:58 | Mrs. Crumb yelled "I'm fine" from very far away. | {"t":29978158.0,"at":"suds-laundromat","who":["mrs-crumb"],"k":"small","mv":{"priya":"elm-house","mrs-crumb":"suds-laundromat"},"w":"rain"}
 22:58 | Chuck tried on glasses that aren't theirs and saw everything. | {"t":29978158.25,"at":"the-arcade","who":["chuck"],"k":"small","mv":{"theo":"elm-house","chuck":"the-arcade"},"w":"rain"}
 22:58 | Fern bought a whistle at Lorraine's Ice Cream. There was no plan. | {"t":29978158.5,"at":"lorraine-s-ice-cream","who":["fern"],"k":"small","mv":{"fern":"lorraine-s-ice-cream"},"w":"rain"}
+22:58 | Dizzy asked Claude for help. Claude said "I'm wearing a hat." | {"t":29978158.75,"at":"mo-s-garage","who":["claude","dizzy"],"k":"small","mv":{"fern":"elm-house","claude":"mo-s-garage","dizzy":"mo-s-garage"},"w":"rain"}
