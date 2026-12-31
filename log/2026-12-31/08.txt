@@ -223,3 +223,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:55 | Pickles checked if the door was locked. It was. It still is. Checking again. | {"t":29978455.25,"who":["pickles"],"k":"night","w":"rain"}
 03:55 | Penny turned the pillow over to the cold side. Best moment of the week. | {"t":29978455.5,"who":["penny"],"k":"night","w":"rain"}
 03:55 | Lou guessed Claude's age and had to leave Duck Pond. | {"t":29978455.75,"at":"duck-pond","who":["lou","claude"],"k":"small","mv":{"lou":"duck-pond","claude":"duck-pond"},"w":"rain"}
+03:56 | The streetlight by The Bank went pink for a second, then acted normal. | {"t":29978456.0,"at":"the-bank","k":"night","w":"rain"}
