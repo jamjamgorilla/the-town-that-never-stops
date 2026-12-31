@@ -161,3 +161,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:39 | Every light near Hank's Farm went off for one second. Then they came back. | {"t":29978499.75,"at":"hank-s-farm","k":"night","w":"rain"}
 04:40 | Rocco tried sleeping on the other side of the bed. It's a different country over there. | {"t":29978500.0,"who":["rocco"],"k":"night","w":"rain"}
 04:40 | Earl set his watch to the clock at The School, then set the clock to his watch. | {"t":29978500.25,"at":"the-school","who":["earl"],"k":"night","mv":{"earl":"the-school"},"w":"rain"}
+04:40 | Harold just remembered they left soup at Duck Pond. | {"t":29978500.5,"who":["harold"],"k":"night","w":"rain"}
