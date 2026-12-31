@@ -160,3 +160,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:43 | Walt asked to speak to whoever is in charge at The School. It was them. | {"t":29978143.5,"at":"the-school","who":["walt"],"k":"small","mv":{"walt":"the-school"},"w":"rain"}
 22:43 | Oscar asked what's good at Steve's Bakery. Everybody looked at the floor. | {"t":29978143.75,"at":"steve-s-bakery","who":["oscar"],"k":"small","mv":{"oscar":"steve-s-bakery"},"w":"rain"}
 22:44 | Nurse Kim yelled at the rain. It rained harder. | {"t":29978144.0,"at":"duck-pond","who":["nurse-kim"],"k":"small","mv":{"walt":"pine-house","oscar":"pine-house","nurse-kim":"duck-pond"},"w":"rain"}
+22:44 | Rocco asked The Courthouse for the wifi password and got a life story. | {"t":29978144.25,"at":"the-courthouse","who":["rocco"],"k":"small","mv":{"nurse-kim":"maple-house","rocco":"the-courthouse"},"w":"rain"}
