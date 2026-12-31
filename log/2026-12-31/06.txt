@@ -152,3 +152,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:37 | Tobias dreamed that Gladys was a possum. Nothing else was different. | {"t":29978317.5,"who":["tobias"],"k":"night","w":"rain"}
 01:37 | Doris had a nightmare about bagpipes. There was a judge. | {"t":29978317.75,"who":["doris"],"k":"night","w":"rain"}
 01:38 | Oscar is practicing tap dancing in the dark. The neighbors know. | {"t":29978318.0,"who":["oscar"],"k":"night","w":"rain"}
+01:38 | Linda and Nurse Kim waved at each other from their windows and will never bring it up. | {"t":29978318.25,"who":["linda"],"k":"night","w":"rain"}
