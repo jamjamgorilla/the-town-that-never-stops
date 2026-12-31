@@ -15,3 +15,4 @@ start | {"people":{"gary":["Gary","walnut-house",638827],"linda":["Linda","the-h
 20:06 | Marge read a whole sign at The Arcade out loud, slowly. | {"t":29977986.5,"at":"the-arcade","who":["marge"],"k":"small","mv":{"oscar":"hazel-house","chuck":"pine-house","marge":"the-arcade"},"w":"snow"}
 20:07 | Penny yelled "I'm fine" from very far away. | {"t":29977987.0,"at":"the-school","who":["penny"],"k":"small","mv":{"delphine":"the-arcade","juniper":"elm-house","penny":"the-school"},"w":"snow"}
 20:07 | Chuck got into a staring contest with a squirrel. The squirrel won. | {"t":29977987.5,"at":"lorraine-s-ice-cream","who":["chuck"],"k":"small","mv":{"priya":"walnut-house","dizzy":"gary-s-hot-dogs","chuck":"lorraine-s-ice-cream"},"w":"snow"}
+20:08 | Claude told a stranger "never trust a quiet goose" and walked off. | {"t":29977988.0,"at":"gary-s-hot-dogs","who":["claude"],"k":"small","mv":{"bucky":"willow-house","small-steve":"steve-s-bakery"},"w":"snow"}
