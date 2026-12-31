@@ -50,3 +50,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:12 | Theo did a cartwheel at The Diner. Most of one. | {"t":29979132.0,"at":"the-diner","who":["theo"],"k":"small","mv":{"linda":"steve-s-bakery","claude":"mo-s-garage"},"w":"clear"}
 15:12 | Theo said "the moon owes me money" to a full room at The Diner. Silence. | {"t":29979132.25,"at":"the-diner","who":["theo"],"k":"small","mv":{"mrs-crumb":"train-station","nurse-kim":"steve-s-bakery"},"w":"clear"}
 15:12 | Coach Reggie rang the little bell at Train Station and ran. | {"t":29979132.5,"at":"train-station","who":["coach-reggie"],"k":"small","mv":{"lou":"the-hospital","dizzy":"the-fire-station","coach-reggie":"train-station"},"w":"clear"}
+15:12 | Agnes showed Mo a wooden duck. Mo was not ready. | {"t":29979132.75,"at":"the-school","who":["agnes","mo"],"k":"small","mv":{"priya":"the-diner","harold":"town-hall","mo":"the-school"},"w":"clear"}
