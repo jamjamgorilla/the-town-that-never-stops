@@ -75,3 +75,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:18 | Priya tipped Lorraine's Ice Cream in buttons. | {"t":29979138.25,"at":"lorraine-s-ice-cream","who":["priya"],"k":"small","mv":{"hank":"suds-laundromat","big-steve":"hank-s-farm","priya":"lorraine-s-ice-cream"},"w":"clear"}
 15:18 | Lorraine did a very slow lap around Town Hall. | {"t":29979138.5,"at":"town-hall","who":["lorraine"],"k":"small","mv":{"wendell":"gary-s-hot-dogs","nurse-kim":"suds-laundromat","lorraine":"town-hall"},"w":"clear"}
 15:18 | Beatrix is wearing two hats in case one gets tired. | {"t":29979138.75,"at":"steve-s-bakery","who":["beatrix"],"k":"small","mv":{"brenda":"the-park","delphine":"town-hall"},"w":"clear"}
+15:19 | Doris came to The Bank dressed for a different event. | {"t":29979139.0,"at":"the-bank","who":["doris"],"k":"small","mv":{"theo":"duck-pond"},"w":"clear"}
