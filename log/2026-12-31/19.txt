@@ -32,3 +32,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:07 | Walt looked at Duck Pond for a while and felt electric. | {"t":29979067.5,"at":"duck-pond","who":["walt"],"k":"small","mv":{"theo":"the-courthouse","brenda":"the-park"},"w":"snow"}
 14:07 | Penny drew a picture of Officer Dan. Officer Dan asked why there's a tail. | {"t":29979067.75,"at":"the-school","who":["penny","officer-dan"],"k":"small","mv":{"agnes":"gary-s-hot-dogs","penny":"the-school","officer-dan":"the-school"},"w":"snow"}
 14:08 | Earl ate seven pancakes standing up. | {"t":29979068.0,"at":"the-courthouse","who":["earl"],"k":"small","mv":{"penny":"the-bank","bucky":"the-courthouse"},"w":"snow"}
+14:08 | Wendell parked across three spaces. Wendell does not have a car. | {"t":29979068.25,"at":"the-courthouse","who":["wendell"],"k":"small","mv":{"agnes":"the-fire-station","claude":"train-station"},"w":"snow"}
