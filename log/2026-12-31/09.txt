@@ -93,3 +93,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:22 | The clock at The Library struck thirteen. Everyone let it. | {"t":29978482.75,"at":"the-library","k":"night","w":"rain"}
 04:23 | Agnes got up for water and stepped on something. The town heard about it. | {"t":29978483.0,"who":["agnes"],"k":"night","w":"rain"}
 04:23 | The awning at Lorraine's Ice Cream let go of all its water at once. | {"t":29978483.25,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
+04:23 | Somebody left the door at Gary's Hot Dogs open. The crow is inside. | {"t":29978483.5,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
