@@ -70,3 +70,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:17 | Officer Dan is having a dream where a very tall baby runs Town Hall. | {"t":29978477.0,"who":["officer-dan"],"k":"night","w":"rain"}
 04:17 | Harold just remembered they left cold pizza at Town Hall. | {"t":29978477.25,"who":["harold"],"k":"night","w":"rain"}
 04:17 | Juniper texted Stan "you up?" by mistake. Stan was up. | {"t":29978477.5,"who":["juniper"],"k":"night","w":"rain"}
+04:17 | Earl waved up at the roof of Lorraine's Ice Cream. Something waved back. | {"t":29978477.75,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"rain"}
