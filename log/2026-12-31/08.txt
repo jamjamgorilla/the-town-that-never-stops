@@ -102,3 +102,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:25 | Earl counted the windows on The Fire Station and got a different number than last night. | {"t":29978425.0,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"rain"}
 03:25 | Agnes fell asleep with the TV on. The TV is watching Agnes now. | {"t":29978425.25,"who":["agnes"],"k":"night","w":"rain"}
 03:25 | A bus nobody has a schedule for stopped at The Library. No one got off. | {"t":29978425.5,"at":"the-library","k":"night","w":"rain"}
+03:25 | The wind moved a chair outside The School. It looks better there. | {"t":29978425.75,"at":"the-school","k":"night","mv":{"doris":"pine-house"},"w":"rain"}
