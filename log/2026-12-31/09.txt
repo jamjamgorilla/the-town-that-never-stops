@@ -111,3 +111,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:27 | Earl counted the windows on Town Hall and got a different number than last night. | {"t":29978487.25,"at":"town-hall","who":["earl"],"k":"night","mv":{"earl":"town-hall"},"w":"rain"}
 04:27 | Small Steve laughed out loud in their sleep. Claude would like to know why. | {"t":29978487.5,"who":["small-steve"],"k":"night","w":"rain"}
 04:27 | Earl is carrying a ladder away from The Bank. They arrived without one. | {"t":29978487.75,"at":"the-bank","who":["earl"],"k":"night","mv":{"earl":"the-bank"},"w":"rain"}
+04:28 | A leaf blew all the way from The Park to somewhere better. | {"t":29978488.0,"at":"the-park","k":"night","w":"rain"}
