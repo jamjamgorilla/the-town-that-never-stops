@@ -225,3 +225,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:55 | Bucky filled out a form at Train Station about losing a form. | {"t":29979055.75,"at":"train-station","who":["bucky"],"k":"small","mv":{"oscar":"steve-s-bakery","bucky":"train-station"},"w":"snow"}
 13:56 | Delphine tried to pet a squirrel that turned out to be a hat. | {"t":29979056.0,"at":"the-arcade","who":["delphine"],"k":"small","mv":{"big-steve":"steve-s-bakery","agnes":"gary-s-hot-dogs","delphine":"the-arcade"},"w":"snow"}
 13:56 | Gladys held the door at Suds Laundromat for eleven people and is now stuck there. | {"t":29979056.25,"at":"suds-laundromat","who":["gladys"],"k":"small","mv":{"roxy":"gary-s-hot-dogs"},"w":"snow"}
+13:56 | Tobias has a new theory: the gym teacher can't swim. | {"t":29979056.5,"at":"the-library","who":["tobias"],"k":"small","mv":{"nurse-kim":"steve-s-bakery","agnes":"steve-s-bakery","tobias":"the-library"},"w":"snow"}
