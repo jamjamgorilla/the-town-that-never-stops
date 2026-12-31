@@ -30,3 +30,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","ga
 19:14 | Big Steve has decided to only walk in straight lines today. | {"t":29977934.0,"at":"the-library","who":["big-steve"],"k":"small","mv":{"otis":"maple-house","juniper":"elm-house","big-steve":"the-library"},"w":"snow"}
 19:14 | Hank asked a pigeon for advice and seems happy with it. | {"t":29977934.5,"at":"hank-s-farm","who":["hank"],"k":"small","mv":{"dizzy":"the-park","fern":"the-library","hank":"hank-s-farm"},"w":"snow"}
 19:15 | Lou fixed a wobbly table at The Arcade with a hot dog with no bun. | {"t":29977935.0,"at":"the-arcade","who":["lou"],"k":"small","mv":{"penny":"steve-s-bakery","lou":"the-arcade"},"w":"snow"}
+19:15 | Penny feels betrayed and won't say why. | {"t":29977935.5,"at":"steve-s-bakery","who":["penny"],"k":"small","mv":{"oscar":"the-arcade","bucky":"the-arcade"},"w":"snow"}
