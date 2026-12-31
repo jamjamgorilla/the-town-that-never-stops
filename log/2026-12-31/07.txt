@@ -238,3 +238,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:59 | Bucky left the grandfather clock at The Hospital, ran back, and hugged it. | {"t":29978399.0,"at":"the-hospital","who":["bucky"],"k":"small","mv":{"bucky":"the-hospital"},"w":"rain"}
 02:59 | Priya keeps hearing distant accordion music. It's the pipes. It's probably the pipes. | {"t":29978399.25,"who":["priya"],"k":"night","w":"rain"}
 02:59 | The clock at The Library struck thirteen. Everyone let it. | {"t":29978399.5,"at":"the-library","k":"night","w":"rain"}
+02:59 | A duck and Earl looked at each other for a while. Earl went first. | {"t":29978399.75,"at":"pine-house","who":["earl"],"k":"night","w":"rain"}
