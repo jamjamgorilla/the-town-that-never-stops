@@ -99,3 +99,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:28 | Stan yelled "I'm fine" from very far away. | {"t":29978128.25,"at":"the-park","who":["stan"],"k":"small","w":"rain"}
 22:28 | Doris told Delphine "we need to talk", then forgot about what. | {"t":29978128.5,"at":"steve-s-bakery","who":["doris","delphine"],"k":"small","mv":{"doris":"steve-s-bakery","delphine":"steve-s-bakery"},"w":"rain"}
 22:28 | Gary applauded a duck for crossing the road. | {"t":29978128.75,"at":"suds-laundromat","who":["gary"],"k":"small","mv":{"gary":"suds-laundromat"},"w":"rain"}
+22:29 | Agnes and Nurse Kim both think they invented a bun with no hot dog. | {"t":29978129.0,"at":"hank-s-farm","who":["agnes","nurse-kim"],"k":"small","mv":{"bucky":"hazel-house","agnes":"hank-s-farm","nurse-kim":"hank-s-farm"},"w":"rain"}
