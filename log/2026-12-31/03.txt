@@ -19,3 +19,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:08 | Stan asked to speak to whoever is in charge at The School. It was them. | {"t":29978108.25,"at":"the-school","who":["stan"],"k":"small","mv":{"doris":"pine-house","stan":"the-school"},"w":"snow"}
 22:08 | Theo found a dollar outside The School and bragged about it. | {"t":29978108.5,"at":"the-school","who":["theo"],"k":"small","mv":{"theo":"the-school"},"w":"snow"}
 22:08 | Officer Dan set a record at The Library. Nobody was keeping records. | {"t":29978108.75,"at":"the-library","who":["officer-dan"],"k":"small","mv":{"officer-dan":"the-library"},"w":"snow"}
+22:09 | Gladys lost a thumb war against themselves. | {"t":29978109.0,"at":"suds-laundromat","who":["gladys"],"k":"small","mv":{"agnes":"walnut-house"},"w":"snow"}
