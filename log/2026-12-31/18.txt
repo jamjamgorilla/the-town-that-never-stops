@@ -173,3 +173,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:42 | James drew Mo as a pigeon. Mo wants a copy. | {"t":29979042.75,"at":"the-courthouse","who":["james","mo"],"k":"small","fx":"heart","mv":{"penny":"gary-s-hot-dogs","mo":"the-courthouse"},"w":"snow"}
 13:43 | Priya is trying to sell snow. | {"t":29979043.0,"at":"gary-s-hot-dogs","who":["priya"],"k":"small","mv":{"gary":"steve-s-bakery","tobias":"lorraine-s-ice-cream"},"w":"snow"}
 13:43 | Mrs. Crumb lost a race against a paper bag. | {"t":29979043.25,"at":"the-school","who":["mrs-crumb"],"k":"small","mv":{"claude":"lorraine-s-ice-cream","mrs-crumb":"the-school"},"w":"snow"}
+13:43 | Otis borrowed ten bucks from Tobias and said the word "tomorrow." | {"t":29979043.5,"at":"train-station","who":["otis","tobias"],"k":"small","mv":{"mrs-crumb":"steve-s-bakery","tobias":"train-station"},"w":"snow"}
