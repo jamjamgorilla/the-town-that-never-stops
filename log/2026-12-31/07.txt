@@ -22,3 +22,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:05 | Mo parked across three spaces. Mo does not have a car. | {"t":29978345.0,"at":"train-station","who":["mo"],"k":"small","w":"rain"}
 02:05 | Earl said "not yet" to The Park and left. | {"t":29978345.25,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"rain"}
 02:05 | James turned the pillow over to the cold side. Best moment of the week. | {"t":29978345.5,"who":["james"],"k":"night","mv":{"fern":"elm-house"},"w":"rain"}
+02:05 | Earl left egg salad on the steps of Train Station with a note that says "for later." | {"t":29978345.75,"at":"train-station","who":["earl"],"k":"night","mv":{"earl":"train-station"},"w":"rain"}
