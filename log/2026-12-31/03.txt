@@ -111,3 +111,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:31 | Dizzy took the long way to Suds Laundromat and is proud of it. | {"t":29978131.25,"at":"suds-laundromat","who":["dizzy"],"k":"small","mv":{"dizzy":"suds-laundromat"},"w":"rain"}
 22:31 | Stan stared into The Observatory's window, then realized people were inside. | {"t":29978131.5,"at":"the-observatory","who":["stan"],"k":"small","mv":{"walt":"pine-house","stan":"the-observatory"},"w":"rain"}
 22:31 | Mo told Roxy a secret. Roxy already told Mo that one. | {"t":29978131.75,"at":"the-fire-station","who":["mo","roxy"],"k":"small","mv":{"dizzy":"maple-house","delphine":"hazel-house","roxy":"the-fire-station"},"w":"rain"}
+22:32 | Hank counted the windows at The School twice and got two answers. | {"t":29978132.0,"at":"the-school","who":["hank"],"k":"small","mv":{"hank":"the-school"},"w":"rain"}
