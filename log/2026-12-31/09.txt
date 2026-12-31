@@ -146,3 +146,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:36 | Tobias had the same dream again: their own elbow was the mayor. | {"t":29978496.0,"who":["tobias"],"k":"night","w":"rain"}
 04:36 | Chuck is eating cereal with orange juice over the sink so it doesn't count. | {"t":29978496.25,"who":["chuck"],"k":"night","w":"rain"}
 04:36 | Mo tried counting sheep and got a pigeon. | {"t":29978496.5,"who":["mo"],"k":"night","w":"rain"}
+04:36 | Lou borrowed the framed photo of soup from Officer Dan. Officer Dan will never see it again. | {"t":29978496.75,"at":"gary-s-hot-dogs","who":["officer-dan","lou"],"k":"small","mv":{"lou":"gary-s-hot-dogs"},"w":"rain"}
