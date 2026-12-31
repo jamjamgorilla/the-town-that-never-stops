@@ -91,3 +91,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:22 | Priya fell asleep with the TV on. The TV is watching Priya now. | {"t":29978542.25,"who":["priya"],"k":"night","w":"rain"}
 05:22 | James is asleep with one eye open. The other one is the problem. | {"t":29978542.5,"who":["james"],"k":"night","w":"rain"}
 05:22 | The front window of The Bank fogged up from the inside. | {"t":29978542.75,"at":"the-bank","k":"night","w":"rain"}
+05:23 | Priya texted Delphine "you up?" by mistake. Delphine was up. | {"t":29978543.0,"who":["priya"],"k":"night","w":"rain"}
