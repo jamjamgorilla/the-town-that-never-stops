@@ -166,3 +166,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:41 | Earl left waffles on the steps of The Observatory with a note that says "for later." | {"t":29978501.0,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"rain"}
 04:41 | Pickles got into a staring contest with a crow. The crow won. | {"t":29978501.25,"at":"the-fire-station","who":["pickles"],"k":"small","mv":{"pickles":"the-fire-station"},"w":"rain"}
 04:41 | It's so quiet at Train Station that you can hear the signs. | {"t":29978501.5,"at":"train-station","k":"night","w":"rain"}
+04:41 | Roxy woke up, checked the fridge, and went back to bed disappointed. | {"t":29978501.75,"who":["roxy"],"k":"night","w":"rain"}
