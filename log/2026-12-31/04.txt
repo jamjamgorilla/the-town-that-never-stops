@@ -116,3 +116,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:28 | The moon came out over Mo's Garage for exactly one minute. | {"t":29978188.5,"at":"mo-s-garage","k":"night","w":"rain"}
 23:28 | Claude wrote down a dream. In the morning it'll just say "a pickle." | {"t":29978188.75,"who":["claude"],"k":"night","w":"rain"}
 23:29 | Doris dreamed that the bakery uses store-bought bread. | {"t":29978189.0,"who":["doris"],"k":"night","w":"rain"}
+23:29 | Gary dreamed The Hospital was underwater and everybody was fine with it. | {"t":29978189.25,"who":["gary"],"k":"night","w":"rain"}
