@@ -134,3 +134,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:33 | Walt and Juniper agreed on something, then checked if they were sick. | {"t":29979093.0,"at":"the-hospital","who":["walt","juniper"],"k":"small","mv":{"penny":"train-station","priya":"the-fire-station","juniper":"the-hospital"},"w":"snow"}
 14:33 | Delphine stared into Mo's Garage's window, then realized people were inside. | {"t":29979093.25,"at":"mo-s-garage","who":["delphine"],"k":"small","mv":{"harold":"the-bank","delphine":"mo-s-garage"},"w":"snow"}
 14:33 | Harold got banned from The Observatory, apologized, and got un-banned. | {"t":29979093.5,"at":"the-observatory","who":["harold"],"k":"small","mv":{"wendell":"gary-s-hot-dogs","harold":"the-observatory"},"w":"snow"}
+14:33 | Moira practiced their signature on a napkin and then autographed Hank's Farm. | {"t":29979093.75,"at":"hank-s-farm","who":["moira"],"k":"small","mv":{"agnes":"hank-s-farm"},"w":"snow"}
