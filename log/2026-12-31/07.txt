@@ -144,3 +144,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:35 | Earl counted the windows on Train Station and got a different number than last night. | {"t":29978375.5,"at":"train-station","who":["earl"],"k":"night","mv":{"earl":"train-station"},"w":"rain"}
 02:35 | Oscar put on one sock, thought about it, and went back to bed like that. | {"t":29978375.75,"who":["oscar"],"k":"night","w":"rain"}
 02:36 | The light at Hank's Farm flickered twice. Nobody was there to see it. | {"t":29978376.0,"at":"hank-s-farm","k":"night","w":"rain"}
+02:36 | A shopping cart rolled past The School on its own. | {"t":29978376.25,"at":"the-school","k":"night","w":"rain"}
