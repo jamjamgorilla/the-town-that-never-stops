@@ -75,3 +75,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:18 | Priya ate a baked potato and said it tasted like a Wednesday. | {"t":29978478.25,"at":"suds-laundromat","who":["priya"],"k":"small","mv":{"priya":"suds-laundromat"},"w":"rain"}
 04:18 | A paper bag did a full lap around The Observatory. | {"t":29978478.5,"at":"the-observatory","k":"night","mv":{"priya":"elm-house","wendell":"maple-house"},"w":"rain"}
 04:18 | The streetlight by Duck Pond went pink for a second, then acted normal. | {"t":29978478.75,"at":"duck-pond","k":"night","w":"rain"}
+04:19 | The moon came out over The Arcade for exactly one minute. | {"t":29978479.0,"at":"the-arcade","k":"night","w":"rain"}
