@@ -218,3 +218,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 10:54 | Small Steve guessed Beatrix's age and had to leave Hank's Farm. | {"t":29978874.0,"at":"hank-s-farm","who":["small-steve","beatrix"],"k":"small","mv":{"otis":"gary-s-hot-dogs","doris":"train-station","small-steve":"hank-s-farm","beatrix":"hank-s-farm"},"w":"fog"}
 10:54 | Tobias got a splinter from a handshake. | {"t":29978874.25,"at":"the-library","who":["tobias"],"k":"small","mv":{"delphine":"steve-s-bakery","tobias":"the-library"},"w":"fog"}
 10:54 | Linda keeps saying "long story short" and then telling all of it. | {"t":29978874.5,"at":"the-school","who":["linda"],"k":"small","mv":{"moira":"the-courthouse","penny":"the-school"},"w":"fog"}
+10:54 | Earl flew a kite at Hank's Farm. The kite had other plans. | {"t":29978874.75,"at":"hank-s-farm","who":["earl"],"k":"small","mv":{"chuck":"the-bank","juniper":"the-hospital","earl":"hank-s-farm"},"w":"fog"}
