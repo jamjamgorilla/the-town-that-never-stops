@@ -59,3 +59,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","ga
 19:28 | Wendell is wearing two hats in case one gets tired. | {"t":29977948.5,"at":"hank-s-farm","who":["wendell"],"k":"small","mv":{"chuck":"spruce-house","wendell":"hank-s-farm"},"w":"snow"}
 19:29 | Rocco asked The Library for a refund on a good time. | {"t":29977949.0,"at":"the-library","who":["rocco"],"k":"small","mv":{"theo":"hazel-house","brenda":"the-arcade","rocco":"the-library"},"w":"snow"}
 19:29 | Gladys gave directions to Steve's Bakery. They were for a different town. | {"t":29977949.5,"at":"steve-s-bakery","who":["gladys"],"k":"small","mv":{"linda":"walnut-house","fern":"hank-s-farm"},"w":"snow"}
+19:30 | Claude yelled "I'm fine" from very far away. | {"t":29977950.0,"at":"steve-s-bakery","who":["claude"],"k":"small","mv":{"chuck":"elm-house","juniper":"birch-house"},"w":"snow"}
