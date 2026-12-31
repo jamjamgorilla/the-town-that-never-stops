@@ -212,3 +212,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 10:52 | Rocco tried to high five a street sign. | {"t":29978872.5,"at":"duck-pond","who":["rocco"],"k":"small","mv":{"roxy":"gary-s-hot-dogs","delphine":"duck-pond","rocco":"duck-pond"},"w":"fog"}
 10:52 | Pickles sneezed so loud that The Library went quiet. | {"t":29978872.75,"at":"the-library","who":["pickles"],"k":"small","mv":{"doris":"hank-s-farm","walt":"the-hospital","pickles":"the-library"},"w":"fog"}
 10:53 | Earl dropped their keys, picked them up, and dropped them again. | {"t":29978873.0,"at":"the-park","who":["earl"],"k":"small","mv":{"agnes":"train-station","delphine":"the-park"},"w":"fog"}
+10:53 | Stan tried to pay at The Hospital with a really good story. | {"t":29978873.25,"at":"the-hospital","who":["stan"],"k":"small","mv":{"roxy":"duck-pond","doris":"gary-s-hot-dogs"},"w":"fog"}
