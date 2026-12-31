@@ -59,3 +59,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:14 | The front window of Town Hall fogged up from the inside. | {"t":29978414.25,"at":"town-hall","k":"night","w":"rain"}
 03:14 | Roxy wrote down a dream. In the morning it'll just say "a melted sundae." | {"t":29978414.5,"who":["roxy"],"k":"night","w":"rain"}
 03:14 | Hank can't sleep and has sorted every sock by how confused it looks. | {"t":29978414.75,"who":["hank"],"k":"night","w":"rain"}
+03:15 | Beatrix dreamed that their own elbow taught them to fly, badly. | {"t":29978415.0,"who":["beatrix"],"k":"night","w":"rain"}
