@@ -36,3 +36,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:08 | Otis lost the blanket at some point tonight. The investigation is open. | {"t":29978408.5,"who":["otis"],"k":"night","w":"rain"}
 03:08 | Priya just remembered they left a plain bagel at Train Station. | {"t":29978408.75,"who":["priya"],"k":"night","w":"rain"}
 03:09 | Walt had the same dream again: a polite shark won an argument. | {"t":29978409.0,"who":["walt"],"k":"night","w":"rain"}
+03:09 | Somebody is playing karate music far away. Nobody knows what that means. | {"t":29978409.25,"at":"spruce-house","k":"night","w":"rain"}
