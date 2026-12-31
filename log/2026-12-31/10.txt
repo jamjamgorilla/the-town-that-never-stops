@@ -101,3 +101,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:24 | The moon came out over The Observatory for exactly one minute. | {"t":29978544.75,"at":"the-observatory","k":"night","w":"rain"}
 05:25 | Two possums had a meeting outside Hank's Farm. | {"t":29978545.0,"at":"hank-s-farm","k":"night","w":"rain"}
 05:25 | Theo and Pickles had the same dream and will never find out. | {"t":29978545.25,"who":["theo"],"k":"night","w":"rain"}
+05:25 | Oscar started one chapter four chapters ago. | {"t":29978545.5,"who":["oscar"],"k":"night","w":"rain"}
