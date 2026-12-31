@@ -211,3 +211,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:52 | Otis said "bees have meetings" to a full room at The Courthouse. Silence. | {"t":29978632.25,"at":"the-courthouse","who":["otis"],"k":"small","mv":{"big-steve":"elm-house"},"w":"rain"}
 06:52 | Pickles feels suspicious and won't say why. | {"t":29978632.5,"at":"hank-s-farm","who":["pickles"],"k":"small","mv":{"claude":"willow-house","wendell":"maple-house"},"w":"rain"}
 06:52 | Big Steve counted the windows at Duck Pond twice and got two answers. | {"t":29978632.75,"at":"duck-pond","who":["big-steve"],"k":"small","mv":{"linda":"cedar-house","big-steve":"duck-pond"},"w":"rain"}
+06:53 | Fern tried on glasses that aren't theirs and saw everything. | {"t":29978633.0,"at":"suds-laundromat","who":["fern"],"k":"small","mv":{"fern":"suds-laundromat"},"w":"rain"}
