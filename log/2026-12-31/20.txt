@@ -78,3 +78,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:19 | Doris came to The Bank dressed for a different event. | {"t":29979139.0,"at":"the-bank","who":["doris"],"k":"small","mv":{"theo":"duck-pond"},"w":"clear"}
 15:19 | Lou saved Brenda a seat at The Bank. | {"t":29979139.25,"at":"the-bank","who":["lou","brenda"],"k":"small","mv":{"beatrix":"hank-s-farm","fern":"the-courthouse","brenda":"the-bank"},"w":"clear"}
 15:19 | Hank tried to haggle at Suds Laundromat and somehow paid more. | {"t":29979139.5,"at":"suds-laundromat","who":["hank"],"k":"small","mv":{"coach-reggie":"hank-s-farm","fern":"the-diner"},"w":"clear"}
+15:19 | Big Steve pressed every button at Hank's Farm. | {"t":29979139.75,"at":"hank-s-farm","who":["big-steve"],"k":"small","mv":{"dizzy":"the-diner"},"w":"clear"}
