@@ -34,3 +34,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:08 | Somebody is playing juggling music far away. Nobody knows what that means. | {"t":29978468.0,"at":"cedar-house","k":"night","w":"rain"}
 04:08 | Priya woke up at the best part: a horse in a suit finally had their face. | {"t":29978468.25,"who":["priya"],"k":"night","w":"rain"}
 04:08 | Moira is asleep with one eye open. The other one is the problem. | {"t":29978468.5,"who":["moira"],"k":"night","mv":{"doris":"pine-house"},"w":"rain"}
+04:08 | The front window of Duck Pond fogged up from the inside. | {"t":29978468.75,"at":"duck-pond","k":"night","w":"rain"}
