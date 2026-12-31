@@ -227,3 +227,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:56 | Claude left the pogo stick at Duck Pond, ran back, and hugged it. | {"t":29979236.25,"at":"duck-pond","who":["claude"],"k":"small","mv":{"penny":"mo-s-garage","gary":"the-hospital","claude":"duck-pond"},"w":"clear"}
 16:56 | Marge held the door at Hank's Farm for eleven people and is now stuck there. | {"t":29979236.5,"at":"hank-s-farm","who":["marge"],"k":"small","mv":{"dizzy":"the-hospital"},"w":"clear"}
 16:56 | Lou started a slow clap for Mrs. Crumb. It stayed slow. | {"t":29979236.75,"at":"mo-s-garage","who":["lou","mrs-crumb"],"k":"small","mv":{"roxy":"gary-s-hot-dogs","dizzy":"the-fire-station","mrs-crumb":"mo-s-garage"},"w":"clear"}
+16:57 | Stan brought a cowboy hat to Hank's Farm and won't explain. | {"t":29979237.0,"at":"hank-s-farm","who":["stan"],"k":"small","mv":{"marge":"the-diner","hank":"the-park","stan":"hank-s-farm"},"w":"clear"}
