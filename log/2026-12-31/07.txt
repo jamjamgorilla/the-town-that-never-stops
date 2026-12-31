@@ -133,3 +133,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:32 | Fog rolled in around Mo's Garage, stayed a bit, and left without buying anything. | {"t":29978372.75,"at":"mo-s-garage","k":"night","w":"rain"}
 02:33 | Mo heard marbles outside and decided it was none of their business. | {"t":29978373.0,"who":["mo"],"k":"night","w":"rain"}
 02:33 | The clock at Mo's Garage struck thirteen. Everyone let it. | {"t":29978373.25,"at":"mo-s-garage","k":"night","w":"rain"}
+02:33 | Oscar just remembered they left a baked potato at The Arcade. | {"t":29978373.5,"who":["oscar"],"k":"night","w":"rain"}
