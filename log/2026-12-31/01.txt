@@ -52,3 +52,4 @@ start | {"people":{"gary":["Gary","walnut-house",638827],"linda":["Linda","the-h
 20:25 | James drew Lou as a raccoon. Lou wants a copy. | {"t":29978005.0,"at":"the-school","who":["james","lou"],"k":"small","fx":"heart","mv":{"chuck":"cedar-house","juniper":"pine-house","lou":"the-school"},"w":"snow"}
 20:25 | Doris gave Mo a compliment by accident. | {"t":29978005.5,"at":"lorraine-s-ice-cream","who":["doris","mo"],"k":"small","mv":{"lou":"gary-s-hot-dogs","linda":"cedar-house","mo":"lorraine-s-ice-cream"},"w":"snow"}
 20:26 | Stan fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29978006.0,"at":"duck-pond","who":["stan"],"k":"small","mv":{"chuck":"gary-s-hot-dogs","big-steve":"the-park","stan":"duck-pond"},"w":"snow"}
+20:26 | Claude got lost inside The Arcade. It is one room. | {"t":29978006.5,"at":"the-arcade","who":["claude"],"k":"small","mv":{"big-steve":"hank-s-farm","claude":"the-arcade"},"w":"snow"}
