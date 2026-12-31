@@ -203,3 +203,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:50 | A very small bell came from under Steve's Bakery. | {"t":29978510.25,"at":"steve-s-bakery","k":"night","w":"rain"}
 04:50 | Quiet. Even the chickens are asleep. | {"t":29978510.5,"at":"maple-house","k":"night","w":"rain"}
 04:50 | Wendell got up for water and stepped on something. The town heard about it. | {"t":29978510.75,"who":["wendell"],"k":"night","w":"rain"}
+04:51 | The light at Hank's Farm flickered twice. Nobody was there to see it. | {"t":29978511.0,"at":"hank-s-farm","k":"night","w":"rain"}
