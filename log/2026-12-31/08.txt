@@ -199,3 +199,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:49 | The mannequin in the window of The Park is facing the other way now. | {"t":29978449.25,"at":"the-park","k":"night","w":"rain"}
 03:49 | The sign at The Bank buzzed, said "PEN", and went dark. | {"t":29978449.5,"at":"the-bank","k":"night","w":"rain"}
 03:49 | The light at The Hospital flickered twice. Nobody was there to see it. | {"t":29978449.75,"at":"the-hospital","k":"night","w":"rain"}
+03:50 | A goat sat outside The Bank until the light went off, then left like its shift was over. | {"t":29978450.0,"at":"the-bank","k":"night","w":"rain"}
