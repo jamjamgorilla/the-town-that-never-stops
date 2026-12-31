@@ -196,3 +196,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:48 | Hank lost the blanket at some point tonight. The investigation is open. | {"t":29978448.5,"who":["hank"],"k":"night","w":"rain"}
 03:48 | A bus nobody has a schedule for stopped at The Bank. No one got off. | {"t":29978448.75,"at":"the-bank","k":"night","w":"rain"}
 03:49 | The moon came out over The Fire Station for exactly one minute. | {"t":29978449.0,"at":"the-fire-station","k":"night","w":"rain"}
+03:49 | The mannequin in the window of The Park is facing the other way now. | {"t":29978449.25,"at":"the-park","k":"night","w":"rain"}
