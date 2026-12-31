@@ -89,3 +89,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:21 | Rocco laughed at something from last week. | {"t":29978601.75,"at":"the-library","who":["rocco"],"k":"small","mv":{"linda":"cedar-house","rocco":"the-library"},"w":"rain"}
 06:22 | Mo said "the moon owes me money" to a full room at The Library. Silence. | {"t":29978602.0,"at":"the-library","who":["mo"],"k":"small","mv":{"rocco":"hazel-house"},"w":"rain"}
 06:22 | Theo bought Delphine fried rice. Delphine cried a little. | {"t":29978602.25,"at":"gary-s-hot-dogs","who":["theo","delphine"],"k":"small","fx":"heart","mv":{"wendell":"maple-house","delphine":"gary-s-hot-dogs"},"w":"rain"}
+06:22 | Delphine did a cartwheel at Gary's Hot Dogs. Most of one. | {"t":29978602.5,"at":"gary-s-hot-dogs","who":["delphine"],"k":"small","w":"rain"}
