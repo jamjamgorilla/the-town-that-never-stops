@@ -221,3 +221,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:54 | Bucky guessed Nurse Kim's age and had to leave Gary's Hot Dogs. | {"t":29979174.75,"at":"gary-s-hot-dogs","who":["bucky","nurse-kim"],"k":"small","mv":{"lou":"the-school","wendell":"the-courthouse","nurse-kim":"gary-s-hot-dogs"},"w":"clear"}
 15:55 | Linda got a splinter from a handshake. | {"t":29979175.0,"at":"the-school","who":["linda"],"k":"small","mv":{"penny":"the-school"},"w":"clear"}
 15:55 | Hank beat Gladys at rock paper scissors, nine to nothing. | {"t":29979175.25,"at":"the-diner","who":["hank","gladys"],"k":"small","mv":{"lou":"mo-s-garage","beatrix":"hank-s-farm","gladys":"the-diner"},"w":"clear"}
+15:55 | Bucky left the traffic cone at Gary's Hot Dogs, ran back, and hugged it. | {"t":29979175.5,"at":"gary-s-hot-dogs","who":["bucky"],"k":"small","mv":{"hank":"the-park"},"w":"clear"}
