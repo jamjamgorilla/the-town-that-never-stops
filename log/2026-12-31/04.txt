@@ -40,3 +40,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:09 | Mo dreamed about a second town. It had the same people but better parking. | {"t":29978169.5,"who":["mo"],"k":"night","w":"rain"}
 23:09 | All the birds on the roof of The Hospital moved over by one. | {"t":29978169.75,"at":"the-hospital","k":"night","w":"rain"}
 23:10 | Nurse Kim is awake thinking about something they said in 2009. | {"t":29978170.0,"who":["nurse-kim"],"k":"night","w":"rain"}
+23:10 | A crow is on the roof of Duck Pond. It got there somehow. | {"t":29978170.25,"at":"duck-pond","k":"night","w":"rain"}
