@@ -55,3 +55,4 @@ start | {"people":{"gary":["Gary","walnut-house",638827],"linda":["Linda","the-h
 20:26 | Claude got lost inside The Arcade. It is one room. | {"t":29978006.5,"at":"the-arcade","who":["claude"],"k":"small","mv":{"big-steve":"hank-s-farm","claude":"the-arcade"},"w":"snow"}
 20:27 | Big Steve found a dollar outside Mo's Garage and bragged about it. | {"t":29978007.0,"at":"mo-s-garage","who":["big-steve"],"k":"small","mv":{"priya":"pine-house","big-steve":"mo-s-garage"},"w":"snow"}
 20:27 | Earl is trying to return seven pancakes without a receipt. | {"t":29978007.5,"at":"the-school","who":["earl"],"k":"small","mv":{"nurse-kim":"steve-s-bakery","rocco":"the-arcade"},"w":"snow"}
+20:28 | Mo waved at a mannequin at Lorraine's Ice Cream and waited for an answer. | {"t":29978008.0,"at":"lorraine-s-ice-cream","who":["mo"],"k":"small","mv":{"big-steve":"birch-house","dizzy":"elm-house"},"w":"snow"}
