@@ -38,3 +38,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:09 | A car drove up to Train Station slowly, changed its mind, and drove back. | {"t":29978349.0,"at":"train-station","k":"night","w":"rain"}
 02:09 | Rocco gave a long speech about being somebody who trains pigeons. | {"t":29978349.25,"at":"lorraine-s-ice-cream","who":["rocco"],"k":"small","mv":{"rocco":"lorraine-s-ice-cream"},"w":"rain"}
 02:09 | Earl counted the windows on The Library and got a different number than last night. | {"t":29978349.5,"at":"the-library","who":["earl"],"k":"night","mv":{"rocco":"hazel-house","earl":"the-library"},"w":"rain"}
+02:09 | Laughing, then coughing came from under Hank's Farm. | {"t":29978349.75,"at":"hank-s-farm","k":"night","w":"rain"}
