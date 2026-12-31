@@ -114,3 +114,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 09:28 | Stan fixed a wobbly table at The Observatory with one single grape. | {"t":29978788.0,"at":"the-observatory","who":["stan"],"k":"small","mv":{"doris":"the-bank","wendell":"town-hall"},"w":"clouds"}
 09:28 | Roxy came to Hank's Farm dressed for a different event. | {"t":29978788.25,"at":"hank-s-farm","who":["roxy"],"k":"small","mv":{"gary":"gary-s-hot-dogs","dizzy":"the-park"},"w":"clouds"}
 09:28 | Nurse Kim gave Delphine a compliment by accident. | {"t":29978788.5,"at":"the-arcade","who":["nurse-kim","delphine"],"k":"small","mv":{"ferris":"the-bank","big-steve":"hank-s-farm","nurse-kim":"the-arcade","delphine":"the-arcade"},"w":"clouds"}
+09:28 | Wendell gave the typewriter to Linda. Linda said "oh" for a long time. | {"t":29978788.75,"at":"town-hall","who":["wendell","linda"],"k":"small","fx":"heart","mv":{"lou":"town-hall","linda":"town-hall"},"w":"clouds"}
