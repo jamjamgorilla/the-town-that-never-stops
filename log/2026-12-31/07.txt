@@ -14,3 +14,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:03 | Big Steve looked up "can a raccoon hold a grudge" and is reading page nine. | {"t":29978343.0,"who":["big-steve"],"k":"night","w":"rain"}
 02:03 | Earl started one chapter four chapters ago. | {"t":29978343.25,"who":["earl"],"k":"night","w":"rain"}
 02:03 | Fern flew a kite at The Park. The kite had other plans. | {"t":29978343.5,"at":"the-park","who":["fern"],"k":"small","mv":{"theo":"elm-house","fern":"the-park"},"w":"rain"}
+02:03 | The light at Hank's Farm flickered twice. Nobody was there to see it. | {"t":29978343.75,"at":"hank-s-farm","k":"night","w":"rain"}
