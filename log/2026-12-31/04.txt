@@ -82,3 +82,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:20 | Moira forgot an umbrella and is using chili. | {"t":29978180.0,"at":"mo-s-garage","who":["moira"],"k":"small","w":"rain"}
 23:20 | Hank whistled the same four notes for half an hour. | {"t":29978180.25,"at":"the-hospital","who":["hank"],"k":"small","mv":{"hank":"the-hospital"},"w":"rain"}
 23:20 | Stan is burying something at Hank's Farm and humming. | {"t":29978180.5,"at":"hank-s-farm","who":["stan"],"k":"small","mv":{"stan":"hank-s-farm"},"w":"rain"}
+23:20 | Mrs. Crumb dreamed about Pickles. In the dream, Pickles sold them a bridge. | {"t":29978180.75,"who":["mrs-crumb"],"k":"night","mv":{"bucky":"hazel-house"},"w":"rain"}
