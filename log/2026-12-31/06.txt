@@ -109,3 +109,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:26 | Ferris found waffles in a coat pocket at a very bad time to find it. | {"t":29978306.75,"who":["ferris"],"k":"night","w":"rain"}
 01:27 | Linda is snoring. Officer Dan can hear it from across town. | {"t":29978307.0,"who":["linda"],"k":"night","w":"rain"}
 01:27 | A microwave finishing came from under The Observatory. | {"t":29978307.25,"at":"the-observatory","k":"night","w":"rain"}
+01:27 | Stan had the same dream again: a very tall baby sold them a bridge. | {"t":29978307.5,"who":["stan"],"k":"night","w":"rain"}
