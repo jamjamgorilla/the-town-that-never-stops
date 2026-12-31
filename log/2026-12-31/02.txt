@@ -101,3 +101,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","willow
 21:49 | Marge caught Delphine talking to a stray dog about them. | {"t":29978089.5,"at":"duck-pond","who":["delphine","marge"],"k":"small","mv":{"oscar":"the-observatory","small-steve":"spruce-house","marge":"duck-pond"},"w":"snow"}
 21:50 | Otis traded the cowboy hat for chili. Worth it. | {"t":29978090.0,"at":"the-arcade","who":["otis"],"k":"small","mv":{"wendell":"steve-s-bakery","tobias":"maple-house"},"w":"snow"}
 21:50 | Small Steve fixed a wobbly table at The Courthouse with nachos. | {"t":29978090.5,"at":"the-courthouse","who":["small-steve"],"k":"small","mv":{"delphine":"cedar-house","walt":"steve-s-bakery","small-steve":"the-courthouse"},"w":"snow"}
+21:51 | Penny got banned from The Arcade, apologized, and got un-banned. | {"t":29978091.0,"at":"the-arcade","who":["penny"],"k":"small","mv":{"doris":"maple-house","linda":"elm-house","penny":"the-arcade"},"w":"snow"}
