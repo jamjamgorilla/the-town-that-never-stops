@@ -8,3 +8,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:01 | The wind moved a chair outside The Observatory. It looks better there. | {"t":29978401.5,"at":"the-observatory","k":"night","w":"rain"}
 03:01 | One clap came from the roof of The Library, then a pause, then an apology. | {"t":29978401.75,"at":"the-library","k":"night","w":"rain"}
 03:02 | Penny is having a dream where forty identical dogs runs The Observatory. | {"t":29978402.0,"who":["penny"],"k":"night","w":"rain"}
+03:02 | Penny woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29978402.25,"who":["penny"],"k":"night","w":"rain"}
