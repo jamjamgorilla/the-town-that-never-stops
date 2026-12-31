@@ -80,3 +80,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:19 | Nurse Kim has been "about to go to bed" since nine. | {"t":29978419.5,"who":["nurse-kim"],"k":"night","w":"rain"}
 03:19 | Juniper asked Lorraine "do I look electric to you?" and Lorraine said yes. | {"t":29978419.75,"at":"train-station","who":["juniper","lorraine"],"k":"small","mv":{"lorraine":"train-station"},"w":"rain"}
 03:20 | Pickles heard a splash outside and decided it was none of their business. | {"t":29978420.0,"who":["pickles"],"k":"night","w":"rain"}
+03:20 | Every light near The School went off for one second. Then they came back. | {"t":29978420.25,"at":"the-school","k":"night","w":"rain"}
