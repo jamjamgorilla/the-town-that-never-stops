@@ -230,3 +230,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:57 | Somebody mopped the sidewalk in front of The School and didn't leave a name. | {"t":29978277.0,"at":"the-school","k":"night","w":"rain"}
 00:57 | Rocco is eating seven pancakes over the sink so it doesn't count. | {"t":29978277.25,"who":["rocco"],"k":"night","w":"rain"}
 00:57 | Two frogs ran past The Observatory. One of them had a sandwich. | {"t":29978277.5,"at":"the-observatory","k":"night","w":"rain"}
+00:57 | Wendell is snoring. Hank can hear it from across town. | {"t":29978277.75,"who":["wendell"],"k":"night","w":"rain"}
