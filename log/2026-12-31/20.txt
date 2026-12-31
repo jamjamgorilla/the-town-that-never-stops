@@ -6,3 +6,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:01 | Penny brought a framed photo of soup to The Arcade and won't explain. | {"t":29979121.0,"at":"the-arcade","who":["penny"],"k":"small","mv":{"harold":"lorraine-s-ice-cream","fern":"suds-laundromat","penny":"the-arcade"},"w":"clear"}
 15:01 | Coach Reggie proposed a toast at Steve's Bakery, to toast. | {"t":29979121.25,"at":"steve-s-bakery","who":["coach-reggie"],"k":"small","mv":{"coach-reggie":"steve-s-bakery","pickles":"the-courthouse"},"w":"clear"}
 15:01 | Theo flew a kite at The Park. The kite had other plans. | {"t":29979121.5,"at":"the-park","who":["theo"],"k":"small","mv":{"doris":"train-station","officer-dan":"town-hall","theo":"the-park"},"w":"clear"}
+15:01 | Stan got banned from The Observatory, apologized, and got un-banned. | {"t":29979121.75,"at":"the-observatory","who":["stan"],"k":"small","mv":{"officer-dan":"the-park","stan":"the-observatory"},"w":"clear"}
