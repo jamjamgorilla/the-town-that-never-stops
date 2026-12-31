@@ -120,3 +120,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:29 | Linda laughed out loud in their sleep. Agnes would like to know why. | {"t":29978429.5,"who":["linda"],"k":"night","w":"rain"}
 03:29 | Chuck bought something online called "beatboxing for beginners." It's arriving in six weeks. | {"t":29978429.75,"who":["chuck"],"k":"night","w":"rain"}
 03:30 | Tobias dropped their keys, picked them up, and dropped them again. | {"t":29978430.0,"at":"hank-s-farm","who":["tobias"],"k":"small","mv":{"tobias":"hank-s-farm"},"w":"rain"}
+03:30 | Juniper is awake thinking about something they said in 2009. | {"t":29978430.25,"who":["juniper"],"k":"night","w":"rain"}
