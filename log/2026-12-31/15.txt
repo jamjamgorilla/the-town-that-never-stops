@@ -81,3 +81,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 10:19 | Coach Reggie fell in at Duck Pond and said it was on purpose. | {"t":29978839.75,"at":"duck-pond","who":["coach-reggie"],"k":"small","mv":{"small-steve":"the-park","hank":"hank-s-farm","coach-reggie":"duck-pond"},"w":"clouds"}
 10:20 | Otis is walking a burrito the size of a boot on a leash. Nobody has said anything yet. | {"t":29978840.0,"at":"the-school","who":["otis"],"k":"small","mv":{"juniper":"gary-s-hot-dogs","otis":"the-school"},"w":"clouds"}
 10:20 | Roxy borrowed ten bucks from Rocco and said the word "tomorrow." | {"t":29978840.25,"at":"the-arcade","who":["roxy","rocco"],"k":"small","mv":{"fern":"lorraine-s-ice-cream","delphine":"the-park","rocco":"the-arcade"},"w":"clouds"}
+10:20 | Stan is a retired lifeguard, but not today, apparently. | {"t":29978840.5,"at":"gary-s-hot-dogs","who":["stan"],"k":"small","mv":{"fern":"hank-s-farm"},"w":"clouds"}
