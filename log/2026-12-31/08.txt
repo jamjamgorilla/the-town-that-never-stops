@@ -116,3 +116,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:28 | All the birds on the roof of Lorraine's Ice Cream moved over by one. | {"t":29978428.5,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
 03:28 | The clock at The Arcade struck thirteen. Everyone let it. | {"t":29978428.75,"at":"the-arcade","k":"night","w":"rain"}
 03:29 | A turtle tried the door at The Arcade. Then the window. Then it knocked. | {"t":29978429.0,"at":"the-arcade","k":"night","w":"rain"}
+03:29 | Earl is standing very still next to The Arcade. A stray dog is copying him. | {"t":29978429.25,"at":"the-arcade","who":["earl"],"k":"night","mv":{"earl":"the-arcade"},"w":"rain"}
