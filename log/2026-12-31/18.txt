@@ -212,3 +212,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:52 | Bucky asked Linda to describe The Library in one word. Linda used nine. | {"t":29979052.5,"at":"the-library","who":["bucky","linda"],"k":"small","mv":{"gary":"steve-s-bakery","bucky":"the-library","linda":"the-library"},"w":"snow"}
 13:52 | Marge gave Mo a compliment by accident. | {"t":29979052.75,"at":"the-library","who":["marge","mo"],"k":"small","mv":{"linda":"steve-s-bakery","coach-reggie":"steve-s-bakery","mo":"the-library"},"w":"snow"}
 13:53 | Small Steve is grading everybody at Mo's Garage. Highest so far: C plus. | {"t":29979053.0,"at":"mo-s-garage","who":["small-steve"],"k":"small","mv":{"small-steve":"mo-s-garage"},"w":"snow"}
+13:53 | Coach Reggie feels brave and won't say why. | {"t":29979053.25,"at":"steve-s-bakery","who":["coach-reggie"],"k":"small","mv":{"oscar":"gary-s-hot-dogs","fern":"gary-s-hot-dogs"},"w":"snow"}
