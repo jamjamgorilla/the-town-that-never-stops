@@ -24,3 +24,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:05 | Tobias opened the curtains, saw a frog, and closed the curtains. | {"t":29978405.5,"who":["tobias"],"k":"night","w":"rain"}
 03:05 | Earl left egg salad on the steps of Town Hall with a note that says "for later." | {"t":29978405.75,"at":"town-hall","who":["earl"],"k":"night","mv":{"earl":"town-hall"},"w":"rain"}
 03:06 | Big Steve and Tobias waved at each other from their windows and will never bring it up. | {"t":29978406.0,"who":["big-steve"],"k":"night","w":"rain"}
+03:06 | Pickles is sleepwalking near Suds Laundromat. Very polite about it. | {"t":29978406.25,"at":"suds-laundromat","who":["pickles"],"k":"night","mv":{"pickles":"suds-laundromat"},"w":"rain"}
