@@ -192,3 +192,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:47 | Chuck spent an hour at Suds Laundromat and bought one screw. | {"t":29978627.5,"at":"suds-laundromat","who":["chuck"],"k":"small","mv":{"claude":"willow-house","chuck":"suds-laundromat"},"w":"rain"}
 06:47 | Stan tripped over nothing and blamed Ferris. | {"t":29978627.75,"at":"mo-s-garage","who":["stan","ferris"],"k":"small","mv":{"ferris":"mo-s-garage"},"w":"rain"}
 06:48 | Mo is burying something at The Park and humming. | {"t":29978628.0,"at":"the-park","who":["mo"],"k":"small","mv":{"mo":"the-park"},"w":"rain"}
+06:48 | Stan and Wendell argued about whether nachos counts as a meal. | {"t":29978628.25,"at":"mo-s-garage","who":["stan","wendell"],"k":"small","mv":{"dizzy":"maple-house","wendell":"mo-s-garage"},"w":"rain"}
