@@ -62,3 +62,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:19 | Beatrix told a raccoon to act natural. | {"t":29978119.0,"at":"the-fire-station","who":["beatrix"],"k":"small","mv":{"chuck":"spruce-house"},"w":"rain"}
 22:19 | James and Chuck are sharing one umbrella and both are wet. | {"t":29978119.25,"at":"steve-s-bakery","who":["james","chuck"],"k":"small","mv":{"chuck":"steve-s-bakery"},"w":"rain"}
 22:19 | James tipped Steve's Bakery in buttons. | {"t":29978119.5,"at":"steve-s-bakery","who":["james"],"k":"small","mv":{"gary":"birch-house"},"w":"rain"}
+22:19 | Tobias wrote a strong letter to a possum. | {"t":29978119.75,"at":"the-arcade","who":["tobias"],"k":"small","mv":{"tobias":"the-arcade"},"w":"rain"}
