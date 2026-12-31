@@ -29,3 +29,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:06 | Earl paid a frog in cash. | {"t":29978526.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"theo":"elm-house","earl":"pine-house"},"w":"rain"}
 05:07 | Doris tried sleeping on the other side of the bed. It's a different country over there. | {"t":29978527.0,"who":["doris"],"k":"night","w":"rain"}
 05:07 | Officer Dan tried counting sheep and got a stray dog. | {"t":29978527.25,"who":["officer-dan"],"k":"night","w":"rain"}
+05:07 | Theo got banned from The Library, apologized, and got un-banned. | {"t":29978527.5,"at":"the-library","who":["theo"],"k":"small","mv":{"theo":"the-library"},"w":"rain"}
