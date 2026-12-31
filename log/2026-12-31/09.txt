@@ -56,3 +56,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:13 | It's so quiet at The Courthouse that you can hear the signs. | {"t":29978473.5,"at":"the-courthouse","k":"night","w":"rain"}
 04:13 | Stan dreamed The Fire Station was underwater and everybody was fine with it. | {"t":29978473.75,"who":["stan"],"k":"night","w":"rain"}
 04:14 | The wind moved a chair outside Mo's Garage. It looks better there. | {"t":29978474.0,"at":"mo-s-garage","k":"night","w":"rain"}
+04:14 | Every light near Mo's Garage went off for one second. Then they came back. | {"t":29978474.25,"at":"mo-s-garage","k":"night","w":"rain"}
