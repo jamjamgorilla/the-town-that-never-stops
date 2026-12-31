@@ -86,3 +86,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:21 | Fern dropped their keys, picked them up, and dropped them again. | {"t":29979201.0,"at":"steve-s-bakery","who":["fern"],"k":"small","mv":{"earl":"pine-house","pickles":"steve-s-bakery"},"w":"clear"}
 16:21 | Delphine ate a melted sundae standing up. | {"t":29979201.25,"at":"the-fire-station","who":["delphine"],"k":"small","mv":{"big-steve":"duck-pond","marge":"train-station"},"w":"clear"}
 16:21 | Agnes did a cartwheel at Hank's Farm. Most of one. | {"t":29979201.5,"at":"hank-s-farm","who":["agnes"],"k":"small","mv":{"claude":"lorraine-s-ice-cream","harold":"train-station"},"w":"clear"}
+16:21 | Nurse Kim raced a squirrel up a tree at Hank's Farm and is still up there. | {"t":29979201.75,"at":"hank-s-farm","who":["nurse-kim"],"k":"small","mv":{"priya":"train-station","nurse-kim":"hank-s-farm"},"w":"clear"}
