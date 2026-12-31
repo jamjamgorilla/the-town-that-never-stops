@@ -83,3 +83,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:20 | Brenda got into a staring contest with a goose. The goose won. | {"t":29978600.25,"at":"hank-s-farm","who":["brenda"],"k":"small","mv":{"penny":"spruce-house"},"w":"rain"}
 06:20 | Chuck waved at a mannequin at Lorraine's Ice Cream and waited for an answer. | {"t":29978600.5,"at":"lorraine-s-ice-cream","who":["chuck"],"k":"small","mv":{"dizzy":"maple-house","chuck":"lorraine-s-ice-cream"},"w":"rain"}
 06:20 | Roxy ordered waffles at Lorraine's Ice Cream and sent it back for being "too loud." | {"t":29978600.75,"at":"lorraine-s-ice-cream","who":["roxy"],"k":"small","mv":{"delphine":"hazel-house","roxy":"lorraine-s-ice-cream"},"w":"rain"}
+06:21 | Small Steve came to Steve's Bakery dressed for a different event. | {"t":29978601.0,"at":"steve-s-bakery","who":["small-steve"],"k":"small","mv":{"small-steve":"steve-s-bakery"},"w":"rain"}
