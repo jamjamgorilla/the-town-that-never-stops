@@ -57,3 +57,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:13 | Earl paid a cat in cash. | {"t":29978173.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 23:14 | Ferris tried sleeping on the other side of the bed. It's a different country over there. | {"t":29978174.0,"who":["ferris"],"k":"night","mv":{"wendell":"maple-house"},"w":"rain"}
 23:14 | Gary got up for water and stepped on something. The town heard about it. | {"t":29978174.25,"who":["gary"],"k":"night","w":"rain"}
+23:14 | Beatrix called Chuck about leftover cake. It couldn't wait. | {"t":29978174.5,"who":["beatrix"],"k":"night","w":"rain"}
