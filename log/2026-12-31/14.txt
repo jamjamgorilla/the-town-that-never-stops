@@ -166,3 +166,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 09:41 | Coach Reggie guessed Otis's age and had to leave Steve's Bakery. | {"t":29978801.0,"at":"steve-s-bakery","who":["coach-reggie","otis"],"k":"small","mv":{"otis":"steve-s-bakery","theo":"lorraine-s-ice-cream","coach-reggie":"steve-s-bakery"},"w":"clouds"}
 09:41 | Hank walked into The Park, forgot why, and left. | {"t":29978801.25,"at":"the-park","who":["hank"],"k":"small","mv":{"roxy":"the-school","bucky":"the-courthouse","hank":"the-park"},"w":"clouds"}
 09:41 | Mo did a cartwheel at The School. Most of one. | {"t":29978801.5,"at":"the-school","who":["mo"],"k":"small","mv":{"theo":"duck-pond","dizzy":"gary-s-hot-dogs","mo":"the-school"},"w":"clouds"}
+09:41 | Lou lost a race against a paper bag. | {"t":29978801.75,"at":"the-library","who":["lou"],"k":"small","mv":{"penny":"the-bank","lou":"the-library"},"w":"clouds"}
