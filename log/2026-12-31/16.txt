@@ -87,3 +87,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:21 | Agnes waved at Officer Dan. Officer Dan was waving at somebody else. | {"t":29978901.25,"at":"the-bank","who":["agnes","officer-dan"],"k":"small","mv":{"theo":"the-hospital","chuck":"the-hospital","officer-dan":"the-bank"},"w":"fog"}
 11:21 | Dizzy said "watch this" at Suds Laundromat. Nobody was watching. | {"t":29978901.5,"at":"suds-laundromat","who":["dizzy"],"k":"small","mv":{"rocco":"the-park","big-steve":"the-fire-station"},"w":"fog"}
 11:21 | Walt is allergic to The Hospital now, apparently. | {"t":29978901.75,"at":"the-hospital","who":["walt"],"k":"small","mv":{"delphine":"lorraine-s-ice-cream","gary":"duck-pond"},"w":"fog"}
+11:22 | Gladys tried on glasses that aren't theirs and saw everything. | {"t":29978902.0,"at":"duck-pond","who":["gladys"],"k":"small","mv":{"gary":"hank-s-farm","fern":"suds-laundromat"},"w":"fog"}
