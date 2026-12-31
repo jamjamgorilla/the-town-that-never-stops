@@ -27,3 +27,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:06 | Nurse Kim and Claude are sharing one umbrella and both are wet. | {"t":29978346.25,"at":"duck-pond","who":["nurse-kim","claude"],"k":"small","mv":{"nurse-kim":"duck-pond","claude":"duck-pond"},"w":"rain"}
 02:06 | Nurse Kim rehearsed a phone call to Suds Laundromat. It went badly even in rehearsal. | {"t":29978346.5,"who":["nurse-kim"],"k":"night","w":"rain"}
 02:06 | Fog rolled in around Suds Laundromat, stayed a bit, and left without buying anything. | {"t":29978346.75,"at":"suds-laundromat","k":"night","w":"rain"}
+02:07 | A duck walked down the middle of the road like it owns Steve's Bakery. | {"t":29978347.0,"at":"steve-s-bakery","k":"night","w":"rain"}
