@@ -126,3 +126,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 09:31 | Officer Dan fell asleep at The Park and woke up with a stray dog on them. | {"t":29978791.0,"at":"the-park","who":["officer-dan"],"k":"small","mv":{"wendell":"train-station","rocco":"the-park","officer-dan":"the-park"},"w":"clouds"}
 09:31 | Pickles feels unwell and won't say why. | {"t":29978791.25,"at":"steve-s-bakery","who":["pickles"],"k":"small","mv":{"big-steve":"gary-s-hot-dogs","tobias":"the-park"},"w":"clouds"}
 09:31 | Beatrix whistled the same four notes for half an hour. | {"t":29978791.5,"at":"lorraine-s-ice-cream","who":["beatrix"],"k":"small","mv":{"linda":"the-bank","claude":"the-courthouse"},"w":"clouds"}
+09:31 | Doris sneezed so loud that The Library went quiet. | {"t":29978791.75,"at":"the-library","who":["doris"],"k":"small","mv":{"coach-reggie":"the-fire-station","walt":"suds-laundromat","doris":"the-library"},"w":"clouds"}
