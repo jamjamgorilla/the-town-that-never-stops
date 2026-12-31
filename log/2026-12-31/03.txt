@@ -102,3 +102,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:29 | Agnes and Nurse Kim both think they invented a bun with no hot dog. | {"t":29978129.0,"at":"hank-s-farm","who":["agnes","nurse-kim"],"k":"small","mv":{"bucky":"hazel-house","agnes":"hank-s-farm","nurse-kim":"hank-s-farm"},"w":"rain"}
 22:29 | Marge jumped in a puddle. The puddle was deeper than expected. | {"t":29978129.25,"at":"the-school","who":["marge"],"k":"small","mv":{"agnes":"walnut-house","gary":"birch-house"},"w":"rain"}
 22:29 | Linda flew a kite at Hank's Farm. The kite had other plans. | {"t":29978129.5,"at":"hank-s-farm","who":["linda"],"k":"small","mv":{"linda":"hank-s-farm"},"w":"rain"}
+22:29 | Brenda tried on glasses that aren't theirs and saw everything. | {"t":29978129.75,"at":"the-fire-station","who":["brenda"],"k":"small","mv":{"nurse-kim":"maple-house","brenda":"the-fire-station"},"w":"rain"}
