@@ -127,3 +127,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:31 | Wendell ate a pickle in the dark at 100 percent speed. | {"t":29978431.25,"who":["wendell"],"k":"night","w":"rain"}
 03:31 | Chuck woke up, said "Mo's Garage" very clearly, and has no memory of it. | {"t":29978431.5,"who":["chuck"],"k":"night","w":"rain"}
 03:31 | Otis is looking out the window at a possum. The possum is looking in. | {"t":29978431.75,"who":["otis"],"k":"night","w":"rain"}
+03:32 | Hank opened the curtains, saw a pigeon, and closed the curtains. | {"t":29978432.0,"who":["hank"],"k":"night","w":"rain"}
