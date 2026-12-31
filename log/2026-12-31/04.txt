@@ -71,3 +71,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:17 | A seagull walked down the middle of the road like it owns The Courthouse. | {"t":29978177.25,"at":"the-courthouse","k":"night","w":"rain"}
 23:17 | Officer Dan woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29978177.5,"who":["officer-dan"],"k":"night","w":"rain"}
 23:17 | The front window of Town Hall fogged up from the inside. | {"t":29978177.75,"at":"town-hall","k":"night","w":"rain"}
+23:18 | Harold can't sleep and has sorted every sock by how sleepy it looks. | {"t":29978178.0,"who":["harold"],"k":"night","w":"rain"}
