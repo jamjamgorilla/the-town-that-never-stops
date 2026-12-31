@@ -100,3 +100,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:24 | Harold is having a dream where a polite shark runs Duck Pond. | {"t":29978184.5,"who":["harold"],"k":"night","w":"rain"}
 23:24 | Earl ate cereal with orange juice on a bench and checked the time every ten seconds. | {"t":29978184.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 23:25 | Mrs. Crumb set nine alarms and turned off all of them in advance. | {"t":29978185.0,"who":["mrs-crumb"],"k":"night","w":"rain"}
+23:25 | Somebody left the door at Mo's Garage open. The turtle is inside. | {"t":29978185.25,"at":"mo-s-garage","k":"night","w":"rain"}
