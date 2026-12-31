@@ -124,3 +124,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:30 | Rocco heard somebody whispering "no" from the kitchen and blamed the kitchen. | {"t":29978310.5,"who":["rocco"],"k":"night","w":"rain"}
 01:30 | Earl keeps hearing a thud. It's the pipes. It's probably the pipes. | {"t":29978310.75,"who":["earl"],"k":"night","w":"rain"}
 01:31 | Mrs. Crumb turned the pillow over to the cold side. Best moment of the week. | {"t":29978311.0,"who":["mrs-crumb"],"k":"night","w":"rain"}
+01:31 | The mannequin in the window of The Hospital is facing the other way now. | {"t":29978311.25,"at":"the-hospital","k":"night","w":"rain"}
