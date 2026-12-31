@@ -83,3 +83,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:20 | Doris is retired, but not today, apparently. | {"t":29979320.25,"at":"steve-s-bakery","who":["doris"],"k":"small","mv":{"walt":"steve-s-bakery","ferris":"the-diner"},"w":"clear"}
 18:20 | Lou applauded a frog for crossing the road. | {"t":29979320.5,"at":"the-park","who":["lou"],"k":"small","mv":{"beatrix":"gary-s-hot-dogs","stan":"steve-s-bakery","lou":"the-park"},"w":"clear"}
 18:20 | Moira lost a race against a paper bag. | {"t":29979320.75,"at":"gary-s-hot-dogs","who":["moira"],"k":"small","mv":{"ferris":"gary-s-hot-dogs"},"w":"clear"}
+18:21 | Hank and Marge argued about whether cereal with orange juice counts as a meal. | {"t":29979321.0,"at":"the-library","who":["hank","marge"],"k":"small","mv":{"hank":"the-library","marge":"the-library"},"w":"clear"}
