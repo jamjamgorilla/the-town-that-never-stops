@@ -85,3 +85,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:20 | Roxy ordered waffles at Lorraine's Ice Cream and sent it back for being "too loud." | {"t":29978600.75,"at":"lorraine-s-ice-cream","who":["roxy"],"k":"small","mv":{"delphine":"hazel-house","roxy":"lorraine-s-ice-cream"},"w":"rain"}
 06:21 | Small Steve came to Steve's Bakery dressed for a different event. | {"t":29978601.0,"at":"steve-s-bakery","who":["small-steve"],"k":"small","mv":{"small-steve":"steve-s-bakery"},"w":"rain"}
 06:21 | Linda sat on a bench and told the bench everything. | {"t":29978601.25,"at":"lorraine-s-ice-cream","who":["linda"],"k":"small","mv":{"hank":"cedar-house"},"w":"rain"}
+06:21 | Doris rang the little bell at Town Hall and ran. | {"t":29978601.5,"at":"town-hall","who":["doris"],"k":"small","mv":{"doris":"town-hall"},"w":"rain"}
