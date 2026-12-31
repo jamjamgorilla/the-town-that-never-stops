@@ -5,16 +5,16 @@ A little town that runs by itself, even when nobody's looking. **Every single th
 **[Watch the town](https://jamjamgorilla.github.io/the-town-that-never-stops/)**, or just scroll through the [commits](https://github.com/jamjamgorilla/the-town-that-never-stops/commits/main). They read like a diary.
 
 <!-- now -->
-**3,750** things have happened so far. **41** people, **28** places. Mayor: **James**.
+**4,276** things have happened so far. **42** people, **28** places. Mayor: **James**.
 
 ### Latest big news
 
-- **Dec 30, 06:00 AM** The bench outside Suds Laundromat is now two countries. You need a passport.
-- **Dec 30, 10:03 AM** The statue at Walnut House looks like Gladys. Gladys is acting very normal about it.
-- **Dec 30, 10:46 AM** Tobias broke the world record. The record office says that isn't a record.
 - **Dec 30, 02:56 PM** Beatrix is running against Mayor James. The slogan is "Why Not."
 - **Dec 30, 05:26 PM** The goose left The Arcade without a word. Theo is taking it hard.
 - **Dec 30, 05:28 PM** Roxy yelled hello into the hole. The hole said it was busy.
+- **Dec 30, 05:53 PM** Oscar moved into town. Oscar plumber. So far: cries easily.
+- **Dec 30, 06:59 PM** Delphine and Claude signed a peace treaty on a napkin. The bench is one bench again.
+- **Dec 30, 07:09 PM** Train Station is open! Walt cut the ribbon with a framed photo of soup.
 <!-- now -->
 
 ## How it works
