@@ -75,3 +75,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:18 | A chicken tried the door at The Observatory. Then the window. Then it knocked. | {"t":29978298.25,"at":"the-observatory","k":"night","w":"rain"}
 01:18 | Earl swept the path to The Library and then walked on the grass. | {"t":29978298.5,"at":"the-library","who":["earl"],"k":"night","mv":{"earl":"the-library"},"w":"rain"}
 01:18 | Dizzy just remembered they left a corn dog at The Hospital. | {"t":29978298.75,"who":["dizzy"],"k":"night","w":"rain"}
+01:19 | Walt dreamed that the inventor of stairs was driving the bus. | {"t":29978299.0,"who":["walt"],"k":"night","w":"rain"}
