@@ -24,3 +24,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:05 | Wendell spelled Nurse Kim's name wrong on purpose. | {"t":29978585.5,"at":"mo-s-garage","who":["wendell","nurse-kim"],"k":"small","mv":{"ferris":"walnut-house","wendell":"mo-s-garage","nurse-kim":"mo-s-garage"},"w":"rain"}
 06:05 | Officer Dan and Coach Reggie both think they invented spaghetti. | {"t":29978585.75,"at":"the-hospital","who":["officer-dan","coach-reggie"],"k":"small","mv":{"hank":"cedar-house","coach-reggie":"the-hospital"},"w":"rain"}
 06:06 | Agnes sneezed so loud that Suds Laundromat went quiet. | {"t":29978586.0,"at":"suds-laundromat","who":["agnes"],"k":"small","mv":{"walt":"pine-house","agnes":"suds-laundromat"},"w":"rain"}
+06:06 | Claude found a dollar outside Hank's Farm and bragged about it. | {"t":29978586.25,"at":"hank-s-farm","who":["claude"],"k":"small","mv":{"claude":"hank-s-farm"},"w":"rain"}
