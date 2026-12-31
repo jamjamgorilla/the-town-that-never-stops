@@ -188,3 +188,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:46 | Harold dreamed that a polite shark sold them a bridge. | {"t":29978566.5,"who":["harold"],"k":"night","w":"rain"}
 05:46 | A goat and Earl looked at each other for a while. Earl went first. | {"t":29978566.75,"at":"pine-house","who":["earl"],"k":"night","w":"rain"}
 05:47 | Somebody left the door at Mo's Garage open. The squirrel is inside. | {"t":29978567.0,"at":"mo-s-garage","k":"night","w":"rain"}
+05:47 | Moira wrote down a dream. In the morning it'll just say "ice cream in the rain." | {"t":29978567.25,"who":["moira"],"k":"night","w":"rain"}
