@@ -155,3 +155,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:38 | The vending machine near Duck Pond hummed a song. | {"t":29978558.25,"at":"duck-pond","k":"night","w":"rain"}
 05:38 | A paper bag did a full lap around Mo's Garage. | {"t":29978558.5,"at":"mo-s-garage","k":"night","w":"rain"}
 05:38 | Roxy rehearsed a phone call to The Hospital. It went badly even in rehearsal. | {"t":29978558.75,"who":["roxy"],"k":"night","w":"rain"}
+05:39 | A balloon came down behind The Observatory. It's from a party nobody remembers. | {"t":29978559.0,"at":"the-observatory","k":"night","w":"rain"}
