@@ -87,3 +87,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:21 | Earl ate a hot dog with no bun in the dark at 100 percent speed. | {"t":29978541.25,"who":["earl"],"k":"night","w":"rain"}
 05:21 | The awning at Steve's Bakery let go of all its water at once. | {"t":29978541.5,"at":"steve-s-bakery","k":"night","w":"rain"}
 05:21 | Earl shook hands with a raccoon. It looked official. | {"t":29978541.75,"at":"pine-house","who":["earl"],"k":"night","w":"rain"}
+05:22 | Earl swept the path to The Park and then walked on the grass. | {"t":29978542.0,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"rain"}
