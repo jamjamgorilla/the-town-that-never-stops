@@ -141,3 +141,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:34 | Bucky asked for a corn dog "but make it sad." Steve's Bakery knew exactly what that meant. | {"t":29978614.75,"at":"steve-s-bakery","who":["bucky"],"k":"small","mv":{"bucky":"steve-s-bakery"},"w":"rain"}
 06:35 | Mo polished the jar of buttons again. It's the third time today. | {"t":29978615.0,"at":"town-hall","who":["mo"],"k":"small","mv":{"roxy":"hazel-house","mo":"town-hall"},"w":"rain"}
 06:35 | Penny bet Oscar five bucks that a raccoon could read. Oscar is five bucks richer. | {"t":29978615.25,"at":"hank-s-farm","who":["penny","oscar"],"k":"small","mv":{"penny":"hank-s-farm","oscar":"hank-s-farm"},"w":"rain"}
+06:35 | Penny and Claude sat at The Library and said nothing. It was nice. | {"t":29978615.5,"at":"the-library","who":["penny","claude"],"k":"small","fx":"heart","mv":{"penny":"the-library","claude":"the-library"},"w":"rain"}
