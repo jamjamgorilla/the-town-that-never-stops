@@ -140,3 +140,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:34 | Otis fell asleep at Hank's Farm and woke up with a pigeon on them. | {"t":29979154.5,"at":"hank-s-farm","who":["otis"],"k":"small","mv":{"fern":"duck-pond","harold":"town-hall","otis":"hank-s-farm"},"w":"clear"}
 15:34 | Earl bet Stan five bucks that a seagull could read. Stan is five bucks richer. | {"t":29979154.75,"at":"the-park","who":["earl","stan"],"k":"small","mv":{"penny":"lorraine-s-ice-cream","james":"the-school"},"w":"clear"}
 15:35 | Rocco moved a chair at The Park one inch. Much better. | {"t":29979155.0,"at":"the-park","who":["rocco"],"k":"small","mv":{"penny":"steve-s-bakery","big-steve":"the-diner"},"w":"clear"}
+15:35 | Small Steve put way too much salt on fried rice and ate it out of pride. | {"t":29979155.25,"at":"the-diner","who":["small-steve"],"k":"small","mv":{"lou":"the-park","james":"gary-s-hot-dogs","small-steve":"the-diner"},"w":"clear"}
