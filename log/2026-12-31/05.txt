@@ -103,3 +103,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:25 | Lou dreamed of winning the lottery and spending it all on cold pizza. | {"t":29978245.25,"who":["lou"],"k":"night","w":"rain"}
 00:25 | Quiet. Even the frogs are asleep. | {"t":29978245.5,"at":"walnut-house","k":"night","w":"rain"}
 00:25 | Earl left ice cream in the rain on the steps of Hank's Farm with a note that says "for later." | {"t":29978245.75,"at":"hank-s-farm","who":["earl"],"k":"night","mv":{"earl":"hank-s-farm"},"w":"rain"}
+00:26 | Earl is sleepwalking near Gary's Hot Dogs. Very polite about it. | {"t":29978246.0,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"rain"}
