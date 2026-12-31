@@ -196,3 +196,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:48 | Somebody is playing competitive napping music far away. Nobody knows what that means. | {"t":29978268.5,"at":"elm-house","k":"night","w":"rain"}
 00:48 | Juniper and Big Steve agreed on something, then checked if they were sick. | {"t":29978268.75,"at":"train-station","who":["juniper","big-steve"],"k":"small","mv":{"big-steve":"train-station"},"w":"rain"}
 00:49 | The vending machine near Mo's Garage hummed a song. | {"t":29978269.0,"at":"mo-s-garage","k":"night","w":"rain"}
+00:49 | Quiet. Even the seagulls are asleep. | {"t":29978269.25,"at":"spruce-house","k":"night","mv":{"big-steve":"elm-house"},"w":"rain"}
