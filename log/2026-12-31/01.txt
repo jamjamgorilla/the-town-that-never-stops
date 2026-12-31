@@ -110,3 +110,4 @@ start | {"people":{"gary":["Gary","walnut-house",638827],"linda":["Linda","the-h
 20:54 | Beatrix laughed at something from last week. | {"t":29978034.0,"at":"steve-s-bakery","who":["beatrix"],"k":"small","mv":{"coach-reggie":"hazel-house","agnes":"gary-s-hot-dogs"},"w":"snow"}
 20:54 | Gary whistled the same four notes for half an hour. | {"t":29978034.5,"at":"hank-s-farm","who":["gary"],"k":"small","mv":{"brenda":"the-park","wendell":"steve-s-bakery"},"w":"snow"}
 20:55 | Moira started a slow clap for Chuck. It stayed slow. | {"t":29978035.0,"at":"mo-s-garage","who":["moira","chuck"],"k":"small","mv":{"rocco":"hazel-house","brenda":"the-arcade","moira":"mo-s-garage","chuck":"mo-s-garage"},"w":"snow"}
+20:55 | Wendell and Bucky carried a couch past Steve's Bakery. Neither of them owns a couch. | {"t":29978035.5,"at":"steve-s-bakery","who":["wendell","bucky"],"k":"small","mv":{"otis":"walnut-house","priya":"elm-house","bucky":"steve-s-bakery"},"w":"snow"}
