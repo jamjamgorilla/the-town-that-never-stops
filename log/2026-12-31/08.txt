@@ -216,3 +216,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:53 | Earl counted the windows on The Observatory and got a different number than last night. | {"t":29978453.5,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"rain"}
 03:53 | A door that isn't there closing came from The School. Then nothing. | {"t":29978453.75,"at":"the-school","k":"night","w":"rain"}
 03:54 | Walt found a hot dog with no bun in a coat pocket at a very bad time to find it. | {"t":29978454.0,"who":["walt"],"k":"night","w":"rain"}
+03:54 | Mo talked in their sleep. It was mostly the word "soup." | {"t":29978454.25,"who":["mo"],"k":"night","w":"rain"}
