@@ -178,3 +178,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:44 | Chuck is carrying one shoe. It isn't theirs. | {"t":29978624.0,"at":"the-fire-station","who":["chuck"],"k":"small","mv":{"chuck":"the-fire-station"},"w":"rain"}
 06:44 | Otis asked to speak to whoever is in charge at The Courthouse. It was them. | {"t":29978624.25,"at":"the-courthouse","who":["otis"],"k":"small","mv":{"otis":"the-courthouse"},"w":"rain"}
 06:44 | Moira is trying to return egg salad without a receipt. | {"t":29978624.5,"at":"gary-s-hot-dogs","who":["moira"],"k":"small","mv":{"linda":"cedar-house","small-steve":"maple-house"},"w":"rain"}
+06:44 | Wendell fell in at Duck Pond and said it was on purpose. | {"t":29978624.75,"at":"duck-pond","who":["wendell"],"k":"small","mv":{"chuck":"spruce-house","wendell":"duck-pond"},"w":"rain"}
