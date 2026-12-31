@@ -232,3 +232,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:57 | The stars came out over Steve's Bakery. One of them left early. | {"t":29978217.5,"at":"steve-s-bakery","k":"night","w":"rain"}
 23:57 | Quiet. Even the stray dogs are asleep. | {"t":29978217.75,"at":"birch-house","k":"night","w":"rain"}
 23:58 | Brenda ate a plain bagel in the dark at 100 percent speed. | {"t":29978218.0,"who":["brenda"],"k":"night","w":"rain"}
+23:58 | The front window of Duck Pond fogged up from the inside. | {"t":29978218.25,"at":"duck-pond","k":"night","w":"rain"}
