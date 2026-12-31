@@ -98,3 +98,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:24 | Mo checked if the door was locked. It was. It still is. Checking again. | {"t":29978364.0,"who":["mo"],"k":"night","w":"rain"}
 02:24 | Chuck is sleepwalking near Hank's Farm. Very polite about it. | {"t":29978364.25,"at":"hank-s-farm","who":["chuck"],"k":"night","mv":{"chuck":"hank-s-farm"},"w":"rain"}
 02:24 | Penny is practicing birdwatching in the dark. The neighbors know. | {"t":29978364.5,"who":["penny"],"k":"night","w":"rain"}
+02:24 | Earl opened a door at The Courthouse that nobody has seen before. Closed it. | {"t":29978364.75,"at":"the-courthouse","who":["earl"],"k":"night","mv":{"earl":"the-courthouse"},"w":"rain"}
