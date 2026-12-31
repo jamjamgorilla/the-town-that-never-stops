@@ -142,3 +142,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:35 | Small Steve spent an hour at Mo's Garage and bought one screw. | {"t":29979335.0,"at":"mo-s-garage","who":["small-steve"],"k":"small","mv":{"juniper":"gary-s-hot-dogs","small-steve":"mo-s-garage"},"w":"clear"}
 18:35 | Linda counted the windows at The Bank twice and got two answers. | {"t":29979335.25,"at":"the-bank","who":["linda"],"k":"small","mv":{"brenda":"gary-s-hot-dogs","beatrix":"the-diner","linda":"the-bank"},"w":"clear"}
 18:35 | Moira made a sandcastle at Duck Pond. There's no sand there. | {"t":29979335.5,"at":"duck-pond","who":["moira"],"k":"small","mv":{"juniper":"lorraine-s-ice-cream","linda":"lorraine-s-ice-cream"},"w":"clear"}
+18:35 | Tobias left the accordion at Hank's Farm, ran back, and hugged it. | {"t":29979335.75,"at":"hank-s-farm","who":["tobias"],"k":"small","mv":{"earl":"pine-house"},"w":"clear"}
