@@ -53,3 +53,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","willow
 21:25 | Gary is whispering to a parking meter. | {"t":29978065.5,"at":"the-observatory","who":["gary"],"k":"small","mv":{"linda":"willow-house","bucky":"the-observatory"},"w":"snow"}
 21:26 | Officer Dan tried to pet a goat that turned out to be a hat. | {"t":29978066.0,"at":"the-hospital","who":["officer-dan"],"k":"small","mv":{"juniper":"willow-house","otis":"walnut-house"},"w":"snow"}
 21:26 | Small Steve is still talking about the time a goose ran The Arcade. | {"t":29978066.5,"at":"the-observatory","who":["small-steve"],"k":"small","mv":{"walt":"cedar-house","coach-reggie":"walnut-house"},"w":"snow"}
+21:27 | Penny borrowed ten bucks from Big Steve and said the word "tomorrow." | {"t":29978067.0,"at":"the-bank","who":["penny","big-steve"],"k":"small","mv":{"gary":"the-arcade","otis":"birch-house","big-steve":"the-bank"},"w":"snow"}
