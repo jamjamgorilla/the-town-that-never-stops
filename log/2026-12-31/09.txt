@@ -234,3 +234,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:58 | Stan is reading old messages from Roxy and getting proud all over again. | {"t":29978518.0,"who":["stan"],"k":"night","w":"rain"}
 04:58 | Mrs. Crumb is looking out the window at a goat. The goat is looking in. | {"t":29978518.25,"who":["mrs-crumb"],"k":"night","w":"rain"}
 04:58 | The clock at The Park struck thirteen. Everyone let it. | {"t":29978518.5,"at":"the-park","k":"night","w":"rain"}
+04:58 | Priya whispered "a wet sock teaches twice" to the ceiling. The ceiling has heard it before. | {"t":29978518.75,"who":["priya"],"k":"night","w":"rain"}
