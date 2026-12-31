@@ -184,3 +184,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:45 | Chuck tried counting sheep and got a seagull. | {"t":29978325.5,"who":["chuck"],"k":"night","w":"rain"}
 01:45 | Earl counted the windows on Hank's Farm and got a different number than last night. | {"t":29978325.75,"at":"hank-s-farm","who":["earl"],"k":"night","mv":{"earl":"hank-s-farm"},"w":"rain"}
 01:46 | Earl is carrying a ladder away from Gary's Hot Dogs. They arrived without one. | {"t":29978326.0,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"rain"}
+01:46 | Somebody is playing bird calls music far away. Nobody knows what that means. | {"t":29978326.25,"at":"birch-house","k":"night","w":"rain"}
