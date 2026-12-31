@@ -36,3 +36,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:08 | Walt is trying to return seven pancakes without a receipt. | {"t":29979008.5,"at":"the-fire-station","who":["walt"],"k":"small","mv":{"walt":"the-fire-station"},"w":"fog"}
 13:08 | Officer Dan got banned from The Library, apologized, and got un-banned. | {"t":29979008.75,"at":"the-library","who":["officer-dan"],"k":"small","mv":{"claude":"gary-s-hot-dogs","officer-dan":"the-library"},"w":"fog"}
 13:09 | Wendell is wearing their shirt backwards. It's been hours. | {"t":29979009.0,"at":"steve-s-bakery","who":["wendell"],"k":"small","mv":{"doris":"lorraine-s-ice-cream"},"w":"fog"}
+13:09 | Big Steve set a record at The Arcade. Nobody was keeping records. | {"t":29979009.25,"at":"the-arcade","who":["big-steve"],"k":"small","mv":{"bucky":"lorraine-s-ice-cream","agnes":"gary-s-hot-dogs","big-steve":"the-arcade"},"w":"fog"}
