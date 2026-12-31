@@ -235,3 +235,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 10:58 | Gary started learning pottery. It is not going well. | {"t":29978878.25,"at":"the-observatory","who":["gary"],"k":"small","mv":{"hank":"gary-s-hot-dogs","agnes":"the-bank"},"w":"fog"}
 10:58 | Fern told a pigeon to act natural. | {"t":29978878.5,"at":"the-hospital","who":["fern"],"k":"small","mv":{"gary":"mo-s-garage","big-steve":"suds-laundromat"},"w":"fog"}
 10:58 | Wendell said "you too" when nobody had said anything. | {"t":29978878.75,"at":"the-fire-station","who":["wendell"],"k":"small","mv":{"ferris":"train-station","hank":"the-park","wendell":"the-fire-station"},"w":"fog"}
+10:59 | Coach Reggie and Claude agreed to meet at The Hospital and waited on opposite sides of it. | {"t":29978879.0,"at":"the-hospital","who":["coach-reggie","claude"],"k":"small","mv":{"walt":"steve-s-bakery","harold":"mo-s-garage","coach-reggie":"the-hospital","claude":"the-hospital"},"w":"fog"}
