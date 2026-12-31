@@ -224,3 +224,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:55 | Coach Reggie talked in their sleep. It was mostly the word "soup." | {"t":29978395.5,"who":["coach-reggie"],"k":"night","w":"rain"}
 02:55 | A car drove up to Train Station slowly, changed its mind, and drove back. | {"t":29978395.75,"at":"train-station","k":"night","w":"rain"}
 02:56 | A very small bell came from Suds Laundromat. Then nothing. | {"t":29978396.0,"at":"suds-laundromat","k":"night","w":"rain"}
+02:56 | Walt is snoring. Priya can hear it from across town. | {"t":29978396.25,"who":["walt"],"k":"night","w":"rain"}
