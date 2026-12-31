@@ -163,3 +163,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:40 | Moira lost the blanket at some point tonight. The investigation is open. | {"t":29978260.25,"who":["moira"],"k":"night","w":"rain"}
 00:40 | Rocco laughed out loud in their sleep. Moira would like to know why. | {"t":29978260.5,"who":["rocco"],"k":"night","w":"rain"}
 00:40 | Coach Reggie is having a dream where a talking sandwich runs Lorraine's Ice Cream. | {"t":29978260.75,"who":["coach-reggie"],"k":"night","w":"rain"}
+00:41 | James woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29978261.0,"who":["james"],"k":"night","w":"rain"}
