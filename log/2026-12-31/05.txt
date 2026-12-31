@@ -82,3 +82,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:20 | Moira checked if the door was locked. It was. It still is. Checking again. | {"t":29978240.0,"who":["moira"],"k":"night","w":"rain"}
 00:20 | The cooler at The Observatory turned itself on and is very proud of it. | {"t":29978240.25,"at":"the-observatory","k":"night","w":"rain"}
 00:20 | Theo woke up at the best part: their third grade teacher finally was the mayor. | {"t":29978240.5,"who":["theo"],"k":"night","w":"rain"}
+00:20 | Earl ate a mystery sandwich on a bench and checked the time every ten seconds. | {"t":29978240.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
