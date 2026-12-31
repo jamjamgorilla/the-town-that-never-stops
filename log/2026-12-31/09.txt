@@ -148,3 +148,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:36 | Mo tried counting sheep and got a pigeon. | {"t":29978496.5,"who":["mo"],"k":"night","w":"rain"}
 04:36 | Lou borrowed the framed photo of soup from Officer Dan. Officer Dan will never see it again. | {"t":29978496.75,"at":"gary-s-hot-dogs","who":["officer-dan","lou"],"k":"small","mv":{"lou":"gary-s-hot-dogs"},"w":"rain"}
 04:37 | Fog rolled in around The Arcade, stayed a bit, and left without buying anything. | {"t":29978497.0,"at":"the-arcade","k":"night","w":"rain"}
+04:37 | Mo is awake thinking about something they said in 2009. | {"t":29978497.25,"who":["mo"],"k":"night","w":"rain"}
