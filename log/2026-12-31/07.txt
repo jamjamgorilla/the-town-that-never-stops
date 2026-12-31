@@ -82,3 +82,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:20 | Doris sat up, said "you only drop it once", and went back to sleep. | {"t":29978360.0,"who":["doris"],"k":"night","mv":{"small-steve":"maple-house"},"w":"rain"}
 02:20 | A crow got into the trash behind Steve's Bakery. It has a system. | {"t":29978360.25,"at":"steve-s-bakery","k":"night","w":"rain"}
 02:20 | Officer Dan got up for water and stepped on something. The town heard about it. | {"t":29978360.5,"who":["officer-dan"],"k":"night","w":"rain"}
+02:20 | Bucky waved at Dizzy. Dizzy was waving at somebody else. | {"t":29978360.75,"at":"lorraine-s-ice-cream","who":["bucky","dizzy"],"k":"small","mv":{"bucky":"lorraine-s-ice-cream","dizzy":"lorraine-s-ice-cream"},"w":"rain"}
