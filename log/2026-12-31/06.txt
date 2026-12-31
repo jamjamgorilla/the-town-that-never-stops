@@ -162,3 +162,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:40 | Roxy started one chapter four chapters ago. | {"t":29978320.0,"who":["roxy"],"k":"night","w":"rain"}
 01:40 | It's so quiet at The Observatory that you can hear the signs. | {"t":29978320.25,"at":"the-observatory","k":"night","w":"rain"}
 01:40 | The stars came out over Hank's Farm. One of them left early. | {"t":29978320.5,"at":"hank-s-farm","k":"night","mv":{"claude":"willow-house"},"w":"rain"}
+01:40 | A stray dog tried the door at Hank's Farm. Then the window. Then it knocked. | {"t":29978320.75,"at":"hank-s-farm","k":"night","w":"rain"}
