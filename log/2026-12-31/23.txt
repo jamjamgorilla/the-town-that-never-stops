@@ -30,3 +30,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:07 | Coach Reggie wrote a strongly worded letter to a possum. | {"t":29979307.0,"at":"town-hall","who":["coach-reggie"],"k":"small","mv":{"mrs-crumb":"the-diner","fern":"steve-s-bakery","coach-reggie":"town-hall"},"w":"clear"}
 18:07 | Big Steve sold Fern a map of Steve's Bakery. It's a drawing of a door. | {"t":29979307.25,"at":"steve-s-bakery","who":["big-steve","fern"],"k":"small","w":"clear"}
 18:07 | Pickles had a picnic alone at The Park. A squirrel made it two. | {"t":29979307.5,"at":"the-park","who":["pickles"],"k":"small","mv":{"otis":"gary-s-hot-dogs","doris":"the-diner","pickles":"the-park"},"w":"clear"}
+18:07 | Lou is wearing their shirt backwards. It's been hours. | {"t":29979307.75,"at":"steve-s-bakery","who":["lou"],"k":"small","mv":{"delphine":"the-diner","otis":"steve-s-bakery"},"w":"clear"}
