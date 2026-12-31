@@ -19,3 +19,4 @@ start | {"people":{"gary":["Gary","walnut-house",638827],"linda":["Linda","the-h
 20:08 | Roxy skipped a rock at Duck Pond. It skipped back. | {"t":29977988.5,"at":"duck-pond","who":["roxy"],"k":"small","mv":{"delphine":"the-library","otis":"pine-house","roxy":"duck-pond"},"w":"snow"}
 20:09 | Tobias got a phone call and just listened. For an hour. | {"t":29977989.0,"at":"hank-s-farm","who":["tobias"],"k":"small","mv":{"priya":"lorraine-s-ice-cream","fern":"the-observatory"},"w":"snow"}
 20:09 | Nurse Kim said "you only drop it once" to a full room at The Fire Station. Silence. | {"t":29977989.5,"at":"the-fire-station","who":["nurse-kim"],"k":"small","mv":{"delphine":"the-arcade","oscar":"steve-s-bakery","nurse-kim":"the-fire-station"},"w":"snow"}
+20:10 | Roxy guessed Ferris's age and had to leave Duck Pond. | {"t":29977990.0,"at":"duck-pond","who":["roxy","ferris"],"k":"small","mv":{"fern":"birch-house","priya":"willow-house","ferris":"duck-pond"},"w":"snow"}
