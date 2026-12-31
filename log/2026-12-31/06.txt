@@ -116,3 +116,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:28 | The cooler at Lorraine's Ice Cream turned itself on and is very proud of it. | {"t":29978308.5,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
 01:28 | Small Steve asked a goat for advice and seems happy with it. | {"t":29978308.75,"at":"the-observatory","who":["small-steve"],"k":"small","mv":{"small-steve":"the-observatory"},"w":"rain"}
 01:29 | Penny sat up, said "you can't un-toast bread", and went back to sleep. | {"t":29978309.0,"who":["penny"],"k":"night","w":"rain"}
+01:29 | Chuck texted Agnes "you up?" by mistake. Agnes was up. | {"t":29978309.25,"who":["chuck"],"k":"night","w":"rain"}
