@@ -213,3 +213,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:52 | The front window of Mo's Garage fogged up from the inside. | {"t":29978272.75,"at":"mo-s-garage","k":"night","w":"rain"}
 00:53 | Lou told Walt a joke. Walt laughed before the ending. | {"t":29978273.0,"at":"the-arcade","who":["lou","walt"],"k":"small","mv":{"lou":"the-arcade","walt":"the-arcade"},"w":"rain"}
 00:53 | Mrs. Crumb dreamed of winning the lottery and spending it all on a cheese wheel. | {"t":29978273.25,"who":["mrs-crumb"],"k":"night","mv":{"walt":"pine-house"},"w":"rain"}
+00:53 | Rocco called Gary about egg salad. It couldn't wait. | {"t":29978273.5,"who":["rocco"],"k":"night","w":"rain"}
