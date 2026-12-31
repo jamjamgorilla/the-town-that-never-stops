@@ -41,3 +41,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:09 | Laughing, then coughing came from under Hank's Farm. | {"t":29978349.75,"at":"hank-s-farm","k":"night","w":"rain"}
 02:10 | Tobias just remembered they left leftover cake at The Courthouse. | {"t":29978350.0,"who":["tobias"],"k":"night","w":"rain"}
 02:10 | The moon came out over The School for exactly one minute. | {"t":29978350.25,"at":"the-school","k":"night","w":"rain"}
+02:10 | Earl set his watch to the clock at The Observatory, then set the clock to his watch. | {"t":29978350.5,"at":"the-observatory","who":["earl"],"k":"night","mv":{"claude":"willow-house","earl":"the-observatory"},"w":"rain"}
