@@ -14,3 +14,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:03 | Claude named a duck The Colonel. The duck did not agree to this. | {"t":29979063.0,"at":"duck-pond","who":["claude"],"k":"small","mv":{"priya":"lorraine-s-ice-cream","delphine":"steve-s-bakery"},"w":"snow"}
 14:03 | A goat followed James all the way to The Courthouse. | {"t":29979063.25,"at":"the-courthouse","who":["james"],"k":"small","mv":{"wendell":"train-station","gary":"gary-s-hot-dogs","james":"the-courthouse"},"w":"snow"}
 14:03 | Moira borrowed a pen from The Bank three years ago and brought it back today. | {"t":29979063.5,"at":"the-bank","who":["moira"],"k":"small","mv":{"small-steve":"suds-laundromat","moira":"the-bank"},"w":"snow"}
+14:03 | Priya tipped Gary's Hot Dogs in buttons. | {"t":29979063.75,"at":"gary-s-hot-dogs","who":["priya"],"k":"small","mv":{"lou":"the-fire-station","walt":"steve-s-bakery","priya":"gary-s-hot-dogs"},"w":"snow"}
