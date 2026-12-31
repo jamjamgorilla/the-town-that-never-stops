@@ -144,3 +144,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 10:35 | Small Steve offered Lou forty bucks for the typewriter. Lou was offended. | {"t":29978855.5,"at":"the-bank","who":["lou","small-steve"],"k":"small","mv":{"wendell":"gary-s-hot-dogs","tobias":"the-fire-station","small-steve":"the-bank"},"w":"fog"}
 10:35 | Doris applauded a cat for crossing the road. | {"t":29978855.75,"at":"duck-pond","who":["doris"],"k":"small","mv":{"moira":"suds-laundromat","coach-reggie":"suds-laundromat"},"w":"fog"}
 10:36 | Linda tried to haggle at Mo's Garage and somehow paid more. | {"t":29978856.0,"at":"mo-s-garage","who":["linda"],"k":"small","mv":{"delphine":"lorraine-s-ice-cream","linda":"mo-s-garage"},"w":"fog"}
+10:36 | Doris put a sign outside The Park that just says "soon." | {"t":29978856.25,"at":"the-park","who":["doris"],"k":"small","mv":{"roxy":"the-fire-station","big-steve":"the-bank","doris":"the-park"},"w":"fog"}
