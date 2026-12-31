@@ -164,3 +164,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:40 | Nurse Kim dreamed that Penny was a frog. Nothing else was different. | {"t":29978560.5,"who":["nurse-kim"],"k":"night","w":"rain"}
 05:40 | Earl is lying completely still and being hopeful about it. | {"t":29978560.75,"who":["earl"],"k":"night","w":"rain"}
 05:41 | Somebody whispering "no" came from under Steve's Bakery. | {"t":29978561.0,"at":"steve-s-bakery","k":"night","w":"rain"}
+05:41 | Fog rolled in around Town Hall, stayed a bit, and left without buying anything. | {"t":29978561.25,"at":"town-hall","k":"night","w":"rain"}
