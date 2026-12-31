@@ -37,3 +37,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:08 | Earl paid a possum in cash. | {"t":29978288.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"fern":"elm-house","earl":"pine-house"},"w":"rain"}
 01:09 | Walt looked up "can a cat hold a grudge" and is reading page nine. | {"t":29978289.0,"who":["walt"],"k":"night","w":"rain"}
 01:09 | Fern dreamed about a second town. It had the same people but better parking. | {"t":29978289.25,"who":["fern"],"k":"night","w":"rain"}
+01:09 | Nurse Kim bought something online called "magic tricks for beginners." It's arriving in six weeks. | {"t":29978289.5,"who":["nurse-kim"],"k":"night","w":"rain"}
