@@ -121,3 +121,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:29 | Moira described Juniper as "whispers even when shouting." Juniper is thinking about it. | {"t":29979029.75,"at":"town-hall","who":["juniper","moira"],"k":"small","mv":{"delphine":"steve-s-bakery","juniper":"town-hall","moira":"town-hall"},"w":"snow"}
 13:30 | Otis bowed after sitting down at Gary's Hot Dogs. | {"t":29979030.0,"at":"gary-s-hot-dogs","who":["otis"],"k":"small","mv":{"hank":"lorraine-s-ice-cream","brenda":"lorraine-s-ice-cream"},"w":"snow"}
 13:30 | Gary is wearing two hats in case one gets tired. | {"t":29979030.25,"at":"gary-s-hot-dogs","who":["gary"],"k":"small","mv":{"dizzy":"lorraine-s-ice-cream"},"w":"snow"}
+13:30 | Doris asked Gary's Hot Dogs if it does birthdays. It does not matter what Gary's Hot Dogs is. | {"t":29979030.5,"at":"gary-s-hot-dogs","who":["doris"],"k":"small","mv":{"pickles":"steve-s-bakery","mrs-crumb":"steve-s-bakery"},"w":"snow"}
