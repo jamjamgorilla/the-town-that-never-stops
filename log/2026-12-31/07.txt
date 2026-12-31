@@ -69,3 +69,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:16 | Somebody is playing knitting music far away. Nobody knows what that means. | {"t":29978356.75,"at":"spruce-house","k":"night","w":"rain"}
 02:17 | Otis called Coach Reggie about a cheese wheel. It couldn't wait. | {"t":29978357.0,"who":["otis"],"k":"night","w":"rain"}
 02:17 | Wendell dreamed of winning the lottery and spending it all on a melted sundae. | {"t":29978357.25,"who":["wendell"],"k":"night","w":"rain"}
+02:17 | Delphine woke up, said "The Library" very clearly, and has no memory of it. | {"t":29978357.5,"who":["delphine"],"k":"night","w":"rain"}
