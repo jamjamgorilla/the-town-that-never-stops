@@ -186,3 +186,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:46 | Brenda asked The Arcade for a refund on a good time. | {"t":29979346.0,"at":"the-arcade","who":["brenda"],"k":"small","mv":{"priya":"lorraine-s-ice-cream","brenda":"the-arcade"},"w":"clear"}
 18:46 | Pickles put way too much salt on a bun with no hot dog and ate it out of pride. | {"t":29979346.25,"at":"the-diner","who":["pickles"],"k":"small","mv":{"officer-dan":"steve-s-bakery","delphine":"steve-s-bakery","pickles":"the-diner"},"w":"clear"}
 18:46 | Claude practiced competitive napping at The Bank until somebody asked them to stop. | {"t":29979346.5,"at":"the-bank","who":["claude"],"k":"small","mv":{"doris":"lorraine-s-ice-cream","ferris":"steve-s-bakery","claude":"the-bank"},"w":"clear"}
+18:46 | Agnes is carrying one shoe. It isn't theirs. | {"t":29979346.75,"at":"steve-s-bakery","who":["agnes"],"k":"small","mv":{"lou":"steve-s-bakery"},"w":"clear"}
