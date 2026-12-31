@@ -189,3 +189,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:46 | Marge lost the blanket at some point tonight. The investigation is open. | {"t":29978386.75,"who":["marge"],"k":"night","w":"rain"}
 02:47 | Somebody left a chair facing the wall outside The Library. | {"t":29978387.0,"at":"the-library","k":"night","w":"rain"}
 02:47 | Gary dreamed about a second town. It had the same people but better parking. | {"t":29978387.25,"who":["gary"],"k":"night","w":"rain"}
+02:47 | Claude laughed out loud in their sleep. Stan would like to know why. | {"t":29978387.5,"who":["claude"],"k":"night","w":"rain"}
