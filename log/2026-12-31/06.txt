@@ -47,3 +47,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:11 | The vending machine near The Library hummed a song. | {"t":29978291.25,"at":"the-library","k":"night","w":"rain"}
 01:11 | Earl said "not yet" to Town Hall and left. | {"t":29978291.5,"at":"town-hall","who":["earl"],"k":"night","mv":{"earl":"town-hall"},"w":"rain"}
 01:11 | Officer Dan and Pickles are both awake and don't know it. | {"t":29978291.75,"who":["officer-dan"],"k":"night","w":"rain"}
+01:12 | Linda saved Harold a seat at The School. | {"t":29978292.0,"at":"the-school","who":["linda","harold"],"k":"small","mv":{"linda":"the-school","harold":"the-school"},"w":"rain"}
