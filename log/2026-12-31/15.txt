@@ -220,3 +220,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 10:54 | Linda keeps saying "long story short" and then telling all of it. | {"t":29978874.5,"at":"the-school","who":["linda"],"k":"small","mv":{"moira":"the-courthouse","penny":"the-school"},"w":"fog"}
 10:54 | Earl flew a kite at Hank's Farm. The kite had other plans. | {"t":29978874.75,"at":"hank-s-farm","who":["earl"],"k":"small","mv":{"chuck":"the-bank","juniper":"the-hospital","earl":"hank-s-farm"},"w":"fog"}
 10:55 | Lorraine waved at Rocco. Rocco was waving at somebody else. | {"t":29978875.0,"at":"the-hospital","who":["lorraine","rocco"],"k":"small","mv":{"otis":"the-school","nurse-kim":"steve-s-bakery","lorraine":"the-hospital","rocco":"the-hospital"},"w":"fog"}
+10:55 | Juniper got lost in The Hospital, which has one room. | {"t":29978875.25,"at":"the-hospital","who":["juniper"],"k":"small","mv":{"penny":"steve-s-bakery","nurse-kim":"train-station"},"w":"fog"}
