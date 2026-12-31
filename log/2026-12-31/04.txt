@@ -172,3 +172,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:42 | Oscar is sleepwalking near Train Station. Very polite about it. | {"t":29978202.5,"at":"train-station","who":["oscar"],"k":"night","mv":{"oscar":"train-station"},"w":"rain"}
 23:42 | Fern woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29978202.75,"who":["fern"],"k":"night","w":"rain"}
 23:43 | Earl set his watch to the clock at The Library, then set the clock to his watch. | {"t":29978203.0,"at":"the-library","who":["earl"],"k":"night","mv":{"oscar":"pine-house","earl":"the-library"},"w":"rain"}
+23:43 | A duck looked at the moon for a long time. | {"t":29978203.25,"at":"walnut-house","k":"night","w":"rain"}
