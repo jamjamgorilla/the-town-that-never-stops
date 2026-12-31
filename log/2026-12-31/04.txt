@@ -155,3 +155,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:38 | A car drove up to Train Station slowly, changed its mind, and drove back. | {"t":29978198.25,"at":"train-station","k":"night","w":"rain"}
 23:38 | Earl is standing very still next to Train Station. A seagull is copying him. | {"t":29978198.5,"at":"train-station","who":["earl"],"k":"night","mv":{"earl":"train-station"},"w":"rain"}
 23:38 | The streetlight by The Park went pink for a second, then acted normal. | {"t":29978198.75,"at":"the-park","k":"night","w":"rain"}
+23:39 | A leaf blew all the way from Suds Laundromat to somewhere better. | {"t":29978199.0,"at":"suds-laundromat","k":"night","w":"rain"}
