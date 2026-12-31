@@ -131,3 +131,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:32 | A duck is asleep on the steps of The School. | {"t":29978312.25,"at":"the-school","k":"night","w":"rain"}
 01:32 | A balloon came down behind The Hospital. It's from a party nobody remembers. | {"t":29978312.5,"at":"the-hospital","k":"night","w":"rain"}
 01:32 | Claude looked up "can a turtle hold a grudge" and is reading page nine. | {"t":29978312.75,"who":["claude"],"k":"night","w":"rain"}
+01:33 | Lorraine opened the curtains, saw a chicken, and closed the curtains. | {"t":29978313.0,"who":["lorraine"],"k":"night","w":"rain"}
