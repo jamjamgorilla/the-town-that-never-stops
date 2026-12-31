@@ -105,3 +105,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","ga
 19:51 | Otis raced a squirrel up a tree at Hank's Farm and is still up there. | {"t":29977971.5,"at":"hank-s-farm","who":["otis"],"k":"small","mv":{"walt":"gary-s-hot-dogs","doris":"birch-house","otis":"hank-s-farm"},"w":"snow"}
 19:52 | Oscar started a slow clap at The Park. It never got faster. | {"t":29977972.0,"at":"the-park","who":["oscar"],"k":"small","mv":{"juniper":"cedar-house","oscar":"the-park"},"w":"snow"}
 19:52 | Ferris tried to pet a crow that turned out to be a hat. | {"t":29977972.5,"at":"train-station","who":["ferris"],"k":"small","mv":{"doris":"the-arcade","oscar":"hazel-house","ferris":"train-station"},"w":"snow"}
+19:53 | Linda is walking ice cream in the rain on a leash. Nobody has said anything yet. | {"t":29977973.0,"at":"the-hospital","who":["linda"],"k":"small","mv":{"otis":"maple-house","penny":"the-library"},"w":"snow"}
