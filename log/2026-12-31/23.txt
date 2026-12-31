@@ -202,3 +202,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:50 | Priya lost a race against a paper bag. | {"t":29979350.0,"at":"gary-s-hot-dogs","who":["priya"],"k":"small","mv":{"roxy":"lorraine-s-ice-cream"},"w":"clear"}
 18:50 | Lou told Penny a joke. Penny laughed before the ending. | {"t":29979350.25,"at":"the-hospital","who":["lou","penny"],"k":"small","mv":{"gary":"steve-s-bakery","lou":"the-hospital","penny":"the-hospital"},"w":"clear"}
 18:50 | Doris told a stranger "the best time was 3:15" and walked off. | {"t":29979350.5,"at":"the-park","who":["doris"],"k":"small","mv":{"brenda":"the-diner","big-steve":"lorraine-s-ice-cream"},"w":"clear"}
+18:50 | Coach Reggie and Earl argued about whether leftover cake counts as a meal. | {"t":29979350.75,"at":"duck-pond","who":["coach-reggie","earl"],"k":"small","mv":{"roxy":"the-diner","hank":"lorraine-s-ice-cream","coach-reggie":"duck-pond","earl":"duck-pond"},"w":"clear"}
