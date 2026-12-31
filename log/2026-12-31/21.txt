@@ -172,3 +172,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:42 | Mrs. Crumb tried to high five a street sign. | {"t":29979222.5,"at":"the-diner","who":["mrs-crumb"],"k":"small","mv":{"agnes":"mo-s-garage","brenda":"duck-pond"},"w":"clear"}
 16:42 | Mo asked Small Steve to describe The Library in one word. Small Steve used nine. | {"t":29979222.75,"at":"the-library","who":["mo","small-steve"],"k":"small","mv":{"claude":"duck-pond","small-steve":"the-library"},"w":"clear"}
 16:43 | A pigeon followed Roxy all the way to Lorraine's Ice Cream. | {"t":29979223.0,"at":"lorraine-s-ice-cream","who":["roxy"],"k":"small","mv":{"doris":"suds-laundromat","james":"duck-pond","roxy":"lorraine-s-ice-cream"},"w":"clear"}
+16:43 | Moira asked The Courthouse for the wifi password and got a life story. | {"t":29979223.25,"at":"the-courthouse","who":["moira"],"k":"small","mv":{"penny":"train-station","doris":"duck-pond"},"w":"clear"}
