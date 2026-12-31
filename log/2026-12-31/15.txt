@@ -88,3 +88,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 10:21 | Mo got a splinter from a handshake. | {"t":29978841.5,"at":"the-library","who":["mo"],"k":"small","mv":{"brenda":"hank-s-farm","roxy":"train-station"},"w":"clouds"}
 10:21 | Roxy asked Big Steve "do I look important to you?" and Big Steve said yes. | {"t":29978841.75,"at":"train-station","who":["roxy","big-steve"],"k":"small","mv":{"gary":"the-courthouse","big-steve":"train-station"},"w":"clouds"}
 10:22 | Doris came to Lorraine's Ice Cream dressed for a different event. | {"t":29978842.0,"at":"lorraine-s-ice-cream","who":["doris"],"k":"small","mv":{"fern":"the-school","big-steve":"duck-pond"},"w":"clouds"}
+10:22 | Marge looked at The Library for a while and felt nostalgic. | {"t":29978842.25,"at":"the-library","who":["marge"],"k":"small","mv":{"rocco":"suds-laundromat","bucky":"town-hall","marge":"the-library"},"w":"clouds"}
