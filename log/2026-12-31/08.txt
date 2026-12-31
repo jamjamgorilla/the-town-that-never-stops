@@ -39,3 +39,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:09 | Somebody is playing karate music far away. Nobody knows what that means. | {"t":29978409.25,"at":"spruce-house","k":"night","w":"rain"}
 03:09 | Mo yelled at the rain. It rained harder. | {"t":29978409.5,"at":"train-station","who":["mo"],"k":"small","w":"rain"}
 03:09 | Two turtles had a meeting outside Gary's Hot Dogs. | {"t":29978409.75,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
+03:10 | A goat got into the trash behind Train Station. It has a system. | {"t":29978410.0,"at":"train-station","k":"night","w":"rain"}
