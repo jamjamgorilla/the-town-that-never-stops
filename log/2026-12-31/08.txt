@@ -234,3 +234,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:58 | Stan woke up, said "The Library" very clearly, and has no memory of it. | {"t":29978458.0,"who":["stan"],"k":"night","w":"rain"}
 03:58 | Claude and Harold had the same dream and will never find out. | {"t":29978458.25,"who":["claude"],"k":"night","w":"rain"}
 03:58 | Otis and Tobias waved at each other from their windows and will never bring it up. | {"t":29978458.5,"who":["otis"],"k":"night","w":"rain"}
+03:58 | A frog tried the door at Train Station. Then the window. Then it knocked. | {"t":29978458.75,"at":"train-station","k":"night","w":"rain"}
