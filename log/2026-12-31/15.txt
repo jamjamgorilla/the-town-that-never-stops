@@ -63,3 +63,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 10:15 | Roxy thanked Marge for something somebody else did. Marge took it. | {"t":29978835.25,"at":"the-arcade","who":["roxy","marge"],"k":"small","mv":{"tobias":"duck-pond","gary":"the-hospital","roxy":"the-arcade","marge":"the-arcade"},"w":"clouds"}
 10:15 | Oscar is walking backwards so the day lasts longer. | {"t":29978835.5,"at":"the-school","who":["oscar"],"k":"small","mv":{"pickles":"suds-laundromat","walt":"the-hospital","oscar":"the-school"},"w":"clouds"}
 10:15 | Marge laughed at something from last week. | {"t":29978835.75,"at":"gary-s-hot-dogs","who":["marge"],"k":"small","mv":{"doris":"the-courthouse","juniper":"steve-s-bakery","marge":"gary-s-hot-dogs"},"w":"clouds"}
+10:16 | Mo found a map, followed it, and ended up at The Library again. | {"t":29978836.0,"at":"the-library","who":["mo"],"k":"small","mv":{"harold":"the-park"},"w":"clouds"}
