@@ -92,3 +92,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:22 | Fern dreamed about waffles. It dreamed back. | {"t":29978182.5,"who":["fern"],"k":"night","w":"rain"}
 23:22 | Somebody is playing tap dancing music far away. Nobody knows what that means. | {"t":29978182.75,"at":"maple-house","k":"night","mv":{"bucky":"hazel-house"},"w":"rain"}
 23:23 | Roxy is asleep with one eye open. The other one is the problem. | {"t":29978183.0,"who":["roxy"],"k":"night","w":"rain"}
+23:23 | A paper bag did a full lap around Duck Pond. | {"t":29978183.25,"at":"duck-pond","k":"night","w":"rain"}
