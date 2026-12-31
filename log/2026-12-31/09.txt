@@ -11,3 +11,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:02 | Rocco laughed out loud in their sleep. Roxy would like to know why. | {"t":29978462.25,"who":["rocco"],"k":"night","w":"rain"}
 04:02 | Two ducks had a meeting outside Town Hall. | {"t":29978462.5,"at":"town-hall","k":"night","w":"rain"}
 04:02 | The vending machine near Town Hall hummed a song. | {"t":29978462.75,"at":"town-hall","k":"night","w":"rain"}
+04:03 | A turtle walked down the middle of the road like it owns The Library. | {"t":29978463.0,"at":"the-library","k":"night","w":"rain"}
