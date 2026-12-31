@@ -17,3 +17,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:03 | Lou woke up, said "The Observatory" very clearly, and has no memory of it. | {"t":29978163.75,"who":["lou"],"k":"night","w":"rain"}
 23:04 | Theo checked if the door was locked. It was. It still is. Checking again. | {"t":29978164.0,"who":["theo"],"k":"night","w":"rain"}
 23:04 | Distant accordion music came from Gary's Hot Dogs. Then nothing. | {"t":29978164.25,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
+23:04 | The mannequin in the window of Duck Pond is facing the other way now. | {"t":29978164.5,"at":"duck-pond","k":"night","w":"rain"}
