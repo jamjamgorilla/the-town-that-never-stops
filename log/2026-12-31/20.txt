@@ -230,3 +230,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:57 | Tobias got recognized as "the one who is a mime" and signed a napkin. | {"t":29979177.0,"at":"the-diner","who":["tobias"],"k":"small","mv":{"harold":"suds-laundromat","tobias":"the-diner"},"w":"clear"}
 15:57 | Big Steve skipped a rock at Duck Pond. It skipped back. | {"t":29979177.25,"at":"duck-pond","who":["big-steve"],"k":"small","mv":{"roxy":"the-fire-station","gary":"the-diner","big-steve":"duck-pond"},"w":"clear"}
 15:57 | Tobias is grading everybody at The Diner. Highest so far: C plus. | {"t":29979177.5,"at":"the-diner","who":["tobias"],"k":"small","mv":{"roxy":"duck-pond"},"w":"clear"}
+15:57 | Lou made Earl promise not to tell. Earl told Train Station. | {"t":29979177.75,"at":"train-station","who":["lou","earl"],"k":"small","mv":{"agnes":"train-station","pickles":"duck-pond","earl":"train-station"},"w":"clear"}
