@@ -125,3 +125,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:30 | Brenda is lying completely still and being betrayed about it. | {"t":29978250.75,"who":["brenda"],"k":"night","w":"rain"}
 00:31 | Small Steve set nine alarms and turned off all of them in advance. | {"t":29978251.0,"who":["small-steve"],"k":"night","w":"rain"}
 00:31 | Oscar looked up "can a cat hold a grudge" and is reading page nine. | {"t":29978251.25,"who":["oscar"],"k":"night","w":"rain"}
+00:31 | Hank started one chapter four chapters ago. | {"t":29978251.5,"who":["hank"],"k":"night","w":"rain"}
