@@ -100,3 +100,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 10:24 | Bucky guessed Oscar's age and had to leave Town Hall. | {"t":29978844.5,"at":"town-hall","who":["bucky","oscar"],"k":"small","mv":{"dizzy":"the-park","gary":"mo-s-garage","oscar":"town-hall"},"w":"clouds"}
 10:24 | Otis sat on a bench and told the bench everything. | {"t":29978844.75,"at":"hank-s-farm","who":["otis"],"k":"small","mv":{"juniper":"train-station","gary":"the-courthouse","otis":"hank-s-farm"},"w":"clouds"}
 10:25 | Delphine stared into The Park's window, then realized people were inside. | {"t":29978845.0,"at":"the-park","who":["delphine"],"k":"small","mv":{"juniper":"lorraine-s-ice-cream","theo":"the-hospital"},"w":"clouds"}
+10:25 | Tobias rang the little bell at The School and ran. | {"t":29978845.25,"at":"the-school","who":["tobias"],"k":"small","mv":{"fern":"the-park","agnes":"duck-pond","tobias":"the-school"},"w":"clouds"}
