@@ -52,3 +52,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:12 | Agnes lost the metal detector somewhere near Hank's Farm. | {"t":29979072.5,"at":"hank-s-farm","who":["agnes"],"k":"small","mv":{"walt":"lorraine-s-ice-cream","bucky":"hank-s-farm","agnes":"hank-s-farm"},"w":"snow"}
 14:12 | Earl said "watch this" at Duck Pond. Nobody was watching. | {"t":29979072.75,"at":"duck-pond","who":["earl"],"k":"small","mv":{"bucky":"the-school","earl":"duck-pond"},"w":"snow"}
 14:13 | Fern put a sign outside The Bank that just says "soon." | {"t":29979073.0,"at":"the-bank","who":["fern"],"k":"small","mv":{"nurse-kim":"train-station","theo":"mo-s-garage"},"w":"snow"}
+14:13 | Earl saved Hank a seat at The Courthouse. | {"t":29979073.25,"at":"the-courthouse","who":["earl","hank"],"k":"small","mv":{"doris":"duck-pond","harold":"gary-s-hot-dogs","earl":"the-courthouse","hank":"the-courthouse"},"w":"snow"}
