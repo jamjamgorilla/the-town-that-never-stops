@@ -54,3 +54,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:17 | Roxy got recognized as "the one who runs the lost and found" and signed a napkin. | {"t":29978117.0,"at":"the-school","who":["roxy"],"k":"small","mv":{"agnes":"walnut-house","roxy":"the-school"},"w":"rain"}
 22:17 | Hank showed Coach Reggie a pool noodle. Coach Reggie was not ready. | {"t":29978117.25,"at":"the-park","who":["hank","coach-reggie"],"k":"small","mv":{"hank":"the-park","coach-reggie":"the-park"},"w":"rain"}
 22:17 | James drew Rocco as a seagull. Rocco wants a copy. | {"t":29978117.5,"at":"steve-s-bakery","who":["james","rocco"],"k":"small","fx":"heart","mv":{"tobias":"elm-house","oscar":"pine-house","rocco":"steve-s-bakery"},"w":"rain"}
+22:17 | Officer Dan asked Delphine "do I look brave to you?" and Delphine said yes. | {"t":29978117.75,"at":"duck-pond","who":["officer-dan","delphine"],"k":"small","mv":{"rocco":"hazel-house","delphine":"duck-pond"},"w":"rain"}
