@@ -219,3 +219,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:54 | Mo talked in their sleep. It was mostly the word "soup." | {"t":29978454.25,"who":["mo"],"k":"night","w":"rain"}
 03:54 | A leaf blew all the way from Suds Laundromat to somewhere better. | {"t":29978454.5,"at":"suds-laundromat","k":"night","w":"rain"}
 03:54 | Chuck is snoring. Pickles can hear it from across town. | {"t":29978454.75,"who":["chuck"],"k":"night","w":"rain"}
+03:55 | Harold is having a dream where a king with no kingdom runs Steve's Bakery. | {"t":29978455.0,"who":["harold"],"k":"night","w":"rain"}
