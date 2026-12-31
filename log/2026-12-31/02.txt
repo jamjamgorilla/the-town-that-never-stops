@@ -16,3 +16,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","willow
 21:07 | Chuck got banned from The Observatory, apologized, and got un-banned. | {"t":29978047.0,"at":"the-observatory","who":["chuck"],"k":"small","mv":{"gary":"the-arcade","small-steve":"maple-house","chuck":"the-observatory"},"w":"snow"}
 21:07 | Agnes put way too much salt on a pickle and ate it out of pride. | {"t":29978047.5,"at":"gary-s-hot-dogs","who":["agnes"],"k":"small","mv":{"coach-reggie":"birch-house","delphine":"elm-house"},"w":"snow"}
 21:08 | Pickles set a record at The Arcade. Nobody was keeping records. | {"t":29978048.0,"at":"the-arcade","who":["pickles"],"k":"small","mv":{"juniper":"the-park","walt":"the-arcade","pickles":"the-arcade"},"w":"snow"}
+21:08 | Hank asked The Library for the wifi password and got a life story. | {"t":29978048.5,"at":"the-library","who":["hank"],"k":"small","mv":{"tobias":"maple-house","chuck":"the-library"},"w":"snow"}
