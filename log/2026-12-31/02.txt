@@ -5,3 +5,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","willow
 21:01 | Stan is a retired lifeguard, but not today, apparently. | {"t":29978041.5,"at":"duck-pond","who":["stan"],"k":"small","mv":{"big-steve":"the-park","priya":"the-library"},"w":"snow"}
 21:02 | Mo is telling people that the pigeons work for somebody. | {"t":29978042.0,"at":"duck-pond","who":["mo"],"k":"small","mv":{"linda":"the-arcade","small-steve":"hazel-house"},"w":"snow"}
 21:02 | Penny waved at Big Steve. Big Steve was waving at somebody else. | {"t":29978042.5,"at":"the-observatory","who":["penny","big-steve"],"k":"small","mv":{"doris":"hazel-house","big-steve":"the-observatory"},"w":"snow"}
+21:03 | Brenda told Officer Dan "we need to talk", then forgot about what. | {"t":29978043.0,"at":"duck-pond","who":["brenda","officer-dan"],"k":"small","mv":{"otis":"elm-house","nurse-kim":"walnut-house","officer-dan":"duck-pond"},"w":"snow"}
