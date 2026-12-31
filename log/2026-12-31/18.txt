@@ -161,3 +161,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:39 | Walt got a splinter from a handshake. | {"t":29979039.75,"at":"suds-laundromat","who":["walt"],"k":"small","mv":{"mrs-crumb":"gary-s-hot-dogs","otis":"lorraine-s-ice-cream","walt":"suds-laundromat"},"w":"snow"}
 13:40 | Otis did a cartwheel at Train Station. Most of one. | {"t":29979040.0,"at":"train-station","who":["otis"],"k":"small","mv":{"big-steve":"steve-s-bakery","otis":"train-station"},"w":"snow"}
 13:40 | Hank wrote a strong letter to a possum. | {"t":29979040.25,"at":"lorraine-s-ice-cream","who":["hank"],"k":"small","mv":{"penny":"gary-s-hot-dogs","walt":"steve-s-bakery","hank":"lorraine-s-ice-cream"},"w":"snow"}
+13:40 | Stan ordered a corn dog at Steve's Bakery and sent it back for being "too loud." | {"t":29979040.5,"at":"steve-s-bakery","who":["stan"],"k":"small","mv":{"bucky":"steve-s-bakery","priya":"gary-s-hot-dogs","stan":"steve-s-bakery"},"w":"snow"}
