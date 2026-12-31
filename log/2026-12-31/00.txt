@@ -38,3 +38,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","ga
 19:18 | Fern opened an umbrella indoors at The Bank. Everybody left. | {"t":29977938.0,"at":"the-bank","who":["fern"],"k":"small","mv":{"big-steve":"cedar-house","delphine":"the-observatory","fern":"the-bank"},"w":"snow"}
 19:18 | Earl fell in at Duck Pond and said it was on purpose. | {"t":29977938.5,"at":"duck-pond","who":["earl"],"k":"small","mv":{"doris":"elm-house","penny":"lorraine-s-ice-cream"},"w":"snow"}
 19:19 | Brenda slipped on the ice outside Duck Pond and turned it into a dance. | {"t":29977939.0,"at":"duck-pond","who":["brenda"],"k":"small","mv":{"otis":"elm-house","bucky":"the-library"},"w":"snow"}
+19:19 | Claude taught Penny a secret handshake. It takes four minutes. | {"t":29977939.5,"at":"gary-s-hot-dogs","who":["claude","penny"],"k":"small","fx":"heart","mv":{"juniper":"the-observatory","rocco":"the-park","penny":"gary-s-hot-dogs"},"w":"snow"}
