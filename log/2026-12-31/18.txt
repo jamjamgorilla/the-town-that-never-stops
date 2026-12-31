@@ -116,3 +116,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:28 | James got lost inside The Library. It is one room. | {"t":29979028.5,"at":"the-library","who":["james"],"k":"small","mv":{"nurse-kim":"steve-s-bakery","coach-reggie":"steve-s-bakery","james":"the-library"},"w":"snow"}
 13:28 | Otis asked what's good at Gary's Hot Dogs. Everybody looked at the floor. | {"t":29979028.75,"at":"gary-s-hot-dogs","who":["otis"],"k":"small","mv":{"otis":"gary-s-hot-dogs"},"w":"snow"}
 13:29 | Walt and Fern high fived and missed. They are both pretending it was planned. | {"t":29979029.0,"at":"gary-s-hot-dogs","who":["walt","fern"],"k":"small","mv":{"mrs-crumb":"gary-s-hot-dogs"},"w":"snow"}
+13:29 | Nurse Kim is walking one single grape on a leash. Nobody has said anything yet. | {"t":29979029.25,"at":"steve-s-bakery","who":["nurse-kim"],"k":"small","mv":{"small-steve":"steve-s-bakery","walt":"steve-s-bakery"},"w":"snow"}
