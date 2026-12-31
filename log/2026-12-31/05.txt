@@ -136,3 +136,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:33 | Oscar came to Lorraine's Ice Cream dressed for a different event. | {"t":29978253.5,"at":"lorraine-s-ice-cream","who":["oscar"],"k":"small","mv":{"oscar":"lorraine-s-ice-cream"},"w":"rain"}
 00:33 | Beatrix is winning an argument with Juniper in the shower. | {"t":29978253.75,"who":["beatrix"],"k":"night","w":"rain"}
 00:34 | A turtle tried the door at Mo's Garage. Then the window. Then it knocked. | {"t":29978254.0,"at":"mo-s-garage","k":"night","w":"rain"}
+00:34 | Theo had a nightmare about whittling. There was a judge. | {"t":29978254.25,"who":["theo"],"k":"night","w":"rain"}
