@@ -184,3 +184,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:45 | Gladys called Earl about a whole onion. It couldn't wait. | {"t":29978445.5,"who":["gladys"],"k":"night","w":"rain"}
 03:45 | Beatrix ordered waffles at Lorraine's Ice Cream and sent it back for being "too loud." | {"t":29978445.75,"at":"lorraine-s-ice-cream","who":["beatrix"],"k":"small","mv":{"beatrix":"lorraine-s-ice-cream"},"w":"rain"}
 03:46 | Earl tapped twice on the wall of Lorraine's Ice Cream. The wall tapped back once. | {"t":29978446.0,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"rain"}
+03:46 | Coach Reggie whispered "rain is free" to the ceiling. The ceiling has heard it before. | {"t":29978446.25,"who":["coach-reggie"],"k":"night","w":"rain"}
