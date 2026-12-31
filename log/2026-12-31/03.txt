@@ -206,3 +206,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:55 | Theo fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29978155.0,"at":"duck-pond","who":["theo"],"k":"small","w":"rain"}
 22:55 | Theo caught Pickles talking to a possum about them. | {"t":29978155.25,"at":"the-library","who":["pickles","theo"],"k":"small","mv":{"brenda":"hazel-house","rocco":"hazel-house","pickles":"the-library","theo":"the-library"},"w":"rain"}
 22:55 | Fern drew a picture of Otis. Otis asked why there's a tail. | {"t":29978155.5,"at":"mo-s-garage","who":["fern","otis"],"k":"small","mv":{"bucky":"hazel-house","fern":"mo-s-garage"},"w":"rain"}
+22:55 | Oscar challenged Claude to a walk-off. Neither of them knows what that is. | {"t":29978155.75,"at":"gary-s-hot-dogs","who":["oscar","claude"],"k":"small","mv":{"oscar":"gary-s-hot-dogs","claude":"gary-s-hot-dogs"},"w":"rain"}
