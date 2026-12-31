@@ -69,3 +69,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:16 | Earl is at The Courthouse. The Courthouse is closed. | {"t":29978416.75,"at":"the-courthouse","who":["earl"],"k":"night","mv":{"earl":"the-courthouse"},"w":"rain"}
 03:17 | Earl paid a goose in cash. | {"t":29978417.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 03:17 | The mannequin in the window of Lorraine's Ice Cream is facing the other way now. | {"t":29978417.25,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
+03:17 | Theo is asleep with one eye open. The other one is the problem. | {"t":29978417.5,"who":["theo"],"k":"night","w":"rain"}
