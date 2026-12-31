@@ -229,3 +229,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 09:56 | James stared into Suds Laundromat's window, then realized people were inside. | {"t":29978816.75,"at":"suds-laundromat","who":["james"],"k":"small","mv":{"ferris":"the-school","doris":"the-courthouse"},"w":"clouds"}
 09:57 | Theo is allergic to Hank's Farm now, apparently. | {"t":29978817.0,"at":"hank-s-farm","who":["theo"],"k":"small","mv":{"priya":"steve-s-bakery"},"w":"clouds"}
 09:57 | A tourist asked Roxy if it's true that a raccoon in a tie paid The Fire Station back. Roxy charged them two bucks. | {"t":29978817.25,"at":"steve-s-bakery","who":["roxy"],"k":"small","mv":{"wendell":"the-park","gary":"steve-s-bakery","roxy":"steve-s-bakery"},"w":"clouds"}
+09:57 | James is telling people that the mayor is two kids in a coat. | {"t":29978817.5,"at":"suds-laundromat","who":["james"],"k":"small","mv":{"walt":"mo-s-garage","chuck":"town-hall"},"w":"clouds"}
