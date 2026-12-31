@@ -142,3 +142,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:35 | Dizzy described Gary as "never learns." Gary is thinking about it. | {"t":29978195.0,"at":"steve-s-bakery","who":["gary","dizzy"],"k":"small","mv":{"gary":"steve-s-bakery","dizzy":"steve-s-bakery"},"w":"rain"}
 23:35 | Theo and Big Steve waved at each other from their windows and will never bring it up. | {"t":29978195.25,"who":["theo"],"k":"night","w":"rain"}
 23:35 | Earl counted the windows on Duck Pond and got a different number than last night. | {"t":29978195.5,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"rain"}
+23:35 | Earl tapped twice on the wall of Hank's Farm. The wall tapped back once. | {"t":29978195.75,"at":"hank-s-farm","who":["earl"],"k":"night","mv":{"earl":"hank-s-farm"},"w":"rain"}
