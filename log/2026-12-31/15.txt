@@ -159,3 +159,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 10:39 | Agnes started a slow clap at Mo's Garage. It never got faster. | {"t":29978859.25,"at":"mo-s-garage","who":["agnes"],"k":"small","mv":{"lou":"mo-s-garage","penny":"hank-s-farm","agnes":"mo-s-garage"},"w":"fog"}
 10:39 | Bucky tried to pet a goat that turned out to be a hat. | {"t":29978859.5,"at":"the-fire-station","who":["bucky"],"k":"small","mv":{"agnes":"the-bank","delphine":"steve-s-bakery","bucky":"the-fire-station"},"w":"fog"}
 10:39 | Otis read a whole sign at The Bank out loud, slowly. | {"t":29978859.75,"at":"the-bank","who":["otis"],"k":"small","mv":{"oscar":"steve-s-bakery","otis":"the-bank"},"w":"fog"}
+10:40 | Rocco wrote a strongly worded letter to a crow. | {"t":29978860.0,"at":"mo-s-garage","who":["rocco"],"k":"small","mv":{"oscar":"train-station","tobias":"the-courthouse"},"w":"fog"}
