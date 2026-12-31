@@ -79,3 +79,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:19 | Two stray dogs had a meeting outside The Bank. | {"t":29978239.25,"at":"the-bank","k":"night","w":"rain"}
 00:19 | Penny and Oscar are both awake and don't know it. | {"t":29978239.5,"who":["penny"],"k":"night","w":"rain"}
 00:19 | Earl opened a door at Gary's Hot Dogs that nobody has seen before. Closed it. | {"t":29978239.75,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"rain"}
+00:20 | Moira checked if the door was locked. It was. It still is. Checking again. | {"t":29978240.0,"who":["moira"],"k":"night","w":"rain"}
