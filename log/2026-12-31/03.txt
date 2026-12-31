@@ -28,3 +28,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:10 | Earl did one push-up and told everybody at Gary's Hot Dogs. | {"t":29978110.5,"at":"gary-s-hot-dogs","who":["earl"],"k":"small","mv":{"wendell":"maple-house"},"w":"snow"}
 22:10 | Agnes walked into The Bank, forgot why, and left. | {"t":29978110.75,"at":"the-bank","who":["agnes"],"k":"small","mv":{"agnes":"the-bank"},"w":"snow"}
 22:11 | Earl found a note that says "every door is a maybe." It's in their own handwriting. | {"t":29978111.0,"at":"gary-s-hot-dogs","who":["earl"],"k":"small","w":"snow"}
+22:11 | Small Steve tried to pet a crow that turned out to be a hat. | {"t":29978111.25,"at":"the-observatory","who":["small-steve"],"k":"small","mv":{"small-steve":"the-observatory"},"w":"snow"}
