@@ -144,3 +144,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:39 | Otis set up across the street and sells it for 90 cents. | {"t":29978139.5,"at":"pine-house","who":["otis"],"k":"war","mv":{"nurse-kim":"maple-house","otis":"pine-house"},"w":"rain"}
 22:39 | Chuck taught Juniper a secret handshake. It takes four minutes. | {"t":29978139.75,"at":"the-fire-station","who":["chuck","juniper"],"k":"small","fx":"heart","mv":{"chuck":"the-fire-station","juniper":"the-fire-station"},"w":"rain"}
 22:40 | Theo is trying to return gas station sushi without a receipt. | {"t":29978140.0,"at":"the-courthouse","who":["theo"],"k":"small","mv":{"theo":"the-courthouse"},"w":"rain"}
+22:40 | Gary is still talking about the time a goose ran The Arcade. | {"t":29978140.25,"at":"gary-s-hot-dogs","who":["gary"],"k":"small","mv":{"brenda":"hazel-house","big-steve":"elm-house","gary":"gary-s-hot-dogs"},"w":"rain"}
