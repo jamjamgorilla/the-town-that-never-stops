@@ -98,3 +98,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:24 | Two frogs ran past Town Hall. One of them had a sandwich. | {"t":29978184.0,"at":"town-hall","k":"night","w":"rain"}
 23:24 | Earl left cold pizza on the steps of Gary's Hot Dogs with a note that says "for later." | {"t":29978184.25,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","w":"rain"}
 23:24 | Harold is having a dream where a polite shark runs Duck Pond. | {"t":29978184.5,"who":["harold"],"k":"night","w":"rain"}
+23:24 | Earl ate cereal with orange juice on a bench and checked the time every ten seconds. | {"t":29978184.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
