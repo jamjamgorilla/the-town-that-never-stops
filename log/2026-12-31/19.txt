@@ -83,3 +83,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:20 | Penny beat Chuck at rock paper scissors, nine to nothing. | {"t":29979080.25,"at":"steve-s-bakery","who":["penny","chuck"],"k":"small","mv":{"nurse-kim":"mo-s-garage","theo":"suds-laundromat","chuck":"steve-s-bakery"},"w":"snow"}
 14:20 | Mo asked Gary's Hot Dogs for a menu and read it like a novel. | {"t":29979080.5,"at":"gary-s-hot-dogs","who":["mo"],"k":"small","mv":{"tobias":"lorraine-s-ice-cream","small-steve":"the-hospital","mo":"gary-s-hot-dogs"},"w":"snow"}
 14:20 | Gary dropped their keys, picked them up, and dropped them again. | {"t":29979080.75,"at":"the-library","who":["gary"],"k":"small","mv":{"otis":"the-fire-station","coach-reggie":"the-park","gary":"the-library"},"w":"snow"}
+14:21 | Otis tried to high five a street sign. | {"t":29979081.0,"at":"the-park","who":["otis"],"k":"small","mv":{"claude":"town-hall","otis":"the-park"},"w":"snow"}
