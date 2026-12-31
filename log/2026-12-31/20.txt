@@ -103,3 +103,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:25 | Penny is burying something at The Park and humming. | {"t":29979145.25,"at":"the-park","who":["penny"],"k":"small","mv":{"linda":"the-park","nurse-kim":"gary-s-hot-dogs","penny":"the-park"},"w":"clear"}
 15:25 | Harold dropped their keys, picked them up, and dropped them again. | {"t":29979145.5,"at":"the-school","who":["harold"],"k":"small","mv":{"big-steve":"the-fire-station","penny":"the-hospital","harold":"the-school"},"w":"clear"}
 15:25 | Agnes counted the windows at Steve's Bakery twice and got two answers. | {"t":29979145.75,"at":"steve-s-bakery","who":["agnes"],"k":"small","mv":{"mrs-crumb":"gary-s-hot-dogs","delphine":"duck-pond","agnes":"steve-s-bakery"},"w":"clear"}
+15:26 | Gladys bought a corn dog for a goat. It wanted the receipt. | {"t":29979146.0,"at":"mo-s-garage","who":["gladys"],"k":"small","mv":{"big-steve":"the-school","marge":"town-hall"},"w":"clear"}
