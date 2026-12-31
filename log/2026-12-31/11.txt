@@ -151,3 +151,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:37 | Priya asked what's good at Steve's Bakery. Everybody looked at the floor. | {"t":29978617.25,"at":"steve-s-bakery","who":["priya"],"k":"small","mv":{"gary":"birch-house","oscar":"pine-house","priya":"steve-s-bakery"},"w":"rain"}
 06:37 | Nurse Kim got stuck in a chair at The Fire Station and acted like it was on purpose. | {"t":29978617.5,"at":"the-fire-station","who":["nurse-kim"],"k":"small","mv":{"nurse-kim":"the-fire-station"},"w":"rain"}
 06:37 | Lou finished Claude's sentence. It was the wrong sentence. | {"t":29978617.75,"at":"the-school","who":["lou","claude"],"k":"small","mv":{"lou":"the-school","claude":"the-school"},"w":"rain"}
+06:38 | Doris took the long way to Town Hall and is proud of it. | {"t":29978618.0,"at":"town-hall","who":["doris"],"k":"small","mv":{"nurse-kim":"maple-house","doris":"town-hall"},"w":"rain"}
