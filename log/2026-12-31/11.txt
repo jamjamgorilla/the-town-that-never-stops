@@ -22,3 +22,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:05 | Delphine returned something to Mo's Garage that was never from Mo's Garage. | {"t":29978585.0,"at":"mo-s-garage","who":["delphine"],"k":"small","mv":{"delphine":"mo-s-garage"},"w":"rain"}
 06:05 | Dizzy is teaching Officer Dan chess. Officer Dan is already better at it. | {"t":29978585.25,"at":"the-hospital","who":["dizzy","officer-dan"],"k":"small","mv":{"dizzy":"the-hospital","officer-dan":"the-hospital"},"w":"rain"}
 06:05 | Wendell spelled Nurse Kim's name wrong on purpose. | {"t":29978585.5,"at":"mo-s-garage","who":["wendell","nurse-kim"],"k":"small","mv":{"ferris":"walnut-house","wendell":"mo-s-garage","nurse-kim":"mo-s-garage"},"w":"rain"}
+06:05 | Officer Dan and Coach Reggie both think they invented spaghetti. | {"t":29978585.75,"at":"the-hospital","who":["officer-dan","coach-reggie"],"k":"small","mv":{"hank":"cedar-house","coach-reggie":"the-hospital"},"w":"rain"}
