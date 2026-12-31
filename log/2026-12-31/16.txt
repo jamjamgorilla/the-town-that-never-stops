@@ -228,3 +228,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:56 | Ferris feels confused and won't say why. | {"t":29978936.5,"at":"the-courthouse","who":["ferris"],"k":"small","mv":{"wendell":"town-hall","linda":"suds-laundromat","ferris":"the-courthouse"},"w":"fog"}
 11:56 | Small Steve bought Priya a pickle. Priya cried a little. | {"t":29978936.75,"at":"the-courthouse","who":["small-steve","priya"],"k":"small","fx":"heart","mv":{"priya":"the-courthouse"},"w":"fog"}
 11:57 | Officer Dan wrote a strong letter to a frog. | {"t":29978937.0,"at":"the-hospital","who":["officer-dan"],"k":"small","mv":{"bucky":"duck-pond","otis":"steve-s-bakery"},"w":"fog"}
+11:57 | Coach Reggie opened an umbrella indoors at Steve's Bakery. Everybody left. | {"t":29978937.25,"at":"steve-s-bakery","who":["coach-reggie"],"k":"small","mv":{"hank":"hank-s-farm","oscar":"train-station","coach-reggie":"steve-s-bakery"},"w":"fog"}
