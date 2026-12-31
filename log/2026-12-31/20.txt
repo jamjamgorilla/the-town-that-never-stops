@@ -22,3 +22,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:05 | Brenda wrote a strongly worded letter to a goose. | {"t":29979125.0,"at":"the-observatory","who":["brenda"],"k":"small","mv":{"delphine":"suds-laundromat","marge":"the-bank","brenda":"the-observatory"},"w":"clear"}
 15:05 | Otis gave a long speech about being somebody who delivers mail. | {"t":29979125.25,"at":"the-arcade","who":["otis"],"k":"small","mv":{"brenda":"the-park","linda":"train-station"},"w":"clear"}
 15:05 | Priya yelled "I'm fine" from very far away. | {"t":29979125.5,"at":"train-station","who":["priya"],"k":"small","mv":{"theo":"duck-pond","nurse-kim":"gary-s-hot-dogs"},"w":"clear"}
+15:05 | Nurse Kim applauded a duck for crossing the road. | {"t":29979125.75,"at":"lorraine-s-ice-cream","who":["nurse-kim"],"k":"small","mv":{"coach-reggie":"the-courthouse","theo":"gary-s-hot-dogs","nurse-kim":"lorraine-s-ice-cream"},"w":"clear"}
