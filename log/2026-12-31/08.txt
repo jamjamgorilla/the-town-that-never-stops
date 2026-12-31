@@ -142,3 +142,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:35 | Earl returned a library book through the mail slot at Lorraine's Ice Cream. It isn't the library. | {"t":29978435.0,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"rain"}
 03:35 | Bucky set nine alarms and turned off all of them in advance. | {"t":29978435.25,"who":["bucky"],"k":"night","w":"rain"}
 03:35 | Ferris put on one sock, thought about it, and went back to bed like that. | {"t":29978435.5,"who":["ferris"],"k":"night","mv":{"brenda":"hazel-house"},"w":"rain"}
+03:35 | Penny just remembered they left a baked potato at The Bank. | {"t":29978435.75,"who":["penny"],"k":"night","w":"rain"}
