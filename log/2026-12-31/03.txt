@@ -34,3 +34,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:12 | Agnes named the fog machine Greg. | {"t":29978112.0,"at":"the-bank","who":["agnes"],"k":"small","mv":{"agnes":"the-bank"},"w":"snow"}
 22:12 | Priya practiced magic tricks at Hank's Farm until somebody asked them to stop. | {"t":29978112.25,"at":"hank-s-farm","who":["priya"],"k":"small","mv":{"gary":"birch-house","priya":"hank-s-farm"},"w":"snow"}
 22:12 | Gary saved Otis a seat at The Hospital. | {"t":29978112.5,"at":"the-hospital","who":["gary","otis"],"k":"small","mv":{"agnes":"walnut-house","gary":"the-hospital","otis":"the-hospital"},"w":"snow"}
+22:12 | Walt named a squirrel Todd. The squirrel did not agree to this. | {"t":29978112.75,"at":"the-courthouse","who":["walt"],"k":"small","mv":{"walt":"the-courthouse"},"w":"snow"}
