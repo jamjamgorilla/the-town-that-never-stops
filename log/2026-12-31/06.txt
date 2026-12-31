@@ -60,3 +60,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:14 | James is looking out the window at a raccoon. The raccoon is looking in. | {"t":29978294.5,"who":["james"],"k":"night","w":"rain"}
 01:14 | Pickles checked if the door was locked. It was. It still is. Checking again. | {"t":29978294.75,"who":["pickles"],"k":"night","w":"rain"}
 01:15 | The wind moved a chair outside The Hospital. It looks better there. | {"t":29978295.0,"at":"the-hospital","k":"night","w":"rain"}
+01:15 | The light at The Fire Station flickered twice. Nobody was there to see it. | {"t":29978295.25,"at":"the-fire-station","k":"night","w":"rain"}
