@@ -46,3 +46,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:11 | Tobias got recognized as "the one who is a mime" and signed a napkin. | {"t":29978891.0,"at":"the-school","who":["tobias"],"k":"small","mv":{"gary":"gary-s-hot-dogs","doris":"the-school"},"w":"fog"}
 11:11 | Mrs. Crumb asked Small Steve for help. Small Steve said "it's Tuesday somewhere." | {"t":29978891.25,"at":"the-park","who":["small-steve","mrs-crumb"],"k":"small","mv":{"moira":"gary-s-hot-dogs","bucky":"the-hospital","small-steve":"the-park","mrs-crumb":"the-park"},"w":"fog"}
 11:11 | Juniper did a very slow lap around Hank's Farm. | {"t":29978891.5,"at":"hank-s-farm","who":["juniper"],"k":"small","mv":{"penny":"hank-s-farm"},"w":"fog"}
+11:11 | Roxy is carrying one shoe. It isn't theirs. | {"t":29978891.75,"at":"the-hospital","who":["roxy"],"k":"small","mv":{"roxy":"the-hospital","delphine":"train-station"},"w":"fog"}
