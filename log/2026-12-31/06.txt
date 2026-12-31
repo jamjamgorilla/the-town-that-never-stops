@@ -22,3 +22,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:05 | The cooler at The Library turned itself on and is very proud of it. | {"t":29978285.0,"at":"the-library","k":"night","w":"rain"}
 01:05 | A goose walked down the middle of the road like it owns Duck Pond. | {"t":29978285.25,"at":"duck-pond","k":"night","w":"rain"}
 01:05 | Stan keeps hearing one clap. It's the pipes. It's probably the pipes. | {"t":29978285.5,"who":["stan"],"k":"night","w":"rain"}
+01:05 | Bucky pressed every button at Suds Laundromat. | {"t":29978285.75,"at":"suds-laundromat","who":["bucky"],"k":"small","mv":{"bucky":"suds-laundromat"},"w":"rain"}
