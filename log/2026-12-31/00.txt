@@ -85,3 +85,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","ga
 19:41 | Hank held the door at The Arcade for eleven people and is now stuck there. | {"t":29977961.5,"at":"the-arcade","who":["hank"],"k":"small","mv":{"walt":"willow-house","linda":"steve-s-bakery"},"w":"snow"}
 19:42 | Wendell wrote a strong letter to a goose. | {"t":29977962.0,"at":"the-fire-station","who":["wendell"],"k":"small","mv":{"wendell":"the-fire-station","priya":"the-observatory"},"w":"snow"}
 19:42 | Oscar laughed at something from last week. | {"t":29977962.5,"at":"lorraine-s-ice-cream","who":["oscar"],"k":"small","mv":{"doris":"pine-house","priya":"maple-house"},"w":"snow"}
+19:43 | Juniper returned something to Mo's Garage that was never from Mo's Garage. | {"t":29977963.0,"at":"mo-s-garage","who":["juniper"],"k":"small","mv":{"oscar":"cedar-house","brenda":"pine-house","juniper":"mo-s-garage"},"w":"snow"}
