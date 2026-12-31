@@ -233,3 +233,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:57 | A goat sat outside The Bank until the light went off, then left like its shift was over. | {"t":29978337.75,"at":"the-bank","k":"night","w":"rain"}
 01:58 | James checked if the door was locked. It was. It still is. Checking again. | {"t":29978338.0,"who":["james"],"k":"night","w":"rain"}
 01:58 | Rocco rolled over and is now fully off the bed. | {"t":29978338.25,"who":["rocco"],"k":"night","w":"rain"}
+01:58 | Stan is winning an argument with Linda in the shower. | {"t":29978338.5,"who":["stan"],"k":"night","w":"rain"}
