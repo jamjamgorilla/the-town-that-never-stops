@@ -183,3 +183,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:45 | Agnes had a nightmare about whittling. There was a judge. | {"t":29978385.25,"who":["agnes"],"k":"night","w":"rain"}
 02:45 | Brenda is awake thinking about something they said in 2009. | {"t":29978385.5,"who":["brenda"],"k":"night","w":"rain"}
 02:45 | Harold is lying completely still and being calm about it. | {"t":29978385.75,"who":["harold"],"k":"night","w":"rain"}
+02:46 | Hank sat up, said "if it squeaks, it's working", and went back to sleep. | {"t":29978386.0,"who":["hank"],"k":"night","w":"rain"}
