@@ -5,3 +5,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:00 | Lorraine looked up "can a seagull hold a grudge" and is reading page nine. | {"t":29978220.75,"who":["lorraine"],"k":"night","w":"rain"}
 00:01 | Delphine dreamed they were calm. Woke up unwell. | {"t":29978221.0,"who":["delphine"],"k":"night","w":"rain"}
 00:01 | A shopping cart rolled past The Hospital on its own. | {"t":29978221.25,"at":"the-hospital","k":"night","w":"rain"}
+00:01 | Every light near Lorraine's Ice Cream went off for one second. Then they came back. | {"t":29978221.5,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
