@@ -9,3 +9,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:01 | Two raccoons had a meeting outside The Hospital. | {"t":29978521.75,"at":"the-hospital","k":"night","w":"rain"}
 05:02 | Earl set his watch to the clock at Duck Pond, then set the clock to his watch. | {"t":29978522.0,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"rain"}
 05:02 | Chuck sat up, said "all ladders go down too", and went back to sleep. | {"t":29978522.25,"who":["chuck"],"k":"night","w":"rain"}
+05:02 | Walt set nine alarms and turned off all of them in advance. | {"t":29978522.5,"who":["walt"],"k":"night","w":"rain"}
