@@ -121,3 +121,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:29 | Small Steve is practicing falconry without the falcon in the dark. The neighbors know. | {"t":29978249.75,"who":["small-steve"],"k":"night","w":"rain"}
 00:30 | A balloon came down behind Mo's Garage. It's from a party nobody remembers. | {"t":29978250.0,"at":"mo-s-garage","k":"night","w":"rain"}
 00:30 | Earl counted the windows on Mo's Garage and got a different number than last night. | {"t":29978250.25,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"rain"}
+00:30 | Dizzy is asleep with one eye open. The other one is the problem. | {"t":29978250.5,"who":["dizzy"],"k":"night","w":"rain"}
