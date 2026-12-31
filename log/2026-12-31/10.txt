@@ -236,3 +236,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:58 | Mrs. Crumb just remembered they left seven pancakes at Hank's Farm. | {"t":29978578.5,"who":["mrs-crumb"],"k":"night","w":"rain"}
 05:58 | Priya dreamed they were damp. Woke up sleepy. | {"t":29978578.75,"who":["priya"],"k":"night","w":"rain"}
 05:59 | Gladys tried sleeping on the other side of the bed. It's a different country over there. | {"t":29978579.0,"who":["gladys"],"k":"night","w":"rain"}
+05:59 | A pigeon sat outside The Bank until the light went off, then left like its shift was over. | {"t":29978579.25,"at":"the-bank","k":"night","w":"rain"}
