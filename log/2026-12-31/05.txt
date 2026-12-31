@@ -228,3 +228,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:56 | Somebody left a chair facing the wall outside Town Hall. | {"t":29978276.5,"at":"town-hall","k":"night","w":"rain"}
 00:56 | Doris fell asleep with the TV on. The TV is watching Doris now. | {"t":29978276.75,"who":["doris"],"k":"night","w":"rain"}
 00:57 | Somebody mopped the sidewalk in front of The School and didn't leave a name. | {"t":29978277.0,"at":"the-school","k":"night","w":"rain"}
+00:57 | Rocco is eating seven pancakes over the sink so it doesn't count. | {"t":29978277.25,"who":["rocco"],"k":"night","w":"rain"}
