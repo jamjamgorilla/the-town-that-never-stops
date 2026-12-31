@@ -187,3 +187,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:46 | Hank gave Otis a compliment by accident. | {"t":29978266.25,"at":"the-hospital","who":["hank","otis"],"k":"small","mv":{"otis":"the-hospital"},"w":"rain"}
 00:46 | Rocco dreamed that Lorraine was a turtle. Nothing else was different. | {"t":29978266.5,"who":["rocco"],"k":"night","w":"rain"}
 00:46 | Every light near The Courthouse went off for one second. Then they came back. | {"t":29978266.75,"at":"the-courthouse","k":"night","w":"rain"}
+00:47 | Oscar opened the curtains, saw a duck, and closed the curtains. | {"t":29978267.0,"who":["oscar"],"k":"night","w":"rain"}
