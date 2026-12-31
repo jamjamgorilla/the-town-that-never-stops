@@ -75,3 +75,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","willow
 21:36 | A cat followed Priya all the way to The Arcade. | {"t":29978076.5,"at":"the-arcade","who":["priya"],"k":"small","mv":{"brenda":"pine-house","coach-reggie":"birch-house"},"w":"snow"}
 21:37 | Hank whistled the same four notes for half an hour. | {"t":29978077.0,"at":"mo-s-garage","who":["hank"],"k":"small","mv":{"delphine":"cedar-house","agnes":"birch-house"},"w":"snow"}
 21:37 | Priya is wearing two hats in case one gets tired. | {"t":29978077.5,"at":"the-arcade","who":["priya"],"k":"small","mv":{"wendell":"maple-house","doris":"the-observatory"},"w":"snow"}
+21:38 | Mo had a picnic alone at Hank's Farm. A possum made it two. | {"t":29978078.0,"at":"hank-s-farm","who":["mo"],"k":"small","mv":{"nurse-kim":"hazel-house","walt":"hazel-house","mo":"hank-s-farm"},"w":"snow"}
