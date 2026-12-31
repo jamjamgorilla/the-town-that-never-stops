@@ -222,3 +222,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:55 | Beatrix dreamed of winning the lottery and spending it all on spaghetti. | {"t":29978215.0,"who":["beatrix"],"k":"night","w":"rain"}
 23:55 | Nurse Kim tried sleeping on the other side of the bed. It's a different country over there. | {"t":29978215.25,"who":["nurse-kim"],"k":"night","w":"rain"}
 23:55 | Moira woke up at the best part: a king with no kingdom finally had their face. | {"t":29978215.5,"who":["moira"],"k":"night","w":"rain"}
+23:55 | Fern is having a dream where a horse in a suit runs Hank's Farm. | {"t":29978215.75,"who":["fern"],"k":"night","w":"rain"}
