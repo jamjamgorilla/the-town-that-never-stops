@@ -23,3 +23,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:05 | Earl said "not yet" to The Park and left. | {"t":29978345.25,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"rain"}
 02:05 | James turned the pillow over to the cold side. Best moment of the week. | {"t":29978345.5,"who":["james"],"k":"night","mv":{"fern":"elm-house"},"w":"rain"}
 02:05 | Earl left egg salad on the steps of Train Station with a note that says "for later." | {"t":29978345.75,"at":"train-station","who":["earl"],"k":"night","mv":{"earl":"train-station"},"w":"rain"}
+02:06 | Earl tapped twice on the wall of Lorraine's Ice Cream. The wall tapped back once. | {"t":29978346.0,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"rain"}
