@@ -95,3 +95,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:23 | Lorraine skipped a rock at Duck Pond. It skipped back. | {"t":29978603.25,"at":"duck-pond","who":["lorraine"],"k":"small","mv":{"lorraine":"duck-pond"},"w":"rain"}
 06:23 | Fern asked Marge to hold the whistle for "one second." It's been an hour. | {"t":29978603.5,"at":"the-arcade","who":["fern","marge"],"k":"small","mv":{"rocco":"hazel-house","fern":"the-arcade","marge":"the-arcade"},"w":"rain"}
 06:23 | Agnes looked at The Bank for a while and felt brave. | {"t":29978603.75,"at":"the-bank","who":["agnes"],"k":"small","w":"rain"}
+06:24 | Lou left the framed photo of soup at The Park, ran back, and hugged it. | {"t":29978604.0,"at":"the-park","who":["lou"],"k":"small","mv":{"lou":"the-park"},"w":"rain"}
