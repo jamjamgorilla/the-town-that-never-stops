@@ -111,3 +111,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:27 | Ferris started learning birdwatching. It is not going well. | {"t":29979147.25,"at":"hank-s-farm","who":["ferris"],"k":"small","mv":{"penny":"the-park","marge":"mo-s-garage"},"w":"clear"}
 15:27 | Delphine asked what's good at Steve's Bakery. Everybody looked at the floor. | {"t":29979147.5,"at":"steve-s-bakery","who":["delphine"],"k":"small","mv":{"marge":"the-bank","lou":"mo-s-garage","delphine":"steve-s-bakery"},"w":"clear"}
 15:27 | Priya is carrying one shoe. It isn't theirs. | {"t":29979147.75,"at":"the-school","who":["priya"],"k":"small","mv":{"big-steve":"hank-s-farm","wendell":"train-station","priya":"the-school"},"w":"clear"}
+15:28 | Dizzy keeps saying "long story short" and then telling all of it. | {"t":29979148.0,"at":"train-station","who":["dizzy"],"k":"small","mv":{"claude":"train-station","marge":"the-courthouse","dizzy":"train-station"},"w":"clear"}
