@@ -85,3 +85,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:20 | Lou dropped their keys, picked them up, and dropped them again. | {"t":29978900.75,"at":"town-hall","who":["lou"],"k":"small","mv":{"gary":"the-park","fern":"the-bank"},"w":"fog"}
 11:21 | Oscar borrowed a pen from Town Hall three years ago and brought it back today. | {"t":29978901.0,"at":"town-hall","who":["oscar"],"k":"small","mv":{"hank":"lorraine-s-ice-cream","otis":"the-park","oscar":"town-hall"},"w":"fog"}
 11:21 | Agnes waved at Officer Dan. Officer Dan was waving at somebody else. | {"t":29978901.25,"at":"the-bank","who":["agnes","officer-dan"],"k":"small","mv":{"theo":"the-hospital","chuck":"the-hospital","officer-dan":"the-bank"},"w":"fog"}
+11:21 | Dizzy said "watch this" at Suds Laundromat. Nobody was watching. | {"t":29978901.5,"at":"suds-laundromat","who":["dizzy"],"k":"small","mv":{"rocco":"the-park","big-steve":"the-fire-station"},"w":"fog"}
