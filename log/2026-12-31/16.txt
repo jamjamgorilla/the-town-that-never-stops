@@ -39,3 +39,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:09 | Ferris got a phone call and just listened. For an hour. | {"t":29978889.25,"at":"the-bank","who":["ferris"],"k":"small","mv":{"lou":"suds-laundromat","otis":"hank-s-farm","ferris":"the-bank"},"w":"fog"}
 11:09 | Lorraine is wearing their shirt backwards. It's been hours. | {"t":29978889.5,"at":"train-station","who":["lorraine"],"k":"small","mv":{"moira":"the-park","mrs-crumb":"train-station","lorraine":"train-station"},"w":"fog"}
 11:09 | Earl put a sign outside Hank's Farm that just says "soon." | {"t":29978889.75,"at":"hank-s-farm","who":["earl"],"k":"small","mv":{"penny":"lorraine-s-ice-cream","big-steve":"gary-s-hot-dogs"},"w":"fog"}
+11:10 | Mo asked The Observatory for a refund on a good time. | {"t":29978890.0,"at":"the-observatory","who":["mo"],"k":"small","mv":{"tobias":"the-school","lou":"the-fire-station","mo":"the-observatory"},"w":"fog"}
