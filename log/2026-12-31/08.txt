@@ -134,3 +134,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:33 | The streetlight by Duck Pond went pink for a second, then acted normal. | {"t":29978433.0,"at":"duck-pond","k":"night","w":"rain"}
 03:33 | Tobias filled out a form at The Hospital about losing a form. | {"t":29978433.25,"at":"the-hospital","who":["tobias"],"k":"small","mv":{"tobias":"the-hospital"},"w":"rain"}
 03:33 | Earl waved up at the roof of The Arcade. Something waved back. | {"t":29978433.5,"at":"the-arcade","who":["earl"],"k":"night","mv":{"tobias":"elm-house","earl":"the-arcade"},"w":"rain"}
+03:33 | Otis is lying completely still and being unstoppable about it. | {"t":29978433.75,"who":["otis"],"k":"night","mv":{"oscar":"pine-house"},"w":"rain"}
