@@ -207,3 +207,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:51 | Fern lost the blanket at some point tonight. The investigation is open. | {"t":29978511.25,"who":["fern"],"k":"night","w":"rain"}
 04:51 | A leaf blew all the way from The School to somewhere better. | {"t":29978511.5,"at":"the-school","k":"night","w":"rain"}
 04:51 | Chuck wrote down a dream. In the morning it'll just say "nachos." | {"t":29978511.75,"who":["chuck"],"k":"night","w":"rain"}
+04:52 | A goose got into the trash behind The Park. It has a system. | {"t":29978512.0,"at":"the-park","k":"night","w":"rain"}
