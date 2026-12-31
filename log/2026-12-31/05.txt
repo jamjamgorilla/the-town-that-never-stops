@@ -219,3 +219,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:54 | Rocco dreamed they were sleepy. Woke up dizzy. | {"t":29978274.25,"who":["rocco"],"k":"night","mv":{"lou":"willow-house"},"w":"rain"}
 00:54 | A squirrel looked at the moon for a long time. | {"t":29978274.5,"at":"cedar-house","k":"night","w":"rain"}
 00:54 | Gary is practicing chess in the dark. The neighbors know. | {"t":29978274.75,"who":["gary"],"k":"night","w":"rain"}
+00:55 | Earl counted the windows on The Fire Station and got a different number than last night. | {"t":29978275.0,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"rain"}
