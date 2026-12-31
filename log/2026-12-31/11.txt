@@ -159,3 +159,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:39 | Chuck found a dollar outside Duck Pond and bragged about it. | {"t":29978619.25,"at":"duck-pond","who":["chuck"],"k":"small","mv":{"gary":"birch-house"},"w":"rain"}
 06:39 | James forgot an umbrella and is using a cheese wheel. | {"t":29978619.5,"at":"lorraine-s-ice-cream","who":["james"],"k":"small","w":"rain"}
 06:39 | Hank walked into The Library, forgot why, and left. | {"t":29978619.75,"at":"the-library","who":["hank"],"k":"small","mv":{"priya":"elm-house","hank":"the-library"},"w":"rain"}
+06:40 | Walt and Mo are sharing one umbrella and both are wet. | {"t":29978620.0,"at":"gary-s-hot-dogs","who":["walt","mo"],"k":"small","mv":{"chuck":"spruce-house","walt":"gary-s-hot-dogs","mo":"gary-s-hot-dogs"},"w":"rain"}
