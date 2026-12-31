@@ -118,3 +118,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:29 | Small Steve got lost inside The Observatory. It is one room. | {"t":29979209.0,"at":"the-observatory","who":["small-steve"],"k":"small","mv":{"linda":"gary-s-hot-dogs","fern":"the-bank","small-steve":"the-observatory"},"w":"clear"}
 16:29 | Juniper practiced magic tricks at The Park until somebody asked them to stop. | {"t":29979209.25,"at":"the-park","who":["juniper"],"k":"small","mv":{"lou":"the-courthouse","gary":"the-hospital"},"w":"clear"}
 16:29 | Hank found a note that says "if it squeaks, it's working." It's in their own handwriting. | {"t":29979209.5,"at":"the-courthouse","who":["hank"],"k":"small","mv":{"penny":"duck-pond"},"w":"clear"}
+16:29 | Officer Dan is walking toast on a leash. Nobody has said anything yet. | {"t":29979209.75,"at":"the-diner","who":["officer-dan"],"k":"small","mv":{"coach-reggie":"hank-s-farm"},"w":"clear"}
