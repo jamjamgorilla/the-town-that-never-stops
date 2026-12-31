@@ -119,3 +119,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:29 | Earl is standing very still next to The Arcade. A stray dog is copying him. | {"t":29978429.25,"at":"the-arcade","who":["earl"],"k":"night","mv":{"earl":"the-arcade"},"w":"rain"}
 03:29 | Linda laughed out loud in their sleep. Agnes would like to know why. | {"t":29978429.5,"who":["linda"],"k":"night","w":"rain"}
 03:29 | Chuck bought something online called "beatboxing for beginners." It's arriving in six weeks. | {"t":29978429.75,"who":["chuck"],"k":"night","w":"rain"}
+03:30 | Tobias dropped their keys, picked them up, and dropped them again. | {"t":29978430.0,"at":"hank-s-farm","who":["tobias"],"k":"small","mv":{"tobias":"hank-s-farm"},"w":"rain"}
