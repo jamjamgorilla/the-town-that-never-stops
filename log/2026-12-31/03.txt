@@ -167,3 +167,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:45 | Linda asked Mo's Garage if they had this in blue. It was a wall. | {"t":29978145.25,"at":"mo-s-garage","who":["linda"],"k":"small","mv":{"linda":"mo-s-garage"},"w":"rain"}
 22:45 | Priya finished Theo's sentence. It was the wrong sentence. | {"t":29978145.5,"at":"suds-laundromat","who":["priya","theo"],"k":"small","mv":{"tobias":"elm-house","priya":"suds-laundromat","theo":"suds-laundromat"},"w":"rain"}
 22:45 | Pickles made Fern promise not to tell. Fern told Mo's Garage. | {"t":29978145.75,"at":"mo-s-garage","who":["pickles","fern"],"k":"small","mv":{"linda":"cedar-house","pickles":"mo-s-garage","fern":"mo-s-garage"},"w":"rain"}
+22:46 | Beatrix asked Claude "do I look important to you?" and Claude said yes. | {"t":29978146.0,"at":"suds-laundromat","who":["beatrix","claude"],"k":"small","mv":{"claude":"suds-laundromat"},"w":"rain"}
