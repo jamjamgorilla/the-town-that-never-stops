@@ -207,3 +207,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:51 | Lou heard somebody whispering "no" from the kitchen and blamed the kitchen. | {"t":29978451.25,"who":["lou"],"k":"night","w":"rain"}
 03:51 | A shopping cart rolled past The Hospital on its own. | {"t":29978451.5,"at":"the-hospital","k":"night","w":"rain"}
 03:51 | All the birds on the roof of The Fire Station moved over by one. | {"t":29978451.75,"at":"the-fire-station","k":"night","w":"rain"}
+03:52 | Earl is standing very still next to The Library. A raccoon is copying him. | {"t":29978452.0,"at":"the-library","who":["earl"],"k":"night","mv":{"earl":"the-library"},"w":"rain"}
