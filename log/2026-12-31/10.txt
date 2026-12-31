@@ -199,3 +199,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:49 | Roxy texted Officer Dan "you up?" by mistake. Officer Dan was up. | {"t":29978569.25,"who":["roxy"],"k":"night","w":"rain"}
 05:49 | Gladys sold Claude a map of The Courthouse. It's a drawing of a door. | {"t":29978569.5,"at":"the-courthouse","who":["gladys","claude"],"k":"small","mv":{"gladys":"the-courthouse","claude":"the-courthouse"},"w":"rain"}
 05:49 | Otis got lost inside The Library. It is one room. | {"t":29978569.75,"at":"the-library","who":["otis"],"k":"small","mv":{"claude":"willow-house"},"w":"rain"}
+05:50 | Penny is eating cereal with orange juice over the sink so it doesn't count. | {"t":29978570.0,"who":["penny"],"k":"night","w":"rain"}
