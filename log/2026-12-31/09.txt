@@ -218,3 +218,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:54 | A pigeon looked at the moon for a long time. | {"t":29978514.0,"at":"hazel-house","k":"night","w":"rain"}
 04:54 | The front window of Duck Pond fogged up from the inside. | {"t":29978514.25,"at":"duck-pond","k":"night","w":"rain"}
 04:54 | Bucky checked if the door was locked. It was. It still is. Checking again. | {"t":29978514.5,"who":["bucky"],"k":"night","w":"rain"}
+04:54 | The moon came out over The Observatory for exactly one minute. | {"t":29978514.75,"at":"the-observatory","k":"night","w":"rain"}
