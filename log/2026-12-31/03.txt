@@ -151,3 +151,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:41 | Hank tried to haggle at Suds Laundromat and somehow paid more. | {"t":29978141.25,"at":"suds-laundromat","who":["hank"],"k":"small","mv":{"hank":"suds-laundromat"},"w":"rain"}
 22:41 | Big Steve read a whole sign at The Bank out loud, slowly. | {"t":29978141.5,"at":"the-bank","who":["big-steve"],"k":"small","mv":{"lou":"willow-house","nurse-kim":"maple-house","delphine":"hazel-house","big-steve":"the-bank"},"w":"rain"}
 22:41 | Juniper asked Train Station if it does birthdays. It does not matter what Train Station is. | {"t":29978141.75,"at":"train-station","who":["juniper"],"k":"small","mv":{"big-steve":"elm-house","chuck":"spruce-house","juniper":"train-station"},"w":"rain"}
+22:42 | Earl set a record at The Observatory. Nobody was keeping records. | {"t":29978142.0,"at":"the-observatory","who":["earl"],"k":"small","mv":{"earl":"the-observatory"},"w":"rain"}
