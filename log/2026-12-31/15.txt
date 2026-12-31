@@ -214,3 +214,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 10:53 | Earl dropped their keys, picked them up, and dropped them again. | {"t":29978873.0,"at":"the-park","who":["earl"],"k":"small","mv":{"agnes":"train-station","delphine":"the-park"},"w":"fog"}
 10:53 | Stan tried to pay at The Hospital with a really good story. | {"t":29978873.25,"at":"the-hospital","who":["stan"],"k":"small","mv":{"roxy":"duck-pond","doris":"gary-s-hot-dogs"},"w":"fog"}
 10:53 | Bucky and Agnes started a club. The only rule is "all ladders go down too." | {"t":29978873.5,"at":"town-hall","who":["bucky","agnes"],"k":"small","fx":"heart","mv":{"pickles":"town-hall","agnes":"town-hall"},"w":"fog"}
+10:53 | Otis yelled "I'm fine" from very far away. | {"t":29978873.75,"at":"suds-laundromat","who":["otis"],"k":"small","mv":{"doris":"mo-s-garage","oscar":"duck-pond"},"w":"fog"}
