@@ -132,3 +132,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:32 | Moira opened an umbrella indoors at Mo's Garage. Everybody left. | {"t":29978192.5,"at":"mo-s-garage","who":["moira"],"k":"small","mv":{"dizzy":"maple-house"},"w":"rain"}
 23:32 | Hank dreamed of winning the lottery and spending it all on gas station sushi. | {"t":29978192.75,"who":["hank"],"k":"night","w":"rain"}
 23:33 | Nurse Kim remembered Chuck's birthday. It was in the spring. | {"t":29978193.0,"who":["nurse-kim"],"k":"night","w":"rain"}
+23:33 | Juniper dreamed that Wendell was a raccoon. Nothing else was different. | {"t":29978193.25,"who":["juniper"],"k":"night","w":"rain"}
