@@ -31,3 +31,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:07 | The wind moved a chair outside The Bank. It looks better there. | {"t":29978167.25,"at":"the-bank","k":"night","w":"rain"}
 23:07 | Tobias had a nightmare about bonsai. There was a judge. | {"t":29978167.5,"who":["tobias"],"k":"night","w":"rain"}
 23:07 | The streetlight by The Park went pink for a second, then acted normal. | {"t":29978167.75,"at":"the-park","k":"night","w":"rain"}
+23:08 | Penny put a sign outside The Courthouse that just says "soon." | {"t":29978168.0,"at":"the-courthouse","who":["penny"],"k":"small","mv":{"penny":"the-courthouse"},"w":"rain"}
