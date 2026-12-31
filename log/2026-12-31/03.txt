@@ -105,3 +105,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:29 | Brenda tried on glasses that aren't theirs and saw everything. | {"t":29978129.75,"at":"the-fire-station","who":["brenda"],"k":"small","mv":{"nurse-kim":"maple-house","brenda":"the-fire-station"},"w":"rain"}
 22:30 | Coach Reggie waved at Bucky. Bucky was waving at somebody else. | {"t":29978130.0,"at":"the-school","who":["coach-reggie","bucky"],"k":"small","mv":{"bucky":"the-school"},"w":"rain"}
 22:30 | Juniper left the unicycle at The Hospital, ran back, and hugged it. | {"t":29978130.25,"at":"the-hospital","who":["juniper"],"k":"small","mv":{"linda":"cedar-house","juniper":"the-hospital"},"w":"rain"}
+22:30 | Oscar pushed a door that says pull. Then again. | {"t":29978130.5,"at":"the-bank","who":["oscar"],"k":"small","mv":{"oscar":"the-bank"},"w":"rain"}
