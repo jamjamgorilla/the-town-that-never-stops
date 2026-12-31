@@ -96,3 +96,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:23 | Fern woke up, said "The Library" very clearly, and has no memory of it. | {"t":29978243.5,"who":["fern"],"k":"night","w":"rain"}
 00:23 | A paper bag did a full lap around Duck Pond. | {"t":29978243.75,"at":"duck-pond","k":"night","w":"rain"}
 00:24 | Every light near Duck Pond went off for one second. Then they came back. | {"t":29978244.0,"at":"duck-pond","k":"night","w":"rain"}
+00:24 | The front window of The Courthouse fogged up from the inside. | {"t":29978244.25,"at":"the-courthouse","k":"night","w":"rain"}
