@@ -174,3 +174,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:43 | A pigeon followed Roxy all the way to Lorraine's Ice Cream. | {"t":29979223.0,"at":"lorraine-s-ice-cream","who":["roxy"],"k":"small","mv":{"doris":"suds-laundromat","james":"duck-pond","roxy":"lorraine-s-ice-cream"},"w":"clear"}
 16:43 | Moira asked The Courthouse for the wifi password and got a life story. | {"t":29979223.25,"at":"the-courthouse","who":["moira"],"k":"small","mv":{"penny":"train-station","doris":"duck-pond"},"w":"clear"}
 16:43 | Beatrix looked at Town Hall for a while and felt electric. | {"t":29979223.5,"at":"town-hall","who":["beatrix"],"k":"small","mv":{"beatrix":"town-hall"},"w":"clear"}
+16:43 | Mo told Beatrix a secret. Beatrix already told Mo that one. | {"t":29979223.75,"at":"the-observatory","who":["mo","beatrix"],"k":"small","mv":{"big-steve":"the-fire-station","penny":"the-courthouse","mo":"the-observatory","beatrix":"the-observatory"},"w":"clear"}
