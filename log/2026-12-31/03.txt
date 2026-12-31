@@ -132,3 +132,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:36 | Agnes gave directions to The Observatory. They were for a different town. | {"t":29978136.5,"at":"the-observatory","who":["agnes"],"k":"small","mv":{"dizzy":"maple-house","agnes":"the-observatory"},"w":"rain"}
 22:36 | Chuck and Hank are having a contest to see who cares less. Both are losing. | {"t":29978136.75,"at":"the-library","who":["chuck","hank"],"k":"small","mv":{"claude":"willow-house","chuck":"the-library","hank":"the-library"},"w":"rain"}
 22:37 | Delphine said "you too" when nobody had said anything. | {"t":29978137.0,"at":"the-bank","who":["delphine"],"k":"small","mv":{"chuck":"spruce-house","mrs-crumb":"birch-house","delphine":"the-bank"},"w":"rain"}
+22:37 | Doris bowed after sitting down at Steve's Bakery. | {"t":29978137.25,"at":"steve-s-bakery","who":["doris"],"k":"small","mv":{"priya":"elm-house","doris":"steve-s-bakery"},"w":"rain"}
