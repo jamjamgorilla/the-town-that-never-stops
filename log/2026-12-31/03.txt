@@ -140,3 +140,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:38 | Brenda and Fern did the thing where you both step the same way. Six times. | {"t":29978138.5,"at":"gary-s-hot-dogs","who":["brenda","fern"],"k":"small","mv":{"brenda":"gary-s-hot-dogs","fern":"gary-s-hot-dogs"},"w":"rain"}
 22:38 | Oscar is wearing two hats in case one gets tired. | {"t":29978138.75,"at":"suds-laundromat","who":["oscar"],"k":"small","mv":{"oscar":"suds-laundromat"},"w":"rain"}
 22:39 | Nurse Kim tripped over nothing and blamed Big Steve. | {"t":29978139.0,"at":"the-hospital","who":["nurse-kim","big-steve"],"k":"small","mv":{"oscar":"pine-house","fern":"elm-house","nurse-kim":"the-hospital","big-steve":"the-hospital"},"w":"rain"}
+22:39 | Hank ordered egg salad at Gary's Hot Dogs and sent it back for being "too loud." | {"t":29978139.25,"at":"gary-s-hot-dogs","who":["hank"],"k":"small","mv":{"doris":"pine-house","hank":"gary-s-hot-dogs"},"w":"rain"}
