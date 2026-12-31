@@ -73,3 +73,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:17 | Stan put way too much salt on a whole onion and ate it out of pride. | {"t":29978597.75,"at":"steve-s-bakery","who":["stan"],"k":"small","mv":{"chuck":"spruce-house","stan":"steve-s-bakery"},"w":"rain"}
 06:18 | Nurse Kim tripped over nothing and blamed Big Steve. | {"t":29978598.0,"at":"gary-s-hot-dogs","who":["nurse-kim","big-steve"],"k":"small","mv":{"roxy":"hazel-house","nurse-kim":"gary-s-hot-dogs","big-steve":"gary-s-hot-dogs"},"w":"rain"}
 06:18 | Dizzy opened an umbrella indoors at The Fire Station. Everybody left. | {"t":29978598.25,"at":"the-fire-station","who":["dizzy"],"k":"small","mv":{"wendell":"maple-house","dizzy":"the-fire-station"},"w":"rain"}
+06:18 | Delphine fell in at Duck Pond and said it was on purpose. | {"t":29978598.5,"at":"duck-pond","who":["delphine"],"k":"small","mv":{"delphine":"duck-pond"},"w":"rain"}
