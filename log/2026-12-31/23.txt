@@ -92,3 +92,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:22 | Ferris waved at a mannequin at Gary's Hot Dogs and waited for an answer. | {"t":29979322.5,"at":"gary-s-hot-dogs","who":["ferris"],"k":"small","mv":{"pickles":"gary-s-hot-dogs"},"w":"clear"}
 18:22 | Small Steve opened an umbrella indoors at Lorraine's Ice Cream. Everybody left. | {"t":29979322.75,"at":"lorraine-s-ice-cream","who":["small-steve"],"k":"small","mv":{"pickles":"the-diner"},"w":"clear"}
 18:23 | Earl got lost in Gary's Hot Dogs, which has one room. | {"t":29979323.0,"at":"gary-s-hot-dogs","who":["earl"],"k":"small","mv":{"brenda":"gary-s-hot-dogs","doris":"gary-s-hot-dogs"},"w":"clear"}
+18:23 | Small Steve is burying something at The Park and humming. | {"t":29979323.25,"at":"the-park","who":["small-steve"],"k":"small","mv":{"doris":"lorraine-s-ice-cream","claude":"the-diner","small-steve":"the-park"},"w":"clear"}
