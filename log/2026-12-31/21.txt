@@ -60,3 +60,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:14 | Wendell fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29979194.5,"at":"duck-pond","who":["wendell"],"k":"small","mv":{"coach-reggie":"lorraine-s-ice-cream","dizzy":"the-diner","wendell":"duck-pond"},"w":"clear"}
 16:14 | Brenda drew a picture of Rocco. Rocco asked why there's a tail. | {"t":29979194.75,"at":"gary-s-hot-dogs","who":["brenda","rocco"],"k":"small","mv":{"priya":"town-hall","dizzy":"steve-s-bakery","rocco":"gary-s-hot-dogs"},"w":"clear"}
 16:15 | Mo waved at a mannequin at Mo's Garage and waited for an answer. | {"t":29979195.0,"at":"mo-s-garage","who":["mo"],"k":"small","mv":{"juniper":"duck-pond","fern":"duck-pond"},"w":"clear"}
+16:15 | Rocco rang the little bell at The Bank and ran. | {"t":29979195.25,"at":"the-bank","who":["rocco"],"k":"small","mv":{"lou":"duck-pond","officer-dan":"the-bank","rocco":"the-bank"},"w":"clear"}
