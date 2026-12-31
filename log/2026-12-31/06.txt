@@ -6,3 +6,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:01 | Laughing, then coughing came from the roof of Steve's Bakery, then a pause, then an apology. | {"t":29978281.0,"at":"steve-s-bakery","k":"night","w":"rain"}
 01:01 | Marge had a nightmare about bonsai. There was a judge. | {"t":29978281.25,"who":["marge"],"k":"night","w":"rain"}
 01:01 | A turtle and Earl looked at each other for a while. Earl went first. | {"t":29978281.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
+01:01 | Earl set his watch to the clock at Lorraine's Ice Cream, then set the clock to his watch. | {"t":29978281.75,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"rain"}
