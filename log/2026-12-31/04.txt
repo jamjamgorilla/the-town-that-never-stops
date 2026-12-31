@@ -135,3 +135,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:33 | Juniper dreamed that Wendell was a raccoon. Nothing else was different. | {"t":29978193.25,"who":["juniper"],"k":"night","w":"rain"}
 23:33 | The phone at Mo's Garage rang eleven times. On the twelfth, it stopped itself. | {"t":29978193.5,"at":"mo-s-garage","k":"night","w":"rain"}
 23:33 | Harold looked up "can a squirrel hold a grudge" and is reading page nine. | {"t":29978193.75,"who":["harold"],"k":"night","w":"rain"}
+23:34 | Lou woke up at the best part: forty identical dogs finally won an argument. | {"t":29978194.0,"who":["lou"],"k":"night","w":"rain"}
