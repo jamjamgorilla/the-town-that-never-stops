@@ -170,3 +170,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:46 | Beatrix asked Claude "do I look important to you?" and Claude said yes. | {"t":29978146.0,"at":"suds-laundromat","who":["beatrix","claude"],"k":"small","mv":{"claude":"suds-laundromat"},"w":"rain"}
 22:46 | Claude and Doris raced to Gary's Hot Dogs. A goat beat both. | {"t":29978146.25,"at":"gary-s-hot-dogs","who":["claude","doris"],"k":"small","mv":{"claude":"gary-s-hot-dogs","doris":"gary-s-hot-dogs"},"w":"rain"}
 22:46 | Roxy lost a thumb war against themselves. | {"t":29978146.5,"at":"the-courthouse","who":["roxy"],"k":"small","mv":{"roxy":"the-courthouse"},"w":"rain"}
+22:46 | Fern is carrying one shoe. It isn't theirs. | {"t":29978146.75,"at":"hank-s-farm","who":["fern"],"k":"small","mv":{"fern":"hank-s-farm","claude":"willow-house"},"w":"rain"}
