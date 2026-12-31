@@ -49,3 +49,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:11 | Priya woke up, said "The Hospital" very clearly, and has no memory of it. | {"t":29978531.75,"who":["priya"],"k":"night","w":"rain"}
 05:12 | The cooler at Hank's Farm turned itself on and is very proud of it. | {"t":29978532.0,"at":"hank-s-farm","k":"night","w":"rain"}
 05:12 | Lou has a new theory: the library has a basement. | {"t":29978532.25,"at":"the-park","who":["lou"],"k":"small","mv":{"lou":"the-park"},"w":"rain"}
+05:12 | Fog rolled in around The Courthouse, stayed a bit, and left without buying anything. | {"t":29978532.5,"at":"the-courthouse","k":"night","w":"rain"}
