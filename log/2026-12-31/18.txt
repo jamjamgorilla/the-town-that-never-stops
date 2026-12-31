@@ -149,3 +149,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:36 | Otis stood in the wrong line at The Bank for forty minutes. | {"t":29979036.75,"at":"the-bank","who":["otis"],"k":"small","mv":{"small-steve":"lorraine-s-ice-cream","lou":"steve-s-bakery","otis":"the-bank"},"w":"snow"}
 13:37 | Juniper beat Priya at rock paper scissors, nine to nothing. | {"t":29979037.0,"at":"steve-s-bakery","who":["juniper","priya"],"k":"small","mv":{"hank":"steve-s-bakery","doris":"steve-s-bakery"},"w":"snow"}
 13:37 | Priya found a fake moustache in a bush near Steve's Bakery and kept it. | {"t":29979037.25,"at":"steve-s-bakery","who":["priya"],"k":"small","mv":{"hank":"gary-s-hot-dogs"},"w":"snow"}
+13:37 | Doris got stuck in a chair at The Hospital and acted like it was on purpose. | {"t":29979037.5,"at":"the-hospital","who":["doris"],"k":"small","mv":{"tobias":"steve-s-bakery","agnes":"lorraine-s-ice-cream","doris":"the-hospital"},"w":"snow"}
