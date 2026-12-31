@@ -170,3 +170,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:42 | Marge started a slow clap at Duck Pond. It never got faster. | {"t":29979222.0,"at":"duck-pond","who":["marge"],"k":"small","mv":{"stan":"gary-s-hot-dogs","marge":"duck-pond"},"w":"clear"}
 16:42 | Penny moved a chair at Mo's Garage one inch. Much better. | {"t":29979222.25,"at":"mo-s-garage","who":["penny"],"k":"small","mv":{"juniper":"lorraine-s-ice-cream","mrs-crumb":"the-diner"},"w":"clear"}
 16:42 | Mrs. Crumb tried to high five a street sign. | {"t":29979222.5,"at":"the-diner","who":["mrs-crumb"],"k":"small","mv":{"agnes":"mo-s-garage","brenda":"duck-pond"},"w":"clear"}
+16:42 | Mo asked Small Steve to describe The Library in one word. Small Steve used nine. | {"t":29979222.75,"at":"the-library","who":["mo","small-steve"],"k":"small","mv":{"claude":"duck-pond","small-steve":"the-library"},"w":"clear"}
