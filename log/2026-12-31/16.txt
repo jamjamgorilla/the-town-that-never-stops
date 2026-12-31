@@ -26,3 +26,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:06 | Ferris lost a race against a paper bag. | {"t":29978886.0,"at":"train-station","who":["ferris"],"k":"small","mv":{"rocco":"hank-s-farm","pickles":"steve-s-bakery"},"w":"fog"}
 11:06 | Coach Reggie is still talking about the time the mayor did an impression of a road. | {"t":29978886.25,"at":"the-park","who":["coach-reggie"],"k":"small","mv":{"small-steve":"duck-pond","coach-reggie":"the-park"},"w":"fog"}
 11:06 | Rocco told Gary a secret. Gary already told Rocco that one. | {"t":29978886.5,"at":"gary-s-hot-dogs","who":["rocco","gary"],"k":"small","mv":{"hank":"the-courthouse","rocco":"gary-s-hot-dogs","gary":"gary-s-hot-dogs"},"w":"fog"}
+11:06 | Claude found a dollar outside Hank's Farm and bragged about it. | {"t":29978886.75,"at":"hank-s-farm","who":["claude"],"k":"small","mv":{"agnes":"town-hall","gary":"steve-s-bakery"},"w":"fog"}
