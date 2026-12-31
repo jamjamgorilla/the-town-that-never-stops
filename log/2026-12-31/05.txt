@@ -50,3 +50,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:12 | Earl said "not yet" to The Courthouse and left. | {"t":29978232.0,"at":"the-courthouse","who":["earl"],"k":"night","mv":{"earl":"the-courthouse"},"w":"rain"}
 00:12 | Otis dreamed that the moon asked for directions. | {"t":29978232.25,"who":["otis"],"k":"night","w":"rain"}
 00:12 | The vending machine near The Arcade hummed a song. | {"t":29978232.5,"at":"the-arcade","k":"night","w":"rain"}
+00:12 | The moon came out over Duck Pond for exactly one minute. | {"t":29978232.75,"at":"duck-pond","k":"night","w":"rain"}
