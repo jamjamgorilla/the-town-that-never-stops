@@ -108,3 +108,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:26 | Earl swept the path to The Hospital and then walked on the grass. | {"t":29978426.5,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"rain"}
 03:26 | Two seagulls ran past Steve's Bakery. One of them had a sandwich. | {"t":29978426.75,"at":"steve-s-bakery","k":"night","w":"rain"}
 03:27 | Somebody left the door at The Arcade open. The crow is inside. | {"t":29978427.0,"at":"the-arcade","k":"night","w":"rain"}
+03:27 | Dizzy made Stan promise not to tell. Stan told The Arcade. | {"t":29978427.25,"at":"the-arcade","who":["dizzy","stan"],"k":"small","mv":{"dizzy":"the-arcade","stan":"the-arcade"},"w":"rain"}
