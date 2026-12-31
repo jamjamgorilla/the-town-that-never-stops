@@ -195,3 +195,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:48 | Mo fixes cars, but not today, apparently. | {"t":29979168.25,"at":"steve-s-bakery","who":["mo"],"k":"small","mv":{"wendell":"the-school","pickles":"the-park","mo":"steve-s-bakery"},"w":"clear"}
 15:48 | Agnes did a cartwheel at The Bank. Most of one. | {"t":29979168.5,"at":"the-bank","who":["agnes"],"k":"small","mv":{"mrs-crumb":"the-fire-station","wendell":"steve-s-bakery"},"w":"clear"}
 15:48 | Gary works at Suds Laundromat now, because they stood there too long. | {"t":29979168.75,"at":"suds-laundromat","who":["gary"],"k":"small","mv":{"linda":"the-school","gary":"suds-laundromat"},"w":"clear"}
+15:49 | Priya waved at James. James was waving at somebody else. | {"t":29979169.0,"at":"the-courthouse","who":["priya","james"],"k":"small","mv":{"otis":"duck-pond","marge":"steve-s-bakery","priya":"the-courthouse","james":"the-courthouse"},"w":"clear"}
