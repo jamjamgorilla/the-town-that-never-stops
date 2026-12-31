@@ -132,3 +132,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:32 | Walt tried to haggle at Suds Laundromat and somehow paid more. | {"t":29979332.5,"at":"suds-laundromat","who":["walt"],"k":"small","mv":{"fern":"steve-s-bakery","coach-reggie":"gary-s-hot-dogs","walt":"suds-laundromat"},"w":"clear"}
 18:32 | Brenda beat Beatrix at rock paper scissors, nine to nothing. | {"t":29979332.75,"at":"the-diner","who":["brenda","beatrix"],"k":"small","mv":{"mrs-crumb":"the-diner","brenda":"the-diner"},"w":"clear"}
 18:33 | Roxy bowed after sitting down at The Fire Station. | {"t":29979333.0,"at":"the-fire-station","who":["roxy"],"k":"small","mv":{"beatrix":"lorraine-s-ice-cream","marge":"the-diner","roxy":"the-fire-station"},"w":"clear"}
+18:33 | A crow followed Gladys all the way to Steve's Bakery. | {"t":29979333.25,"at":"steve-s-bakery","who":["gladys"],"k":"small","mv":{"roxy":"gary-s-hot-dogs"},"w":"clear"}
