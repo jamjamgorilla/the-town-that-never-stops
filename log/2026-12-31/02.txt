@@ -35,3 +35,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","willow
 21:16 | Delphine walked into Hank's Farm, forgot why, and left. | {"t":29978056.5,"at":"hank-s-farm","who":["delphine"],"k":"small","mv":{"otis":"hazel-house","coach-reggie":"hank-s-farm","delphine":"hank-s-farm"},"w":"snow"}
 21:17 | Mo tried to pay at Suds Laundromat with a really good story. | {"t":29978057.0,"at":"suds-laundromat","who":["mo"],"k":"small","mv":{"claude":"spruce-house","delphine":"the-observatory","mo":"suds-laundromat"},"w":"snow"}
 21:17 | Gary and Doris agreed to meet at Gary's Hot Dogs and waited on opposite sides of it. | {"t":29978057.5,"at":"gary-s-hot-dogs","who":["gary","doris"],"k":"small","mv":{"doris":"gary-s-hot-dogs"},"w":"snow"}
+21:18 | Fern read a whole sign at The Library out loud, slowly. | {"t":29978058.0,"at":"the-library","who":["fern"],"k":"small","mv":{"mrs-crumb":"spruce-house","fern":"the-library"},"w":"snow"}
