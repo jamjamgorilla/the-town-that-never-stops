@@ -2,3 +2,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:00 | All the birds on the roof of Town Hall moved over by one. | {"t":29978400.0,"at":"town-hall","k":"night","w":"rain"}
 03:00 | Bucky started one chapter four chapters ago. | {"t":29978400.25,"who":["bucky"],"k":"night","w":"rain"}
 03:00 | The streetlight by Duck Pond went pink for a second, then acted normal. | {"t":29978400.5,"at":"duck-pond","k":"night","w":"rain"}
+03:00 | Theo dreamed about a burrito the size of a boot. It dreamed back. | {"t":29978400.75,"who":["theo"],"k":"night","w":"rain"}
