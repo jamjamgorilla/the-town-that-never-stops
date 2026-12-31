@@ -149,3 +149,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:36 | Theo found a cape in a bush near The Park and kept it. | {"t":29978616.75,"at":"the-park","who":["theo"],"k":"small","mv":{"ferris":"walnut-house","theo":"the-park"},"w":"rain"}
 06:37 | Priya and Fern both think they invented leftover cake. | {"t":29978617.0,"at":"the-library","who":["priya","fern"],"k":"small","mv":{"brenda":"hazel-house","priya":"the-library","fern":"the-library"},"w":"rain"}
 06:37 | Priya asked what's good at Steve's Bakery. Everybody looked at the floor. | {"t":29978617.25,"at":"steve-s-bakery","who":["priya"],"k":"small","mv":{"gary":"birch-house","oscar":"pine-house","priya":"steve-s-bakery"},"w":"rain"}
+06:37 | Nurse Kim got stuck in a chair at The Fire Station and acted like it was on purpose. | {"t":29978617.5,"at":"the-fire-station","who":["nurse-kim"],"k":"small","mv":{"nurse-kim":"the-fire-station"},"w":"rain"}
