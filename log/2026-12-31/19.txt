@@ -186,3 +186,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:46 | Nurse Kim named the bowling ball Biscuit. | {"t":29979106.0,"at":"steve-s-bakery","who":["nurse-kim"],"k":"small","mv":{"delphine":"steve-s-bakery","wendell":"suds-laundromat"},"w":"snow"}
 14:46 | Marge made a sandcastle at Suds Laundromat. There's no sand there. | {"t":29979106.25,"at":"suds-laundromat","who":["marge"],"k":"small","mv":{"nurse-kim":"mo-s-garage","officer-dan":"hank-s-farm","marge":"suds-laundromat"},"w":"snow"}
 14:46 | Fern asked Lorraine's Ice Cream for a menu and read it like a novel. | {"t":29979106.5,"at":"lorraine-s-ice-cream","who":["fern"],"k":"small","mv":{"delphine":"the-bank","priya":"suds-laundromat","fern":"lorraine-s-ice-cream"},"w":"snow"}
+14:46 | Pickles asked a goat for advice and seems happy with it. | {"t":29979106.75,"at":"the-courthouse","who":["pickles"],"k":"small","mv":{"officer-dan":"town-hall","big-steve":"the-bank"},"w":"snow"}
