@@ -62,3 +62,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:15 | Brenda told Penny that the pond is deeper than it looks. Penny already knew. | {"t":29979015.0,"at":"the-library","who":["brenda","penny"],"k":"small","mv":{"linda":"steve-s-bakery","claude":"gary-s-hot-dogs","brenda":"the-library","penny":"the-library"},"w":"fog"}
 13:15 | Penny asked for a pickle "but make it sad." Gary's Hot Dogs knew exactly what that meant. | {"t":29979015.25,"at":"gary-s-hot-dogs","who":["penny"],"k":"small","mv":{"pickles":"lorraine-s-ice-cream","penny":"gary-s-hot-dogs"},"w":"fog"}
 13:15 | James sold Penny a map of The Library. It's a drawing of a door. | {"t":29979015.5,"at":"the-library","who":["james","penny"],"k":"small","mv":{"james":"the-library","penny":"the-library"},"w":"fog"}
+13:15 | Coach Reggie got a phone call and just listened. For an hour. | {"t":29979015.75,"at":"lorraine-s-ice-cream","who":["coach-reggie"],"k":"small","w":"fog"}
