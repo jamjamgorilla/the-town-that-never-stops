@@ -206,3 +206,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:51 | Penny is teaching James lifting medium weights. James is already better at it. | {"t":29979351.0,"at":"the-fire-station","who":["penny","james"],"k":"small","mv":{"wendell":"steve-s-bakery","agnes":"lorraine-s-ice-cream","penny":"the-fire-station","james":"the-fire-station"},"w":"clear"}
 18:51 | Gary yelled "I'm fine" from very far away. | {"t":29979351.25,"at":"steve-s-bakery","who":["gary"],"k":"small","mv":{"priya":"lorraine-s-ice-cream","dizzy":"steve-s-bakery"},"w":"clear"}
 18:51 | Penny is wearing their shirt backwards. It's been hours. | {"t":29979351.5,"at":"the-fire-station","who":["penny"],"k":"small","mv":{"dizzy":"the-diner","lou":"steve-s-bakery"},"w":"clear"}
+18:51 | Chuck wrote a strongly worded letter to a goose. | {"t":29979351.75,"at":"the-school","who":["chuck"],"k":"small","mv":{"gary":"lorraine-s-ice-cream","claude":"the-diner"},"w":"clear"}
