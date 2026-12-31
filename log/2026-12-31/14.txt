@@ -115,3 +115,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 09:28 | Roxy came to Hank's Farm dressed for a different event. | {"t":29978788.25,"at":"hank-s-farm","who":["roxy"],"k":"small","mv":{"gary":"gary-s-hot-dogs","dizzy":"the-park"},"w":"clouds"}
 09:28 | Nurse Kim gave Delphine a compliment by accident. | {"t":29978788.5,"at":"the-arcade","who":["nurse-kim","delphine"],"k":"small","mv":{"ferris":"the-bank","big-steve":"hank-s-farm","nurse-kim":"the-arcade","delphine":"the-arcade"},"w":"clouds"}
 09:28 | Wendell gave the typewriter to Linda. Linda said "oh" for a long time. | {"t":29978788.75,"at":"town-hall","who":["wendell","linda"],"k":"small","fx":"heart","mv":{"lou":"town-hall","linda":"town-hall"},"w":"clouds"}
+09:29 | Earl ate cereal with orange juice and said it tasted like a Wednesday. | {"t":29978789.0,"at":"steve-s-bakery","who":["earl"],"k":"small","mv":{"lou":"train-station","otis":"the-hospital"},"w":"clouds"}
