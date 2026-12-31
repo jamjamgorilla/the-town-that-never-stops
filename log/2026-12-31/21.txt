@@ -90,3 +90,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:22 | Theo bowed after sitting down at The Park. | {"t":29979202.0,"at":"the-park","who":["theo"],"k":"small","mv":{"hank":"the-courthouse","doris":"the-hospital","theo":"the-park"},"w":"clear"}
 16:22 | James fixed a wobbly table at The Bank with a corn dog. | {"t":29979202.25,"at":"the-bank","who":["james"],"k":"small","mv":{"lou":"train-station"},"w":"clear"}
 16:22 | Juniper told a stranger "you can't un-toast bread" and walked off. | {"t":29979202.5,"at":"duck-pond","who":["juniper"],"k":"small","mv":{"lou":"the-courthouse","penny":"the-bank"},"w":"clear"}
+16:22 | Marge and Gary agreed to meet at The Arcade and waited on opposite sides of it. | {"t":29979202.75,"at":"the-arcade","who":["marge","gary"],"k":"small","mv":{"fern":"town-hall","linda":"the-bank","marge":"the-arcade","gary":"the-arcade"},"w":"clear"}
