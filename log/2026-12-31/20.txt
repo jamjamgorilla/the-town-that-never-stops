@@ -233,3 +233,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:57 | Lou made Earl promise not to tell. Earl told Train Station. | {"t":29979177.75,"at":"train-station","who":["lou","earl"],"k":"small","mv":{"agnes":"train-station","pickles":"duck-pond","earl":"train-station"},"w":"clear"}
 15:58 | Roxy flew a kite at The Park. The kite had other plans. | {"t":29979178.0,"at":"the-park","who":["roxy"],"k":"small","mv":{"harold":"steve-s-bakery","roxy":"the-park"},"w":"clear"}
 15:58 | Big Steve yelled "I'm fine" from very far away. | {"t":29979178.25,"at":"lorraine-s-ice-cream","who":["big-steve"],"k":"small","mv":{"priya":"duck-pond","delphine":"steve-s-bakery","big-steve":"lorraine-s-ice-cream"},"w":"clear"}
+15:58 | Agnes started a slow clap at The Arcade. It never got faster. | {"t":29979178.5,"at":"the-arcade","who":["agnes"],"k":"small","mv":{"lou":"gary-s-hot-dogs","claude":"the-school","agnes":"the-arcade"},"w":"clear"}
