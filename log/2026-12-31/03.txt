@@ -45,3 +45,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:14 | Agnes asked Suds Laundromat if they had this in blue. It was a wall. | {"t":29978114.75,"at":"suds-laundromat","who":["agnes"],"k":"small","mv":{"brenda":"hazel-house","walt":"pine-house","agnes":"suds-laundromat"},"w":"snow"}
 22:15 | Gladys ate spaghetti standing up. | {"t":29978115.0,"at":"suds-laundromat","who":["gladys"],"k":"small","w":"snow"}
 22:15 | Officer Dan bought a framed photo of soup at Lorraine's Ice Cream. There was no plan. | {"t":29978115.25,"at":"lorraine-s-ice-cream","who":["officer-dan"],"k":"small","mv":{"officer-dan":"lorraine-s-ice-cream"},"w":"snow"}
+22:15 | Ferris put a very small fence around the hole. The hole seems happy. | {"t":29978115.5,"at":"town-hall","who":["ferris"],"k":"hole","mv":{"ferris":"town-hall"},"w":"snow"}
