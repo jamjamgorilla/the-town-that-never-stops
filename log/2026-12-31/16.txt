@@ -3,3 +3,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:00 | James and Pickles raced to Hank's Farm. A squirrel beat both. | {"t":29978880.25,"at":"hank-s-farm","who":["james","pickles"],"k":"small","mv":{"wendell":"town-hall","doris":"steve-s-bakery","james":"hank-s-farm","pickles":"hank-s-farm"},"w":"fog"}
 11:00 | Brenda named a cat Lunch. The cat did not agree to this. | {"t":29978880.5,"at":"train-station","who":["brenda"],"k":"small","mv":{"brenda":"train-station"},"w":"fog"}
 11:00 | Otis waved at a mannequin at The Bank and waited for an answer. | {"t":29978880.75,"at":"the-bank","who":["otis"],"k":"small","mv":{"theo":"lorraine-s-ice-cream","gary":"the-courthouse","otis":"the-bank"},"w":"fog"}
+11:01 | Walt tipped Steve's Bakery in buttons. | {"t":29978881.0,"at":"steve-s-bakery","who":["walt"],"k":"small","mv":{"penny":"mo-s-garage","hank":"suds-laundromat"},"w":"fog"}
