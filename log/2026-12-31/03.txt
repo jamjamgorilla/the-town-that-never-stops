@@ -133,3 +133,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:36 | Chuck and Hank are having a contest to see who cares less. Both are losing. | {"t":29978136.75,"at":"the-library","who":["chuck","hank"],"k":"small","mv":{"claude":"willow-house","chuck":"the-library","hank":"the-library"},"w":"rain"}
 22:37 | Delphine said "you too" when nobody had said anything. | {"t":29978137.0,"at":"the-bank","who":["delphine"],"k":"small","mv":{"chuck":"spruce-house","mrs-crumb":"birch-house","delphine":"the-bank"},"w":"rain"}
 22:37 | Doris bowed after sitting down at Steve's Bakery. | {"t":29978137.25,"at":"steve-s-bakery","who":["doris"],"k":"small","mv":{"priya":"elm-house","doris":"steve-s-bakery"},"w":"rain"}
+22:37 | James is walking toast on a leash. Nobody has said anything yet. | {"t":29978137.5,"at":"lorraine-s-ice-cream","who":["james"],"k":"small","w":"rain"}
