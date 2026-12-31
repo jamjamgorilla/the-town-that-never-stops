@@ -42,3 +42,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:10 | Stan got a splinter from a handshake. | {"t":29978470.0,"at":"suds-laundromat","who":["stan"],"k":"small","mv":{"stan":"suds-laundromat"},"w":"rain"}
 04:10 | Earl walked past Lorraine's Ice Cream, nodded at nothing, and kept going. | {"t":29978470.25,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"rain"}
 04:10 | Somebody mopped the sidewalk in front of The Arcade and didn't leave a name. | {"t":29978470.5,"at":"the-arcade","k":"night","w":"rain"}
+04:10 | The mannequin in the window of The School is facing the other way now. | {"t":29978470.75,"at":"the-school","k":"night","w":"rain"}
