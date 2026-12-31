@@ -62,3 +62,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:15 | Earl dreamed that the inventor of stairs had their face. | {"t":29978355.0,"who":["earl"],"k":"night","w":"rain"}
 02:15 | Roxy has been "about to go to bed" since nine. | {"t":29978355.25,"who":["roxy"],"k":"night","w":"rain"}
 02:15 | A balloon came down behind The Park. It's from a party nobody remembers. | {"t":29978355.5,"at":"the-park","k":"night","w":"rain"}
+02:15 | Otis is lying completely still and being nostalgic about it. | {"t":29978355.75,"who":["otis"],"k":"night","w":"rain"}
