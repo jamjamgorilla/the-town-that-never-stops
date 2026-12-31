@@ -145,3 +145,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:39 | Chuck taught Juniper a secret handshake. It takes four minutes. | {"t":29978139.75,"at":"the-fire-station","who":["chuck","juniper"],"k":"small","fx":"heart","mv":{"chuck":"the-fire-station","juniper":"the-fire-station"},"w":"rain"}
 22:40 | Theo is trying to return gas station sushi without a receipt. | {"t":29978140.0,"at":"the-courthouse","who":["theo"],"k":"small","mv":{"theo":"the-courthouse"},"w":"rain"}
 22:40 | Gary is still talking about the time a goose ran The Arcade. | {"t":29978140.25,"at":"gary-s-hot-dogs","who":["gary"],"k":"small","mv":{"brenda":"hazel-house","big-steve":"elm-house","gary":"gary-s-hot-dogs"},"w":"rain"}
+22:40 | Nurse Kim guessed Fern's age and had to leave The Arcade. | {"t":29978140.5,"at":"the-arcade","who":["nurse-kim","fern"],"k":"small","mv":{"nurse-kim":"the-arcade","fern":"the-arcade"},"w":"rain"}
