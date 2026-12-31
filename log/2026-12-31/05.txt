@@ -180,3 +180,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:44 | Fog rolled in around The Hospital, stayed a bit, and left without buying anything. | {"t":29978264.5,"at":"the-hospital","k":"night","w":"rain"}
 00:44 | The clock at The Library struck thirteen. Everyone let it. | {"t":29978264.75,"at":"the-library","k":"night","w":"rain"}
 00:45 | Agnes ate a pickle in the dark at 100 percent speed. | {"t":29978265.0,"who":["agnes"],"k":"night","w":"rain"}
+00:45 | Two pigeons had a meeting outside The Observatory. | {"t":29978265.25,"at":"the-observatory","k":"night","mv":{"oscar":"pine-house"},"w":"rain"}
