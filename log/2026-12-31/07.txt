@@ -80,3 +80,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:19 | Somebody left a chair facing the wall outside The Library. | {"t":29978359.5,"at":"the-library","k":"night","w":"rain"}
 02:19 | Juniper had the same dream again: a very tall baby wouldn't stop clapping. | {"t":29978359.75,"who":["juniper"],"k":"night","w":"rain"}
 02:20 | Doris sat up, said "you only drop it once", and went back to sleep. | {"t":29978360.0,"who":["doris"],"k":"night","mv":{"small-steve":"maple-house"},"w":"rain"}
+02:20 | A crow got into the trash behind Steve's Bakery. It has a system. | {"t":29978360.25,"at":"steve-s-bakery","k":"night","w":"rain"}
