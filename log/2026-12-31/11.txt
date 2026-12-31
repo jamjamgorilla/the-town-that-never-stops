@@ -105,3 +105,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:25 | James tried to pet a chicken that turned out to be a hat. | {"t":29978605.75,"at":"steve-s-bakery","who":["james"],"k":"small","mv":{"lou":"willow-house"},"w":"rain"}
 06:26 | Linda entered the very large spoon in a contest at The Courthouse. It came in third. | {"t":29978606.0,"at":"the-courthouse","who":["linda"],"k":"small","mv":{"roxy":"hazel-house","linda":"the-courthouse"},"w":"rain"}
 06:26 | Lorraine found a note that says "a chair is a bed for sitting." It's in their own handwriting. | {"t":29978606.25,"at":"the-courthouse","who":["lorraine"],"k":"small","mv":{"delphine":"hazel-house"},"w":"rain"}
+06:26 | Small Steve lost a thumb war against themselves. | {"t":29978606.5,"at":"the-fire-station","who":["small-steve"],"k":"small","mv":{"small-steve":"the-fire-station"},"w":"rain"}
