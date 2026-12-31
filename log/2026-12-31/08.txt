@@ -194,3 +194,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:48 | Earl walked past The Bank, nodded at nothing, and kept going. | {"t":29978448.0,"at":"the-bank","who":["earl"],"k":"night","mv":{"earl":"the-bank"},"w":"rain"}
 03:48 | Dizzy dreamed that an owl named Greg wouldn't stop clapping. | {"t":29978448.25,"who":["dizzy"],"k":"night","w":"rain"}
 03:48 | Hank lost the blanket at some point tonight. The investigation is open. | {"t":29978448.5,"who":["hank"],"k":"night","w":"rain"}
+03:48 | A bus nobody has a schedule for stopped at The Bank. No one got off. | {"t":29978448.75,"at":"the-bank","k":"night","w":"rain"}
