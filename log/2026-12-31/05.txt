@@ -209,3 +209,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:51 | The moon came out over The Observatory for exactly one minute. | {"t":29978271.75,"at":"the-observatory","k":"night","w":"rain"}
 00:52 | A raccoon sat outside The School until the light went off, then left like its shift was over. | {"t":29978272.0,"at":"the-school","k":"night","w":"rain"}
 00:52 | A cat is on the roof of The Park. It got there somehow. | {"t":29978272.25,"at":"the-park","k":"night","w":"rain"}
+00:52 | Brenda just remembered they left chili at Hank's Farm. | {"t":29978272.5,"who":["brenda"],"k":"night","w":"rain"}
