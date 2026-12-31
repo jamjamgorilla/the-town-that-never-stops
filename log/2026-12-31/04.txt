@@ -84,3 +84,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:20 | Stan is burying something at Hank's Farm and humming. | {"t":29978180.5,"at":"hank-s-farm","who":["stan"],"k":"small","mv":{"stan":"hank-s-farm"},"w":"rain"}
 23:20 | Mrs. Crumb dreamed about Pickles. In the dream, Pickles sold them a bridge. | {"t":29978180.75,"who":["mrs-crumb"],"k":"night","mv":{"bucky":"hazel-house"},"w":"rain"}
 23:21 | James tried counting sheep and got a goose. | {"t":29978181.0,"who":["james"],"k":"night","w":"rain"}
+23:21 | Brenda is teaching Bucky puppetry. Bucky is already better at it. | {"t":29978181.25,"at":"lorraine-s-ice-cream","who":["brenda","bucky"],"k":"small","mv":{"brenda":"lorraine-s-ice-cream","bucky":"lorraine-s-ice-cream"},"w":"rain"}
