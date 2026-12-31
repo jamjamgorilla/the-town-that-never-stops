@@ -232,3 +232,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:57 | Stan started a slow clap for Bucky. It stayed slow. | {"t":29979117.5,"at":"the-observatory","who":["stan","bucky"],"k":"small","mv":{"penny":"the-school","wendell":"the-bank"},"w":"clear"}
 14:57 | Beatrix sold Juniper a map of Duck Pond. It's a drawing of a door. | {"t":29979117.75,"at":"duck-pond","who":["beatrix","juniper"],"k":"small","mv":{"juniper":"duck-pond","dizzy":"gary-s-hot-dogs"},"w":"clear"}
 14:58 | Big Steve bought waffles for a squirrel. It wanted the receipt. | {"t":29979118.0,"at":"the-observatory","who":["big-steve"],"k":"small","mv":{"hank":"gary-s-hot-dogs","roxy":"town-hall","big-steve":"the-observatory"},"w":"clear"}
+14:58 | Earl is telling people that somebody is hiding a pony. | {"t":29979118.25,"at":"duck-pond","who":["earl"],"k":"small","mv":{"theo":"the-school","agnes":"the-school"},"w":"clear"}
