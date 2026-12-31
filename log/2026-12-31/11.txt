@@ -143,3 +143,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:35 | Penny bet Oscar five bucks that a raccoon could read. Oscar is five bucks richer. | {"t":29978615.25,"at":"hank-s-farm","who":["penny","oscar"],"k":"small","mv":{"penny":"hank-s-farm","oscar":"hank-s-farm"},"w":"rain"}
 06:35 | Penny and Claude sat at The Library and said nothing. It was nice. | {"t":29978615.5,"at":"the-library","who":["penny","claude"],"k":"small","fx":"heart","mv":{"penny":"the-library","claude":"the-library"},"w":"rain"}
 06:35 | James told a goose to act natural. | {"t":29978615.75,"at":"lorraine-s-ice-cream","who":["james"],"k":"small","w":"rain"}
+06:36 | Claude drew a picture of Delphine. Delphine asked why there's a tail. | {"t":29978616.0,"at":"the-park","who":["claude","delphine"],"k":"small","mv":{"bucky":"hazel-house","claude":"the-park","delphine":"the-park"},"w":"rain"}
