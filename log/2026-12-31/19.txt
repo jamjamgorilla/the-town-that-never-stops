@@ -56,3 +56,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:13 | Chuck waved at a mannequin at The Hospital and waited for an answer. | {"t":29979073.5,"at":"the-hospital","who":["chuck"],"k":"small","mv":{"brenda":"the-fire-station","lou":"lorraine-s-ice-cream","chuck":"the-hospital"},"w":"snow"}
 14:13 | Gladys gave Mrs. Crumb a nickname. Mrs. Crumb hates it. | {"t":29979073.75,"at":"the-library","who":["gladys","mrs-crumb"],"k":"small","mv":{"dizzy":"mo-s-garage","gladys":"the-library","mrs-crumb":"the-library"},"w":"snow"}
 14:14 | Fern said "you too" when nobody had said anything. | {"t":29979074.0,"at":"the-bank","who":["fern"],"k":"small","mv":{"mrs-crumb":"the-fire-station","priya":"the-school"},"w":"snow"}
+14:14 | Doris rang the little bell at Town Hall and ran. | {"t":29979074.25,"at":"town-hall","who":["doris"],"k":"small","mv":{"otis":"town-hall","hank":"the-park","doris":"town-hall"},"w":"snow"}
