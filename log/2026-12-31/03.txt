@@ -213,3 +213,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:56 | Theo drew Small Steve as a raccoon. Small Steve wants a copy. | {"t":29978156.75,"at":"the-library","who":["theo","small-steve"],"k":"small","fx":"heart","mv":{"fern":"elm-house","small-steve":"the-library"},"w":"rain"}
 22:57 | Lorraine pushed a door that says pull. Then again. | {"t":29978157.0,"at":"mo-s-garage","who":["lorraine"],"k":"small","w":"rain"}
 22:57 | Mo is walking backwards so the day lasts longer. | {"t":29978157.25,"at":"train-station","who":["mo"],"k":"small","mv":{"small-steve":"maple-house","mo":"train-station"},"w":"rain"}
+22:57 | Priya brought a skateboard to Train Station and won't explain. | {"t":29978157.5,"at":"train-station","who":["priya"],"k":"small","mv":{"priya":"train-station"},"w":"rain"}
