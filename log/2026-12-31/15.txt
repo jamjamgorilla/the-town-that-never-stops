@@ -173,3 +173,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 10:42 | Marge got a phone call and just listened. For an hour. | {"t":29978862.75,"at":"the-library","who":["marge"],"k":"small","mv":{"roxy":"the-park","harold":"the-park"},"w":"fog"}
 10:43 | Walt asked to speak to whoever is in charge at Train Station. It was them. | {"t":29978863.0,"at":"train-station","who":["walt"],"k":"small","mv":{"linda":"lorraine-s-ice-cream","tobias":"the-park","walt":"train-station"},"w":"fog"}
 10:43 | Nurse Kim got recognized as "the one who is a nurse" and signed a napkin. | {"t":29978863.25,"at":"the-bank","who":["nurse-kim"],"k":"small","mv":{"theo":"steve-s-bakery","walt":"the-courthouse","nurse-kim":"the-bank"},"w":"fog"}
+10:43 | A raccoon followed Doris all the way to The School. | {"t":29978863.5,"at":"the-school","who":["doris"],"k":"small","mv":{"coach-reggie":"the-fire-station","doris":"the-school"},"w":"fog"}
