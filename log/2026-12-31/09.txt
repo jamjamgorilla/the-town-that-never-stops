@@ -226,3 +226,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:56 | Agnes is snoring. Mo can hear it from across town. | {"t":29978516.0,"who":["agnes"],"k":"night","w":"rain"}
 04:56 | The sign at Duck Pond buzzed, said "PEN", and went dark. | {"t":29978516.25,"at":"duck-pond","k":"night","w":"rain"}
 04:56 | Earl opened a door at Mo's Garage that nobody has seen before. Closed it. | {"t":29978516.5,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"rain"}
+04:56 | Earl shook hands with a squirrel. It looked official. | {"t":29978516.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
