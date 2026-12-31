@@ -154,3 +154,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:38 | A frog is on the roof of Town Hall. It got there somehow. | {"t":29978438.0,"at":"town-hall","k":"night","w":"rain"}
 03:38 | James is eating soup over the sink so it doesn't count. | {"t":29978438.25,"who":["james"],"k":"night","w":"rain"}
 03:38 | Delphine dreamed about spaghetti. It dreamed back. | {"t":29978438.5,"who":["delphine"],"k":"night","w":"rain"}
+03:38 | A car drove up to Mo's Garage slowly, changed its mind, and drove back. | {"t":29978438.75,"at":"mo-s-garage","k":"night","w":"rain"}
