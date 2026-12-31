@@ -12,3 +12,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:02 | Earl tapped twice on the wall of The Park. The wall tapped back once. | {"t":29978222.5,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"rain"}
 00:02 | Marge started one chapter four chapters ago. | {"t":29978222.75,"who":["marge"],"k":"night","w":"rain"}
 00:03 | Lou laughed out loud in their sleep. Harold would like to know why. | {"t":29978223.0,"who":["lou"],"k":"night","w":"rain"}
+00:03 | The phone at The Bank rang eleven times. On the twelfth, it stopped itself. | {"t":29978223.25,"at":"the-bank","k":"night","w":"rain"}
