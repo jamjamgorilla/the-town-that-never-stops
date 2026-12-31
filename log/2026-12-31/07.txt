@@ -59,3 +59,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:14 | Earl is carrying a ladder away from Gary's Hot Dogs. They arrived without one. | {"t":29978354.25,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"rain"}
 02:14 | Every light near Hank's Farm went off for one second. Then they came back. | {"t":29978354.5,"at":"hank-s-farm","k":"night","w":"rain"}
 02:14 | Roxy keeps hearing a long, slow creak. It's the pipes. It's probably the pipes. | {"t":29978354.75,"who":["roxy"],"k":"night","w":"rain"}
+02:15 | Earl dreamed that the inventor of stairs had their face. | {"t":29978355.0,"who":["earl"],"k":"night","w":"rain"}
