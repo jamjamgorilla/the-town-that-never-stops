@@ -91,3 +91,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:26 | Claude borrowed the lava lamp from Gary. Gary will never see it again. | {"t":29978126.25,"at":"train-station","who":["gary","claude"],"k":"small","mv":{"gary":"train-station","claude":"train-station"},"w":"rain"}
 22:26 | Coach Reggie held the door at Steve's Bakery for eleven people and is now stuck there. | {"t":29978126.5,"at":"steve-s-bakery","who":["coach-reggie"],"k":"small","mv":{"delphine":"hazel-house","bucky":"hazel-house","coach-reggie":"steve-s-bakery"},"w":"rain"}
 22:26 | Gladys laughed at something from last week. | {"t":29978126.75,"at":"the-school","who":["gladys"],"k":"small","mv":{"claude":"willow-house","gladys":"the-school"},"w":"rain"}
+22:27 | Stan practiced their signature on a napkin and then autographed The Park. | {"t":29978127.0,"at":"the-park","who":["stan"],"k":"small","mv":{"fern":"elm-house"},"w":"rain"}
