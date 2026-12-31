@@ -213,3 +213,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:52 | Dizzy told Otis "we need to talk", then forgot about what. | {"t":29978932.75,"at":"suds-laundromat","who":["dizzy","otis"],"k":"small","mv":{"doris":"hank-s-farm","linda":"the-fire-station","otis":"suds-laundromat"},"w":"fog"}
 11:53 | Tobias gave Brenda a compliment by accident. | {"t":29978933.0,"at":"the-school","who":["tobias","brenda"],"k":"small","mv":{"hank":"the-courthouse","tobias":"the-school","brenda":"the-school"},"w":"fog"}
 11:53 | Rocco lost a race against a paper bag. | {"t":29978933.25,"at":"gary-s-hot-dogs","who":["rocco"],"k":"small","mv":{"ferris":"suds-laundromat","fern":"the-courthouse"},"w":"fog"}
+11:53 | Juniper stood in the wrong line at The Hospital for forty minutes. | {"t":29978933.5,"at":"the-hospital","who":["juniper"],"k":"small","mv":{"juniper":"the-hospital","linda":"steve-s-bakery"},"w":"fog"}
