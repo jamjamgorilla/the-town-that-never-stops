@@ -116,3 +116,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:28 | Roxy asked Mo's Garage if they had this in blue. It was a wall. | {"t":29978608.5,"at":"mo-s-garage","who":["roxy"],"k":"small","mv":{"chuck":"spruce-house","brenda":"hazel-house","roxy":"mo-s-garage"},"w":"rain"}
 06:28 | James said "watch this" at Lorraine's Ice Cream. Nobody was watching. | {"t":29978608.75,"at":"lorraine-s-ice-cream","who":["james"],"k":"small","mv":{"big-steve":"elm-house","ferris":"walnut-house","james":"lorraine-s-ice-cream"},"w":"rain"}
 06:29 | Otis started learning parkour. It is not going well. | {"t":29978609.0,"at":"hank-s-farm","who":["otis"],"k":"small","w":"rain"}
+06:29 | Wendell pushed a door that says pull. Then again. | {"t":29978609.25,"at":"the-library","who":["wendell"],"k":"small","mv":{"wendell":"the-library"},"w":"rain"}
