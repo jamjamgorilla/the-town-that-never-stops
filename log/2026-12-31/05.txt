@@ -222,3 +222,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:55 | Earl counted the windows on The Fire Station and got a different number than last night. | {"t":29978275.0,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"rain"}
 00:55 | A paper bag did a full lap around The Arcade. | {"t":29978275.25,"at":"the-arcade","k":"night","w":"rain"}
 00:55 | A stray dog tried the door at The Courthouse. Then the window. Then it knocked. | {"t":29978275.5,"at":"the-courthouse","k":"night","w":"rain"}
+00:55 | Mrs. Crumb rehearsed a phone call to The Bank. It went badly even in rehearsal. | {"t":29978275.75,"who":["mrs-crumb"],"k":"night","w":"rain"}
