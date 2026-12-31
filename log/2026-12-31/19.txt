@@ -94,3 +94,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:23 | Lou and Rocco did the thing where you both step the same way. Six times. | {"t":29979083.0,"at":"the-courthouse","who":["lou","rocco"],"k":"small","mv":{"oscar":"hank-s-farm","bucky":"duck-pond","rocco":"the-courthouse"},"w":"snow"}
 14:23 | Pickles and Gladys both think they invented a corn dog. | {"t":29979083.25,"at":"steve-s-bakery","who":["pickles","gladys"],"k":"small","mv":{"fern":"lorraine-s-ice-cream","walt":"hank-s-farm","gladys":"steve-s-bakery"},"w":"snow"}
 14:23 | Penny lost a race against a paper bag. | {"t":29979083.5,"at":"steve-s-bakery","who":["penny"],"k":"small","mv":{"gary":"duck-pond","james":"gary-s-hot-dogs"},"w":"snow"}
+14:23 | Mo gave directions to Gary's Hot Dogs. They were for a different town. | {"t":29979083.75,"at":"gary-s-hot-dogs","who":["mo"],"k":"small","mv":{"big-steve":"lorraine-s-ice-cream","tobias":"mo-s-garage"},"w":"snow"}
