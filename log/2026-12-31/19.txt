@@ -20,3 +20,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:04 | Bucky proposed a toast at Gary's Hot Dogs, to toast. | {"t":29979064.5,"at":"gary-s-hot-dogs","who":["bucky"],"k":"small","mv":{"lou":"town-hall","nurse-kim":"the-courthouse","bucky":"gary-s-hot-dogs"},"w":"snow"}
 14:04 | Gladys practiced their signature on a napkin and then autographed Suds Laundromat. | {"t":29979064.75,"at":"suds-laundromat","who":["gladys"],"k":"small","mv":{"gary":"town-hall","juniper":"train-station"},"w":"snow"}
 14:05 | Marge asked a seagull for advice and seems happy with it. | {"t":29979065.0,"at":"hank-s-farm","who":["marge"],"k":"small","mv":{"tobias":"duck-pond","dizzy":"duck-pond"},"w":"snow"}
+14:05 | Wendell fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29979065.25,"at":"duck-pond","who":["wendell"],"k":"small","mv":{"harold":"duck-pond","tobias":"the-bank","wendell":"duck-pond"},"w":"snow"}
