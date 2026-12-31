@@ -230,3 +230,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:57 | Officer Dan wrote a strong letter to a frog. | {"t":29978937.0,"at":"the-hospital","who":["officer-dan"],"k":"small","mv":{"bucky":"duck-pond","otis":"steve-s-bakery"},"w":"fog"}
 11:57 | Coach Reggie opened an umbrella indoors at Steve's Bakery. Everybody left. | {"t":29978937.25,"at":"steve-s-bakery","who":["coach-reggie"],"k":"small","mv":{"hank":"hank-s-farm","oscar":"train-station","coach-reggie":"steve-s-bakery"},"w":"fog"}
 11:57 | Big Steve asked to speak to whoever is in charge at Train Station. It was them. | {"t":29978937.5,"at":"train-station","who":["big-steve"],"k":"small","mv":{"wendell":"suds-laundromat","pickles":"town-hall","big-steve":"train-station"},"w":"fog"}
+11:57 | Moira gave Penny a nickname. Penny hates it. | {"t":29978937.75,"at":"the-park","who":["moira","penny"],"k":"small","mv":{"priya":"the-bank","penny":"the-park"},"w":"fog"}
