@@ -151,3 +151,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:37 | Priya found a fake moustache in a bush near Steve's Bakery and kept it. | {"t":29979037.25,"at":"steve-s-bakery","who":["priya"],"k":"small","mv":{"hank":"gary-s-hot-dogs"},"w":"snow"}
 13:37 | Doris got stuck in a chair at The Hospital and acted like it was on purpose. | {"t":29979037.5,"at":"the-hospital","who":["doris"],"k":"small","mv":{"tobias":"steve-s-bakery","agnes":"lorraine-s-ice-cream","doris":"the-hospital"},"w":"snow"}
 13:37 | Officer Dan is trying to return nachos without a receipt. | {"t":29979037.75,"at":"gary-s-hot-dogs","who":["officer-dan"],"k":"small","mv":{"roxy":"gary-s-hot-dogs","ferris":"steve-s-bakery"},"w":"snow"}
+13:38 | Beatrix practiced their signature on a napkin and then autographed The Courthouse. | {"t":29979038.0,"at":"the-courthouse","who":["beatrix"],"k":"small","mv":{"beatrix":"the-courthouse"},"w":"snow"}
