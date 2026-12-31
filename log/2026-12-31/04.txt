@@ -104,3 +104,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:25 | James has been "about to go to bed" since nine. | {"t":29978185.5,"who":["james"],"k":"night","w":"rain"}
 23:25 | Tobias rehearsed a phone call to The Library. It went badly even in rehearsal. | {"t":29978185.75,"who":["tobias"],"k":"night","w":"rain"}
 23:26 | The cooler at The Library turned itself on and is very proud of it. | {"t":29978186.0,"at":"the-library","k":"night","w":"rain"}
+23:26 | Mrs. Crumb dreamed that a librarian made of fog was driving the bus. | {"t":29978186.25,"who":["mrs-crumb"],"k":"night","w":"rain"}
