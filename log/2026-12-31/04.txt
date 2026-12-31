@@ -214,3 +214,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:53 | Mrs. Crumb told Chuck the story of how Gary got stuck on the roof of Train Station. Chuck was there. | {"t":29978213.0,"at":"the-arcade","who":["mrs-crumb","chuck"],"k":"small","mv":{"mrs-crumb":"the-arcade","chuck":"the-arcade"},"w":"rain"}
 23:53 | Juniper talked in their sleep. It was mostly the word "soup." | {"t":29978213.25,"who":["juniper"],"k":"night","w":"rain"}
 23:53 | Lou rolled over and is now fully off the bed. | {"t":29978213.5,"who":["lou"],"k":"night","w":"rain"}
+23:53 | Gary opened the curtains, saw a chicken, and closed the curtains. | {"t":29978213.75,"who":["gary"],"k":"night","w":"rain"}
