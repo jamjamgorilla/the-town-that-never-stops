@@ -150,3 +150,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:37 | Earl is standing very still next to Train Station. A raccoon is copying him. | {"t":29978257.0,"at":"train-station","who":["earl"],"k":"night","mv":{"earl":"train-station"},"w":"rain"}
 00:37 | A splash came from the roof of The Park, then a pause, then an apology. | {"t":29978257.25,"at":"the-park","k":"night","w":"rain"}
 00:37 | Hank is awake thinking about something they said in 2009. | {"t":29978257.5,"who":["hank"],"k":"night","w":"rain"}
+00:37 | Coach Reggie heard a microwave finishing from the kitchen and blamed the kitchen. | {"t":29978257.75,"who":["coach-reggie"],"k":"night","w":"rain"}
