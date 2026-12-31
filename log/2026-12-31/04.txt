@@ -202,3 +202,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:50 | Earl is at Steve's Bakery. Steve's Bakery is closed. | {"t":29978210.0,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"rain"}
 23:50 | The cooler at Train Station turned itself on and is very proud of it. | {"t":29978210.25,"at":"train-station","k":"night","w":"rain"}
 23:50 | The vending machine near The Courthouse hummed a song. | {"t":29978210.5,"at":"the-courthouse","k":"night","w":"rain"}
+23:50 | Stan and Rocco are both awake and don't know it. | {"t":29978210.75,"who":["stan"],"k":"night","w":"rain"}
