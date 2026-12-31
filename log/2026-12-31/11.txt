@@ -172,3 +172,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:42 | Linda is wearing their shirt backwards. It's been hours. | {"t":29978622.5,"at":"the-fire-station","who":["linda"],"k":"small","mv":{"linda":"the-fire-station"},"w":"rain"}
 06:42 | Dizzy fell asleep at The Park and woke up with a squirrel on them. | {"t":29978622.75,"at":"the-park","who":["dizzy"],"k":"small","mv":{"dizzy":"the-park"},"w":"rain"}
 06:43 | Beatrix told Hank a secret. Hank already told Beatrix that one. | {"t":29978623.0,"at":"steve-s-bakery","who":["beatrix","hank"],"k":"small","mv":{"ferris":"walnut-house","hank":"steve-s-bakery"},"w":"rain"}
+06:43 | Gladys had a picnic alone at Hank's Farm. A frog made it two. | {"t":29978623.25,"at":"hank-s-farm","who":["gladys"],"k":"small","mv":{"hank":"cedar-house","gladys":"hank-s-farm"},"w":"rain"}
