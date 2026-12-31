@@ -187,3 +187,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:50 | Doris is retired, but not today, apparently. | {"t":29978150.25,"at":"the-bank","who":["doris"],"k":"small","mv":{"doris":"the-bank"},"w":"rain"}
 22:50 | James got lost in Suds Laundromat, which has one room. | {"t":29978150.5,"at":"suds-laundromat","who":["james"],"k":"small","w":"rain"}
 22:50 | Theo and Pickles high fived and missed. They are both pretending it was planned. | {"t":29978150.75,"at":"lorraine-s-ice-cream","who":["theo","pickles"],"k":"small","mv":{"theo":"lorraine-s-ice-cream","pickles":"lorraine-s-ice-cream"},"w":"rain"}
+22:51 | Agnes keeps saying "long story short" and then telling all of it. | {"t":29978151.0,"at":"hank-s-farm","who":["agnes"],"k":"small","mv":{"theo":"elm-house","agnes":"hank-s-farm"},"w":"rain"}
