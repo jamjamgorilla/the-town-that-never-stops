@@ -172,3 +172,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:42 | Juniper woke up, said "Steve's Bakery" very clearly, and has no memory of it. | {"t":29978382.5,"who":["juniper"],"k":"night","w":"rain"}
 02:42 | Earl is at The Park. The Park is closed. | {"t":29978382.75,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"rain"}
 02:43 | Delphine woke up at the best part: a king with no kingdom finally asked for directions. | {"t":29978383.0,"who":["delphine"],"k":"night","w":"rain"}
+02:43 | The phone at The Arcade rang eleven times. On the twelfth, it stopped itself. | {"t":29978383.25,"at":"the-arcade","k":"night","w":"rain"}
