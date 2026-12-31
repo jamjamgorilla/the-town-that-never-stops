@@ -142,3 +142,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:35 | Penny is winning an argument with Small Steve in the shower. | {"t":29978315.0,"who":["penny"],"k":"night","w":"rain"}
 01:35 | Earl paid a pigeon in cash. | {"t":29978315.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 01:35 | Earl wrote something down, looked at The Park, and crossed it out. | {"t":29978315.5,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"rain"}
+01:35 | Earl is at The School. The School is closed. | {"t":29978315.75,"at":"the-school","who":["earl"],"k":"night","mv":{"earl":"the-school"},"w":"rain"}
