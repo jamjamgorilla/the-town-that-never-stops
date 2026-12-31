@@ -75,3 +75,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:18 | Nurse Kim and Ferris are both awake and don't know it. | {"t":29978538.25,"who":["nurse-kim"],"k":"night","w":"rain"}
 05:18 | The mannequin in the window of Suds Laundromat is facing the other way now. | {"t":29978538.5,"at":"suds-laundromat","k":"night","w":"rain"}
 05:18 | Earl ate a cheese wheel on a bench and checked the time every ten seconds. | {"t":29978538.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
+05:19 | A cat is asleep on the steps of The Hospital. | {"t":29978539.0,"at":"the-hospital","k":"night","w":"rain"}
