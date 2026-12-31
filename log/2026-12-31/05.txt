@@ -153,3 +153,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:37 | Coach Reggie heard a microwave finishing from the kitchen and blamed the kitchen. | {"t":29978257.75,"who":["coach-reggie"],"k":"night","w":"rain"}
 00:38 | Walt can't sleep and has sorted every sock by how unstoppable it looks. | {"t":29978258.0,"who":["walt"],"k":"night","w":"rain"}
 00:38 | Moira had the same dream again: a librarian made of fog knew their password. | {"t":29978258.25,"who":["moira"],"k":"night","w":"rain"}
+00:38 | Earl said "not yet" to Hank's Farm and left. | {"t":29978258.5,"at":"hank-s-farm","who":["earl"],"k":"night","mv":{"earl":"hank-s-farm"},"w":"rain"}
