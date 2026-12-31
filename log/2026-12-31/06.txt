@@ -96,3 +96,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:23 | The front window of The School fogged up from the inside. | {"t":29978303.5,"at":"the-school","k":"night","w":"rain"}
 01:23 | Lorraine fell asleep with the TV on. The TV is watching Lorraine now. | {"t":29978303.75,"who":["lorraine"],"k":"night","w":"rain"}
 01:24 | Harold asked to speak to whoever is in charge at The Fire Station. It was them. | {"t":29978304.0,"at":"the-fire-station","who":["harold"],"k":"small","mv":{"harold":"the-fire-station"},"w":"rain"}
+01:24 | A possum sat outside The School until the light went off, then left like its shift was over. | {"t":29978304.25,"at":"the-school","k":"night","w":"rain"}
