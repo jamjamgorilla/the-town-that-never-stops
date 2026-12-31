@@ -217,3 +217,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:53 | A door that isn't there closing came from The Courthouse. Then nothing. | {"t":29978273.75,"at":"the-courthouse","k":"night","w":"rain"}
 00:54 | A leaf blew all the way from The Park to somewhere better. | {"t":29978274.0,"at":"the-park","k":"night","w":"rain"}
 00:54 | Rocco dreamed they were sleepy. Woke up dizzy. | {"t":29978274.25,"who":["rocco"],"k":"night","mv":{"lou":"willow-house"},"w":"rain"}
+00:54 | A squirrel looked at the moon for a long time. | {"t":29978274.5,"at":"cedar-house","k":"night","w":"rain"}
