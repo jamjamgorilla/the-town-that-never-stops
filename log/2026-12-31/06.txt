@@ -171,3 +171,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:42 | The clock at The Arcade struck thirteen. Everyone let it. | {"t":29978322.25,"at":"the-arcade","k":"night","w":"rain"}
 01:42 | A goose walked down the middle of the road like it owns Lorraine's Ice Cream. | {"t":29978322.5,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
 01:42 | Marge is reading old messages from Lou and getting damp all over again. | {"t":29978322.75,"who":["marge"],"k":"night","w":"rain"}
+01:43 | Two squirrels had a meeting outside The Hospital. | {"t":29978323.0,"at":"the-hospital","k":"night","w":"rain"}
