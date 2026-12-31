@@ -125,3 +125,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:30 | Oscar counted the windows at The Park twice and got two answers. | {"t":29978430.75,"at":"the-park","who":["oscar"],"k":"small","mv":{"oscar":"the-park"},"w":"rain"}
 03:31 | Lorraine is having a dream where the moon runs The Bank. | {"t":29978431.0,"who":["lorraine"],"k":"night","mv":{"tobias":"elm-house"},"w":"rain"}
 03:31 | Wendell ate a pickle in the dark at 100 percent speed. | {"t":29978431.25,"who":["wendell"],"k":"night","w":"rain"}
+03:31 | Chuck woke up, said "Mo's Garage" very clearly, and has no memory of it. | {"t":29978431.5,"who":["chuck"],"k":"night","w":"rain"}
