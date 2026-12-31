@@ -50,3 +50,4 @@ start | {"people":{"gary":["Gary","mo-s-garage",638827],"linda":["Linda","the-co
 11:12 | Stan has been walking behind Ferris for ten minutes and it's too late to say anything. | {"t":29978892.0,"at":"the-hospital","who":["stan","ferris"],"k":"small","mv":{"doris":"gary-s-hot-dogs","ferris":"the-hospital"},"w":"fog"}
 11:12 | Dizzy gave Big Steve a compliment by accident. | {"t":29978892.25,"at":"suds-laundromat","who":["dizzy","big-steve"],"k":"small","mv":{"dizzy":"suds-laundromat","big-steve":"suds-laundromat"},"w":"fog"}
 11:12 | Big Steve walked into Suds Laundromat, forgot why, and left. | {"t":29978892.5,"at":"suds-laundromat","who":["big-steve"],"k":"small","mv":{"rocco":"suds-laundromat","theo":"duck-pond"},"w":"fog"}
+11:12 | Penny feels hungry and won't say why. | {"t":29978892.75,"at":"train-station","who":["penny"],"k":"small","mv":{"hank":"suds-laundromat","priya":"steve-s-bakery","penny":"train-station"},"w":"fog"}
