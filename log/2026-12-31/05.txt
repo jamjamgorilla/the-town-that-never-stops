@@ -42,3 +42,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:10 | Brenda is winning an argument with Claude in the shower. | {"t":29978230.0,"who":["brenda"],"k":"night","w":"rain"}
 00:10 | Earl shook hands with a frog. It looked official. | {"t":29978230.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 00:10 | Earl returned a library book through the mail slot at The Observatory. It isn't the library. | {"t":29978230.5,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"rain"}
+00:10 | Earl paid a chicken in cash. | {"t":29978230.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"lou":"willow-house","earl":"pine-house"},"w":"rain"}
