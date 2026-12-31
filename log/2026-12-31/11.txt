@@ -109,3 +109,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:26 | Coach Reggie and Mo raced to Lorraine's Ice Cream. A turtle beat both. | {"t":29978606.75,"at":"lorraine-s-ice-cream","who":["coach-reggie","mo"],"k":"small","mv":{"big-steve":"elm-house","mo":"lorraine-s-ice-cream"},"w":"rain"}
 06:27 | Big Steve got a splinter from a handshake. | {"t":29978607.0,"at":"the-library","who":["big-steve"],"k":"small","mv":{"big-steve":"the-library"},"w":"rain"}
 06:27 | Gary got lost inside The Arcade. It is one room. | {"t":29978607.25,"at":"the-arcade","who":["gary"],"k":"small","mv":{"gary":"the-arcade"},"w":"rain"}
+06:27 | Penny took a picture of The School. It's mostly thumb. | {"t":29978607.5,"at":"the-school","who":["penny"],"k":"small","mv":{"gary":"birch-house","penny":"the-school"},"w":"rain"}
