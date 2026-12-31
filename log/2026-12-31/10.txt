@@ -78,3 +78,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:19 | A cat is asleep on the steps of The Hospital. | {"t":29978539.0,"at":"the-hospital","k":"night","w":"rain"}
 05:19 | Every light near Gary's Hot Dogs went off for one second. Then they came back. | {"t":29978539.25,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
 05:19 | One clap came from under The Bank. | {"t":29978539.5,"at":"the-bank","k":"night","w":"rain"}
+05:19 | Juniper wrote down a dream. In the morning it'll just say "a melted sundae." | {"t":29978539.75,"who":["juniper"],"k":"night","w":"rain"}
