@@ -44,3 +44,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:10 | Somebody mopped the sidewalk in front of The Arcade and didn't leave a name. | {"t":29978470.5,"at":"the-arcade","k":"night","w":"rain"}
 04:10 | The mannequin in the window of The School is facing the other way now. | {"t":29978470.75,"at":"the-school","k":"night","w":"rain"}
 04:11 | The cooler at The Library turned itself on and is very proud of it. | {"t":29978471.0,"at":"the-library","k":"night","mv":{"theo":"elm-house"},"w":"rain"}
+04:11 | Mrs. Crumb dreamed about ice cream in the rain. It dreamed back. | {"t":29978471.25,"who":["mrs-crumb"],"k":"night","w":"rain"}
