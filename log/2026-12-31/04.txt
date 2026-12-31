@@ -64,3 +64,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:15 | Earl is at The Arcade. The Arcade is closed. | {"t":29978175.5,"at":"the-arcade","who":["earl"],"k":"night","mv":{"earl":"the-arcade"},"w":"rain"}
 23:15 | Stan found seven pancakes in a coat pocket at a very bad time to find it. | {"t":29978175.75,"who":["stan"],"k":"night","w":"rain"}
 23:16 | Marge and Delphine had the same dream and will never find out. | {"t":29978176.0,"who":["marge"],"k":"night","w":"rain"}
+23:16 | The light at Mo's Garage flickered twice. Nobody was there to see it. | {"t":29978176.25,"at":"mo-s-garage","k":"night","w":"rain"}
