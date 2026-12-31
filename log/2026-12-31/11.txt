@@ -209,3 +209,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:51 | Theo fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29978631.75,"at":"duck-pond","who":["theo"],"k":"small","mv":{"theo":"duck-pond"},"w":"rain"}
 06:52 | Linda told Lou that Earl is actually three people. Lou already knew. | {"t":29978632.0,"at":"the-school","who":["linda","lou"],"k":"small","mv":{"linda":"the-school","lou":"the-school"},"w":"rain"}
 06:52 | Otis said "bees have meetings" to a full room at The Courthouse. Silence. | {"t":29978632.25,"at":"the-courthouse","who":["otis"],"k":"small","mv":{"big-steve":"elm-house"},"w":"rain"}
+06:52 | Pickles feels suspicious and won't say why. | {"t":29978632.5,"at":"hank-s-farm","who":["pickles"],"k":"small","mv":{"claude":"willow-house","wendell":"maple-house"},"w":"rain"}
