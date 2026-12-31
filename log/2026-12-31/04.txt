@@ -94,3 +94,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:23 | Roxy is asleep with one eye open. The other one is the problem. | {"t":29978183.0,"who":["roxy"],"k":"night","w":"rain"}
 23:23 | A paper bag did a full lap around Duck Pond. | {"t":29978183.25,"at":"duck-pond","k":"night","w":"rain"}
 23:23 | A stray dog sat outside The Park until the light went off, then left like its shift was over. | {"t":29978183.5,"at":"the-park","k":"night","w":"rain"}
+23:23 | Lorraine turned the pillow over to the cold side. Best moment of the week. | {"t":29978183.75,"who":["lorraine"],"k":"night","w":"rain"}
