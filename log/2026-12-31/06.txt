@@ -81,3 +81,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:19 | Hank woke up at the best part: the moon finally was the mayor. | {"t":29978299.75,"who":["hank"],"k":"night","mv":{"fern":"elm-house"},"w":"rain"}
 01:20 | Earl is carrying a ladder away from Mo's Garage. They arrived without one. | {"t":29978300.0,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"rain"}
 01:20 | Claude is sleepwalking near Lorraine's Ice Cream. Very polite about it. | {"t":29978300.25,"at":"lorraine-s-ice-cream","who":["claude"],"k":"night","mv":{"claude":"lorraine-s-ice-cream"},"w":"rain"}
+01:20 | Fog rolled in around The Hospital, stayed a bit, and left without buying anything. | {"t":29978300.5,"at":"the-hospital","k":"night","w":"rain"}
