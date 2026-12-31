@@ -78,3 +78,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:19 | Claude had a nightmare about parkour. There was a judge. | {"t":29978359.0,"who":["claude"],"k":"night","w":"rain"}
 02:19 | Small Steve said "a wet sock teaches twice" to a full room at Gary's Hot Dogs. Silence. | {"t":29978359.25,"at":"gary-s-hot-dogs","who":["small-steve"],"k":"small","mv":{"small-steve":"gary-s-hot-dogs"},"w":"rain"}
 02:19 | Somebody left a chair facing the wall outside The Library. | {"t":29978359.5,"at":"the-library","k":"night","w":"rain"}
+02:19 | Juniper had the same dream again: a very tall baby wouldn't stop clapping. | {"t":29978359.75,"who":["juniper"],"k":"night","w":"rain"}
