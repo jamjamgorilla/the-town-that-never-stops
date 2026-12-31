@@ -74,3 +74,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:18 | Earl said "not yet" to Gary's Hot Dogs and left. | {"t":29978418.0,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"rain"}
 03:18 | A paper bag did a full lap around Suds Laundromat. | {"t":29978418.25,"at":"suds-laundromat","k":"night","w":"rain"}
 03:18 | The phone at Mo's Garage rang eleven times. On the twelfth, it stopped itself. | {"t":29978418.5,"at":"mo-s-garage","k":"night","w":"rain"}
+03:18 | Rocco and Earl are both awake and don't know it. | {"t":29978418.75,"who":["rocco"],"k":"night","w":"rain"}
