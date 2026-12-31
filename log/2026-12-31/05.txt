@@ -10,3 +10,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:02 | Linda got up for water and stepped on something. The town heard about it. | {"t":29978222.0,"who":["linda"],"k":"night","w":"rain"}
 00:02 | A leaf blew all the way from Suds Laundromat to somewhere better. | {"t":29978222.25,"at":"suds-laundromat","k":"night","w":"rain"}
 00:02 | Earl tapped twice on the wall of The Park. The wall tapped back once. | {"t":29978222.5,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"rain"}
+00:02 | Marge started one chapter four chapters ago. | {"t":29978222.75,"who":["marge"],"k":"night","w":"rain"}
