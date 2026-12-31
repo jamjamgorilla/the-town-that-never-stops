@@ -177,3 +177,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:43 | Chuck woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29978443.75,"who":["chuck"],"k":"night","w":"rain"}
 03:44 | Earl shook hands with a possum. It looked official. | {"t":29978444.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 03:44 | Mrs. Crumb keeps hearing laughing, then coughing. It's the pipes. It's probably the pipes. | {"t":29978444.25,"who":["mrs-crumb"],"k":"night","w":"rain"}
+03:44 | Mrs. Crumb stood in the wrong line at The Hospital for forty minutes. | {"t":29978444.5,"at":"the-hospital","who":["mrs-crumb"],"k":"small","mv":{"mrs-crumb":"the-hospital"},"w":"rain"}
