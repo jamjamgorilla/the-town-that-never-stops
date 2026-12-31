@@ -39,7 +39,7 @@ If it's ever a problem for GitHub, open an issue and we'll slow it down or pause
 - [`town/people.txt`](town/people.txt): add a line and somebody moves in. Delete a line and they leave.
 - [`town/places.txt`](town/places.txt): add a line and a new place shows up.
 - [`town/settings.json`](town/settings.json): how often things happen (0.25 minutes, so every 15 seconds, is the fastest), and a pause switch.
-- [`engine/words.py`](engine/words.py): every joke, dream and disaster the town knows.
+- [`engine/words.py`](engine/words.py): every joke, dream and disaster the town knows, and a calendar of what happens on special days.
 - [`history`](history): just the big news.
 
 Made by Jamjam and Claude.
