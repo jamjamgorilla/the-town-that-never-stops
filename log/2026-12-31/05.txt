@@ -234,3 +234,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:58 | Lou heard a thud outside and decided it was none of their business. | {"t":29978278.0,"who":["lou"],"k":"night","w":"rain"}
 00:58 | A crow followed Chuck all the way to Hank's Farm. | {"t":29978278.25,"at":"hank-s-farm","who":["chuck"],"k":"small","mv":{"chuck":"hank-s-farm"},"w":"rain"}
 00:58 | Marge woke up, said "The Observatory" very clearly, and has no memory of it. | {"t":29978278.5,"who":["marge"],"k":"night","w":"rain"}
+00:58 | All the birds on the roof of The Hospital moved over by one. | {"t":29978278.75,"at":"the-hospital","k":"night","w":"rain"}
