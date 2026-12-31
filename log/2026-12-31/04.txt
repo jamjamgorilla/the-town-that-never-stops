@@ -76,3 +76,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:18 | The vending machine near Mo's Garage hummed a song. | {"t":29978178.5,"at":"mo-s-garage","k":"night","w":"rain"}
 23:18 | Quiet. Even the squirrels are asleep. | {"t":29978178.75,"at":"spruce-house","k":"night","w":"rain"}
 23:19 | Somebody mopped the sidewalk in front of Town Hall and didn't leave a name. | {"t":29978179.0,"at":"town-hall","k":"night","mv":{"penny":"spruce-house"},"w":"rain"}
+23:19 | A splash came from the roof of Hank's Farm, then a pause, then an apology. | {"t":29978179.25,"at":"hank-s-farm","k":"night","w":"rain"}
