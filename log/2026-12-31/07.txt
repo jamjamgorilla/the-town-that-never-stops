@@ -209,3 +209,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:51 | The stars came out over The Arcade. One of them left early. | {"t":29978391.75,"at":"the-arcade","k":"night","w":"rain"}
 02:52 | Gary is eating a whole onion over the sink so it doesn't count. | {"t":29978392.0,"who":["gary"],"k":"night","w":"rain"}
 02:52 | Fern dreamed Mo's Garage was underwater and everybody was fine with it. | {"t":29978392.25,"who":["fern"],"k":"night","w":"rain"}
+02:52 | Earl is standing very still next to Lorraine's Ice Cream. A frog is copying him. | {"t":29978392.5,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"rain"}
