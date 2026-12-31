@@ -69,3 +69,4 @@ start | {"people":{"gary":["Gary","walnut-house",638827],"linda":["Linda","the-h
 20:33 | Fern fixed a wobbly table at The Library with leftover cake. | {"t":29978013.5,"at":"the-library","who":["fern"],"k":"small","mv":{"otis":"cedar-house","tobias":"pine-house","fern":"the-library"},"w":"snow"}
 20:34 | Priya asked Mo's Garage if they had this in blue. It was a wall. | {"t":29978014.0,"at":"mo-s-garage","who":["priya"],"k":"small","mv":{"dizzy":"the-observatory","oscar":"the-park","priya":"mo-s-garage"},"w":"snow"}
 20:34 | Earl took the long way to The School and is proud of it. | {"t":29978014.5,"at":"the-school","who":["earl"],"k":"small","mv":{"big-steve":"the-library","rocco":"gary-s-hot-dogs"},"w":"snow"}
+20:35 | Penny entered the sword from a gift shop in a contest at Train Station. It came in third. | {"t":29978015.0,"at":"train-station","who":["penny"],"k":"small","mv":{"rocco":"the-library","claude":"the-observatory","penny":"train-station"},"w":"snow"}
