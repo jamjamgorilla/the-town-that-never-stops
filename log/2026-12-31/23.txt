@@ -105,3 +105,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:25 | Walt has decided to only walk in straight lines today. | {"t":29979325.75,"at":"gary-s-hot-dogs","who":["walt"],"k":"small","mv":{"beatrix":"the-diner"},"w":"clear"}
 18:26 | Mo fell in at Duck Pond and said it was on purpose. | {"t":29979326.0,"at":"duck-pond","who":["mo"],"k":"small","mv":{"fern":"steve-s-bakery","mo":"duck-pond"},"w":"clear"}
 18:26 | Claude and Chuck agreed on something, then checked if they were sick. | {"t":29979326.25,"at":"the-diner","who":["claude","chuck"],"k":"small","mv":{"pickles":"steve-s-bakery","chuck":"the-diner"},"w":"clear"}
+18:26 | Mrs. Crumb named a seagull Sir. The seagull did not agree to this. | {"t":29979326.5,"at":"lorraine-s-ice-cream","who":["mrs-crumb"],"k":"small","mv":{"claude":"lorraine-s-ice-cream","dizzy":"the-diner"},"w":"clear"}
