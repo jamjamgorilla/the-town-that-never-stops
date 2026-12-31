@@ -39,3 +39,4 @@ start | {"people":{"gary":["Gary","walnut-house",638827],"linda":["Linda","the-h
 20:18 | Earl made a sandcastle at The School. There's no sand there. | {"t":29977998.5,"at":"the-school","who":["earl"],"k":"small","mv":{"doris":"maple-house","juniper":"steve-s-bakery"},"w":"snow"}
 20:19 | Ferris bought spaghetti for a goat. It wanted the receipt. | {"t":29977999.0,"at":"the-park","who":["ferris"],"k":"small","mv":{"priya":"maple-house","mrs-crumb":"lorraine-s-ice-cream","ferris":"the-park"},"w":"snow"}
 20:19 | Penny tried to haggle at Suds Laundromat and somehow paid more. | {"t":29977999.5,"at":"suds-laundromat","who":["penny"],"k":"small","mv":{"fern":"birch-house","dizzy":"lorraine-s-ice-cream","penny":"suds-laundromat"},"w":"snow"}
+20:20 | Juniper is wearing their shirt backwards. It's been hours. | {"t":29978000.0,"at":"the-park","who":["juniper"],"k":"small","mv":{"bucky":"elm-house","juniper":"the-park"},"w":"snow"}
