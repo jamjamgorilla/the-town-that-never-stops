@@ -14,3 +14,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","willow
 21:06 | Mo flew a kite at The Park. The kite had other plans. | {"t":29978046.0,"at":"the-park","who":["mo"],"k":"small","mv":{"walt":"spruce-house","oscar":"gary-s-hot-dogs","mo":"the-park"},"w":"snow"}
 21:06 | Moira is wearing their shirt backwards. It's been hours. | {"t":29978046.5,"at":"train-station","who":["moira"],"k":"small","mv":{"fern":"hank-s-farm","chuck":"lorraine-s-ice-cream","moira":"train-station"},"w":"snow"}
 21:07 | Chuck got banned from The Observatory, apologized, and got un-banned. | {"t":29978047.0,"at":"the-observatory","who":["chuck"],"k":"small","mv":{"gary":"the-arcade","small-steve":"maple-house","chuck":"the-observatory"},"w":"snow"}
+21:07 | Agnes put way too much salt on a pickle and ate it out of pride. | {"t":29978047.5,"at":"gary-s-hot-dogs","who":["agnes"],"k":"small","mv":{"coach-reggie":"birch-house","delphine":"elm-house"},"w":"snow"}
