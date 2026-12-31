@@ -117,3 +117,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:28 | Agnes did a cartwheel at The School. Most of one. | {"t":29979088.75,"at":"the-school","who":["agnes"],"k":"small","mv":{"mrs-crumb":"duck-pond","bucky":"the-park"},"w":"snow"}
 14:29 | Marge wrote a strongly worded letter to a frog. | {"t":29979089.0,"at":"hank-s-farm","who":["marge"],"k":"small","mv":{"big-steve":"the-fire-station","delphine":"suds-laundromat","marge":"hank-s-farm"},"w":"snow"}
 14:29 | The vending machine at The Bank gave Bucky a bun with no hot dog. It's a drinks machine. | {"t":29979089.25,"at":"the-bank","who":["bucky"],"k":"vending","mv":{"hank":"the-hospital","bucky":"the-bank"},"w":"snow"}
+14:29 | Walt told a stranger "bees have meetings" and walked off. | {"t":29979089.5,"at":"the-hospital","who":["walt"],"k":"small","mv":{"doris":"the-park","delphine":"mo-s-garage"},"w":"snow"}
