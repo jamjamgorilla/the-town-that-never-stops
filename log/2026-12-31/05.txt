@@ -58,3 +58,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:14 | Earl walked past The Bank, nodded at nothing, and kept going. | {"t":29978234.0,"at":"the-bank","who":["earl"],"k":"night","mv":{"earl":"the-bank"},"w":"rain"}
 00:14 | Gary has been "about to go to bed" since nine. | {"t":29978234.25,"who":["gary"],"k":"night","w":"rain"}
 00:14 | Oscar woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29978234.5,"who":["oscar"],"k":"night","w":"rain"}
+00:14 | Harold is awake thinking about something they said in 2009. | {"t":29978234.75,"who":["harold"],"k":"night","w":"rain"}
