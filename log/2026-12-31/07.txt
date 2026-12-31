@@ -104,3 +104,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:25 | The cooler at The School turned itself on and is very proud of it. | {"t":29978365.5,"at":"the-school","k":"night","w":"rain"}
 02:25 | Moira is awake thinking about something they said in 2009. | {"t":29978365.75,"who":["moira"],"k":"night","w":"rain"}
 02:26 | Delphine dreamed about a second town. It had the same people but better parking. | {"t":29978366.0,"who":["delphine"],"k":"night","w":"rain"}
+02:26 | The stars came out over The Courthouse. One of them left early. | {"t":29978366.25,"at":"the-courthouse","k":"night","w":"rain"}
