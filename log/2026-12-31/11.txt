@@ -101,3 +101,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:24 | Lorraine asked Beatrix for help. Beatrix said "it looked lonely." | {"t":29978604.75,"at":"the-courthouse","who":["beatrix","lorraine"],"k":"small","mv":{"agnes":"walnut-house","beatrix":"the-courthouse","lorraine":"the-courthouse"},"w":"rain"}
 06:25 | Ferris sent a baked potato to Small Steve's table at Lorraine's Ice Cream. With a note. The note says "eat it." | {"t":29978605.0,"at":"lorraine-s-ice-cream","who":["ferris","small-steve"],"k":"small","mv":{"doris":"pine-house","ferris":"lorraine-s-ice-cream","small-steve":"lorraine-s-ice-cream"},"w":"rain"}
 06:25 | Mo asked The Library for a refund on a good time. | {"t":29978605.25,"at":"the-library","who":["mo"],"k":"small","w":"rain"}
+06:25 | Big Steve wrote a strong letter to a stray dog. | {"t":29978605.5,"at":"duck-pond","who":["big-steve"],"k":"small","mv":{"big-steve":"duck-pond"},"w":"rain"}
