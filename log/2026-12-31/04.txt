@@ -139,3 +139,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:34 | Lorraine heard a microwave finishing outside and decided it was none of their business. | {"t":29978194.25,"who":["lorraine"],"k":"night","w":"rain"}
 23:34 | Earl is carrying a ladder away from The Fire Station. They arrived without one. | {"t":29978194.5,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"rain"}
 23:34 | Claude whispered "the moon owes me money" to the ceiling. The ceiling has heard it before. | {"t":29978194.75,"who":["claude"],"k":"night","w":"rain"}
+23:35 | Dizzy described Gary as "never learns." Gary is thinking about it. | {"t":29978195.0,"at":"steve-s-bakery","who":["gary","dizzy"],"k":"small","mv":{"gary":"steve-s-bakery","dizzy":"steve-s-bakery"},"w":"rain"}
