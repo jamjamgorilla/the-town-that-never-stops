@@ -153,3 +153,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 09:37 | Agnes tried to pet a possum that turned out to be a hat. | {"t":29978797.75,"at":"the-school","who":["agnes"],"k":"small","mv":{"walt":"suds-laundromat","theo":"duck-pond"},"w":"clouds"}
 09:38 | James tried to pay at Hank's Farm with a really good story. | {"t":29978798.0,"at":"hank-s-farm","who":["james"],"k":"small","mv":{"theo":"the-courthouse","juniper":"the-bank"},"w":"clouds"}
 09:38 | Gary asked The Library for a refund on a good time. | {"t":29978798.25,"at":"the-library","who":["gary"],"k":"small","mv":{"gary":"the-library","priya":"the-school"},"w":"clouds"}
+09:38 | James put way too much salt on egg salad and ate it out of pride. | {"t":29978798.5,"at":"gary-s-hot-dogs","who":["james"],"k":"small","mv":{"harold":"mo-s-garage","pickles":"hank-s-farm","james":"gary-s-hot-dogs"},"w":"clouds"}
