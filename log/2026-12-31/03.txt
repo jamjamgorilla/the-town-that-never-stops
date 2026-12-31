@@ -96,3 +96,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:27 | Earl and Roxy agreed on something, then checked if they were sick. | {"t":29978127.5,"at":"gary-s-hot-dogs","who":["earl","roxy"],"k":"small","mv":{"gary":"birch-house","roxy":"gary-s-hot-dogs"},"w":"rain"}
 22:27 | Harold found a map, followed it, and ended up at Suds Laundromat again. | {"t":29978127.75,"at":"suds-laundromat","who":["harold"],"k":"small","mv":{"harold":"suds-laundromat"},"w":"rain"}
 22:28 | Gladys bet Coach Reggie five bucks that a pigeon could read. Coach Reggie is five bucks richer. | {"t":29978128.0,"at":"the-school","who":["gladys","coach-reggie"],"k":"small","mv":{"coach-reggie":"the-school"},"w":"rain"}
+22:28 | Stan yelled "I'm fine" from very far away. | {"t":29978128.25,"at":"the-park","who":["stan"],"k":"small","w":"rain"}
