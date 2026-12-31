@@ -129,3 +129,4 @@ start | {"people":{"gary":["Gary","cedar-house",638827],"linda":["Linda","town-h
 18:31 | Pickles is trying to return fried rice without a receipt. | {"t":29979331.75,"at":"the-school","who":["pickles"],"k":"small","mv":{"dizzy":"gary-s-hot-dogs","gary":"gary-s-hot-dogs","pickles":"the-school"},"w":"clear"}
 18:32 | James told a cat to act natural. | {"t":29979332.0,"at":"the-school","who":["james"],"k":"small","mv":{"james":"the-school"},"w":"clear"}
 18:32 | Gary got a splinter from a handshake. | {"t":29979332.25,"at":"gary-s-hot-dogs","who":["gary"],"k":"small","mv":{"small-steve":"gary-s-hot-dogs","wendell":"lorraine-s-ice-cream"},"w":"clear"}
+18:32 | Walt tried to haggle at Suds Laundromat and somehow paid more. | {"t":29979332.5,"at":"suds-laundromat","who":["walt"],"k":"small","mv":{"fern":"steve-s-bakery","coach-reggie":"gary-s-hot-dogs","walt":"suds-laundromat"},"w":"clear"}
