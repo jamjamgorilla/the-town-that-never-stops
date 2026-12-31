@@ -128,3 +128,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:31 | Penny got up for water and stepped on something. The town heard about it. | {"t":29978311.5,"who":["penny"],"k":"night","w":"rain"}
 01:31 | Big Steve ate ice cream in the rain in the dark at 100 percent speed. | {"t":29978311.75,"who":["big-steve"],"k":"night","w":"rain"}
 01:32 | Lorraine is lying completely still and being proud about it. | {"t":29978312.0,"who":["lorraine"],"k":"night","w":"rain"}
+01:32 | A duck is asleep on the steps of The School. | {"t":29978312.25,"at":"the-school","k":"night","w":"rain"}
