@@ -156,3 +156,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:38 | Earl tapped twice on the wall of Gary's Hot Dogs. The wall tapped back once. | {"t":29978318.5,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"rain"}
 01:38 | Claude laughed at something from last week. | {"t":29978318.75,"at":"suds-laundromat","who":["claude"],"k":"small","mv":{"claude":"suds-laundromat"},"w":"rain"}
 01:39 | Earl set his watch to the clock at The Bank, then set the clock to his watch. | {"t":29978319.0,"at":"the-bank","who":["earl"],"k":"night","mv":{"earl":"the-bank"},"w":"rain"}
+01:39 | Beatrix laughed out loud in their sleep. Officer Dan would like to know why. | {"t":29978319.25,"who":["beatrix"],"k":"night","w":"rain"}
