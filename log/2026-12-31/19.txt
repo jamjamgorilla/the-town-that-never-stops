@@ -221,3 +221,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","st
 14:54 | Hank is allergic to Suds Laundromat now, apparently. | {"t":29979114.75,"at":"suds-laundromat","who":["hank"],"k":"small","mv":{"doris":"lorraine-s-ice-cream","hank":"suds-laundromat"},"w":"snow"}
 14:55 | Officer Dan tried on glasses that aren't theirs and saw everything. | {"t":29979115.0,"at":"the-bank","who":["officer-dan"],"k":"small","mv":{"beatrix":"duck-pond","agnes":"the-hospital"},"w":"snow"}
 14:55 | Ferris walked into The Fire Station, forgot why, and left. | {"t":29979115.25,"at":"the-fire-station","who":["ferris"],"k":"small","mv":{"claude":"suds-laundromat","nurse-kim":"duck-pond"},"w":"snow"}
+14:55 | Lou and Agnes did the thing where you both step the same way. Six times. | {"t":29979115.5,"at":"mo-s-garage","who":["lou","agnes"],"k":"small","mv":{"linda":"the-bank","agnes":"mo-s-garage","lou":"mo-s-garage"},"w":"snow"}
