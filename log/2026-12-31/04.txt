@@ -65,3 +65,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:15 | Stan found seven pancakes in a coat pocket at a very bad time to find it. | {"t":29978175.75,"who":["stan"],"k":"night","w":"rain"}
 23:16 | Marge and Delphine had the same dream and will never find out. | {"t":29978176.0,"who":["marge"],"k":"night","w":"rain"}
 23:16 | The light at Mo's Garage flickered twice. Nobody was there to see it. | {"t":29978176.25,"at":"mo-s-garage","k":"night","w":"rain"}
+23:16 | The clock at The Bank struck thirteen. Everyone let it. | {"t":29978176.5,"at":"the-bank","k":"night","w":"rain"}
