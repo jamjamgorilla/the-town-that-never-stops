@@ -34,3 +34,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:08 | Beatrix dreamed they were damp. Woke up betrayed. | {"t":29978408.0,"who":["beatrix"],"k":"night","w":"rain"}
 03:08 | Dizzy is lying completely still and being unwell about it. | {"t":29978408.25,"who":["dizzy"],"k":"night","w":"rain"}
 03:08 | Otis lost the blanket at some point tonight. The investigation is open. | {"t":29978408.5,"who":["otis"],"k":"night","w":"rain"}
+03:08 | Priya just remembered they left a plain bagel at Train Station. | {"t":29978408.75,"who":["priya"],"k":"night","w":"rain"}
