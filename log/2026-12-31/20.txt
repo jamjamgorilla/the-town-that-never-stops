@@ -160,3 +160,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:39 | Penny is telling people that the pigeons work for somebody. | {"t":29979159.5,"at":"steve-s-bakery","who":["penny"],"k":"small","mv":{"lou":"train-station","wendell":"mo-s-garage"},"w":"clear"}
 15:39 | Theo tried to high five a street sign. | {"t":29979159.75,"at":"the-park","who":["theo"],"k":"small","mv":{"priya":"the-school","theo":"the-park"},"w":"clear"}
 15:40 | Brenda tried on glasses that aren't theirs and saw everything. | {"t":29979160.0,"at":"the-courthouse","who":["brenda"],"k":"small","mv":{"marge":"the-fire-station","gary":"suds-laundromat"},"w":"clear"}
+15:40 | Earl spent an hour at Suds Laundromat and bought one screw. | {"t":29979160.25,"at":"suds-laundromat","who":["earl"],"k":"small","mv":{"officer-dan":"steve-s-bakery","brenda":"gary-s-hot-dogs","earl":"suds-laundromat"},"w":"clear"}
