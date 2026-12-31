@@ -86,3 +86,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:21 | Coach Reggie skipped a rock at Duck Pond. It skipped back. | {"t":29979021.0,"at":"duck-pond","who":["coach-reggie"],"k":"small","mv":{"delphine":"gary-s-hot-dogs","coach-reggie":"duck-pond"},"w":"fog"}
 13:21 | Walt and Nurse Kim did the thing where you both step the same way. Six times. | {"t":29979021.25,"at":"the-park","who":["walt","nurse-kim"],"k":"small","mv":{"priya":"gary-s-hot-dogs","walt":"the-park","nurse-kim":"the-park"},"w":"snow"}
 13:21 | Priya found a dollar outside Gary's Hot Dogs and bragged about it. | {"t":29979021.5,"at":"gary-s-hot-dogs","who":["priya"],"k":"small","w":"snow"}
+13:21 | Juniper hit Dizzy with a snowball and hid behind The Arcade. | {"t":29979021.75,"at":"the-arcade","who":["juniper","dizzy"],"k":"small","mv":{"ferris":"gary-s-hot-dogs","harold":"gary-s-hot-dogs","juniper":"the-arcade","dizzy":"the-arcade"},"w":"snow"}
