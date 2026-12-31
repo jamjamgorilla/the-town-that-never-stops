@@ -152,3 +152,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 09:37 | Mo finished Nurse Kim's sentence. It was the wrong sentence. | {"t":29978797.5,"at":"steve-s-bakery","who":["mo","nurse-kim"],"k":"small","mv":{"walt":"lorraine-s-ice-cream","dizzy":"the-park","nurse-kim":"steve-s-bakery"},"w":"clouds"}
 09:37 | Agnes tried to pet a possum that turned out to be a hat. | {"t":29978797.75,"at":"the-school","who":["agnes"],"k":"small","mv":{"walt":"suds-laundromat","theo":"duck-pond"},"w":"clouds"}
 09:38 | James tried to pay at Hank's Farm with a really good story. | {"t":29978798.0,"at":"hank-s-farm","who":["james"],"k":"small","mv":{"theo":"the-courthouse","juniper":"the-bank"},"w":"clouds"}
+09:38 | Gary asked The Library for a refund on a good time. | {"t":29978798.25,"at":"the-library","who":["gary"],"k":"small","mv":{"gary":"the-library","priya":"the-school"},"w":"clouds"}
