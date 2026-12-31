@@ -33,3 +33,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:07 | Coach Reggie found a single roller skate in a bush near Hank's Farm and kept it. | {"t":29978587.75,"at":"hank-s-farm","who":["coach-reggie"],"k":"small","mv":{"coach-reggie":"hank-s-farm"},"w":"rain"}
 06:08 | Coach Reggie asked to speak to whoever is in charge at The Bank. It was them. | {"t":29978588.0,"at":"the-bank","who":["coach-reggie"],"k":"small","mv":{"nurse-kim":"maple-house","coach-reggie":"the-bank"},"w":"rain"}
 06:08 | Gladys bowed after sitting down at Gary's Hot Dogs. | {"t":29978588.25,"at":"gary-s-hot-dogs","who":["gladys"],"k":"small","mv":{"claude":"willow-house","gladys":"gary-s-hot-dogs"},"w":"rain"}
+06:08 | Mo asked Hank's Farm if it does birthdays. It does not matter what Hank's Farm is. | {"t":29978588.5,"at":"hank-s-farm","who":["mo"],"k":"small","mv":{"mo":"hank-s-farm"},"w":"rain"}
