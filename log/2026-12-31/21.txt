@@ -89,3 +89,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:21 | Nurse Kim raced a squirrel up a tree at Hank's Farm and is still up there. | {"t":29979201.75,"at":"hank-s-farm","who":["nurse-kim"],"k":"small","mv":{"priya":"train-station","nurse-kim":"hank-s-farm"},"w":"clear"}
 16:22 | Theo bowed after sitting down at The Park. | {"t":29979202.0,"at":"the-park","who":["theo"],"k":"small","mv":{"hank":"the-courthouse","doris":"the-hospital","theo":"the-park"},"w":"clear"}
 16:22 | James fixed a wobbly table at The Bank with a corn dog. | {"t":29979202.25,"at":"the-bank","who":["james"],"k":"small","mv":{"lou":"train-station"},"w":"clear"}
+16:22 | Juniper told a stranger "you can't un-toast bread" and walked off. | {"t":29979202.5,"at":"duck-pond","who":["juniper"],"k":"small","mv":{"lou":"the-courthouse","penny":"the-bank"},"w":"clear"}
