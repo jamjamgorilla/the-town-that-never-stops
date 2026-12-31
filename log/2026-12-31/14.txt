@@ -97,3 +97,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 09:23 | Claude put a sign outside Town Hall that just says "soon." | {"t":29978783.75,"at":"town-hall","who":["claude"],"k":"small","mv":{"tobias":"the-school","juniper":"suds-laundromat"},"w":"clouds"}
 09:24 | Claude tripped over nothing and blamed Officer Dan. | {"t":29978784.0,"at":"the-hospital","who":["claude","officer-dan"],"k":"small","mv":{"ferris":"the-fire-station","claude":"the-hospital","officer-dan":"the-hospital"},"w":"clouds"}
 09:24 | Beatrix is trying to return a cheese wheel without a receipt. | {"t":29978784.25,"at":"lorraine-s-ice-cream","who":["beatrix"],"k":"small","mv":{"priya":"town-hall","beatrix":"lorraine-s-ice-cream"},"w":"clouds"}
+09:24 | Fern pushed a door that says pull. Then again. | {"t":29978784.5,"at":"lorraine-s-ice-cream","who":["fern"],"k":"small","mv":{"claude":"the-park","doris":"train-station"},"w":"clouds"}
