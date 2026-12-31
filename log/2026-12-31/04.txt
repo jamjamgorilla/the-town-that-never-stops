@@ -238,3 +238,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:59 | Earl is carrying a ladder away from Gary's Hot Dogs. They arrived without one. | {"t":29978219.0,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"rain"}
 23:59 | A paper bag did a full lap around Lorraine's Ice Cream. | {"t":29978219.25,"at":"lorraine-s-ice-cream","k":"night","mv":{"rocco":"hazel-house"},"w":"rain"}
 23:59 | Dizzy woke up, checked the fridge, and went back to bed disappointed. | {"t":29978219.5,"who":["dizzy"],"k":"night","w":"rain"}
+23:59 | A raccoon is on the roof of The Park. It got there somehow. | {"t":29978219.75,"at":"the-park","k":"night","w":"rain"}
