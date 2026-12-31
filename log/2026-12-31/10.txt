@@ -6,3 +6,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:01 | Dizzy and Brenda had the same dream and will never find out. | {"t":29978521.0,"who":["dizzy"],"k":"night","w":"rain"}
 05:01 | Theo dreamed of winning the lottery and spending it all on a corn dog. | {"t":29978521.25,"who":["theo"],"k":"night","mv":{"chuck":"spruce-house"},"w":"rain"}
 05:01 | Priya put on one sock, thought about it, and went back to bed like that. | {"t":29978521.5,"who":["priya"],"k":"night","w":"rain"}
+05:01 | Two raccoons had a meeting outside The Hospital. | {"t":29978521.75,"at":"the-hospital","k":"night","w":"rain"}
