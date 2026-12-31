@@ -142,3 +142,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","ha
 15:35 | Rocco moved a chair at The Park one inch. Much better. | {"t":29979155.0,"at":"the-park","who":["rocco"],"k":"small","mv":{"penny":"steve-s-bakery","big-steve":"the-diner"},"w":"clear"}
 15:35 | Small Steve put way too much salt on fried rice and ate it out of pride. | {"t":29979155.25,"at":"the-diner","who":["small-steve"],"k":"small","mv":{"lou":"the-park","james":"gary-s-hot-dogs","small-steve":"the-diner"},"w":"clear"}
 15:35 | Dizzy gave directions to The Bank. They were for a different town. | {"t":29979155.5,"at":"the-bank","who":["dizzy"],"k":"small","mv":{"pickles":"the-courthouse","hank":"the-diner","dizzy":"the-bank"},"w":"clear"}
+15:35 | Fern and Walt both think they invented chili. | {"t":29979155.75,"at":"the-courthouse","who":["fern","walt"],"k":"small","mv":{"coach-reggie":"town-hall","fern":"the-courthouse","walt":"the-courthouse"},"w":"clear"}
