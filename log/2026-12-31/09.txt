@@ -121,3 +121,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:29 | Rocco is practicing parkour in the dark. The neighbors know. | {"t":29978489.75,"who":["rocco"],"k":"night","w":"rain"}
 04:30 | Coach Reggie asked Suds Laundromat if they had this in blue. It was a wall. | {"t":29978490.0,"at":"suds-laundromat","who":["coach-reggie"],"k":"small","mv":{"big-steve":"elm-house","coach-reggie":"suds-laundromat"},"w":"rain"}
 04:30 | Rocco woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29978490.25,"who":["rocco"],"k":"night","w":"rain"}
+04:30 | A squirrel got into the trash behind Duck Pond. It has a system. | {"t":29978490.5,"at":"duck-pond","k":"night","w":"rain"}
