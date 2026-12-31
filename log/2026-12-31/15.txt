@@ -3,3 +3,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 10:00 | Stan is carrying one shoe. It isn't theirs. | {"t":29978820.25,"at":"town-hall","who":["stan"],"k":"small","mv":{"moira":"hank-s-farm","delphine":"the-bank"},"w":"clouds"}
 10:00 | Penny bought a melted sundae for a chicken. It wanted the receipt. | {"t":29978820.5,"at":"duck-pond","who":["penny"],"k":"small","mv":{"otis":"the-school","rocco":"the-hospital","penny":"duck-pond"},"w":"clouds"}
 10:00 | Rocco found a note that says "a chair is a bed for sitting." It's in their own handwriting. | {"t":29978820.75,"at":"the-bank","who":["rocco"],"k":"small","mv":{"priya":"mo-s-garage","brenda":"the-bank","rocco":"the-bank"},"w":"clouds"}
+10:01 | James is teaching Penny chess. Penny is already better at it. | {"t":29978821.0,"at":"suds-laundromat","who":["james","penny"],"k":"small","mv":{"big-steve":"gary-s-hot-dogs","penny":"suds-laundromat"},"w":"clouds"}
