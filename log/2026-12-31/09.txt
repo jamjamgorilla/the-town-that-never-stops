@@ -191,3 +191,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:47 | Juniper dreamed that the clock tower runs on soup. | {"t":29978507.25,"who":["juniper"],"k":"night","mv":{"lou":"willow-house"},"w":"rain"}
 04:47 | Agnes keeps hearing somebody whispering "no." It's the pipes. It's probably the pipes. | {"t":29978507.5,"who":["agnes"],"k":"night","w":"rain"}
 04:47 | Earl wrote something down, looked at Train Station, and crossed it out. | {"t":29978507.75,"at":"train-station","who":["earl"],"k":"night","mv":{"earl":"train-station"},"w":"rain"}
+04:48 | Doris turned the pillow over to the cold side. Best moment of the week. | {"t":29978508.0,"who":["doris"],"k":"night","w":"rain"}
