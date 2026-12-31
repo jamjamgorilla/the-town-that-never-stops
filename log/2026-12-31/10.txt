@@ -80,3 +80,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:19 | One clap came from under The Bank. | {"t":29978539.5,"at":"the-bank","k":"night","w":"rain"}
 05:19 | Juniper wrote down a dream. In the morning it'll just say "a melted sundae." | {"t":29978539.75,"who":["juniper"],"k":"night","w":"rain"}
 05:20 | Nurse Kim dreamed that the bakery uses store-bought bread. | {"t":29978540.0,"who":["nurse-kim"],"k":"night","w":"rain"}
+05:20 | James bought something online called "karate for beginners." It's arriving in six weeks. | {"t":29978540.25,"who":["james"],"k":"night","w":"rain"}
