@@ -12,3 +12,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:05 | James gave Moira a compliment by accident. | {"t":29978105.0,"at":"steve-s-bakery","who":["james","moira"],"k":"small","mv":{"big-steve":"elm-house","moira":"steve-s-bakery"},"w":"snow"}
 22:05 | Gary is whispering to a parking meter. | {"t":29978105.5,"at":"train-station","who":["gary"],"k":"small","mv":{"priya":"elm-house","gary":"train-station"},"w":"snow"}
 22:06 | Brenda tried to impress Wendell with yoga. Wendell left halfway through. | {"t":29978106.0,"at":"the-hospital","who":["brenda","wendell"],"k":"small","mv":{"linda":"cedar-house","brenda":"the-hospital","wendell":"the-hospital"},"w":"snow"}
+22:06 | Earl is telling people that the mayor is two kids in a coat. | {"t":29978106.5,"at":"gary-s-hot-dogs","who":["earl"],"k":"small","mv":{"gary":"birch-house"},"w":"snow"}
