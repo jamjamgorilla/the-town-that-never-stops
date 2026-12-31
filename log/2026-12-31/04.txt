@@ -38,3 +38,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:09 | Linda rolled over and is now fully off the bed. | {"t":29978169.0,"who":["linda"],"k":"night","w":"rain"}
 23:09 | A balloon came down behind The Courthouse. It's from a party nobody remembers. | {"t":29978169.25,"at":"the-courthouse","k":"night","w":"rain"}
 23:09 | Mo dreamed about a second town. It had the same people but better parking. | {"t":29978169.5,"who":["mo"],"k":"night","w":"rain"}
+23:09 | All the birds on the roof of The Hospital moved over by one. | {"t":29978169.75,"at":"the-hospital","k":"night","w":"rain"}
