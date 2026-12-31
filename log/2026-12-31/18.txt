@@ -211,3 +211,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 13:52 | Officer Dan flew a kite at The Park. The kite had other plans. | {"t":29979052.25,"at":"the-park","who":["officer-dan"],"k":"small","mv":{"penny":"lorraine-s-ice-cream","officer-dan":"the-park"},"w":"snow"}
 13:52 | Bucky asked Linda to describe The Library in one word. Linda used nine. | {"t":29979052.5,"at":"the-library","who":["bucky","linda"],"k":"small","mv":{"gary":"steve-s-bakery","bucky":"the-library","linda":"the-library"},"w":"snow"}
 13:52 | Marge gave Mo a compliment by accident. | {"t":29979052.75,"at":"the-library","who":["marge","mo"],"k":"small","mv":{"linda":"steve-s-bakery","coach-reggie":"steve-s-bakery","mo":"the-library"},"w":"snow"}
+13:53 | Small Steve is grading everybody at Mo's Garage. Highest so far: C plus. | {"t":29979053.0,"at":"mo-s-garage","who":["small-steve"],"k":"small","mv":{"small-steve":"mo-s-garage"},"w":"snow"}
