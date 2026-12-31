@@ -206,3 +206,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:51 | Somebody left the door at Steve's Bakery open. The chicken is inside. | {"t":29978391.0,"at":"steve-s-bakery","k":"night","w":"rain"}
 02:51 | Otis and Harold are both awake and don't know it. | {"t":29978391.25,"who":["otis"],"k":"night","w":"rain"}
 02:51 | Beatrix rolled over and is now fully off the bed. | {"t":29978391.5,"who":["beatrix"],"k":"night","w":"rain"}
+02:51 | The stars came out over The Arcade. One of them left early. | {"t":29978391.75,"at":"the-arcade","k":"night","w":"rain"}
