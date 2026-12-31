@@ -186,3 +186,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:46 | Ferris held the door at The Library for eleven people and is now stuck there. | {"t":29978506.0,"at":"the-library","who":["ferris"],"k":"small","mv":{"ferris":"the-library"},"w":"rain"}
 04:46 | Harold texted Dizzy "you up?" by mistake. Dizzy was up. | {"t":29978506.25,"who":["harold"],"k":"night","w":"rain"}
 04:46 | The mannequin in the window of Steve's Bakery is facing the other way now. | {"t":29978506.5,"at":"steve-s-bakery","k":"night","w":"rain"}
+04:46 | Priya remembered Small Steve's birthday. It was in the spring. | {"t":29978506.75,"who":["priya"],"k":"night","w":"rain"}
