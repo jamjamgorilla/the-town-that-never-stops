@@ -177,3 +177,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:43 | Hank tried counting sheep and got a raccoon. | {"t":29978563.75,"who":["hank"],"k":"night","w":"rain"}
 05:44 | Coach Reggie started a slow clap at Suds Laundromat. It never got faster. | {"t":29978564.0,"at":"suds-laundromat","who":["coach-reggie"],"k":"small","w":"rain"}
 05:44 | Ferris bought something online called "pottery for beginners." It's arriving in six weeks. | {"t":29978564.25,"who":["ferris"],"k":"night","w":"rain"}
+05:44 | Earl wrote something down, looked at Steve's Bakery, and crossed it out. | {"t":29978564.5,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"rain"}
