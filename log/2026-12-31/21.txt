@@ -150,3 +150,4 @@ start | {"people":{"gary":["Gary","the-diner",638827],"linda":["Linda","the-scho
 16:37 | Beatrix applauded a crow for crossing the road. | {"t":29979217.0,"at":"the-park","who":["beatrix"],"k":"small","mv":{"beatrix":"the-park"},"w":"clear"}
 16:37 | Otis lost the garden gnome somewhere near The Arcade. | {"t":29979217.25,"at":"the-arcade","who":["otis"],"k":"small","mv":{"dizzy":"train-station","roxy":"train-station","otis":"the-arcade"},"w":"clear"}
 16:37 | Nurse Kim feels damp and won't say why. | {"t":29979217.5,"at":"the-diner","who":["nurse-kim"],"k":"small","mv":{"mrs-crumb":"duck-pond","linda":"hank-s-farm"},"w":"clear"}
+16:37 | Wendell is wearing two hats in case one gets tired. | {"t":29979217.75,"at":"the-park","who":["wendell"],"k":"small","mv":{"roxy":"the-park","beatrix":"steve-s-bakery","wendell":"the-park"},"w":"clear"}
