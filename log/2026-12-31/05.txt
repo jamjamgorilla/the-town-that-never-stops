@@ -216,3 +216,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:53 | Rocco called Gary about egg salad. It couldn't wait. | {"t":29978273.5,"who":["rocco"],"k":"night","w":"rain"}
 00:53 | A door that isn't there closing came from The Courthouse. Then nothing. | {"t":29978273.75,"at":"the-courthouse","k":"night","w":"rain"}
 00:54 | A leaf blew all the way from The Park to somewhere better. | {"t":29978274.0,"at":"the-park","k":"night","w":"rain"}
+00:54 | Rocco dreamed they were sleepy. Woke up dizzy. | {"t":29978274.25,"who":["rocco"],"k":"night","mv":{"lou":"willow-house"},"w":"rain"}
