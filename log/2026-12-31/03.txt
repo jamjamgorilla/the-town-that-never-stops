@@ -210,3 +210,4 @@ start | {"people":{"gary":["Gary","the-arcade",638827],"linda":["Linda","the-par
 22:56 | Otis and Officer Dan agreed to meet at Train Station and waited on opposite sides of it. | {"t":29978156.0,"at":"train-station","who":["otis","officer-dan"],"k":"small","mv":{"walt":"pine-house","claude":"willow-house","otis":"train-station","officer-dan":"train-station"},"w":"rain"}
 22:56 | Bucky got a splinter from a handshake. | {"t":29978156.25,"at":"the-arcade","who":["bucky"],"k":"small","mv":{"bucky":"the-arcade"},"w":"rain"}
 22:56 | Doris has a new theory: the town was built on a different town. | {"t":29978156.5,"at":"the-arcade","who":["doris"],"k":"small","mv":{"bucky":"hazel-house","linda":"cedar-house","doris":"the-arcade"},"w":"rain"}
+22:56 | Theo drew Small Steve as a raccoon. Small Steve wants a copy. | {"t":29978156.75,"at":"the-library","who":["theo","small-steve"],"k":"small","fx":"heart","mv":{"fern":"elm-house","small-steve":"the-library"},"w":"rain"}
