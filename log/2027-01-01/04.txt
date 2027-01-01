@@ -71,3 +71,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:17 | Otis found fried rice in a coat pocket at a very bad time to find it. | {"t":29979617.25,"who":["otis"],"k":"night","w":"rain"}
 23:17 | Mrs. Crumb woke up, checked the fridge, and went back to bed disappointed. | {"t":29979617.5,"who":["mrs-crumb"],"k":"night","w":"rain"}
 23:17 | Earl paid a chicken in cash. | {"t":29979617.75,"at":"pine-house","who":["earl"],"k":"night","w":"rain"}
+23:18 | Earl left a mystery sandwich on the steps of Mo's Garage with a note that says "for later." | {"t":29979618.0,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"rain"}
