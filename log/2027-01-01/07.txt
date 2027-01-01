@@ -183,3 +183,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:45 | A pigeon sat outside The Arcade until the light went off, then left like its shift was over. | {"t":29979825.25,"at":"the-arcade","k":"night","w":"clear"}
 02:45 | Claude is snoring. Brenda can hear it from across town. | {"t":29979825.5,"who":["claude"],"k":"night","w":"clear"}
 02:45 | Beatrix had a nightmare about puppetry. There was a judge. | {"t":29979825.75,"who":["beatrix"],"k":"night","mv":{"earl":"the-courthouse"},"w":"clear"}
+02:46 | Priya dreamed they were proud. Woke up dizzy. | {"t":29979826.0,"who":["priya"],"k":"night","w":"clear"}
