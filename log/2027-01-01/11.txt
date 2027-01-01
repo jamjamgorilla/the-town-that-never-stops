@@ -231,3 +231,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:57 | Bucky is wearing their shirt backwards. It's been hours. | {"t":29980077.25,"at":"suds-laundromat","who":["bucky"],"k":"small","mv":{"bucky":"suds-laundromat"},"w":"clouds"}
 06:57 | Stan ate nachos standing up. | {"t":29980077.5,"at":"town-hall","who":["stan"],"k":"small","mv":{"hank":"cedar-house"},"w":"clouds"}
 06:57 | Theo put way too much salt on a corn dog and ate it out of pride. | {"t":29980077.75,"at":"gary-s-hot-dogs","who":["theo"],"k":"small","mv":{"theo":"gary-s-hot-dogs"},"w":"clouds"}
+06:58 | Theo got a splinter from a handshake. | {"t":29980078.0,"at":"gary-s-hot-dogs","who":["theo"],"k":"small","w":"clouds"}
