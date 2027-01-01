@@ -85,3 +85,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 15:20 | Claude pressed every button at Train Station. | {"t":29980580.75,"at":"train-station","who":["claude"],"k":"small","mv":{"claude":"train-station","nurse-kim":"the-diner"},"w":"clouds"}
 15:21 | Walt told Fern a joke. Fern laughed before the ending. | {"t":29980581.0,"at":"the-arcade","who":["walt","fern"],"k":"small","mv":{"mrs-crumb":"duck-pond","lou":"the-park","walt":"the-arcade"},"w":"clouds"}
 15:21 | Gary wrote a strongly worded letter to a pigeon. | {"t":29980581.25,"at":"the-hospital","who":["gary"],"k":"small","mv":{"claude":"the-park","james":"gary-s-hot-dogs","gary":"the-hospital"},"w":"clouds"}
+15:21 | Penny tried to pet a chicken that turned out to be a hat. | {"t":29980581.5,"at":"train-station","who":["penny"],"k":"small","mv":{"agnes":"mo-s-garage","roxy":"hank-s-farm"},"w":"clouds"}
