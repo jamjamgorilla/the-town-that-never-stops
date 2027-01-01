@@ -213,3 +213,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:52 | Theo proposed a toast at Lorraine's Ice Cream, to toast. | {"t":29979592.75,"at":"lorraine-s-ice-cream","who":["theo"],"k":"small","mv":{"earl":"spruce-house","theo":"lorraine-s-ice-cream"},"w":"rain"}
 22:53 | Lou and Nurse Kim are having a contest to see who cares less. Both are losing. | {"t":29979593.0,"at":"the-school","who":["lou","nurse-kim"],"k":"small","mv":{"lou":"the-school","nurse-kim":"the-school"},"w":"rain"}
 22:53 | Marge asked The Bank if it does birthdays. It does not matter what The Bank is. | {"t":29979593.25,"at":"the-bank","who":["marge"],"k":"small","mv":{"marge":"the-bank"},"w":"rain"}
+22:53 | Gary skipped a rock at Duck Pond. It skipped back. | {"t":29979593.5,"at":"duck-pond","who":["gary"],"k":"small","mv":{"theo":"elm-house","gary":"duck-pond"},"w":"rain"}
