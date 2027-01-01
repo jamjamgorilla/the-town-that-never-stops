@@ -113,3 +113,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-di
 14:27 | Walt bought Fern one single grape. Fern cried a little. | {"t":29980527.75,"at":"duck-pond","who":["walt","fern"],"k":"small","fx":"heart","mv":{"james":"the-diner","mo":"the-school","fern":"duck-pond"},"w":"clouds"}
 14:28 | Nurse Kim returned something to Suds Laundromat that was never from Suds Laundromat. | {"t":29980528.0,"at":"suds-laundromat","who":["nurse-kim"],"k":"small","mv":{"claude":"the-courthouse","pickles":"the-courthouse"},"w":"clouds"}
 14:28 | Gary pressed every button at Town Hall. | {"t":29980528.25,"at":"town-hall","who":["gary"],"k":"small","mv":{"lou":"hank-s-farm","gary":"town-hall"},"w":"clouds"}
+14:28 | Lorraine laughed at something from last week. | {"t":29980528.5,"at":"train-station","who":["lorraine"],"k":"small","mv":{"stan":"the-fire-station","delphine":"hank-s-farm","lorraine":"train-station"},"w":"clouds"}
