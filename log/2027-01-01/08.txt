@@ -238,3 +238,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:59 | Earl left a corn dog on the steps of The School with a note that says "for later." | {"t":29979899.0,"at":"the-school","who":["earl"],"k":"night","mv":{"earl":"the-school"},"w":"clear"}
 03:59 | A stray dog got into the trash behind Duck Pond. It has a system. | {"t":29979899.25,"at":"duck-pond","k":"night","w":"clear"}
 03:59 | Somebody left a chair facing the wall outside The Observatory. | {"t":29979899.5,"at":"the-observatory","k":"night","w":"clear"}
+03:59 | Bucky rolled over and is now fully off the bed. | {"t":29979899.75,"who":["bucky"],"k":"night","w":"clear"}
