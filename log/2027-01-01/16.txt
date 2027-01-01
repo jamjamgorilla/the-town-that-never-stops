@@ -182,3 +182,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","lor
 11:45 | Brenda got recognized as "the one who runs the soup club" and signed a napkin. | {"t":29980365.0,"at":"the-arcade","who":["brenda"],"k":"small","mv":{"walt":"town-hall","mrs-crumb":"hank-s-farm"},"w":"clear"}
 11:45 | Gladys is whispering to a parking meter. | {"t":29980365.25,"at":"duck-pond","who":["gladys"],"k":"small","mv":{"ferris":"steve-s-bakery","pickles":"hank-s-farm"},"w":"clear"}
 11:45 | Bucky and Pickles both think they invented ice cream in the rain. | {"t":29980365.5,"at":"suds-laundromat","who":["bucky","pickles"],"k":"small","mv":{"james":"the-fire-station","mrs-crumb":"duck-pond","pickles":"suds-laundromat"},"w":"clear"}
+11:45 | Harold is wearing two hats in case one gets tired. | {"t":29980365.75,"at":"mo-s-garage","who":["harold"],"k":"small","mv":{"officer-dan":"the-hospital","otis":"gary-s-hot-dogs"},"w":"clear"}
