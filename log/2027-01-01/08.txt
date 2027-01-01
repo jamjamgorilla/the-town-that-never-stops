@@ -60,3 +60,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:14 | Stan woke up, said "Duck Pond" very clearly, and has no memory of it. | {"t":29979854.5,"who":["stan"],"k":"night","w":"clear"}
 03:14 | Earl counted the windows on The Diner and got a different number than last night. | {"t":29979854.75,"at":"the-diner","who":["earl"],"k":"night","mv":{"earl":"the-diner"},"w":"clear"}
 03:15 | Theo has been "about to go to bed" since nine. | {"t":29979855.0,"who":["theo"],"k":"night","w":"clear"}
+03:15 | Agnes called Ferris about nachos. It couldn't wait. | {"t":29979855.25,"who":["agnes"],"k":"night","w":"clear"}
