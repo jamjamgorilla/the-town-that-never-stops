@@ -81,3 +81,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","hazel-
 21:19 | Oscar read a whole sign at The Bank out loud, slowly. | {"t":29979499.75,"at":"the-bank","who":["oscar"],"k":"small","mv":{"hank":"elm-house","coach-reggie":"the-library"},"w":"clear"}
 21:20 | Nurse Kim drew Roxy as a squirrel. Roxy wants a copy. | {"t":29979500.0,"at":"suds-laundromat","who":["nurse-kim","roxy"],"k":"small","fx":"heart","mv":{"delphine":"elm-house","nurse-kim":"suds-laundromat","roxy":"suds-laundromat"},"w":"clear"}
 21:20 | Harold ate a melted sundae standing up. | {"t":29979500.25,"at":"gary-s-hot-dogs","who":["harold"],"k":"small","mv":{"lou":"maple-house","james":"the-library","harold":"gary-s-hot-dogs"},"w":"clear"}
+21:20 | Gladys is allergic to Steve's Bakery now, apparently. | {"t":29979500.5,"at":"steve-s-bakery","who":["gladys"],"k":"small","mv":{"walt":"gary-s-hot-dogs","agnes":"lorraine-s-ice-cream"},"w":"clear"}
