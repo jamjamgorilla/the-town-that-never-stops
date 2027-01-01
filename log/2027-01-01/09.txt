@@ -234,3 +234,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:58 | A raccoon looked at the moon for a long time. | {"t":29979958.0,"at":"hazel-house","k":"night","w":"clear"}
 04:58 | Earl waved up at the roof of Lorraine's Ice Cream. Something waved back. | {"t":29979958.25,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"clear"}
 04:58 | Earl is at Steve's Bakery. Steve's Bakery is closed. | {"t":29979958.5,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"clear"}
+04:58 | Bucky called Harold about seven pancakes. It couldn't wait. | {"t":29979958.75,"who":["bucky"],"k":"night","w":"clear"}
