@@ -145,3 +145,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:35 | Stan waved at a mannequin at Hank's Farm and waited for an answer. | {"t":29979575.75,"at":"hank-s-farm","who":["stan"],"k":"small","mv":{"stan":"hank-s-farm"},"w":"rain"}
 22:36 | Otis keeps saying "long story short" and then telling all of it. | {"t":29979576.0,"at":"the-arcade","who":["otis"],"k":"small","mv":{"stan":"spruce-house"},"w":"rain"}
 22:36 | Officer Dan bought a pool noodle at The Library. There was no plan. | {"t":29979576.25,"at":"the-library","who":["officer-dan"],"k":"small","mv":{"officer-dan":"the-library"},"w":"rain"}
+22:36 | Tobias said "you too" when nobody had said anything. | {"t":29979576.5,"at":"town-hall","who":["tobias"],"k":"small","mv":{"coach-reggie":"birch-house"},"w":"rain"}
