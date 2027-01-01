@@ -27,3 +27,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 19:06 | Marge took a picture of Suds Laundromat. It's mostly thumb. | {"t":29979366.25,"at":"suds-laundromat","who":["marge"],"k":"small","mv":{"agnes":"cedar-house","beatrix":"birch-house","marge":"suds-laundromat"},"w":"clear"}
 19:06 | Stan lost a thumb war against themselves. | {"t":29979366.5,"at":"the-library","who":["stan"],"k":"small","mv":{"agnes":"hazel-house","penny":"hazel-house","stan":"the-library"},"w":"clear"}
 19:06 | Stan fell asleep at Hank's Farm and woke up with a frog on them. | {"t":29979366.75,"at":"hank-s-farm","who":["stan"],"k":"small","mv":{"fern":"pine-house","brenda":"the-diner","stan":"hank-s-farm"},"w":"clear"}
+19:07 | Hank told Lorraine a secret. Lorraine already told Hank that one. | {"t":29979367.0,"at":"the-library","who":["hank","lorraine"],"k":"small","mv":{"gary":"lorraine-s-ice-cream","hank":"the-library","lorraine":"the-library"},"w":"clear"}
