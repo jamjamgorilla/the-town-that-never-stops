@@ -24,3 +24,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:05 | The streetlight by Mo's Garage went pink for a second, then acted normal. | {"t":29979665.5,"at":"mo-s-garage","k":"night","w":"rain"}
 00:05 | Tobias dreamed about a baked potato. It dreamed back. | {"t":29979665.75,"who":["tobias"],"k":"night","w":"rain"}
 00:06 | Marbles came from The Hospital. Then nothing. | {"t":29979666.0,"at":"the-hospital","k":"night","w":"rain"}
+00:06 | Somebody left a chair facing the wall outside Train Station. | {"t":29979666.25,"at":"train-station","k":"night","w":"rain"}
