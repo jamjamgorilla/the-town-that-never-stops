@@ -171,3 +171,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:42 | Claude found a baked potato in a coat pocket at a very bad time to find it. | {"t":29979882.25,"who":["claude"],"k":"night","mv":{"small-steve":"maple-house"},"w":"clear"}
 03:42 | Earl is at The School. The School is closed. | {"t":29979882.5,"at":"the-school","who":["earl"],"k":"night","mv":{"earl":"the-school"},"w":"clear"}
 03:42 | Rocco lost the blanket at some point tonight. The investigation is open. | {"t":29979882.75,"who":["rocco"],"k":"night","w":"clear"}
+03:43 | Tobias did a cartwheel at Steve's Bakery. Most of one. | {"t":29979883.0,"at":"steve-s-bakery","who":["tobias"],"k":"small","w":"clear"}
