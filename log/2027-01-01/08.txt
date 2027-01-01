@@ -167,3 +167,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:41 | The streetlight by The School went pink for a second, then acted normal. | {"t":29979881.25,"at":"the-school","k":"night","w":"clear"}
 03:41 | Small Steve called Lou about chili. It couldn't wait. | {"t":29979881.5,"who":["small-steve"],"k":"night","w":"clear"}
 03:41 | Otis just remembered they left a cheese wheel at Steve's Bakery. | {"t":29979881.75,"who":["otis"],"k":"night","w":"clear"}
+03:42 | Penny and Big Steve had the same dream and will never find out. | {"t":29979882.0,"who":["penny"],"k":"night","w":"clear"}
