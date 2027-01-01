@@ -163,3 +163,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:40 | The wind moved a chair outside Duck Pond. It looks better there. | {"t":29979820.25,"at":"duck-pond","k":"night","w":"clear"}
 02:40 | Earl is standing very still next to The Fire Station. A cat is copying him. | {"t":29979820.5,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"mrs-crumb":"birch-house","earl":"the-fire-station"},"w":"clear"}
 02:40 | Moira looked at Lorraine's Ice Cream for a while and felt damp. | {"t":29979820.75,"at":"lorraine-s-ice-cream","who":["moira"],"k":"small","w":"clear"}
+02:41 | Earl can't sleep and has sorted every sock by how hungry it looks. | {"t":29979821.0,"who":["earl"],"k":"night","w":"clear"}
