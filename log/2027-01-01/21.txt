@@ -93,3 +93,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:22 | Ferris and Agnes high fived and missed. They are both pretending it was planned. | {"t":29980642.75,"at":"the-diner","who":["ferris","agnes"],"k":"small","mv":{"roxy":"mo-s-garage","walt":"steve-s-bakery","agnes":"the-diner"},"w":"clear"}
 16:23 | Brenda moved a chair at Suds Laundromat one inch. Much better. | {"t":29980643.0,"at":"suds-laundromat","who":["brenda"],"k":"small","mv":{"claude":"the-hospital","lou":"train-station"},"w":"clear"}
 16:23 | Hank held a tiny funeral for a melted sundae. | {"t":29980643.25,"at":"the-observatory","who":["hank"],"k":"small","mv":{"mrs-crumb":"the-school","lou":"suds-laundromat"},"w":"clear"}
+16:23 | Mrs. Crumb gave Oscar a compliment by accident. | {"t":29980643.5,"at":"mo-s-garage","who":["mrs-crumb","oscar"],"k":"small","mv":{"coach-reggie":"gary-s-hot-dogs","wendell":"mo-s-garage","mrs-crumb":"mo-s-garage"},"w":"clear"}
