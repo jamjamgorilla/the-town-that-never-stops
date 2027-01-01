@@ -5,3 +5,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:00 | Gary dreamed that an owl named Greg knew their password. | {"t":29979780.75,"who":["gary"],"k":"night","w":"clear"}
 02:01 | The sign at Lorraine's Ice Cream buzzed, said "PEN", and went dark. | {"t":29979781.0,"at":"lorraine-s-ice-cream","k":"night","w":"clear"}
 02:01 | Juniper tried counting sheep and got a chicken. | {"t":29979781.25,"who":["juniper"],"k":"night","w":"clear"}
+02:01 | Oscar is telling people that there are only 11 real trees. | {"t":29979781.5,"at":"the-observatory","who":["oscar"],"k":"small","w":"clear"}
