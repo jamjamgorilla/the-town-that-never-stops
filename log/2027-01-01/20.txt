@@ -227,3 +227,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 15:56 | Doris parked across three spaces. Doris does not have a car. | {"t":29980616.25,"at":"suds-laundromat","who":["doris"],"k":"small","mv":{"gladys":"suds-laundromat","delphine":"train-station"},"w":"clear"}
 15:56 | Agnes asked a cat for advice and seems happy with it. | {"t":29980616.5,"at":"town-hall","who":["agnes"],"k":"small","mv":{"roxy":"the-diner"},"w":"clear"}
 15:56 | Tobias got lost in Mo's Garage, which has one room. | {"t":29980616.75,"at":"mo-s-garage","who":["tobias"],"k":"small","mv":{"penny":"town-hall","lou":"the-diner","tobias":"mo-s-garage"},"w":"clear"}
+15:57 | Fern is trying to return a bun with no hot dog without a receipt. | {"t":29980617.0,"at":"gary-s-hot-dogs","who":["fern"],"k":"small","mv":{"lorraine":"hank-s-farm","wendell":"duck-pond","fern":"gary-s-hot-dogs"},"w":"clear"}
