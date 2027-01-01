@@ -55,3 +55,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 19:13 | Earl is still talking about the time a raccoon in a tie paid The Fire Station back. | {"t":29979373.25,"at":"the-observatory","who":["earl"],"k":"small","mv":{"nurse-kim":"steve-s-bakery","pickles":"the-park","earl":"the-observatory"},"w":"clear"}
 19:13 | Beatrix and Priya agreed to meet at The Diner and waited on opposite sides of it. | {"t":29979373.5,"at":"the-diner","who":["beatrix","priya"],"k":"small","mv":{"big-steve":"the-observatory","priya":"the-diner"},"w":"clear"}
 19:13 | Bucky looked at Suds Laundromat for a while and felt hopeful. | {"t":29979373.75,"at":"suds-laundromat","who":["bucky"],"k":"small","mv":{"roxy":"birch-house","bucky":"suds-laundromat"},"w":"clear"}
+19:14 | Tobias tried to high five a street sign. | {"t":29979374.0,"at":"duck-pond","who":["tobias"],"k":"small","mv":{"juniper":"elm-house","hank":"the-library"},"w":"clear"}
