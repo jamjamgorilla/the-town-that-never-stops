@@ -49,3 +49,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:11 | Chuck spelled Tobias's name wrong on purpose. | {"t":29980751.75,"at":"mo-s-garage","who":["chuck","tobias"],"k":"small","mv":{"james":"steve-s-bakery","pickles":"the-diner","tobias":"mo-s-garage"},"w":"clear"}
 18:12 | Oscar has decided to only walk in straight lines today. | {"t":29980752.0,"at":"duck-pond","who":["oscar"],"k":"small","mv":{"gladys":"gary-s-hot-dogs"},"w":"clear"}
 18:12 | Doris put way too much salt on gas station sushi and ate it out of pride. | {"t":29980752.25,"at":"gary-s-hot-dogs","who":["doris"],"k":"small","mv":{"wendell":"the-diner","nurse-kim":"gary-s-hot-dogs","doris":"gary-s-hot-dogs"},"w":"clear"}
+18:12 | Stan fixed a wobbly table at Suds Laundromat with fried rice. | {"t":29980752.5,"at":"suds-laundromat","who":["stan"],"k":"small","mv":{"beatrix":"lorraine-s-ice-cream","stan":"suds-laundromat"},"w":"clear"}
