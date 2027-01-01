@@ -76,3 +76,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:18 | The stars came out over The Library. One of them left early. | {"t":29979918.5,"at":"the-library","k":"night","w":"clear"}
 04:18 | Earl and Moira waved at each other from their windows and will never bring it up. | {"t":29979918.75,"who":["earl"],"k":"night","w":"clear"}
 04:19 | Agnes is reading old messages from Marge and getting unwell all over again. | {"t":29979919.0,"who":["agnes"],"k":"night","w":"clear"}
+04:19 | Small Steve checked if the door was locked. It was. It still is. Checking again. | {"t":29979919.25,"who":["small-steve"],"k":"night","w":"clear"}
