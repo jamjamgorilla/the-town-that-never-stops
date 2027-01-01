@@ -118,3 +118,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:29 | Mrs. Crumb asked Steve's Bakery for a menu and read it like a novel. | {"t":29979569.0,"at":"steve-s-bakery","who":["mrs-crumb"],"k":"small","mv":{"big-steve":"elm-house","earl":"cedar-house","mrs-crumb":"steve-s-bakery"},"w":"rain"}
 22:29 | Penny brought an inflatable dolphin to Suds Laundromat and won't explain. | {"t":29979569.25,"at":"suds-laundromat","who":["penny"],"k":"small","mv":{"delphine":"hazel-house","penny":"suds-laundromat"},"w":"rain"}
 22:29 | Hank lost a race against a paper bag. | {"t":29979569.5,"at":"the-hospital","who":["hank"],"k":"small","mv":{"hank":"the-hospital"},"w":"rain"}
+22:29 | Earl told Penny that the bakery uses store-bought bread. Penny already knew. | {"t":29979569.75,"at":"steve-s-bakery","who":["earl","penny"],"k":"small","mv":{"mrs-crumb":"birch-house","fern":"elm-house","earl":"steve-s-bakery","penny":"steve-s-bakery"},"w":"rain"}
