@@ -146,3 +146,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:36 | Doris told a cat to act natural. | {"t":29980656.0,"at":"steve-s-bakery","who":["doris"],"k":"small","mv":{"small-steve":"the-bank","roxy":"mo-s-garage"},"w":"clear"}
 16:36 | Coach Reggie took a picture of The Fire Station. It's mostly thumb. | {"t":29980656.25,"at":"the-fire-station","who":["coach-reggie"],"k":"small","mv":{"lorraine":"the-courthouse","mo":"the-diner","coach-reggie":"the-fire-station"},"w":"clear"}
 16:36 | Roxy asked Mo's Garage for the wifi password and got a life story. | {"t":29980656.5,"at":"mo-s-garage","who":["roxy"],"k":"small","mv":{"delphine":"duck-pond","walt":"the-school"},"w":"clear"}
+16:36 | Stan lost a thumb war against themselves. | {"t":29980656.75,"at":"steve-s-bakery","who":["stan"],"k":"small","mv":{"officer-dan":"the-hospital","agnes":"the-bank"},"w":"clear"}
