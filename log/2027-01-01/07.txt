@@ -52,3 +52,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:12 | Earl set his watch to the clock at Duck Pond, then set the clock to his watch. | {"t":29979792.5,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"clear"}
 02:12 | A paper bag did a full lap around The Observatory. | {"t":29979792.75,"at":"the-observatory","k":"night","w":"clear"}
 02:13 | A crow tried the door at Hank's Farm. Then the window. Then it knocked. | {"t":29979793.0,"at":"hank-s-farm","k":"night","mv":{"earl":"the-park"},"w":"clear"}
+02:13 | A pigeon is on the roof of Gary's Hot Dogs. It got there somehow. | {"t":29979793.25,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
