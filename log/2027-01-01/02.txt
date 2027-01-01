@@ -100,3 +100,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","hazel-
 21:24 | Linda and Beatrix started a club. The only rule is "bees have meetings." | {"t":29979504.5,"at":"the-bank","who":["linda","beatrix"],"k":"small","fx":"heart","mv":{"fern":"lorraine-s-ice-cream","claude":"walnut-house","linda":"the-bank","beatrix":"the-bank"},"w":"clear"}
 21:24 | Dizzy tripped over nothing and blamed Oscar. | {"t":29979504.75,"at":"the-hospital","who":["dizzy","oscar"],"k":"small","mv":{"mrs-crumb":"gary-s-hot-dogs","oscar":"the-hospital"},"w":"clear"}
 21:25 | Roxy told a frog to act natural. | {"t":29979505.0,"at":"the-park","who":["roxy"],"k":"small","mv":{"james":"hazel-house"},"w":"clear"}
+21:25 | Rocco told Walt a secret. Walt already told Rocco that one. | {"t":29979505.25,"at":"the-park","who":["rocco","walt"],"k":"small","mv":{"nurse-kim":"willow-house","hank":"pine-house","walt":"the-park"},"w":"clear"}
