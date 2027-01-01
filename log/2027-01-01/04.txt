@@ -159,3 +159,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:39 | Mrs. Crumb ate spaghetti in the dark at 100 percent speed. | {"t":29979639.25,"who":["mrs-crumb"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 23:39 | Priya and Juniper had the same dream and will never find out. | {"t":29979639.5,"who":["priya"],"k":"night","w":"rain"}
 23:39 | Dizzy is snoring. Claude can hear it from across town. | {"t":29979639.75,"who":["dizzy"],"k":"night","w":"rain"}
+23:40 | Chuck started one chapter four chapters ago. | {"t":29979640.0,"who":["chuck"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"rain"}
