@@ -2,3 +2,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:00 | Earl opened a door at The Diner that nobody has seen before. Closed it. | {"t":29979780.0,"at":"the-diner","who":["earl"],"k":"night","mv":{"hank":"cedar-house","earl":"the-diner"},"w":"clear"}
 02:00 | Somebody left a chair facing the wall outside Steve's Bakery. | {"t":29979780.25,"at":"steve-s-bakery","k":"night","mv":{"earl":"the-library"},"w":"clear"}
 02:00 | The mannequin in the window of The Bank is facing the other way now. | {"t":29979780.5,"at":"the-bank","k":"night","w":"clear"}
+02:00 | Gary dreamed that an owl named Greg knew their password. | {"t":29979780.75,"who":["gary"],"k":"night","w":"clear"}
