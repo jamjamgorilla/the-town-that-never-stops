@@ -161,3 +161,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:39 | Marge took a picture of Duck Pond. It's mostly thumb. | {"t":29980479.75,"at":"duck-pond","who":["marge"],"k":"small","mv":{"stan":"steve-s-bakery","delphine":"the-diner"},"w":"clouds"}
 13:40 | Hank lost a thumb war against themselves. | {"t":29980480.0,"at":"lorraine-s-ice-cream","who":["hank"],"k":"small","mv":{"gladys":"steve-s-bakery","small-steve":"lorraine-s-ice-cream","hank":"lorraine-s-ice-cream"},"w":"clouds"}
 13:40 | Gary tried to pay at Gary's Hot Dogs with a really good story. | {"t":29980480.25,"at":"gary-s-hot-dogs","who":["gary"],"k":"small","w":"clouds"}
+13:40 | Beatrix and Brenda high fived and missed. They are both pretending it was planned. | {"t":29980480.5,"at":"gary-s-hot-dogs","who":["beatrix","brenda"],"k":"small","mv":{"brenda":"gary-s-hot-dogs"},"w":"clouds"}
