@@ -101,3 +101,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:24 | Somebody left the door at Gary's Hot Dogs open. The squirrel is inside. | {"t":29979624.75,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
 23:25 | Somebody left a chair facing the wall outside Suds Laundromat. | {"t":29979625.0,"at":"suds-laundromat","k":"night","w":"rain"}
 23:25 | Penny is practicing magic tricks in the dark. The neighbors know. | {"t":29979625.25,"who":["penny"],"k":"night","mv":{"stan":"spruce-house"},"w":"rain"}
+23:25 | A seagull sat outside Lorraine's Ice Cream until the light went off, then left like its shift was over. | {"t":29979625.5,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
