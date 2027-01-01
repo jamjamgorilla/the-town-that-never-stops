@@ -161,3 +161,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:39 | Officer Dan started learning bagpipes. It is not going well. | {"t":29980779.75,"at":"the-bank","who":["officer-dan"],"k":"small","mv":{"pickles":"the-diner","james":"lorraine-s-ice-cream"},"w":"clear"}
 18:40 | Wendell saved Linda a seat at The School. | {"t":29980780.0,"at":"the-school","who":["wendell","linda"],"k":"small","mv":{"penny":"the-diner","wendell":"the-school","linda":"the-school"},"w":"clear"}
 18:40 | Mrs. Crumb tipped The Diner in buttons. | {"t":29980780.25,"at":"the-diner","who":["mrs-crumb"],"k":"small","mv":{"pickles":"gary-s-hot-dogs","small-steve":"lorraine-s-ice-cream","mrs-crumb":"the-diner"},"w":"clear"}
+18:40 | Juniper fell asleep at The Park and woke up with a goose on them. | {"t":29980780.5,"at":"the-park","who":["juniper"],"k":"small","mv":{"delphine":"the-diner","agnes":"lorraine-s-ice-cream","juniper":"the-park"},"w":"clear"}
