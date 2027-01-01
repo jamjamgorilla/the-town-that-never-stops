@@ -192,3 +192,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:47 | Delphine whispered "bees have meetings" to the ceiling. The ceiling has heard it before. | {"t":29979707.5,"who":["delphine"],"k":"night","w":"rain"}
 00:47 | Ferris dreamed that Priya was a squirrel. Nothing else was different. | {"t":29979707.75,"who":["ferris"],"k":"night","w":"rain"}
 00:48 | Juniper keeps saying "long story short" and then telling all of it. | {"t":29979708.0,"at":"the-diner","who":["juniper"],"k":"small","mv":{"juniper":"the-diner"},"w":"rain"}
+00:48 | Penny and Oscar waved at each other from their windows and will never bring it up. | {"t":29979708.25,"who":["penny"],"k":"night","mv":{"juniper":"willow-house"},"w":"rain"}
