@@ -35,3 +35,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:08 | Ferris took a picture of The Arcade. It's mostly thumb. | {"t":29980628.25,"at":"the-arcade","who":["ferris"],"k":"small","mv":{"mo":"duck-pond","agnes":"gary-s-hot-dogs","ferris":"the-arcade"},"w":"clear"}
 16:08 | Walt is walking backwards so the day lasts longer. | {"t":29980628.5,"at":"the-park","who":["walt"],"k":"small","mv":{"mo":"the-hospital","penny":"suds-laundromat"},"w":"clear"}
 16:08 | Moira gave directions to Suds Laundromat. They were for a different town. | {"t":29980628.75,"at":"suds-laundromat","who":["moira"],"k":"small","mv":{"beatrix":"the-park","roxy":"duck-pond"},"w":"clear"}
+16:09 | Theo asked Mo's Garage if they had this in blue. It was a wall. | {"t":29980629.0,"at":"mo-s-garage","who":["theo"],"k":"small","mv":{"mrs-crumb":"the-school","penny":"the-park","theo":"mo-s-garage"},"w":"clear"}
