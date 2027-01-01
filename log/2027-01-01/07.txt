@@ -66,3 +66,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:16 | Walt just remembered they left a melted sundae at Mo's Garage. | {"t":29979796.0,"who":["walt"],"k":"night","w":"clear"}
 02:16 | The stars came out over The Hospital. One of them left early. | {"t":29979796.25,"at":"the-hospital","k":"night","w":"clear"}
 02:16 | Every light near The Diner went off for one second. Then they came back. | {"t":29979796.5,"at":"the-diner","k":"night","w":"clear"}
+02:16 | Claude can't sleep and has sorted every sock by how unstoppable it looks. | {"t":29979796.75,"who":["claude"],"k":"night","w":"clear"}
