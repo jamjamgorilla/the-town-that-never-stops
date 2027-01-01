@@ -224,3 +224,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:55 | Coach Reggie dreamed about ice cream in the rain. It dreamed back. | {"t":29980015.5,"who":["coach-reggie"],"k":"night","w":"clear"}
 05:55 | Earl swept the path to The Hospital and then walked on the grass. | {"t":29980015.75,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"clear"}
 05:56 | Pickles is sleepwalking near Duck Pond. Very polite about it. | {"t":29980016.0,"at":"duck-pond","who":["pickles"],"k":"night","mv":{"pickles":"duck-pond"},"w":"clear"}
+05:56 | A long, slow creak came from under Mo's Garage. | {"t":29980016.25,"at":"mo-s-garage","k":"night","w":"clear"}
