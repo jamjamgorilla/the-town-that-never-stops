@@ -219,3 +219,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","lor
 11:54 | Beatrix proposed a toast at The Diner, to toast. | {"t":29980374.25,"at":"the-diner","who":["beatrix"],"k":"small","mv":{"mrs-crumb":"hank-s-farm","theo":"the-fire-station","beatrix":"the-diner"},"w":"clear"}
 11:54 | Linda and Roxy split egg salad and it got awkward. | {"t":29980374.5,"at":"duck-pond","who":["linda","roxy"],"k":"small","mv":{"gladys":"the-hospital","delphine":"the-fire-station","roxy":"duck-pond"},"w":"clear"}
 11:54 | Agnes gave Claude a compliment by accident. | {"t":29980374.75,"at":"mo-s-garage","who":["agnes","claude"],"k":"small","mv":{"otis":"town-hall","ferris":"the-park","claude":"mo-s-garage"},"w":"clear"}
+11:55 | Agnes said "watch this" at Train Station. Nobody was watching. | {"t":29980375.0,"at":"train-station","who":["agnes"],"k":"small","mv":{"penny":"train-station","nurse-kim":"suds-laundromat","agnes":"train-station"},"w":"clear"}
