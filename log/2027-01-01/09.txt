@@ -169,3 +169,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:41 | Wendell dreamed they were electric. Woke up unstoppable. | {"t":29979941.75,"who":["wendell"],"k":"night","w":"clear"}
 04:42 | Roxy dreamed that Nurse Kim was a frog. Nothing else was different. | {"t":29979942.0,"who":["roxy"],"k":"night","w":"clear"}
 04:42 | Brenda is reading old messages from Big Steve and getting nostalgic all over again. | {"t":29979942.25,"who":["brenda"],"k":"night","w":"clear"}
+04:42 | Rocco is allergic to The Hospital now, apparently. | {"t":29979942.5,"at":"the-hospital","who":["rocco"],"k":"small","mv":{"rocco":"the-hospital"},"w":"clear"}
