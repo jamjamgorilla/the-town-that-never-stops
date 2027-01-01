@@ -116,3 +116,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-di
 14:28 | Lorraine laughed at something from last week. | {"t":29980528.5,"at":"train-station","who":["lorraine"],"k":"small","mv":{"stan":"the-fire-station","delphine":"hank-s-farm","lorraine":"train-station"},"w":"clouds"}
 14:28 | Mrs. Crumb stared into Duck Pond's window, then realized people were inside. | {"t":29980528.75,"at":"duck-pond","who":["mrs-crumb"],"k":"small","mv":{"agnes":"hank-s-farm","pickles":"the-park","mrs-crumb":"duck-pond"},"w":"clouds"}
 14:29 | Big Steve told a stranger "the moon owes me money" and walked off. | {"t":29980529.0,"at":"steve-s-bakery","who":["big-steve"],"k":"small","mv":{"agnes":"the-courthouse","stan":"the-diner"},"w":"clouds"}
+14:29 | Mo saved Fern a seat at The School. | {"t":29980529.25,"at":"the-school","who":["mo","fern"],"k":"small","mv":{"gladys":"the-fire-station","lou":"the-bank","fern":"the-school"},"w":"clouds"}
