@@ -96,3 +96,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","lor
 11:23 | James stood in the wrong line at The Bank for forty minutes. | {"t":29980343.5,"at":"the-bank","who":["james"],"k":"small","mv":{"ferris":"the-diner","pickles":"lorraine-s-ice-cream"},"w":"clear"}
 11:23 | Officer Dan and Theo high fived and missed. They are both pretending it was planned. | {"t":29980343.75,"at":"the-diner","who":["officer-dan","theo"],"k":"small","mv":{"gladys":"the-hospital","harold":"train-station","theo":"the-diner"},"w":"clear"}
 11:24 | Wendell parked across three spaces. Wendell does not have a car. | {"t":29980344.0,"at":"the-park","who":["wendell"],"k":"small","mv":{"small-steve":"the-diner","ferris":"the-bank"},"w":"clear"}
+11:24 | Dizzy tipped Lorraine's Ice Cream in buttons. | {"t":29980344.25,"at":"lorraine-s-ice-cream","who":["dizzy"],"k":"small","mv":{"small-steve":"duck-pond","theo":"the-hospital","dizzy":"lorraine-s-ice-cream"},"w":"clear"}
