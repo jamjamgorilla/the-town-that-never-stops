@@ -32,3 +32,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:07 | Earl is standing very still next to The Bank. A cat is copying him. | {"t":29979607.5,"at":"the-bank","who":["earl"],"k":"night","mv":{"earl":"the-bank"},"w":"rain"}
 23:07 | Harold dreamed that Priya was a stray dog. Nothing else was different. | {"t":29979607.75,"who":["harold"],"k":"night","w":"rain"}
 23:08 | A honk came from under The Observatory. | {"t":29979608.0,"at":"the-observatory","k":"night","w":"rain"}
+23:08 | Rocco rolled over and is now fully off the bed. | {"t":29979608.25,"who":["rocco"],"k":"night","w":"rain"}
