@@ -97,3 +97,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:23 | Earl tapped twice on the wall of The Arcade. The wall tapped back once. | {"t":29979863.75,"at":"the-arcade","who":["earl"],"k":"night","mv":{"earl":"the-arcade"},"w":"clear"}
 03:24 | Otis dreamed The Fire Station was underwater and everybody was fine with it. | {"t":29979864.0,"who":["otis"],"k":"night","w":"clear"}
 03:24 | Wendell is awake thinking about something they said in 2009. | {"t":29979864.25,"who":["wendell"],"k":"night","w":"clear"}
+03:24 | A car drove up to Duck Pond slowly, changed its mind, and drove back. | {"t":29979864.5,"at":"duck-pond","k":"night","w":"clear"}
