@@ -210,3 +210,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:52 | Agnes and Dizzy argued about whether seven pancakes counts as a meal. | {"t":29979592.0,"at":"train-station","who":["agnes","dizzy"],"k":"small","mv":{"gary":"birch-house","agnes":"train-station"},"w":"rain"}
 22:52 | Walt fell in at Duck Pond and said it was on purpose. | {"t":29979592.25,"at":"duck-pond","who":["walt"],"k":"small","mv":{"earl":"willow-house","walt":"duck-pond"},"w":"rain"}
 22:52 | Penny whistled the same four notes for half an hour. | {"t":29979592.5,"at":"the-school","who":["penny"],"k":"small","mv":{"penny":"the-school"},"w":"rain"}
+22:52 | Theo proposed a toast at Lorraine's Ice Cream, to toast. | {"t":29979592.75,"at":"lorraine-s-ice-cream","who":["theo"],"k":"small","mv":{"earl":"spruce-house","theo":"lorraine-s-ice-cream"},"w":"rain"}
