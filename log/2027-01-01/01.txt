@@ -160,3 +160,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:39 | Linda bowed after sitting down at The Fire Station. | {"t":29979459.5,"at":"the-fire-station","who":["linda"],"k":"small","mv":{"theo":"the-park","beatrix":"gary-s-hot-dogs","linda":"the-fire-station"},"w":"clear"}
 20:39 | Oscar is walking backwards so the day lasts longer. | {"t":29979459.75,"at":"the-bank","who":["oscar"],"k":"small","mv":{"gary":"the-park","claude":"the-diner"},"w":"clear"}
 20:40 | Claude did a very slow lap around The Diner. | {"t":29979460.0,"at":"the-diner","who":["claude"],"k":"small","mv":{"pickles":"cedar-house","juniper":"pine-house"},"w":"clear"}
+20:40 | Penny bet Mrs. Crumb five bucks that a stray dog could read. Mrs. Crumb is five bucks richer. | {"t":29979460.25,"at":"suds-laundromat","who":["penny","mrs-crumb"],"k":"small","mv":{"theo":"elm-house","coach-reggie":"the-park","penny":"suds-laundromat","mrs-crumb":"suds-laundromat"},"w":"clear"}
