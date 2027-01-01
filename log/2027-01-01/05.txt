@@ -106,3 +106,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:26 | Tobias dreamed The Courthouse was underwater and everybody was fine with it. | {"t":29979686.0,"who":["tobias"],"k":"night","w":"rain"}
 00:26 | Nurse Kim dreamed that Brenda was a possum. Nothing else was different. | {"t":29979686.25,"who":["nurse-kim"],"k":"night","w":"rain"}
 00:26 | A seagull walked down the middle of the road like it owns Lorraine's Ice Cream. | {"t":29979686.5,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
+00:26 | Roxy is having a dream where a king with no kingdom runs The Library. | {"t":29979686.75,"who":["roxy"],"k":"night","mv":{"earl":"the-hospital"},"w":"rain"}
