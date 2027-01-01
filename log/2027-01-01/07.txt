@@ -7,3 +7,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:01 | Juniper tried counting sheep and got a chicken. | {"t":29979781.25,"who":["juniper"],"k":"night","w":"clear"}
 02:01 | Oscar is telling people that there are only 11 real trees. | {"t":29979781.5,"at":"the-observatory","who":["oscar"],"k":"small","w":"clear"}
 02:01 | Chuck and Big Steve had the same dream and will never find out. | {"t":29979781.75,"who":["chuck"],"k":"night","w":"clear"}
+02:02 | Quiet. Even the goats are asleep. | {"t":29979782.0,"at":"spruce-house","k":"night","w":"clear"}
