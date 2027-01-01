@@ -24,3 +24,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:05 | Walt and Lou started a club. The only rule is "a wet sock teaches twice." | {"t":29979425.5,"at":"the-observatory","who":["walt","lou"],"k":"small","fx":"heart","mv":{"hank":"walnut-house","lou":"the-observatory"},"w":"clear"}
 20:05 | Fern ate a plain bagel and said it tasted like a Wednesday. | {"t":29979425.75,"at":"steve-s-bakery","who":["fern"],"k":"small","mv":{"harold":"gary-s-hot-dogs","marge":"walnut-house"},"w":"clear"}
 20:06 | Ferris did a very slow lap around The Diner. | {"t":29979426.0,"at":"the-diner","who":["ferris"],"k":"small","mv":{"coach-reggie":"the-arcade","priya":"the-observatory"},"w":"clear"}
+20:06 | Juniper yelled "I'm fine" from very far away. | {"t":29979426.25,"at":"hank-s-farm","who":["juniper"],"k":"small","mv":{"dizzy":"gary-s-hot-dogs","brenda":"the-observatory"},"w":"clear"}
