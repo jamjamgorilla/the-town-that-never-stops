@@ -99,3 +99,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","lor
 11:24 | Dizzy tipped Lorraine's Ice Cream in buttons. | {"t":29980344.25,"at":"lorraine-s-ice-cream","who":["dizzy"],"k":"small","mv":{"small-steve":"duck-pond","theo":"the-hospital","dizzy":"lorraine-s-ice-cream"},"w":"clear"}
 11:24 | Otis asked The Arcade for a refund on a good time. | {"t":29980344.5,"at":"the-arcade","who":["otis"],"k":"small","mv":{"beatrix":"the-diner","penny":"the-park","otis":"the-arcade"},"w":"clear"}
 11:24 | Gladys borrowed the framed photo of soup from Penny. Penny will never see it again. | {"t":29980344.75,"at":"the-park","who":["penny","gladys"],"k":"small","mv":{"lorraine":"steve-s-bakery","gladys":"the-park"},"w":"clear"}
+11:25 | Nurse Kim held the door at The Diner for eleven people and is now stuck there. | {"t":29980345.0,"at":"the-diner","who":["nurse-kim"],"k":"small","mv":{"james":"mo-s-garage","delphine":"town-hall"},"w":"clear"}
