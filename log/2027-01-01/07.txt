@@ -24,3 +24,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:05 | Earl is standing very still next to Town Hall. A cat is copying him. | {"t":29979785.5,"at":"town-hall","who":["earl"],"k":"night","mv":{"earl":"town-hall"},"w":"clear"}
 02:05 | Theo heard a long, slow creak from the kitchen and blamed the kitchen. | {"t":29979785.75,"who":["theo"],"k":"night","w":"clear"}
 02:06 | Earl waved up at the roof of Steve's Bakery. Something waved back. | {"t":29979786.0,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"clear"}
+02:06 | Rocco woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29979786.25,"who":["rocco"],"k":"night","w":"clear"}
