@@ -111,3 +111,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:27 | Mo did a cartwheel at The Diner. Most of one. | {"t":29980467.25,"at":"the-diner","who":["mo"],"k":"small","mv":{"wendell":"the-diner","gladys":"steve-s-bakery"},"w":"clouds"}
 13:27 | Mrs. Crumb did a very slow lap around The Diner. | {"t":29980467.5,"at":"the-diner","who":["mrs-crumb"],"k":"small","mv":{"stan":"the-diner","mo":"steve-s-bakery","mrs-crumb":"the-diner"},"w":"clouds"}
 13:27 | Rocco wrote a strongly worded letter to a possum. | {"t":29980467.75,"at":"mo-s-garage","who":["rocco"],"k":"small","mv":{"ferris":"steve-s-bakery","rocco":"mo-s-garage"},"w":"clouds"}
+13:28 | Nurse Kim is allergic to Lorraine's Ice Cream now, apparently. | {"t":29980468.0,"at":"lorraine-s-ice-cream","who":["nurse-kim"],"k":"small","mv":{"pickles":"gary-s-hot-dogs","ferris":"lorraine-s-ice-cream"},"w":"clouds"}
