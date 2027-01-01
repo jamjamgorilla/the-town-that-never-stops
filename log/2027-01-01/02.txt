@@ -93,3 +93,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","hazel-
 21:22 | Roxy did a cartwheel at The Park. Most of one. | {"t":29979502.75,"at":"the-park","who":["roxy"],"k":"small","mv":{"wendell":"willow-house","mrs-crumb":"cedar-house"},"w":"clear"}
 21:23 | Nurse Kim is trying to return a bun with no hot dog without a receipt. | {"t":29979503.0,"at":"suds-laundromat","who":["nurse-kim"],"k":"small","mv":{"pickles":"the-observatory"},"w":"clear"}
 21:23 | Marge did a very slow lap around Hank's Farm. | {"t":29979503.25,"at":"hank-s-farm","who":["marge"],"k":"small","mv":{"agnes":"steve-s-bakery","walt":"birch-house","marge":"hank-s-farm"},"w":"clear"}
+21:23 | Stan and Gladys split fried rice and it got awkward. | {"t":29979503.5,"at":"the-school","who":["stan","gladys"],"k":"small","mv":{"nurse-kim":"maple-house","stan":"the-school","gladys":"the-school"},"w":"clear"}
