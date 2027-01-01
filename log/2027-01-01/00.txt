@@ -29,3 +29,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 19:06 | Stan fell asleep at Hank's Farm and woke up with a frog on them. | {"t":29979366.75,"at":"hank-s-farm","who":["stan"],"k":"small","mv":{"fern":"pine-house","brenda":"the-diner","stan":"hank-s-farm"},"w":"clear"}
 19:07 | Hank told Lorraine a secret. Lorraine already told Hank that one. | {"t":29979367.0,"at":"the-library","who":["hank","lorraine"],"k":"small","mv":{"gary":"lorraine-s-ice-cream","hank":"the-library","lorraine":"the-library"},"w":"clear"}
 19:07 | Mrs. Crumb asked a crow for advice and seems happy with it. | {"t":29979367.25,"at":"the-diner","who":["mrs-crumb"],"k":"small","mv":{"mrs-crumb":"the-diner","pickles":"birch-house"},"w":"clear"}
+19:07 | Small Steve keeps saying "long story short" and then telling all of it. | {"t":29979367.5,"at":"the-observatory","who":["small-steve"],"k":"small","mv":{"fern":"hazel-house","marge":"steve-s-bakery"},"w":"clear"}
