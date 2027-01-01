@@ -47,3 +47,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:11 | Penny set nine alarms and turned off all of them in advance. | {"t":29979791.25,"who":["penny"],"k":"night","w":"clear"}
 02:11 | Doris dreamed they were electric. Woke up brave. | {"t":29979791.5,"who":["doris"],"k":"night","w":"clear"}
 02:11 | Earl wrote something down, looked at Steve's Bakery, and crossed it out. | {"t":29979791.75,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"theo":"elm-house","earl":"steve-s-bakery"},"w":"clear"}
+02:12 | Nurse Kim found a baked potato in a coat pocket at a very bad time to find it. | {"t":29979792.0,"who":["nurse-kim"],"k":"night","w":"clear"}
