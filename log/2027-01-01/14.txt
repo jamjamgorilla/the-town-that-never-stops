@@ -232,3 +232,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:57 | Roxy told Lorraine "we need to talk", then forgot about what. | {"t":29980257.5,"at":"the-observatory","who":["roxy","lorraine"],"k":"small","mv":{"lorraine":"the-observatory","mrs-crumb":"the-bank"},"w":"clear"}
 09:57 | Big Steve told a raccoon to act natural. | {"t":29980257.75,"at":"the-courthouse","who":["big-steve"],"k":"small","mv":{"wendell":"the-hospital","penny":"the-courthouse"},"w":"clear"}
 09:58 | Moira laughed at something from last week. | {"t":29980258.0,"at":"hank-s-farm","who":["moira"],"k":"small","mv":{"nurse-kim":"gary-s-hot-dogs","walt":"hank-s-farm"},"w":"clear"}
+09:58 | Beatrix wrote a strongly worded letter to a pigeon. | {"t":29980258.25,"at":"the-park","who":["beatrix"],"k":"small","mv":{"dizzy":"gary-s-hot-dogs","ferris":"suds-laundromat"},"w":"clear"}
