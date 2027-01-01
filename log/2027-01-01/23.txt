@@ -24,3 +24,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:05 | Nurse Kim drew a picture of Brenda. Brenda asked why there's a tail. | {"t":29980745.5,"at":"train-station","who":["nurse-kim","brenda"],"k":"small","mv":{"lorraine":"lorraine-s-ice-cream","brenda":"train-station"},"w":"clear"}
 18:05 | Brenda borrowed a pen from Town Hall three years ago and brought it back today. | {"t":29980745.75,"at":"town-hall","who":["brenda"],"k":"small","mv":{"coach-reggie":"steve-s-bakery","brenda":"town-hall"},"w":"clear"}
 18:06 | Mrs. Crumb ate ice cream in the rain standing up. | {"t":29980746.0,"at":"the-diner","who":["mrs-crumb"],"k":"small","mv":{"claude":"steve-s-bakery"},"w":"clear"}
+18:06 | Earl and Moira split a burrito the size of a boot and it got awkward. | {"t":29980746.25,"at":"mo-s-garage","who":["earl","moira"],"k":"small","mv":{"penny":"the-diner","ferris":"lorraine-s-ice-cream","moira":"mo-s-garage"},"w":"clear"}
