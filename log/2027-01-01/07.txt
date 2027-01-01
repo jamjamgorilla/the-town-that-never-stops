@@ -15,3 +15,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:03 | Somebody mopped the sidewalk in front of Steve's Bakery and didn't leave a name. | {"t":29979783.25,"at":"steve-s-bakery","k":"night","w":"clear"}
 02:03 | A door that isn't there closing came from the roof of The Park, then a pause, then an apology. | {"t":29979783.5,"at":"the-park","k":"night","w":"clear"}
 02:03 | Lou dreamed about a second town. It had the same people but better parking. | {"t":29979783.75,"who":["lou"],"k":"night","w":"clear"}
+02:04 | Harold ate a burrito the size of a boot and said it tasted like a Wednesday. | {"t":29979784.0,"at":"the-school","who":["harold"],"k":"small","w":"clear"}
