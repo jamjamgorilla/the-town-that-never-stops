@@ -193,3 +193,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:47 | Beatrix had the same dream again: a very tall baby taught them to fly, badly. | {"t":29979887.75,"who":["beatrix"],"k":"night","w":"clear"}
 03:48 | Gladys is burying something at The Park and humming. | {"t":29979888.0,"at":"the-park","who":["gladys"],"k":"small","mv":{"gladys":"the-park"},"w":"clear"}
 03:48 | Theo woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29979888.25,"who":["theo"],"k":"night","w":"clear"}
+03:48 | Earl wrote something down, looked at The Hospital, and crossed it out. | {"t":29979888.5,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"clear"}
