@@ -4,3 +4,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:00 | Mo is having a dream where a librarian made of fog runs The Park. | {"t":29979900.5,"who":["mo"],"k":"night","w":"clear"}
 04:00 | A goose sat outside The Arcade until the light went off, then left like its shift was over. | {"t":29979900.75,"at":"the-arcade","k":"night","w":"clear"}
 04:01 | The phone at The Courthouse rang eleven times. On the twelfth, it stopped itself. | {"t":29979901.0,"at":"the-courthouse","k":"night","w":"clear"}
+04:01 | Walt tried sleeping on the other side of the bed. It's a different country over there. | {"t":29979901.25,"who":["walt"],"k":"night","w":"clear"}
