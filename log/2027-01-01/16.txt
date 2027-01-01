@@ -138,3 +138,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","lor
 11:34 | Gary and James started a club. The only rule is "you can't un-toast bread." | {"t":29980354.0,"at":"the-arcade","who":["gary","james"],"k":"small","fx":"heart","mv":{"stan":"the-bank","officer-dan":"lorraine-s-ice-cream","gary":"the-arcade","james":"the-arcade"},"w":"clear"}
 11:34 | Fern pushed a door that says pull. Then again. | {"t":29980354.25,"at":"the-school","who":["fern"],"k":"small","mv":{"lorraine":"gary-s-hot-dogs","gladys":"train-station","fern":"the-school"},"w":"clear"}
 11:34 | Coach Reggie came to The Courthouse dressed for a different event. | {"t":29980354.5,"at":"the-courthouse","who":["coach-reggie"],"k":"small","mv":{"lorraine":"hank-s-farm","beatrix":"the-school"},"w":"clear"}
+11:34 | Moira feels proud and won't say why. | {"t":29980354.75,"at":"the-library","who":["moira"],"k":"small","mv":{"delphine":"the-diner"},"w":"clear"}
