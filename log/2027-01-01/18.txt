@@ -31,3 +31,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:07 | Nurse Kim made a sandcastle at The Bank. There's no sand there. | {"t":29980447.25,"at":"the-bank","who":["nurse-kim"],"k":"small","mv":{"ferris":"gary-s-hot-dogs"},"w":"clear"}
 13:07 | Penny waved at Dizzy. Dizzy was waving at somebody else. | {"t":29980447.5,"at":"gary-s-hot-dogs","who":["penny","dizzy"],"k":"small","mv":{"penny":"gary-s-hot-dogs","walt":"the-diner","dizzy":"gary-s-hot-dogs"},"w":"clear"}
 13:07 | Juniper is burying something at The Park and humming. | {"t":29980447.75,"at":"the-park","who":["juniper"],"k":"small","mv":{"penny":"lorraine-s-ice-cream","lorraine":"gary-s-hot-dogs","juniper":"the-park"},"w":"clear"}
+13:08 | Big Steve looked at Mo's Garage for a while and felt unstoppable. | {"t":29980448.0,"at":"mo-s-garage","who":["big-steve"],"k":"small","mv":{"ferris":"lorraine-s-ice-cream","officer-dan":"steve-s-bakery"},"w":"clear"}
