@@ -26,3 +26,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:06 | Ferris did a very slow lap around The Diner. | {"t":29979426.0,"at":"the-diner","who":["ferris"],"k":"small","mv":{"coach-reggie":"the-arcade","priya":"the-observatory"},"w":"clear"}
 20:06 | Juniper yelled "I'm fine" from very far away. | {"t":29979426.25,"at":"hank-s-farm","who":["juniper"],"k":"small","mv":{"dizzy":"gary-s-hot-dogs","brenda":"the-observatory"},"w":"clear"}
 20:06 | Moira got stuck in a chair at Mo's Garage and acted like it was on purpose. | {"t":29979426.5,"at":"mo-s-garage","who":["moira"],"k":"small","mv":{"delphine":"walnut-house","moira":"mo-s-garage"},"w":"clear"}
+20:06 | Gladys tripped over nothing and blamed Fern. | {"t":29979426.75,"at":"duck-pond","who":["gladys","fern"],"k":"small","mv":{"marge":"birch-house","linda":"hazel-house","fern":"duck-pond"},"w":"clear"}
