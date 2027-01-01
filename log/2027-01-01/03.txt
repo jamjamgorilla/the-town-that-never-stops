@@ -225,3 +225,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:55 | Claude rang the little bell at The Hospital and ran. | {"t":29979595.75,"at":"the-hospital","who":["claude"],"k":"small","mv":{"penny":"spruce-house","claude":"the-hospital"},"w":"rain"}
 22:56 | Delphine fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29979596.0,"at":"duck-pond","who":["delphine"],"k":"small","mv":{"theo":"elm-house","delphine":"duck-pond"},"w":"rain"}
 22:56 | Tobias found a map, followed it, and ended up at Steve's Bakery again. | {"t":29979596.25,"at":"steve-s-bakery","who":["tobias"],"k":"small","mv":{"tobias":"steve-s-bakery"},"w":"rain"}
+22:56 | Priya parked across three spaces. Priya does not have a car. | {"t":29979596.5,"at":"hank-s-farm","who":["priya"],"k":"small","mv":{"priya":"hank-s-farm"},"w":"rain"}
