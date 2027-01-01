@@ -108,3 +108,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:26 | Every light near The Diner went off for one second. Then they came back. | {"t":29979926.5,"at":"the-diner","k":"night","w":"clear"}
 04:26 | Rocco whispered "soup is just hot weather" to the ceiling. The ceiling has heard it before. | {"t":29979926.75,"who":["rocco"],"k":"night","w":"clear"}
 04:27 | Earl counted the windows on Mo's Garage and got a different number than last night. | {"t":29979927.0,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"clear"}
+04:27 | Earl paid a goat in cash. | {"t":29979927.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
