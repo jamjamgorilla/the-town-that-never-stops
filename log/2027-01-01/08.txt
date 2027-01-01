@@ -156,3 +156,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:38 | Gladys counted the windows at The Courthouse twice and got two answers. | {"t":29979878.5,"at":"the-courthouse","who":["gladys"],"k":"small","w":"clear"}
 03:38 | Gladys dreamed that Bucky was a raccoon. Nothing else was different. | {"t":29979878.75,"who":["gladys"],"k":"night","w":"clear"}
 03:39 | The cooler at The Fire Station turned itself on and is very proud of it. | {"t":29979879.0,"at":"the-fire-station","k":"night","w":"clear"}
+03:39 | The mannequin in the window of The Diner is facing the other way now. | {"t":29979879.25,"at":"the-diner","k":"night","w":"clear"}
