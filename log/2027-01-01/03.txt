@@ -36,3 +36,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:08 | Beatrix flew a kite at Hank's Farm. The kite had other plans. | {"t":29979548.5,"at":"hank-s-farm","who":["beatrix"],"k":"small","mv":{"marge":"cedar-house","beatrix":"hank-s-farm"},"w":"clear"}
 22:08 | Agnes tried to impress Oscar with karate. Oscar left halfway through. | {"t":29979548.75,"at":"mo-s-garage","who":["agnes","oscar"],"k":"small","mv":{"coach-reggie":"birch-house","agnes":"mo-s-garage","oscar":"mo-s-garage"},"w":"clear"}
 22:09 | Walt ordered cold pizza at Gary's Hot Dogs and sent it back for being "too loud." | {"t":29979549.0,"at":"gary-s-hot-dogs","who":["walt"],"k":"small","mv":{"delphine":"hazel-house","walt":"gary-s-hot-dogs"},"w":"clear"}
+22:09 | Gary waved at a mannequin at The Diner and waited for an answer. | {"t":29979549.25,"at":"the-diner","who":["gary"],"k":"small","mv":{"gary":"the-diner"},"w":"clear"}
