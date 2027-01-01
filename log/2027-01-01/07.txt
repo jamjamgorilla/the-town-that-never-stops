@@ -192,3 +192,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:47 | Theo tried counting sheep and got a turtle. | {"t":29979827.5,"who":["theo"],"k":"night","w":"clear"}
 02:47 | Delphine wrote down a dream. In the morning it'll just say "waffles." | {"t":29979827.75,"who":["delphine"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"clear"}
 02:48 | A squirrel walked down the middle of the road like it owns The Courthouse. | {"t":29979828.0,"at":"the-courthouse","k":"night","mv":{"beatrix":"pine-house"},"w":"clear"}
+02:48 | Fog rolled in around Duck Pond, stayed a bit, and left without buying anything. | {"t":29979828.25,"at":"duck-pond","k":"night","w":"clear"}
