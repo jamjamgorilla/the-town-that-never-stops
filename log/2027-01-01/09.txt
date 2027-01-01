@@ -178,3 +178,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:44 | Walt and Wendell waved at each other from their windows and will never bring it up. | {"t":29979944.0,"who":["walt"],"k":"night","w":"clear"}
 04:44 | Gladys is snoring. Theo can hear it from across town. | {"t":29979944.25,"who":["gladys"],"k":"night","w":"clear"}
 04:44 | A shopping cart rolled past The Park on its own. | {"t":29979944.5,"at":"the-park","k":"night","w":"clear"}
+04:44 | A crow is on the roof of Steve's Bakery. It got there somehow. | {"t":29979944.75,"at":"steve-s-bakery","k":"night","w":"clear"}
