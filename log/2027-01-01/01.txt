@@ -67,3 +67,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:16 | Agnes lost a thumb war against themselves. | {"t":29979436.25,"at":"lorraine-s-ice-cream","who":["agnes"],"k":"small","mv":{"fern":"pine-house","james":"steve-s-bakery","agnes":"lorraine-s-ice-cream"},"w":"clear"}
 20:16 | Agnes lost a race against a paper bag. | {"t":29979436.5,"at":"the-library","who":["agnes"],"k":"small","mv":{"lou":"the-library","agnes":"the-library"},"w":"clear"}
 20:16 | Rocco thanked Pickles for something somebody else did. Pickles took it. | {"t":29979436.75,"at":"duck-pond","who":["rocco","pickles"],"k":"small","mv":{"harold":"gary-s-hot-dogs","beatrix":"steve-s-bakery","pickles":"duck-pond"},"w":"clear"}
+20:17 | Wendell skipped a rock at Duck Pond. It skipped back. | {"t":29979437.0,"at":"duck-pond","who":["wendell"],"k":"small","mv":{"theo":"steve-s-bakery","small-steve":"walnut-house","wendell":"duck-pond"},"w":"clear"}
