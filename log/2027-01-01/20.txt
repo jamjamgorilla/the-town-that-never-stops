@@ -101,3 +101,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 15:24 | Linda gave Hank a compliment by accident. | {"t":29980584.75,"at":"the-library","who":["linda","hank"],"k":"small","mv":{"gladys":"the-bank","mrs-crumb":"duck-pond","linda":"the-library","hank":"the-library"},"w":"clouds"}
 15:25 | Lou saved Priya a seat at The Library. | {"t":29980585.0,"at":"the-library","who":["lou","priya"],"k":"small","mv":{"ferris":"the-school","claude":"the-fire-station","priya":"the-library"},"w":"clouds"}
 15:25 | Agnes told Harold the story of how Ferris brought a door to dinner. Harold was there. | {"t":29980585.25,"at":"the-park","who":["agnes","harold"],"k":"small","mv":{"lorraine":"the-hospital","coach-reggie":"the-diner","harold":"the-park"},"w":"clouds"}
+15:25 | Agnes feels confused and won't say why. | {"t":29980585.5,"at":"the-bank","who":["agnes"],"k":"small","mv":{"mo":"the-school","agnes":"the-bank"},"w":"clouds"}
