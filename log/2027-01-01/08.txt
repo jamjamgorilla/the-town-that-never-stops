@@ -103,3 +103,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:25 | Earl paid a possum in cash. | {"t":29979865.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 03:25 | James had a nightmare about whittling. There was a judge. | {"t":29979865.5,"who":["james"],"k":"night","mv":{"earl":"the-arcade"},"w":"clear"}
 03:25 | Earl left a hot dog with no bun on the steps of The Bank with a note that says "for later." | {"t":29979865.75,"at":"the-bank","who":["earl"],"k":"night","mv":{"earl":"the-bank"},"w":"clear"}
+03:26 | The stars came out over Suds Laundromat. One of them left early. | {"t":29979866.0,"at":"suds-laundromat","k":"night","w":"clear"}
