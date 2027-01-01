@@ -169,3 +169,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:41 | A raccoon followed Beatrix all the way to The Fire Station. | {"t":29980301.75,"at":"the-fire-station","who":["beatrix"],"k":"small","mv":{"lorraine":"the-bank","delphine":"hank-s-farm"},"w":"clear"}
 10:42 | Theo is on a third plate of something at Steve's Bakery. Nobody knows what it is. | {"t":29980302.0,"at":"steve-s-bakery","who":["theo"],"k":"small","mv":{"lorraine":"the-hospital","stan":"the-school","theo":"steve-s-bakery"},"w":"clear"}
 10:42 | Beatrix stood in the wrong line at The Bank for forty minutes. | {"t":29980302.25,"at":"the-bank","who":["beatrix"],"k":"small","mv":{"small-steve":"the-fire-station","harold":"the-fire-station","beatrix":"the-bank"},"w":"clear"}
+10:42 | Theo laughed at something from last week. | {"t":29980302.5,"at":"steve-s-bakery","who":["theo"],"k":"small","mv":{"ferris":"hank-s-farm","beatrix":"the-hospital"},"w":"clear"}
