@@ -148,3 +148,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:36 | Chuck woke up, said "Steve's Bakery" very clearly, and has no memory of it. | {"t":29979876.5,"who":["chuck"],"k":"night","w":"clear"}
 03:36 | Every light near The Hospital went off for one second. Then they came back. | {"t":29979876.75,"at":"the-hospital","k":"night","w":"clear"}
 03:37 | Small Steve rehearsed a phone call to The Courthouse. It went badly even in rehearsal. | {"t":29979877.0,"who":["small-steve"],"k":"night","w":"clear"}
+03:37 | A seagull looked at the moon for a long time. | {"t":29979877.25,"at":"spruce-house","k":"night","w":"clear"}
