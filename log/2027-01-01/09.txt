@@ -166,3 +166,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:41 | Delphine and Nurse Kim had the same dream and will never find out. | {"t":29979941.0,"who":["delphine"],"k":"night","w":"clear"}
 04:41 | Small Steve sat up, said "never trust a quiet goose", and went back to sleep. | {"t":29979941.25,"who":["small-steve"],"k":"night","w":"clear"}
 04:41 | Nurse Kim can't sleep and has sorted every sock by how suspicious it looks. | {"t":29979941.5,"who":["nurse-kim"],"k":"night","w":"clear"}
+04:41 | Wendell dreamed they were electric. Woke up unstoppable. | {"t":29979941.75,"who":["wendell"],"k":"night","w":"clear"}
