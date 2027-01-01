@@ -190,3 +190,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:47 | Bucky asked The Courthouse for the wifi password and got a life story. | {"t":29980787.0,"at":"the-courthouse","who":["bucky"],"k":"small","mv":{"ferris":"the-diner","wendell":"the-diner"},"w":"clear"}
 18:47 | Bucky tripped over nothing and blamed Linda. | {"t":29980787.25,"at":"the-courthouse","who":["bucky","linda"],"k":"small","mv":{"small-steve":"lorraine-s-ice-cream","linda":"the-courthouse"},"w":"clear"}
 18:47 | Wendell asked The Diner if it does birthdays. It does not matter what The Diner is. | {"t":29980787.5,"at":"the-diner","who":["wendell"],"k":"small","mv":{"penny":"the-diner","mrs-crumb":"steve-s-bakery"},"w":"clear"}
+18:47 | Harold has a new theory: the mayor is two kids in a coat. | {"t":29980787.75,"at":"the-school","who":["harold"],"k":"small","w":"clear"}
