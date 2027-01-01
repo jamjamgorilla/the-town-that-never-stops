@@ -36,3 +36,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:08 | Earl counted the windows on The Park and got a different number than last night. | {"t":29979728.5,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"rain"}
 01:08 | A microwave finishing came from The Library. Then nothing. | {"t":29979728.75,"at":"the-library","k":"night","w":"rain"}
 01:09 | Gary turned the pillow over to the cold side. Best moment of the week. | {"t":29979729.0,"who":["gary"],"k":"night","w":"rain"}
+01:09 | Gladys dreamed about a second town. It had the same people but better parking. | {"t":29979729.25,"who":["gladys"],"k":"night","w":"rain"}
