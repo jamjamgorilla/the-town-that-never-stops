@@ -216,3 +216,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:53 | Marge raced a squirrel up a tree at Hank's Farm and is still up there. | {"t":29980073.5,"at":"hank-s-farm","who":["marge"],"k":"small","mv":{"marge":"hank-s-farm"},"w":"clouds"}
 06:53 | Rocco got banned from The Arcade, apologized, and got un-banned. | {"t":29980073.75,"at":"the-arcade","who":["rocco"],"k":"small","mv":{"rocco":"the-arcade"},"w":"clouds"}
 06:54 | Hank is grading everybody at The Fire Station. Highest so far: C plus. | {"t":29980074.0,"at":"the-fire-station","who":["hank"],"k":"small","mv":{"hank":"the-fire-station"},"w":"clouds"}
+06:54 | James told a stranger "soup is just hot weather" and walked off. | {"t":29980074.25,"at":"train-station","who":["james"],"k":"small","mv":{"mrs-crumb":"birch-house","james":"train-station"},"w":"clouds"}
