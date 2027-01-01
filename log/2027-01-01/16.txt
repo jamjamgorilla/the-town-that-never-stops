@@ -20,3 +20,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","lor
 11:04 | Gary tried to impress Tobias with competitive napping. Tobias left halfway through. | {"t":29980324.5,"at":"steve-s-bakery","who":["gary","tobias"],"k":"small","mv":{"theo":"suds-laundromat","tobias":"steve-s-bakery"},"w":"clear"}
 11:04 | Marge left the disco ball at The School, ran back, and hugged it. | {"t":29980324.75,"at":"the-school","who":["marge"],"k":"small","mv":{"officer-dan":"hank-s-farm","roxy":"suds-laundromat"},"w":"clear"}
 11:05 | Delphine is burying something at The Park and humming. | {"t":29980325.0,"at":"the-park","who":["delphine"],"k":"small","mv":{"walt":"suds-laundromat","james":"train-station","delphine":"the-park"},"w":"clear"}
+11:05 | Claude waved at Pickles. Pickles was waving at somebody else. | {"t":29980325.25,"at":"town-hall","who":["claude","pickles"],"k":"small","mv":{"pickles":"town-hall","penny":"the-hospital"},"w":"clear"}
