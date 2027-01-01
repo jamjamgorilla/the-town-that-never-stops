@@ -65,3 +65,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-di
 14:15 | Mo tried to pay at The Diner with a really good story. | {"t":29980515.75,"at":"the-diner","who":["mo"],"k":"small","mv":{"small-steve":"train-station","pickles":"the-bank"},"w":"clouds"}
 14:16 | Lou took a picture of The School. It's mostly thumb. | {"t":29980516.0,"at":"the-school","who":["lou"],"k":"small","mv":{"mo":"mo-s-garage","agnes":"lorraine-s-ice-cream","lou":"the-school"},"w":"clouds"}
 14:16 | Agnes asked Hank to hold the whistle for "one second." It's been an hour. | {"t":29980516.25,"at":"lorraine-s-ice-cream","who":["agnes","hank"],"k":"small","mv":{"claude":"the-hospital","mo":"hank-s-farm"},"w":"clouds"}
+14:16 | Gary put a sign outside Duck Pond that just says "soon." | {"t":29980516.5,"at":"duck-pond","who":["gary"],"k":"small","mv":{"lorraine":"lorraine-s-ice-cream","gary":"duck-pond"},"w":"clouds"}
