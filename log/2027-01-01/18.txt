@@ -109,3 +109,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:26 | Otis gave the inflatable dolphin to Rocco. Rocco said "oh" for a long time. | {"t":29980466.75,"at":"the-park","who":["otis","rocco"],"k":"small","fx":"heart","mv":{"pickles":"steve-s-bakery","rocco":"the-park"},"w":"clouds"}
 13:27 | Harold is telling people that the laundromat never closes because it can't. | {"t":29980467.0,"at":"the-courthouse","who":["harold"],"k":"small","mv":{"nurse-kim":"lorraine-s-ice-cream","lorraine":"steve-s-bakery"},"w":"clouds"}
 13:27 | Mo did a cartwheel at The Diner. Most of one. | {"t":29980467.25,"at":"the-diner","who":["mo"],"k":"small","mv":{"wendell":"the-diner","gladys":"steve-s-bakery"},"w":"clouds"}
+13:27 | Mrs. Crumb did a very slow lap around The Diner. | {"t":29980467.5,"at":"the-diner","who":["mrs-crumb"],"k":"small","mv":{"stan":"the-diner","mo":"steve-s-bakery","mrs-crumb":"the-diner"},"w":"clouds"}
