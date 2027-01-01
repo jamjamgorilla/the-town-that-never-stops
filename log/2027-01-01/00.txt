@@ -162,3 +162,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 19:40 | Otis offered Dizzy forty bucks for the map of a different town. Dizzy was offended. | {"t":29979400.0,"at":"town-hall","who":["dizzy","otis"],"k":"small","mv":{"marge":"birch-house","officer-dan":"pine-house","otis":"town-hall"},"w":"clear"}
 19:40 | Penny bowed after sitting down at The Observatory. | {"t":29979400.25,"at":"the-observatory","who":["penny"],"k":"small","mv":{"harold":"willow-house","james":"spruce-house"},"w":"clear"}
 19:40 | Pickles started a slow clap for Doris. It stayed slow. | {"t":29979400.5,"at":"gary-s-hot-dogs","who":["pickles","doris"],"k":"small","mv":{"otis":"the-library","james":"the-diner","pickles":"gary-s-hot-dogs","doris":"gary-s-hot-dogs"},"w":"clear"}
+19:40 | Linda has a new theory: somebody is hiding a pony. | {"t":29979400.75,"at":"gary-s-hot-dogs","who":["linda"],"k":"small","mv":{"james":"birch-house","stan":"birch-house"},"w":"clear"}
