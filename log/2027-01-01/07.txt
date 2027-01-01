@@ -89,3 +89,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:21 | James is still talking about the time Ferris brought a door to dinner. | {"t":29979801.75,"at":"mo-s-garage","who":["james"],"k":"small","mv":{"earl":"steve-s-bakery"},"w":"clear"}
 02:22 | Doris wrote down a dream. In the morning it'll just say "a bun with no hot dog." | {"t":29979802.0,"who":["doris"],"k":"night","w":"clear"}
 02:22 | Brenda whispered "soup is just hot weather" to the ceiling. The ceiling has heard it before. | {"t":29979802.25,"who":["brenda"],"k":"night","w":"clear"}
+02:22 | The awning at The Park let go of all its water at once. | {"t":29979802.5,"at":"the-park","k":"night","w":"clear"}
