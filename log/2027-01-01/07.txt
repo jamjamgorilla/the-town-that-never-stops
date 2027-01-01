@@ -235,3 +235,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:58 | The awning at The Bank let go of all its water at once. | {"t":29979838.25,"at":"the-bank","k":"night","w":"clear"}
 02:58 | Chuck is practicing falconry without the falcon in the dark. The neighbors know. | {"t":29979838.5,"who":["chuck"],"k":"night","w":"clear"}
 02:58 | Hank fell asleep with the TV on. The TV is watching Hank now. | {"t":29979838.75,"who":["hank"],"k":"night","w":"clear"}
+02:59 | Otis is sleepwalking near Train Station. Very polite about it. | {"t":29979839.0,"at":"train-station","who":["otis"],"k":"night","mv":{"otis":"train-station"},"w":"clear"}
