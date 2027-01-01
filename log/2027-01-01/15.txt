@@ -166,3 +166,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:41 | Harold has a new theory: the park bench is worth millions. | {"t":29980301.0,"at":"the-diner","who":["harold"],"k":"small","mv":{"lou":"town-hall","roxy":"the-diner","harold":"the-diner"},"w":"clear"}
 10:41 | Officer Dan asked Steve's Bakery for a menu and read it like a novel. | {"t":29980301.25,"at":"steve-s-bakery","who":["officer-dan"],"k":"small","mv":{"lou":"the-park","mrs-crumb":"suds-laundromat","officer-dan":"steve-s-bakery"},"w":"clear"}
 10:41 | Linda looked at Lorraine's Ice Cream for a while and felt hungry. | {"t":29980301.5,"at":"lorraine-s-ice-cream","who":["linda"],"k":"small","mv":{"gladys":"steve-s-bakery"},"w":"clear"}
+10:41 | A raccoon followed Beatrix all the way to The Fire Station. | {"t":29980301.75,"at":"the-fire-station","who":["beatrix"],"k":"small","mv":{"lorraine":"the-bank","delphine":"hank-s-farm"},"w":"clear"}
