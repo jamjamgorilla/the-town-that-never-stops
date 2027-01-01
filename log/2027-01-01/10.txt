@@ -87,3 +87,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:21 | Earl is carrying a ladder away from Steve's Bakery. They arrived without one. | {"t":29979981.25,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"clear"}
 05:21 | The front window of Gary's Hot Dogs fogged up from the inside. | {"t":29979981.5,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
 05:21 | Small Steve heard a splash from the kitchen and blamed the kitchen. | {"t":29979981.75,"who":["small-steve"],"k":"night","w":"clear"}
+05:22 | Walt checked if the door was locked. It was. It still is. Checking again. | {"t":29979982.0,"who":["walt"],"k":"night","w":"clear"}
