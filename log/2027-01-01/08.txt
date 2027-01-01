@@ -5,3 +5,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:00 | Earl paid a duck in cash. | {"t":29979840.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 03:01 | Earl tapped twice on the wall of Town Hall. The wall tapped back once. | {"t":29979841.0,"at":"town-hall","who":["earl"],"k":"night","mv":{"earl":"town-hall"},"w":"clear"}
 03:01 | Coach Reggie laughed out loud in their sleep. Otis would like to know why. | {"t":29979841.25,"who":["coach-reggie"],"k":"night","w":"clear"}
+03:01 | Every light near The Arcade went off for one second. Then they came back. | {"t":29979841.5,"at":"the-arcade","k":"night","w":"clear"}
