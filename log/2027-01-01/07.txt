@@ -209,3 +209,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:51 | Earl is at The Fire Station. The Fire Station is closed. | {"t":29979831.75,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"clear"}
 02:52 | A crow is asleep on the steps of Mo's Garage. | {"t":29979832.0,"at":"mo-s-garage","k":"night","w":"clear"}
 02:52 | Lou opened the curtains, saw a raccoon, and closed the curtains. | {"t":29979832.25,"who":["lou"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"clear"}
+02:52 | A bus nobody has a schedule for stopped at The Library. No one got off. | {"t":29979832.5,"at":"the-library","k":"night","mv":{"earl":"birch-house"},"w":"clear"}
