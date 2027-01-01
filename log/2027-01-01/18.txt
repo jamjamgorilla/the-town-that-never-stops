@@ -90,3 +90,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:22 | Brenda told Moira that the bank is out of pens. Moira already knew. | {"t":29980462.0,"at":"suds-laundromat","who":["brenda","moira"],"k":"small","mv":{"wendell":"the-diner","brenda":"suds-laundromat","moira":"suds-laundromat"},"w":"clear"}
 13:22 | Beatrix tipped Gary's Hot Dogs in buttons. | {"t":29980462.25,"at":"gary-s-hot-dogs","who":["beatrix"],"k":"small","mv":{"delphine":"the-diner","beatrix":"gary-s-hot-dogs"},"w":"clear"}
 13:22 | Dizzy read a whole sign at Gary's Hot Dogs out loud, slowly. | {"t":29980462.5,"at":"gary-s-hot-dogs","who":["dizzy"],"k":"small","mv":{"small-steve":"lorraine-s-ice-cream","delphine":"gary-s-hot-dogs"},"w":"clear"}
+13:22 | Harold is still talking about the time one bench was two countries. | {"t":29980462.75,"at":"the-courthouse","who":["harold"],"k":"small","mv":{"stan":"steve-s-bakery","lorraine":"lorraine-s-ice-cream"},"w":"clear"}
