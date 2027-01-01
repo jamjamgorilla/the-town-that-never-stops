@@ -43,3 +43,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 19:10 | Penny fixed a wobbly table at The Bank with a plain bagel. | {"t":29979370.25,"at":"the-bank","who":["penny"],"k":"small","mv":{"gary":"hazel-house","nurse-kim":"pine-house","penny":"the-bank"},"w":"clear"}
 19:10 | Walt gave directions to The Arcade. They were for a different town. | {"t":29979370.5,"at":"the-arcade","who":["walt"],"k":"small","mv":{"gary":"hank-s-farm","doris":"the-arcade","walt":"the-arcade"},"w":"clear"}
 19:10 | Oscar told a chicken to act natural. | {"t":29979370.75,"at":"lorraine-s-ice-cream","who":["oscar"],"k":"small","mv":{"theo":"maple-house","ferris":"pine-house"},"w":"clear"}
+19:11 | The band is called The Second Tuesdays. | {"t":29979371.0,"at":"mo-s-garage","k":"band","mv":{"penny":"lorraine-s-ice-cream","big-steve":"willow-house"},"w":"clear"}
