@@ -114,3 +114,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:28 | Gary asked Duck Pond how it was doing. It rippled. | {"t":29979568.0,"at":"duck-pond","who":["gary"],"k":"small","mv":{"gary":"duck-pond"},"w":"rain"}
 22:28 | Mo moved a chair at The Park one inch. Much better. | {"t":29979568.25,"at":"the-park","who":["mo"],"k":"small","mv":{"gary":"birch-house"},"w":"rain"}
 22:28 | Chuck pushed a door that says pull. Then again. | {"t":29979568.5,"at":"steve-s-bakery","who":["chuck"],"k":"small","mv":{"earl":"the-diner"},"w":"rain"}
+22:28 | Chuck is trying to return a cheese wheel without a receipt. | {"t":29979568.75,"at":"the-observatory","who":["chuck"],"k":"small","mv":{"stan":"spruce-house","james":"birch-house","chuck":"the-observatory"},"w":"rain"}
