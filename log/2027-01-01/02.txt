@@ -231,3 +231,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","hazel-
 21:57 | Stan keeps saying "long story short" and then telling all of it. | {"t":29979537.25,"at":"the-library","who":["stan"],"k":"small","mv":{"penny":"spruce-house","earl":"cedar-house"},"w":"clear"}
 21:57 | Rocco tipped The Diner in buttons. | {"t":29979537.5,"at":"the-diner","who":["rocco"],"k":"small","mv":{"lou":"the-diner","gary":"spruce-house"},"w":"clear"}
 21:57 | Mrs. Crumb has been walking behind Earl for ten minutes and it's too late to say anything. | {"t":29979537.75,"at":"the-library","who":["mrs-crumb","earl"],"k":"small","mv":{"marge":"elm-house","penny":"the-arcade","earl":"the-library"},"w":"clear"}
+21:58 | Lou is grading everybody at The Diner. Highest so far: C plus. | {"t":29979538.0,"at":"the-diner","who":["lou"],"k":"small","mv":{"linda":"the-library","walt":"willow-house"},"w":"clear"}
