@@ -164,3 +164,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:40 | A splash came from Lorraine's Ice Cream. Then nothing. | {"t":29979940.5,"at":"lorraine-s-ice-cream","k":"night","w":"clear"}
 04:40 | The stars came out over The Diner. One of them left early. | {"t":29979940.75,"at":"the-diner","k":"night","w":"clear"}
 04:41 | Delphine and Nurse Kim had the same dream and will never find out. | {"t":29979941.0,"who":["delphine"],"k":"night","w":"clear"}
+04:41 | Small Steve sat up, said "never trust a quiet goose", and went back to sleep. | {"t":29979941.25,"who":["small-steve"],"k":"night","w":"clear"}
