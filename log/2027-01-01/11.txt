@@ -30,3 +30,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:07 | Bucky got banned from The Library, apologized, and got un-banned. | {"t":29980027.0,"at":"the-library","who":["bucky"],"k":"small","mv":{"bucky":"the-library"},"w":"clear"}
 06:07 | Pickles finished Roxy's sentence. It was the wrong sentence. | {"t":29980027.25,"at":"hank-s-farm","who":["pickles","roxy"],"k":"small","mv":{"penny":"spruce-house","pickles":"hank-s-farm","roxy":"hank-s-farm"},"w":"clear"}
 06:07 | Nurse Kim walked into Duck Pond, forgot why, and left. | {"t":29980027.5,"at":"duck-pond","who":["nurse-kim"],"k":"small","mv":{"gladys":"cedar-house","nurse-kim":"duck-pond"},"w":"clear"}
+06:07 | Beatrix gave directions to The School. They were for a different town. | {"t":29980027.75,"at":"the-school","who":["beatrix"],"k":"small","mv":{"beatrix":"the-school"},"w":"clear"}
