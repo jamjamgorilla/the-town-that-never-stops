@@ -124,3 +124,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:30 | Nurse Kim named a frog Moss. The frog did not agree to this. | {"t":29980290.5,"at":"lorraine-s-ice-cream","who":["nurse-kim"],"k":"small","mv":{"delphine":"hank-s-farm","lorraine":"the-bank"},"w":"clear"}
 10:30 | Claude opened an umbrella indoors at The Fire Station. Everybody left. | {"t":29980290.75,"at":"the-fire-station","who":["claude"],"k":"small","mv":{"james":"the-bank","roxy":"gary-s-hot-dogs","claude":"the-fire-station"},"w":"clear"}
 10:31 | Hank is whispering to a parking meter. | {"t":29980291.0,"at":"the-school","who":["hank"],"k":"small","mv":{"penny":"gary-s-hot-dogs","mrs-crumb":"the-bank"},"w":"clear"}
+10:31 | Roxy spent an hour at Mo's Garage and bought one screw. | {"t":29980291.25,"at":"mo-s-garage","who":["roxy"],"k":"small","mv":{"beatrix":"hank-s-farm","penny":"town-hall","roxy":"mo-s-garage"},"w":"clear"}
