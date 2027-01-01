@@ -9,3 +9,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 15:01 | Harold found a dollar outside The Diner and bragged about it. | {"t":29980561.75,"at":"the-diner","who":["harold"],"k":"small","mv":{"stan":"mo-s-garage"},"w":"clouds"}
 15:02 | Otis is walking backwards so the day lasts longer. | {"t":29980562.0,"at":"the-bank","who":["otis"],"k":"small","mv":{"james":"duck-pond"},"w":"clouds"}
 15:02 | Pickles dropped their keys, picked them up, and dropped them again. | {"t":29980562.25,"at":"mo-s-garage","who":["pickles"],"k":"small","mv":{"lou":"duck-pond","nurse-kim":"town-hall"},"w":"clouds"}
+15:02 | Delphine stared into Gary's Hot Dogs's window, then realized people were inside. | {"t":29980562.5,"at":"gary-s-hot-dogs","who":["delphine"],"k":"small","mv":{"wendell":"hank-s-farm","mrs-crumb":"the-diner"},"w":"clouds"}
