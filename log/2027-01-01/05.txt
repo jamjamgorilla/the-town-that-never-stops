@@ -200,3 +200,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:49 | James dreamed that forty identical dogs gave them a parade. | {"t":29979709.5,"who":["james"],"k":"night","w":"rain"}
 00:49 | Lou wrote down a dream. In the morning it'll just say "ice cream in the rain." | {"t":29979709.75,"who":["lou"],"k":"night","w":"rain"}
 00:50 | Earl shook hands with a pigeon. It looked official. | {"t":29979710.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
+00:50 | A car drove up to Duck Pond slowly, changed its mind, and drove back. | {"t":29979710.25,"at":"duck-pond","k":"night","w":"rain"}
