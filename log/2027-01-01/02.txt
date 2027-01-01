@@ -198,3 +198,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","hazel-
 21:49 | Tobias did one push-up and told everybody at The School. | {"t":29979529.0,"at":"the-school","who":["tobias"],"k":"small","mv":{"big-steve":"lorraine-s-ice-cream","tobias":"the-school"},"w":"clear"}
 21:49 | Claude left the pogo stick at The Arcade, ran back, and hugged it. | {"t":29979529.25,"at":"the-arcade","who":["claude"],"k":"small","mv":{"claude":"the-arcade","agnes":"gary-s-hot-dogs"},"w":"clear"}
 21:49 | Roxy described Tobias as "talks constantly." Tobias is thinking about it. | {"t":29979529.5,"at":"the-school","who":["tobias","roxy"],"k":"small","mv":{"earl":"lorraine-s-ice-cream","brenda":"lorraine-s-ice-cream","roxy":"the-school"},"w":"clear"}
+21:49 | Linda showed Oscar a fog machine. Oscar was not ready. | {"t":29979529.75,"at":"hank-s-farm","who":["linda","oscar"],"k":"small","mv":{"brenda":"the-library","fern":"hank-s-farm","oscar":"hank-s-farm"},"w":"clear"}
