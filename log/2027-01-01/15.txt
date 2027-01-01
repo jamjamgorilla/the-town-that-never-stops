@@ -72,3 +72,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:17 | Big Steve said "watch this" at The Bank. Nobody was watching. | {"t":29980277.5,"at":"the-bank","who":["big-steve"],"k":"small","mv":{"beatrix":"the-diner","walt":"the-hospital","big-steve":"the-bank"},"w":"clear"}
 10:17 | Theo got recognized as "the one who paints things" and signed a napkin. | {"t":29980277.75,"at":"hank-s-farm","who":["theo"],"k":"small","mv":{"officer-dan":"duck-pond","nurse-kim":"lorraine-s-ice-cream"},"w":"clear"}
 10:18 | Mo got into a staring contest with a turtle. The turtle won. | {"t":29980278.0,"at":"mo-s-garage","who":["mo"],"k":"small","mv":{"wendell":"the-park","james":"the-diner"},"w":"clear"}
+10:18 | Hank and Big Steve split a bun with no hot dog and it got awkward. | {"t":29980278.25,"at":"the-hospital","who":["hank","big-steve"],"k":"small","mv":{"roxy":"the-courthouse","otis":"the-hospital","big-steve":"the-hospital"},"w":"clear"}
