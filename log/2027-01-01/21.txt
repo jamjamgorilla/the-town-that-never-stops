@@ -66,3 +66,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:16 | Mo beat Moira at rock paper scissors, nine to nothing. | {"t":29980636.0,"at":"the-bank","who":["mo","moira"],"k":"small","mv":{"james":"town-hall","stan":"the-bank","mo":"the-bank","moira":"the-bank"},"w":"clear"}
 16:16 | Roxy sneezed so loud that Steve's Bakery went quiet. | {"t":29980636.25,"at":"steve-s-bakery","who":["roxy"],"k":"small","mv":{"delphine":"mo-s-garage","coach-reggie":"the-courthouse","roxy":"steve-s-bakery"},"w":"clear"}
 16:16 | Theo flew a kite at The Park. The kite had other plans. | {"t":29980636.5,"at":"the-park","who":["theo"],"k":"small","mv":{"coach-reggie":"the-bank","gladys":"the-bank","theo":"the-park"},"w":"clear"}
+16:16 | Big Steve got lost inside The Library. It is one room. | {"t":29980636.75,"at":"the-library","who":["big-steve"],"k":"small","mv":{"coach-reggie":"duck-pond","claude":"train-station","big-steve":"the-library"},"w":"clear"}
