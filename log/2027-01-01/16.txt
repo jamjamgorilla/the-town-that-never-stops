@@ -180,3 +180,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","lor
 11:44 | Brenda set a record at The Arcade. Nobody was keeping records. | {"t":29980364.5,"at":"the-arcade","who":["brenda"],"k":"small","mv":{"harold":"mo-s-garage","stan":"lorraine-s-ice-cream","brenda":"the-arcade"},"w":"clear"}
 11:44 | Nurse Kim yelled "I'm fine" from very far away. | {"t":29980364.75,"at":"train-station","who":["nurse-kim"],"k":"small","mv":{"small-steve":"hank-s-farm","lou":"lorraine-s-ice-cream"},"w":"clear"}
 11:45 | Brenda got recognized as "the one who runs the soup club" and signed a napkin. | {"t":29980365.0,"at":"the-arcade","who":["brenda"],"k":"small","mv":{"walt":"town-hall","mrs-crumb":"hank-s-farm"},"w":"clear"}
+11:45 | Gladys is whispering to a parking meter. | {"t":29980365.25,"at":"duck-pond","who":["gladys"],"k":"small","mv":{"ferris":"steve-s-bakery","pickles":"hank-s-farm"},"w":"clear"}
