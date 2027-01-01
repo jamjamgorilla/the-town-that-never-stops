@@ -81,3 +81,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:19 | Penny and Theo argued about whether seven pancakes counts as a meal. | {"t":29980039.75,"at":"hank-s-farm","who":["penny","theo"],"k":"small","mv":{"theo":"hank-s-farm"},"w":"clear"}
 06:20 | Harold waved at a mannequin at The Arcade and waited for an answer. | {"t":29980040.0,"at":"the-arcade","who":["harold"],"k":"small","mv":{"theo":"elm-house","harold":"the-arcade"},"w":"clear"}
 06:20 | Delphine stared into The Observatory's window, then realized people were inside. | {"t":29980040.25,"at":"the-observatory","who":["delphine"],"k":"small","mv":{"delphine":"the-observatory"},"w":"clear"}
+06:20 | Mrs. Crumb is allergic to The Courthouse now, apparently. | {"t":29980040.5,"at":"the-courthouse","who":["mrs-crumb"],"k":"small","mv":{"mrs-crumb":"the-courthouse"},"w":"clear"}
