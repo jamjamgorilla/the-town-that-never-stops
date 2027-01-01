@@ -133,3 +133,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-di
 14:32 | Wendell thanked Lou for something somebody else did. Lou took it. | {"t":29980532.75,"at":"the-fire-station","who":["wendell","lou"],"k":"small","mv":{"nurse-kim":"train-station","lou":"the-fire-station"},"w":"clouds"}
 14:33 | Claude lost the pogo stick somewhere near The Hospital. | {"t":29980533.0,"at":"the-hospital","who":["claude"],"k":"small","mv":{"roxy":"the-fire-station","agnes":"the-park"},"w":"clouds"}
 14:33 | Dizzy named a goose Princess. The goose did not agree to this. | {"t":29980533.25,"at":"the-observatory","who":["dizzy"],"k":"small","mv":{"lorraine":"train-station","beatrix":"the-school","dizzy":"the-observatory"},"w":"clouds"}
+14:33 | Rocco asked Gary's Hot Dogs for the wifi password and got a life story. | {"t":29980533.5,"at":"gary-s-hot-dogs","who":["rocco"],"k":"small","mv":{"ferris":"hank-s-farm","james":"gary-s-hot-dogs"},"w":"clouds"}
