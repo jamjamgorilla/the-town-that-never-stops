@@ -5,16 +5,16 @@ A little town that runs by itself, even when nobody's looking. **Every single th
 **[Watch the town](https://jamjamgorilla.github.io/the-town-that-never-stops/)**, or just scroll through the [commits](https://github.com/jamjamgorilla/the-town-that-never-stops/commits/main). They read like a diary.
 
 <!-- now -->
-**9,400** things have happened so far. **42** people, **28** places. Mayor: **James**.
+**10,220** things have happened so far. **42** people, **28** places. Mayor: **James**.
 
 ### Latest big news
 
-- **Dec 31, 07:29 AM** The town has run out of lemons. Both stands are now selling a hot dog with no bun.
-- **Dec 31, 11:59 AM** Dizzy used the thirty bucks to buy a louder trumpet.
-- **Dec 31, 02:22 PM** Mayor James won again, with 112 percent of the vote.
-- **Dec 31, 03:02 PM** The Diner is open again. It smells like smoke and confidence.
 - **Dec 31, 05:51 PM** Small Steve, Ferris and Walt are eating cereal at The Hospital and it's the best night in weeks.
 - **Dec 31, 06:00 PM** It's New Year's Eve. Officer Dan is already wearing the hat.
+- **Dec 31, 08:00 PM** Coach Reggie wrote ten resolutions and lost the list by the time they stood up.
+- **Dec 31, 08:26 PM** The vending machine at The Bank got employee of the month.
+- **Dec 31, 09:30 PM** Everybody is walking to Town Hall for the countdown. Otis brought the wrong kind of chips.
+- **Dec 31, 10:51 PM** Dizzy did a magic trick and Harold is gone.
 <!-- now -->
 
 ## How it works
