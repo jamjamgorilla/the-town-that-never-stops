@@ -28,3 +28,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:06 | Priya set nine alarms and turned off all of them in advance. | {"t":29979666.5,"who":["priya"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"rain"}
 00:06 | The phone at Duck Pond rang eleven times. On the twelfth, it stopped itself. | {"t":29979666.75,"at":"duck-pond","k":"night","w":"rain"}
 00:07 | A shopping cart rolled past The School on its own. | {"t":29979667.0,"at":"the-school","k":"night","w":"rain"}
+00:07 | Somebody mopped the sidewalk in front of Hank's Farm and didn't leave a name. | {"t":29979667.25,"at":"hank-s-farm","k":"night","w":"rain"}
