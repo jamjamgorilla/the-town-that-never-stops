@@ -181,3 +181,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:44 | Rocco applauded a goat for crossing the road. | {"t":29980064.75,"at":"the-park","who":["rocco"],"k":"small","mv":{"rocco":"the-park"},"w":"clouds"}
 06:45 | Priya fixed a wobbly table at Lorraine's Ice Cream with toast. | {"t":29980065.0,"at":"lorraine-s-ice-cream","who":["priya"],"k":"small","w":"clouds"}
 06:45 | James found a garden gnome in a bush near Duck Pond and kept it. | {"t":29980065.25,"at":"duck-pond","who":["james"],"k":"small","mv":{"james":"duck-pond"},"w":"clouds"}
+06:45 | Brenda wrote a strong letter to a chicken. | {"t":29980065.5,"at":"train-station","who":["brenda"],"k":"small","mv":{"mrs-crumb":"birch-house","brenda":"train-station"},"w":"clouds"}
