@@ -17,3 +17,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:03 | Tobias took a picture of The Observatory. It's mostly thumb. | {"t":29979543.75,"at":"the-observatory","who":["tobias"],"k":"small","mv":{"penny":"spruce-house","tobias":"the-observatory"},"w":"clear"}
 22:04 | Small Steve started learning parkour. It is not going well. | {"t":29979544.0,"at":"gary-s-hot-dogs","who":["small-steve"],"k":"small","w":"clear"}
 22:04 | Gladys asked The Arcade if it does birthdays. It does not matter what The Arcade is. | {"t":29979544.25,"at":"the-arcade","who":["gladys"],"k":"small","w":"clear"}
+22:04 | Theo asked Doris to describe Lorraine's Ice Cream in one word. Doris used nine. | {"t":29979544.5,"at":"lorraine-s-ice-cream","who":["theo","doris"],"k":"small","mv":{"small-steve":"maple-house","gary":"birch-house","theo":"lorraine-s-ice-cream","doris":"lorraine-s-ice-cream"},"w":"clear"}
