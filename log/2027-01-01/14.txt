@@ -207,3 +207,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:51 | Mrs. Crumb named a goose Toast. The goose did not agree to this. | {"t":29980251.25,"at":"lorraine-s-ice-cream","who":["mrs-crumb"],"k":"small","mv":{"mrs-crumb":"lorraine-s-ice-cream","stan":"the-park"},"w":"clear"}
 09:51 | Dizzy is burying something at The Park and humming. | {"t":29980251.5,"at":"the-park","who":["dizzy"],"k":"small","mv":{"beatrix":"duck-pond","officer-dan":"the-park","dizzy":"the-park"},"w":"clear"}
 09:51 | Theo said "you too" when nobody had said anything. | {"t":29980251.75,"at":"the-hospital","who":["theo"],"k":"small","mv":{"lou":"the-fire-station","officer-dan":"the-fire-station","theo":"the-hospital"},"w":"clear"}
+09:52 | James keeps saying "long story short" and then telling all of it. | {"t":29980252.0,"at":"lorraine-s-ice-cream","who":["james"],"k":"small","mv":{"james":"lorraine-s-ice-cream","gladys":"steve-s-bakery"},"w":"clear"}
