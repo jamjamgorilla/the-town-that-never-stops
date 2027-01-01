@@ -213,3 +213,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 15:52 | Stan is telling people that Earl is actually three people. | {"t":29980612.75,"at":"lorraine-s-ice-cream","who":["stan"],"k":"small","mv":{"lorraine":"the-bank"},"w":"clear"}
 15:53 | Walt dropped their keys, picked them up, and dropped them again. | {"t":29980613.0,"at":"mo-s-garage","who":["walt"],"k":"small","mv":{"pickles":"steve-s-bakery","agnes":"town-hall"},"w":"clear"}
 15:53 | Rocco applauded a goose for crossing the road. | {"t":29980613.25,"at":"the-arcade","who":["rocco"],"k":"small","mv":{"mo":"mo-s-garage","wendell":"the-diner","rocco":"the-arcade"},"w":"clear"}
+15:53 | Mo got recognized as "the one who fixes cars" and signed a napkin. | {"t":29980613.5,"at":"mo-s-garage","who":["mo"],"k":"small","mv":{"pickles":"lorraine-s-ice-cream","roxy":"gary-s-hot-dogs"},"w":"clear"}
