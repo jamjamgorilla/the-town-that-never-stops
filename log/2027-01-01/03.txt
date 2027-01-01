@@ -24,3 +24,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:05 | Coach Reggie asked Doris for help. Doris said "it looked lonely." | {"t":29979545.5,"at":"lorraine-s-ice-cream","who":["doris","coach-reggie"],"k":"small","mv":{"coach-reggie":"lorraine-s-ice-cream"},"w":"clear"}
 22:05 | Juniper wrote a strong letter to a goose. | {"t":29979545.75,"at":"the-park","who":["juniper"],"k":"small","mv":{"earl":"the-library","juniper":"the-park"},"w":"clear"}
 22:06 | Fern got lost inside The Arcade. It is one room. | {"t":29979546.0,"at":"the-arcade","who":["fern"],"k":"small","mv":{"earl":"walnut-house","lou":"willow-house","fern":"the-arcade"},"w":"clear"}
+22:06 | Lou tried to pay at The Diner with a really good story. | {"t":29979546.25,"at":"the-diner","who":["lou"],"k":"small","mv":{"lou":"the-diner"},"w":"clear"}
