@@ -131,3 +131,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:32 | James tipped The Diner in buttons. | {"t":29980232.25,"at":"the-diner","who":["james"],"k":"small","mv":{"wendell":"the-school","ferris":"town-hall","james":"the-diner"},"w":"clouds"}
 09:32 | Oscar offered Mrs. Crumb forty bucks for the pool noodle. Mrs. Crumb was offended. | {"t":29980232.5,"at":"the-park","who":["mrs-crumb","oscar"],"k":"small","mv":{"ferris":"the-courthouse","linda":"the-diner","mrs-crumb":"the-park","oscar":"the-park"},"w":"clouds"}
 09:32 | Chuck left the cowboy hat at Hank's Farm, ran back, and hugged it. | {"t":29980232.75,"at":"hank-s-farm","who":["chuck"],"k":"small","mv":{"ferris":"the-park","pickles":"suds-laundromat"},"w":"clouds"}
+09:33 | Ferris applauded a squirrel for crossing the road. | {"t":29980233.0,"at":"the-park","who":["ferris"],"k":"small","mv":{"penny":"duck-pond","lorraine":"suds-laundromat"},"w":"clouds"}
