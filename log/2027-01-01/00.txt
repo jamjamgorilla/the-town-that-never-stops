@@ -134,3 +134,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 19:33 | Small Steve practiced their signature on a napkin and then autographed The Diner. | {"t":29979393.0,"at":"the-diner","who":["small-steve"],"k":"small","mv":{"small-steve":"the-diner","agnes":"spruce-house"},"w":"clear"}
 19:33 | Bucky held the door at Hank's Farm for eleven people and is now stuck there. | {"t":29979393.25,"at":"hank-s-farm","who":["bucky"],"k":"small","mv":{"big-steve":"hazel-house"},"w":"clear"}
 19:33 | Lou got lost in The Arcade, which has one room. | {"t":29979393.5,"at":"the-arcade","who":["lou"],"k":"small","mv":{"pickles":"the-arcade","stan":"gary-s-hot-dogs","lou":"the-arcade"},"w":"clear"}
+19:33 | Stan asked a seagull for advice and seems happy with it. | {"t":29979393.75,"at":"gary-s-hot-dogs","who":["stan"],"k":"small","mv":{"gary":"the-park"},"w":"clear"}
