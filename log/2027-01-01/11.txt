@@ -36,3 +36,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:08 | Fern wrote a strong letter to a turtle. | {"t":29980028.5,"at":"the-arcade","who":["fern"],"k":"small","mv":{"lou":"willow-house","fern":"the-arcade"},"w":"clear"}
 06:08 | Juniper and Wendell started a club. The only rule is "the moon owes me money." | {"t":29980028.75,"at":"the-park","who":["juniper","wendell"],"k":"small","fx":"heart","mv":{"nurse-kim":"maple-house","wendell":"the-park"},"w":"clear"}
 06:09 | Penny sat on a bench and told the bench everything. | {"t":29980029.0,"at":"the-school","who":["penny"],"k":"small","mv":{"earl":"pine-house","wendell":"maple-house","penny":"the-school"},"w":"clear"}
+06:09 | Mo tried to pay at Suds Laundromat with a really good story. | {"t":29980029.25,"at":"suds-laundromat","who":["mo"],"k":"small","mv":{"roxy":"hazel-house","penny":"spruce-house","mo":"suds-laundromat"},"w":"clear"}
