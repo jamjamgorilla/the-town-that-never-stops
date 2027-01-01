@@ -118,3 +118,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:29 | Doris dreamed that Chuck was a stray dog. Nothing else was different. | {"t":29979809.0,"who":["doris"],"k":"night","w":"clear"}
 02:29 | Delphine feels confused and won't say why. | {"t":29979809.25,"at":"suds-laundromat","who":["delphine"],"k":"small","mv":{"delphine":"suds-laundromat"},"w":"clear"}
 02:29 | Earl is practicing competitive napping in the dark. The neighbors know. | {"t":29979809.5,"who":["earl"],"k":"night","w":"clear"}
+02:29 | Big Steve is sleepwalking near The Arcade. Very polite about it. | {"t":29979809.75,"at":"the-arcade","who":["big-steve"],"k":"night","mv":{"big-steve":"the-arcade"},"w":"clear"}
