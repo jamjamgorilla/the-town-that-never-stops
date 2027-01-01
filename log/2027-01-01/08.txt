@@ -108,3 +108,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:26 | Brenda ate seven pancakes in the dark at 100 percent speed. | {"t":29979866.5,"who":["brenda"],"k":"night","w":"clear"}
 03:26 | Somebody is playing parkour music far away. Nobody knows what that means. | {"t":29979866.75,"at":"hazel-house","k":"night","mv":{"earl":"spruce-house"},"w":"clear"}
 03:27 | Somebody left the door at Train Station open. The chicken is inside. | {"t":29979867.0,"at":"train-station","k":"night","w":"clear"}
+03:27 | Gary opened the curtains, saw a goose, and closed the curtains. | {"t":29979867.25,"who":["gary"],"k":"night","w":"clear"}
