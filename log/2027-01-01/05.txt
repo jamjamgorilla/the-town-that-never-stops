@@ -8,3 +8,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:01 | Rocco got lost inside The Library. It is one room. | {"t":29979661.5,"at":"the-library","who":["rocco"],"k":"small","mv":{"rocco":"the-library"},"w":"rain"}
 00:01 | A turtle walked down the middle of the road like it owns The Park. | {"t":29979661.75,"at":"the-park","k":"night","w":"rain"}
 00:02 | The wind moved a chair outside Suds Laundromat. It looks better there. | {"t":29979662.0,"at":"suds-laundromat","k":"night","w":"rain"}
+00:02 | Tobias whispered "all ladders go down too" to the ceiling. The ceiling has heard it before. | {"t":29979662.25,"who":["tobias"],"k":"night","w":"rain"}
