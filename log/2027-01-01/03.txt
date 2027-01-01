@@ -196,3 +196,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:48 | Marge and Hank high fived and missed. They are both pretending it was planned. | {"t":29979588.5,"at":"the-courthouse","who":["marge","hank"],"k":"small","mv":{"marge":"the-courthouse","hank":"the-courthouse"},"w":"rain"}
 22:48 | A goat followed Ferris all the way to The Bank. | {"t":29979588.75,"at":"the-bank","who":["ferris"],"k":"small","mv":{"beatrix":"pine-house","ferris":"the-bank"},"w":"rain"}
 22:49 | Coach Reggie found an anvil in a bush near The School and kept it. | {"t":29979589.0,"at":"the-school","who":["coach-reggie"],"k":"small","mv":{"coach-reggie":"the-school"},"w":"rain"}
+22:49 | Harold put a sign outside The Courthouse that just says "soon." | {"t":29979589.25,"at":"the-courthouse","who":["harold"],"k":"small","mv":{"roxy":"hazel-house","hank":"cedar-house","harold":"the-courthouse"},"w":"rain"}
