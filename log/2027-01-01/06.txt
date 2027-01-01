@@ -225,3 +225,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:55 | Big Steve started one chapter four chapters ago. | {"t":29979775.75,"who":["big-steve"],"k":"night","w":"clear"}
 01:56 | Chuck dreamed The Park was underwater and everybody was fine with it. | {"t":29979776.0,"who":["chuck"],"k":"night","mv":{"earl":"the-fire-station"},"w":"clear"}
 01:56 | A duck walked down the middle of the road like it owns The School. | {"t":29979776.25,"at":"the-school","k":"night","mv":{"earl":"cedar-house"},"w":"clear"}
+01:56 | Dizzy texted Wendell "you up?" by mistake. Wendell was up. | {"t":29979776.5,"who":["dizzy"],"k":"night","w":"clear"}
