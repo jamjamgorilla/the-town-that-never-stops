@@ -90,3 +90,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:22 | Otis read a whole sign at Mo's Garage out loud, slowly. | {"t":29980282.0,"at":"mo-s-garage","who":["otis"],"k":"small","mv":{"theo":"gary-s-hot-dogs","mo":"hank-s-farm"},"w":"clear"}
 10:22 | Nurse Kim skipped a rock at Duck Pond. It skipped back. | {"t":29980282.25,"at":"duck-pond","who":["nurse-kim"],"k":"small","mv":{"mrs-crumb":"suds-laundromat","theo":"mo-s-garage","nurse-kim":"duck-pond"},"w":"clear"}
 10:22 | Oscar whistled the same four notes for half an hour. | {"t":29980282.5,"at":"suds-laundromat","who":["oscar"],"k":"small","mv":{"walt":"hank-s-farm","roxy":"the-bank","oscar":"suds-laundromat"},"w":"clear"}
+10:22 | Walt ordered chili at Lorraine's Ice Cream and sent it back for being "too loud." | {"t":29980282.75,"at":"lorraine-s-ice-cream","who":["walt"],"k":"small","mv":{"otis":"steve-s-bakery","walt":"lorraine-s-ice-cream"},"w":"clear"}
