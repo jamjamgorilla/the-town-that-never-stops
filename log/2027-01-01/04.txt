@@ -198,3 +198,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:49 | Tobias dreamed about a second town. It had the same people but better parking. | {"t":29979649.0,"who":["tobias"],"k":"night","w":"rain"}
 23:49 | Gary dreamed The Arcade was underwater and everybody was fine with it. | {"t":29979649.25,"who":["gary"],"k":"night","mv":{"james":"birch-house"},"w":"rain"}
 23:49 | Otis is practicing bonsai in the dark. The neighbors know. | {"t":29979649.5,"who":["otis"],"k":"night","w":"rain"}
+23:49 | A seagull is asleep on the steps of Duck Pond. | {"t":29979649.75,"at":"duck-pond","k":"night","w":"rain"}
