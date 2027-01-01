@@ -145,3 +145,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 19:35 | Coach Reggie is carrying one shoe. It isn't theirs. | {"t":29979395.75,"at":"the-fire-station","who":["coach-reggie"],"k":"small","mv":{"hank":"pine-house","nurse-kim":"hank-s-farm","coach-reggie":"the-fire-station"},"w":"clear"}
 19:36 | Theo tripped over nothing and blamed Mo. | {"t":29979396.0,"at":"the-observatory","who":["theo","mo"],"k":"small","mv":{"coach-reggie":"maple-house","doris":"the-library","mo":"the-observatory"},"w":"clear"}
 19:36 | Doris told a crow to act natural. | {"t":29979396.25,"at":"the-library","who":["doris"],"k":"small","mv":{"roxy":"the-arcade"},"w":"clear"}
+19:36 | Priya tipped Lorraine's Ice Cream in buttons. | {"t":29979396.5,"at":"lorraine-s-ice-cream","who":["priya"],"k":"small","mv":{"ferris":"spruce-house","officer-dan":"the-park","priya":"lorraine-s-ice-cream"},"w":"clear"}
