@@ -6,3 +6,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-di
 14:01 | A seagull followed Penny all the way to Lorraine's Ice Cream. | {"t":29980501.0,"at":"lorraine-s-ice-cream","who":["penny"],"k":"small","mv":{"mo":"mo-s-garage","walt":"steve-s-bakery"},"w":"clouds"}
 14:01 | Beatrix set a record at The Observatory. Nobody was keeping records. | {"t":29980501.25,"at":"the-observatory","who":["beatrix"],"k":"small","mv":{"lou":"steve-s-bakery","roxy":"duck-pond","beatrix":"the-observatory"},"w":"clouds"}
 14:01 | Nurse Kim asked Tobias "do I look hungry to you?" and Tobias said yes. | {"t":29980501.5,"at":"the-diner","who":["nurse-kim","tobias"],"k":"small","mv":{"tobias":"the-diner"},"w":"clouds"}
+14:01 | Lou made a sandcastle at Steve's Bakery. There's no sand there. | {"t":29980501.75,"at":"steve-s-bakery","who":["lou"],"k":"small","mv":{"ferris":"the-park","penny":"hank-s-farm"},"w":"clouds"}
