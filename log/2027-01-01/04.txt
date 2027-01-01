@@ -177,3 +177,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:43 | Two ducks had a meeting outside The Observatory. | {"t":29979643.75,"at":"the-observatory","k":"night","w":"rain"}
 23:44 | Lou bought something online called "juggling for beginners." It's arriving in six weeks. | {"t":29979644.0,"who":["lou"],"k":"night","w":"rain"}
 23:44 | Earl walked past The Bank, nodded at nothing, and kept going. | {"t":29979644.25,"at":"the-bank","who":["earl"],"k":"night","mv":{"earl":"the-bank"},"w":"rain"}
+23:44 | Quiet. Even the frogs are asleep. | {"t":29979644.5,"at":"spruce-house","k":"night","w":"rain"}
