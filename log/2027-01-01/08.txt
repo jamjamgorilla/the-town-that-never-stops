@@ -127,3 +127,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:31 | Rocco got up for water and stepped on something. The town heard about it. | {"t":29979871.25,"who":["rocco"],"k":"night","w":"clear"}
 03:31 | Quiet. Even the goats are asleep. | {"t":29979871.5,"at":"maple-house","k":"night","w":"clear"}
 03:31 | The light at Mo's Garage flickered twice. Nobody was there to see it. | {"t":29979871.75,"at":"mo-s-garage","k":"night","mv":{"linda":"cedar-house"},"w":"clear"}
+03:32 | Somebody mopped the sidewalk in front of The Park and didn't leave a name. | {"t":29979872.0,"at":"the-park","k":"night","w":"clear"}
