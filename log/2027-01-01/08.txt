@@ -34,3 +34,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:08 | Dizzy caught Moira talking to a possum about them. | {"t":29979848.0,"at":"lorraine-s-ice-cream","who":["moira","dizzy"],"k":"small","mv":{"dizzy":"lorraine-s-ice-cream"},"w":"clear"}
 03:08 | Bucky is asleep with one eye open. The other one is the problem. | {"t":29979848.25,"who":["bucky"],"k":"night","w":"clear"}
 03:08 | Earl returned a library book through the mail slot at Hank's Farm. It isn't the library. | {"t":29979848.5,"at":"hank-s-farm","who":["earl"],"k":"night","mv":{"earl":"hank-s-farm"},"w":"clear"}
+03:08 | Marge got a splinter from a handshake. | {"t":29979848.75,"at":"the-park","who":["marge"],"k":"small","mv":{"earl":"pine-house","marge":"the-park"},"w":"clear"}
