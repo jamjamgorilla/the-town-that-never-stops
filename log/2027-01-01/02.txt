@@ -115,3 +115,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","hazel-
 21:28 | Juniper raced a squirrel up a tree at Hank's Farm and is still up there. | {"t":29979508.25,"at":"hank-s-farm","who":["juniper"],"k":"small","mv":{"claude":"birch-house","juniper":"hank-s-farm"},"w":"clear"}
 21:28 | Stan tried to pay at The Park with a really good story. | {"t":29979508.5,"at":"the-park","who":["stan"],"k":"small","mv":{"beatrix":"the-park","officer-dan":"lorraine-s-ice-cream"},"w":"clear"}
 21:28 | Harold feels proud and won't say why. | {"t":29979508.75,"at":"gary-s-hot-dogs","who":["harold"],"k":"small","mv":{"gary":"the-park","coach-reggie":"hazel-house"},"w":"clear"}
+21:29 | Priya got banned from The Arcade, apologized, and got un-banned. | {"t":29979509.0,"at":"the-arcade","who":["priya"],"k":"small","mv":{"penny":"cedar-house","mrs-crumb":"the-library","priya":"the-arcade"},"w":"clear"}
