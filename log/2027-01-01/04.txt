@@ -123,3 +123,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:30 | Officer Dan remembered Dizzy's birthday. It was in the spring. | {"t":29979630.25,"who":["officer-dan"],"k":"night","w":"rain"}
 23:30 | A stray dog walked down the middle of the road like it owns The Hospital. | {"t":29979630.5,"at":"the-hospital","k":"night","w":"rain"}
 23:30 | The stars came out over Suds Laundromat. One of them left early. | {"t":29979630.75,"at":"suds-laundromat","k":"night","mv":{"earl":"steve-s-bakery"},"w":"rain"}
+23:31 | A door that isn't there closing came from The Courthouse. Then nothing. | {"t":29979631.0,"at":"the-courthouse","k":"night","mv":{"earl":"train-station"},"w":"rain"}
