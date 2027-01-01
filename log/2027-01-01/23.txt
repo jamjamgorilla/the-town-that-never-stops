@@ -185,3 +185,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:45 | Moira fixed a wobbly table at Lorraine's Ice Cream with leftover cake. | {"t":29980785.75,"at":"lorraine-s-ice-cream","who":["moira"],"k":"small","mv":{"officer-dan":"the-diner","stan":"the-diner"},"w":"clear"}
 18:46 | Linda gave a long speech about being somebody who runs the bank. | {"t":29980786.0,"at":"the-school","who":["linda"],"k":"small","mv":{"delphine":"steve-s-bakery","small-steve":"gary-s-hot-dogs"},"w":"clear"}
 18:46 | Lou sold Linda a map of Hank's Farm. It's a drawing of a door. | {"t":29980786.25,"at":"hank-s-farm","who":["lou","linda"],"k":"small","mv":{"lou":"hank-s-farm","linda":"hank-s-farm"},"w":"clear"}
+18:46 | Moira offered Dizzy forty bucks for the waffle iron. Dizzy was offended. | {"t":29980786.5,"at":"the-diner","who":["dizzy","moira"],"k":"small","mv":{"lorraine":"the-diner","gladys":"lorraine-s-ice-cream","moira":"the-diner"},"w":"clear"}
