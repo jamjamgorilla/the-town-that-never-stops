@@ -142,3 +142,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:35 | Big Steve lost a race against a paper bag. | {"t":29980055.0,"at":"train-station","who":["big-steve"],"k":"small","w":"clouds"}
 06:35 | Big Steve sent soup to Agnes's table at Gary's Hot Dogs. With a note. The note says "eat it." | {"t":29980055.25,"at":"gary-s-hot-dogs","who":["big-steve","agnes"],"k":"small","mv":{"big-steve":"gary-s-hot-dogs","agnes":"gary-s-hot-dogs"},"w":"clouds"}
 06:35 | Penny sold Moira a map of The Diner. It's a drawing of a door. | {"t":29980055.5,"at":"the-diner","who":["penny","moira"],"k":"small","mv":{"lorraine":"spruce-house","penny":"the-diner","moira":"the-diner"},"w":"clouds"}
+06:35 | Walt started learning tap dancing. It is not going well. | {"t":29980055.75,"at":"the-park","who":["walt"],"k":"small","mv":{"walt":"the-park"},"w":"clouds"}
