@@ -151,3 +151,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:37 | Lorraine whispered "soup is just hot weather" to the ceiling. The ceiling has heard it before. | {"t":29979637.25,"who":["lorraine"],"k":"night","w":"rain"}
 23:37 | Somebody whispering "no" came from under Mo's Garage. | {"t":29979637.5,"at":"mo-s-garage","k":"night","w":"rain"}
 23:37 | James fell asleep with the TV on. The TV is watching James now. | {"t":29979637.75,"who":["james"],"k":"night","w":"rain"}
+23:38 | Earl ate cold pizza on a bench and checked the time every ten seconds. | {"t":29979638.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
