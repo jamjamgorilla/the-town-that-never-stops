@@ -123,3 +123,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:30 | Oscar started a slow clap for Gary. It stayed slow. | {"t":29979450.25,"at":"suds-laundromat","who":["oscar","gary"],"k":"small","mv":{"linda":"the-park","agnes":"spruce-house","gary":"suds-laundromat"},"w":"clear"}
 20:30 | Linda said "watch this" at Mo's Garage. Nobody was watching. | {"t":29979450.5,"at":"mo-s-garage","who":["linda"],"k":"small","mv":{"dizzy":"spruce-house","marge":"birch-house","linda":"mo-s-garage"},"w":"clear"}
 20:30 | Doris proposed a toast at Gary's Hot Dogs, to toast. | {"t":29979450.75,"at":"gary-s-hot-dogs","who":["doris"],"k":"small","mv":{"walt":"birch-house","otis":"hank-s-farm","doris":"gary-s-hot-dogs"},"w":"clear"}
+20:31 | Hank started a slow clap at Duck Pond. It never got faster. | {"t":29979451.0,"at":"duck-pond","who":["hank"],"k":"small","mv":{"claude":"elm-house","penny":"spruce-house","hank":"duck-pond"},"w":"clear"}
