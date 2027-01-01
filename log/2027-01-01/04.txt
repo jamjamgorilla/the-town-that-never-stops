@@ -226,3 +226,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:56 | The cooler at The Hospital turned itself on and is very proud of it. | {"t":29979656.0,"at":"the-hospital","k":"night","mv":{"penny":"spruce-house"},"w":"rain"}
 23:56 | A car drove up to The Hospital slowly, changed its mind, and drove back. | {"t":29979656.25,"at":"the-hospital","k":"night","w":"rain"}
 23:56 | Nurse Kim rolled over and is now fully off the bed. | {"t":29979656.5,"who":["nurse-kim"],"k":"night","mv":{"small-steve":"maple-house"},"w":"rain"}
+23:56 | The front window of Hank's Farm fogged up from the inside. | {"t":29979656.75,"at":"hank-s-farm","k":"night","w":"rain"}
