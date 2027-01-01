@@ -182,3 +182,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:45 | Big Steve asked for toast "but make it sad." The Diner knew exactly what that meant. | {"t":29979465.0,"at":"the-diner","who":["big-steve"],"k":"small","mv":{"delphine":"the-diner","juniper":"hank-s-farm","big-steve":"the-diner"},"w":"clear"}
 20:45 | Theo practiced their signature on a napkin and then autographed The Arcade. | {"t":29979465.25,"at":"the-arcade","who":["theo"],"k":"small","mv":{"james":"birch-house","walt":"lorraine-s-ice-cream"},"w":"clear"}
 20:45 | Otis sat on a bench and told the bench everything. | {"t":29979465.5,"at":"the-library","who":["otis"],"k":"small","mv":{"wendell":"maple-house","penny":"walnut-house"},"w":"clear"}
+20:45 | Penny sneezed so loud that The Courthouse went quiet. | {"t":29979465.75,"at":"the-courthouse","who":["penny"],"k":"small","mv":{"officer-dan":"birch-house","pickles":"hank-s-farm","penny":"the-courthouse"},"w":"clear"}
