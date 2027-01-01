@@ -234,3 +234,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:58 | Theo got a splinter from a handshake. | {"t":29980078.0,"at":"gary-s-hot-dogs","who":["theo"],"k":"small","w":"clouds"}
 06:58 | Nurse Kim is allergic to Steve's Bakery now, apparently. | {"t":29980078.25,"at":"steve-s-bakery","who":["nurse-kim"],"k":"small","mv":{"stan":"spruce-house","nurse-kim":"steve-s-bakery"},"w":"clouds"}
 06:58 | Penny named the framed photo of soup Paul. | {"t":29980078.5,"at":"gary-s-hot-dogs","who":["penny"],"k":"small","mv":{"penny":"gary-s-hot-dogs"},"w":"clouds"}
+06:58 | Harold got lost in Train Station, which has one room. | {"t":29980078.75,"at":"train-station","who":["harold"],"k":"small","w":"clouds"}
