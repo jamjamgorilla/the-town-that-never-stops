@@ -114,3 +114,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:28 | There's a strange light over The Park. | {"t":29979988.0,"at":"the-park","k":"light","fx":"ufo","w":"clear"}
 05:28 | A duck got into the trash behind Duck Pond. It has a system. | {"t":29979988.25,"at":"duck-pond","k":"night","w":"clear"}
 05:28 | Rocco gave Claude a compliment by accident. | {"t":29979988.5,"at":"the-observatory","who":["rocco","claude"],"k":"small","mv":{"rocco":"the-observatory","claude":"the-observatory"},"w":"clear"}
+05:28 | The sign at The Arcade buzzed, said "PEN", and went dark. | {"t":29979988.75,"at":"the-arcade","k":"night","w":"clear"}
