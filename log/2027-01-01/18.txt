@@ -38,3 +38,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:09 | James said "a wet sock teaches twice" to a full room at Lorraine's Ice Cream. Silence. | {"t":29980449.0,"at":"lorraine-s-ice-cream","who":["james"],"k":"small","mv":{"walt":"the-diner","lorraine":"the-diner"},"w":"clear"}
 13:09 | Gary asked The School if it does birthdays. It does not matter what The School is. | {"t":29980449.25,"at":"the-school","who":["gary"],"k":"small","mv":{"beatrix":"steve-s-bakery"},"w":"clear"}
 13:09 | Tobias drew a picture of Small Steve. Small Steve asked why there's a tail. | {"t":29980449.5,"at":"mo-s-garage","who":["tobias","small-steve"],"k":"small","mv":{"mo":"lorraine-s-ice-cream","small-steve":"mo-s-garage"},"w":"clear"}
+13:09 | Beatrix fixed a wobbly table at Steve's Bakery with a melted sundae. | {"t":29980449.75,"at":"steve-s-bakery","who":["beatrix"],"k":"small","mv":{"lou":"gary-s-hot-dogs","ferris":"gary-s-hot-dogs"},"w":"clear"}
