@@ -36,3 +36,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:08 | Dizzy can't sleep and has sorted every sock by how dizzy it looks. | {"t":29979968.5,"who":["dizzy"],"k":"night","w":"clear"}
 05:08 | Gary got up for water and stepped on something. The town heard about it. | {"t":29979968.75,"who":["gary"],"k":"night","w":"clear"}
 05:09 | The awning at The Library let go of all its water at once. | {"t":29979969.0,"at":"the-library","k":"night","w":"clear"}
+05:09 | The stars came out over The Bank. One of them left early. | {"t":29979969.25,"at":"the-bank","k":"night","w":"clear"}
