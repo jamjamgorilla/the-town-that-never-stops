@@ -119,3 +119,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:29 | The phone at Duck Pond rang eleven times. On the twelfth, it stopped itself. | {"t":29979749.25,"at":"duck-pond","k":"night","w":"rain"}
 01:29 | Earl paid a raccoon in cash. | {"t":29979749.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 01:29 | Lorraine called Officer Dan about one single grape. It couldn't wait. | {"t":29979749.75,"who":["lorraine"],"k":"night","w":"rain"}
+01:30 | Roxy woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29979750.0,"who":["roxy"],"k":"night","w":"rain"}
