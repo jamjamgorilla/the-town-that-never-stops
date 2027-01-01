@@ -4,3 +4,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:00 | The mannequin in the window of The Bank is facing the other way now. | {"t":29979780.5,"at":"the-bank","k":"night","w":"clear"}
 02:00 | Gary dreamed that an owl named Greg knew their password. | {"t":29979780.75,"who":["gary"],"k":"night","w":"clear"}
 02:01 | The sign at Lorraine's Ice Cream buzzed, said "PEN", and went dark. | {"t":29979781.0,"at":"lorraine-s-ice-cream","k":"night","w":"clear"}
+02:01 | Juniper tried counting sheep and got a chicken. | {"t":29979781.25,"who":["juniper"],"k":"night","w":"clear"}
