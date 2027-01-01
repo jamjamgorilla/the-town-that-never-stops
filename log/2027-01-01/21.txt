@@ -215,3 +215,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:53 | Tobias is a mime, but not today, apparently. | {"t":29980673.25,"at":"mo-s-garage","who":["tobias"],"k":"small","mv":{"claude":"suds-laundromat"},"w":"clear"}
 16:53 | Lorraine held a tiny funeral for soup. | {"t":29980673.5,"at":"the-fire-station","who":["lorraine"],"k":"small","mv":{"beatrix":"mo-s-garage","penny":"the-courthouse","lorraine":"the-fire-station"},"w":"clear"}
 16:53 | Rocco tried to impress Moira with bonsai. Moira left halfway through. | {"t":29980673.75,"at":"the-bank","who":["rocco","moira"],"k":"small","mv":{"gladys":"gary-s-hot-dogs","beatrix":"steve-s-bakery","moira":"the-bank"},"w":"clear"}
+16:54 | Dizzy tried to high five a street sign. | {"t":29980674.0,"at":"gary-s-hot-dogs","who":["dizzy"],"k":"small","mv":{"stan":"suds-laundromat","lou":"the-school"},"w":"clear"}
