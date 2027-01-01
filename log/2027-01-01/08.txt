@@ -165,3 +165,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:40 | The moon came out over The Hospital for exactly one minute. | {"t":29979880.75,"at":"the-hospital","k":"night","w":"clear"}
 03:41 | A shopping cart rolled past Duck Pond on its own. | {"t":29979881.0,"at":"duck-pond","k":"night","w":"clear"}
 03:41 | The streetlight by The School went pink for a second, then acted normal. | {"t":29979881.25,"at":"the-school","k":"night","w":"clear"}
+03:41 | Small Steve called Lou about chili. It couldn't wait. | {"t":29979881.5,"who":["small-steve"],"k":"night","w":"clear"}
