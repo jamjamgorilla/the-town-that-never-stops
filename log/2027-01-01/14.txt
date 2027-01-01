@@ -146,3 +146,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:36 | Beatrix rang the little bell at The School and ran. | {"t":29980236.0,"at":"the-school","who":["beatrix"],"k":"small","mv":{"pickles":"suds-laundromat","beatrix":"the-school"},"w":"clouds"}
 09:36 | Claude raced a squirrel up a tree at Hank's Farm and is still up there. | {"t":29980236.25,"at":"hank-s-farm","who":["claude"],"k":"small","mv":{"dizzy":"steve-s-bakery","hank":"suds-laundromat","claude":"hank-s-farm"},"w":"clouds"}
 09:36 | Gary gave Marge a compliment by accident. | {"t":29980236.5,"at":"the-hospital","who":["gary","marge"],"k":"small","mv":{"ferris":"suds-laundromat","hank":"the-hospital","marge":"the-hospital"},"w":"clouds"}
+09:36 | Walt guessed Marge's age and had to leave The Diner. | {"t":29980236.75,"at":"the-diner","who":["walt","marge"],"k":"small","mv":{"walt":"the-diner","marge":"the-diner"},"w":"clouds"}
