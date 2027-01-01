@@ -10,3 +10,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:02 | The wind moved a chair outside Suds Laundromat. It looks better there. | {"t":29979662.0,"at":"suds-laundromat","k":"night","w":"rain"}
 00:02 | Tobias whispered "all ladders go down too" to the ceiling. The ceiling has heard it before. | {"t":29979662.25,"who":["tobias"],"k":"night","w":"rain"}
 00:02 | Beatrix rehearsed a phone call to Lorraine's Ice Cream. It went badly even in rehearsal. | {"t":29979662.5,"who":["beatrix"],"k":"night","w":"rain"}
+00:02 | A cat tried the door at Mo's Garage. Then the window. Then it knocked. | {"t":29979662.75,"at":"mo-s-garage","k":"night","w":"rain"}
