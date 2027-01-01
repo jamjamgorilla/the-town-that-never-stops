@@ -123,3 +123,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:30 | Fern talked in their sleep. It was mostly the word "soup." | {"t":29979930.25,"who":["fern"],"k":"night","w":"clear"}
 04:30 | Bucky just remembered they left a baked potato at The Courthouse. | {"t":29979930.5,"who":["bucky"],"k":"night","w":"clear"}
 04:30 | Ferris keeps hearing a thud. It's the pipes. It's probably the pipes. | {"t":29979930.75,"who":["ferris"],"k":"night","w":"clear"}
+04:31 | Juniper set nine alarms and turned off all of them in advance. | {"t":29979931.0,"who":["juniper"],"k":"night","w":"clear"}
