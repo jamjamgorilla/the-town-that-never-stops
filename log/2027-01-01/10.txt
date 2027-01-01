@@ -108,3 +108,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:26 | Distant accordion music came from The Courthouse. Then nothing. | {"t":29979986.5,"at":"the-courthouse","k":"night","w":"clear"}
 05:26 | Somebody left the door at The Arcade open. The turtle is inside. | {"t":29979986.75,"at":"the-arcade","k":"night","w":"clear"}
 05:27 | The moon came out over Hank's Farm for exactly one minute. | {"t":29979987.0,"at":"hank-s-farm","k":"night","w":"clear"}
+05:27 | Juniper is having a dream where their third grade teacher runs Town Hall. | {"t":29979987.25,"who":["juniper"],"k":"night","w":"clear"}
