@@ -112,3 +112,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:27 | Earl found a map, followed it, and ended up at The Library again. | {"t":29980287.5,"at":"the-library","who":["earl"],"k":"small","mv":{"walt":"the-park","roxy":"lorraine-s-ice-cream"},"w":"clear"}
 10:27 | Roxy fixed a wobbly table at Lorraine's Ice Cream with spaghetti. | {"t":29980287.75,"at":"lorraine-s-ice-cream","who":["roxy"],"k":"small","mv":{"officer-dan":"mo-s-garage"},"w":"clear"}
 10:28 | Small Steve asked Hank's Farm for the wifi password and got a life story. | {"t":29980288.0,"at":"hank-s-farm","who":["small-steve"],"k":"small","mv":{"james":"train-station","small-steve":"hank-s-farm"},"w":"clear"}
+10:28 | Harold and Otis raced to Suds Laundromat. A cat beat both. | {"t":29980288.25,"at":"suds-laundromat","who":["harold","otis"],"k":"small","mv":{"harold":"suds-laundromat","roxy":"the-fire-station","otis":"suds-laundromat"},"w":"clear"}
