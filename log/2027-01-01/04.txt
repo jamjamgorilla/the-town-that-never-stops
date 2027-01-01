@@ -154,3 +154,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:38 | Earl ate cold pizza on a bench and checked the time every ten seconds. | {"t":29979638.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 23:38 | Delphine is sleepwalking near Steve's Bakery. Very polite about it. | {"t":29979638.25,"at":"steve-s-bakery","who":["delphine"],"k":"night","mv":{"earl":"steve-s-bakery","delphine":"steve-s-bakery"},"w":"rain"}
 23:38 | Small Steve checked if the door was locked. It was. It still is. Checking again. | {"t":29979638.5,"who":["small-steve"],"k":"night","w":"rain"}
+23:38 | Officer Dan found a dollar outside The Park and bragged about it. | {"t":29979638.75,"at":"the-park","who":["officer-dan"],"k":"small","mv":{"delphine":"hazel-house","officer-dan":"the-park"},"w":"rain"}
