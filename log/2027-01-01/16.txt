@@ -44,3 +44,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","lor
 11:10 | Brenda tripped over nothing and blamed Wendell. | {"t":29980330.5,"at":"suds-laundromat","who":["brenda","wendell"],"k":"small","mv":{"mo":"steve-s-bakery","officer-dan":"the-hospital","wendell":"suds-laundromat"},"w":"clear"}
 11:10 | Agnes is walking backwards so the day lasts longer. | {"t":29980330.75,"at":"mo-s-garage","who":["agnes"],"k":"small","mv":{"delphine":"the-fire-station","theo":"the-diner","agnes":"mo-s-garage"},"w":"clear"}
 11:11 | Linda opened an umbrella indoors at Mo's Garage. Everybody left. | {"t":29980331.0,"at":"mo-s-garage","who":["linda"],"k":"small","mv":{"theo":"suds-laundromat","wendell":"the-diner"},"w":"clear"}
+11:11 | Dizzy asked a goat for advice and seems happy with it. | {"t":29980331.25,"at":"gary-s-hot-dogs","who":["dizzy"],"k":"small","mv":{"penny":"the-school"},"w":"clear"}
