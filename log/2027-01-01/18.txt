@@ -203,3 +203,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:50 | Gary has been walking behind Agnes for ten minutes and it's too late to say anything. | {"t":29980490.25,"at":"the-diner","who":["gary","agnes"],"k":"small","mv":{"small-steve":"gary-s-hot-dogs","gary":"the-diner","agnes":"the-diner"},"w":"clouds"}
 13:50 | Penny got a phone call and just listened. For an hour. | {"t":29980490.5,"at":"the-park","who":["penny"],"k":"small","mv":{"wendell":"gary-s-hot-dogs","gladys":"the-diner","penny":"the-park"},"w":"clouds"}
 13:50 | Moira named a crow Mister Wet. The crow did not agree to this. | {"t":29980490.75,"at":"duck-pond","who":["moira"],"k":"small","mv":{"pickles":"gary-s-hot-dogs","mrs-crumb":"steve-s-bakery"},"w":"clouds"}
+13:51 | Ferris told a pigeon to act natural. | {"t":29980491.0,"at":"town-hall","who":["ferris"],"k":"small","mv":{"stan":"steve-s-bakery","ferris":"town-hall"},"w":"clouds"}
