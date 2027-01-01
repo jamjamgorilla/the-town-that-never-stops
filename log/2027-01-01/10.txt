@@ -106,3 +106,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:26 | Earl tapped twice on the wall of The Bank. The wall tapped back once. | {"t":29979986.0,"at":"the-bank","who":["earl"],"k":"night","w":"clear"}
 05:26 | Marge had a nightmare about juggling. There was a judge. | {"t":29979986.25,"who":["marge"],"k":"night","w":"clear"}
 05:26 | Distant accordion music came from The Courthouse. Then nothing. | {"t":29979986.5,"at":"the-courthouse","k":"night","w":"clear"}
+05:26 | Somebody left the door at The Arcade open. The turtle is inside. | {"t":29979986.75,"at":"the-arcade","k":"night","w":"clear"}
