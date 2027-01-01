@@ -213,3 +213,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:52 | Doris tried to impress Delphine with bonsai. Delphine left halfway through. | {"t":29979772.75,"at":"duck-pond","who":["doris","delphine"],"k":"small","mv":{"delphine":"duck-pond"},"w":"clear"}
 01:53 | Linda is looking out the window at a goose. The goose is looking in. | {"t":29979773.0,"who":["linda"],"k":"night","w":"clear"}
 01:53 | Earl counted the windows on Suds Laundromat and got a different number than last night. | {"t":29979773.25,"at":"suds-laundromat","who":["earl"],"k":"night","mv":{"earl":"suds-laundromat"},"w":"clear"}
+01:53 | Marge got up for water and stepped on something. The town heard about it. | {"t":29979773.5,"who":["marge"],"k":"night","w":"clear"}
