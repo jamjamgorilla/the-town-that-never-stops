@@ -214,3 +214,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:53 | The sign at The Fire Station buzzed, said "PEN", and went dark. | {"t":29979833.0,"at":"the-fire-station","k":"night","w":"clear"}
 02:53 | Theo heard a microwave finishing outside and decided it was none of their business. | {"t":29979833.25,"who":["theo"],"k":"night","w":"clear"}
 02:53 | Pickles called Roxy about spaghetti. It couldn't wait. | {"t":29979833.5,"who":["pickles"],"k":"night","mv":{"earl":"walnut-house"},"w":"clear"}
+02:53 | The stars came out over The Hospital. One of them left early. | {"t":29979833.75,"at":"the-hospital","k":"night","w":"clear"}
