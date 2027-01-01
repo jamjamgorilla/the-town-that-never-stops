@@ -51,3 +51,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 15:12 | Delphine flew a kite at The Park. The kite had other plans. | {"t":29980572.25,"at":"the-park","who":["delphine"],"k":"small","mv":{"roxy":"the-bank","delphine":"the-park"},"w":"clouds"}
 15:12 | Priya got a splinter from a handshake. | {"t":29980572.5,"at":"the-arcade","who":["priya"],"k":"small","mv":{"agnes":"the-school"},"w":"clouds"}
 15:12 | Priya and Brenda did the thing where you both step the same way. Six times. | {"t":29980572.75,"at":"the-arcade","who":["priya","brenda"],"k":"small","mv":{"lou":"mo-s-garage","pickles":"lorraine-s-ice-cream","brenda":"the-arcade"},"w":"clouds"}
+15:13 | Chuck spent an hour at Mo's Garage and bought one screw. | {"t":29980573.0,"at":"mo-s-garage","who":["chuck"],"k":"small","mv":{"gladys":"the-hospital","wendell":"mo-s-garage","chuck":"mo-s-garage"},"w":"clouds"}
