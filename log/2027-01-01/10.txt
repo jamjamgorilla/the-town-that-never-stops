@@ -199,3 +199,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:49 | Lorraine called Bucky about egg salad. It couldn't wait. | {"t":29980009.25,"who":["lorraine"],"k":"night","w":"clear"}
 05:49 | Walt woke up, said "The Arcade" very clearly, and has no memory of it. | {"t":29980009.5,"who":["walt"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"clear"}
 05:49 | Penny tried counting sheep and got a turtle. | {"t":29980009.75,"who":["penny"],"k":"night","w":"clear"}
+05:50 | A frog tried the door at Town Hall. Then the window. Then it knocked. | {"t":29980010.0,"at":"town-hall","k":"night","w":"clear"}
