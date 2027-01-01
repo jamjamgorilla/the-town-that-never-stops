@@ -14,3 +14,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:03 | Nurse Kim borrowed a pen from The Fire Station three years ago and brought it back today. | {"t":29979963.0,"at":"the-fire-station","who":["nurse-kim"],"k":"small","mv":{"nurse-kim":"the-fire-station"},"w":"clear"}
 05:03 | Nurse Kim did one push-up and told everybody at The Fire Station. | {"t":29979963.25,"at":"the-fire-station","who":["nurse-kim"],"k":"small","w":"clear"}
 05:03 | A turtle got into the trash behind The Bank. It has a system. | {"t":29979963.5,"at":"the-bank","k":"night","mv":{"earl":"birch-house"},"w":"clear"}
+05:03 | The mannequin in the window of The School is facing the other way now. | {"t":29979963.75,"at":"the-school","k":"night","w":"clear"}
