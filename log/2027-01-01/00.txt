@@ -193,3 +193,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 19:47 | Hank named a goose Kevin. The goose did not agree to this. | {"t":29979407.75,"at":"the-observatory","who":["hank"],"k":"small","mv":{"brenda":"maple-house"},"w":"clear"}
 19:48 | Lou sat on a bench and told the bench everything. | {"t":29979408.0,"at":"steve-s-bakery","who":["lou"],"k":"small","mv":{"doris":"birch-house","claude":"walnut-house","lou":"steve-s-bakery"},"w":"clear"}
 19:48 | Gary got banned from The Observatory, apologized, and got un-banned. | {"t":29979408.25,"at":"the-observatory","who":["gary"],"k":"small","mv":{"lou":"birch-house","marge":"elm-house","gary":"the-observatory"},"w":"clear"}
+19:48 | Theo started a slow clap at Hank's Farm. It never got faster. | {"t":29979408.5,"at":"hank-s-farm","who":["theo"],"k":"small","mv":{"hank":"walnut-house","big-steve":"the-arcade"},"w":"clear"}
