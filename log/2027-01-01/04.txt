@@ -161,3 +161,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:39 | Dizzy is snoring. Claude can hear it from across town. | {"t":29979639.75,"who":["dizzy"],"k":"night","w":"rain"}
 23:40 | Chuck started one chapter four chapters ago. | {"t":29979640.0,"who":["chuck"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"rain"}
 23:40 | The streetlight by The Arcade went pink for a second, then acted normal. | {"t":29979640.25,"at":"the-arcade","k":"night","w":"rain"}
+23:40 | A balloon came down behind Gary's Hot Dogs. It's from a party nobody remembers. | {"t":29979640.5,"at":"gary-s-hot-dogs","k":"night","mv":{"earl":"mo-s-garage"},"w":"rain"}
