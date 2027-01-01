@@ -23,3 +23,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:05 | Lou bought Dizzy a corn dog. Dizzy cried a little. | {"t":29979545.25,"at":"lorraine-s-ice-cream","who":["lou","dizzy"],"k":"small","fx":"heart","mv":{"coach-reggie":"birch-house","lou":"lorraine-s-ice-cream","dizzy":"lorraine-s-ice-cream"},"w":"clear"}
 22:05 | Coach Reggie asked Doris for help. Doris said "it looked lonely." | {"t":29979545.5,"at":"lorraine-s-ice-cream","who":["doris","coach-reggie"],"k":"small","mv":{"coach-reggie":"lorraine-s-ice-cream"},"w":"clear"}
 22:05 | Juniper wrote a strong letter to a goose. | {"t":29979545.75,"at":"the-park","who":["juniper"],"k":"small","mv":{"earl":"the-library","juniper":"the-park"},"w":"clear"}
+22:06 | Fern got lost inside The Arcade. It is one room. | {"t":29979546.0,"at":"the-arcade","who":["fern"],"k":"small","mv":{"earl":"walnut-house","lou":"willow-house","fern":"the-arcade"},"w":"clear"}
