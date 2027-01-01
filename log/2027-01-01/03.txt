@@ -234,3 +234,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:58 | Fern came to Steve's Bakery dressed for a different event. | {"t":29979598.0,"at":"steve-s-bakery","who":["fern"],"k":"small","w":"rain"}
 22:58 | Brenda offered Hank forty bucks for the inflatable dolphin. Hank was offended. | {"t":29979598.25,"at":"town-hall","who":["hank","brenda"],"k":"small","mv":{"hank":"town-hall","brenda":"town-hall"},"w":"rain"}
 22:58 | Earl took the long way to The Park and is proud of it. | {"t":29979598.5,"at":"the-park","who":["earl"],"k":"small","w":"rain"}
+22:58 | Coach Reggie and Doris started a club. The only rule is "if it squeaks, it's working." | {"t":29979598.75,"at":"the-school","who":["coach-reggie","doris"],"k":"small","fx":"heart","mv":{"doris":"the-school"},"w":"rain"}
