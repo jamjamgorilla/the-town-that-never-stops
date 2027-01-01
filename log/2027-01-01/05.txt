@@ -58,3 +58,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:14 | Big Steve talked in their sleep. It was mostly the word "soup." | {"t":29979674.0,"who":["big-steve"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"rain"}
 00:14 | Walt turned the pillow over to the cold side. Best moment of the week. | {"t":29979674.25,"who":["walt"],"k":"night","w":"rain"}
 00:14 | Earl set his watch to the clock at Suds Laundromat, then set the clock to his watch. | {"t":29979674.5,"at":"suds-laundromat","who":["earl"],"k":"night","mv":{"earl":"suds-laundromat"},"w":"rain"}
+00:14 | Coach Reggie started one chapter four chapters ago. | {"t":29979674.75,"who":["coach-reggie"],"k":"night","w":"rain"}
