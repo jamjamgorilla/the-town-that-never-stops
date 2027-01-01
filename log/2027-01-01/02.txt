@@ -67,3 +67,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","hazel-
 21:16 | Marge named a pigeon Greg. The pigeon did not agree to this. | {"t":29979496.25,"at":"mo-s-garage","who":["marge"],"k":"small","mv":{"mrs-crumb":"steve-s-bakery","lou":"lorraine-s-ice-cream"},"w":"clear"}
 21:16 | Otis is burying something at Hank's Farm and humming. | {"t":29979496.5,"at":"hank-s-farm","who":["otis"],"k":"small","mv":{"doris":"lorraine-s-ice-cream","gary":"the-arcade","otis":"hank-s-farm"},"w":"clear"}
 21:16 | Big Steve and Dizzy sat at The Arcade and said nothing. It was nice. | {"t":29979496.75,"at":"the-arcade","who":["big-steve","dizzy"],"k":"small","fx":"heart","mv":{"beatrix":"elm-house","big-steve":"the-arcade","dizzy":"the-arcade"},"w":"clear"}
+21:17 | Beatrix pressed every button at The Diner. | {"t":29979497.0,"at":"the-diner","who":["beatrix"],"k":"small","mv":{"penny":"walnut-house","james":"gary-s-hot-dogs","beatrix":"the-diner"},"w":"clear"}
