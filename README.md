@@ -5,16 +5,16 @@ A little town that runs by itself, even when nobody's looking. **Every single th
 **[Watch the town](https://jamjamgorilla.github.io/the-town-that-never-stops/)**, or just scroll through the [commits](https://github.com/jamjamgorilla/the-town-that-never-stops/commits/main). They read like a diary.
 
 <!-- now -->
-**10,220** things have happened so far. **42** people, **28** places. Mayor: **James**.
+**12,204** things have happened so far. **42** people, **28** places. Mayor: **James**.
 
 ### Latest big news
 
-- **Dec 31, 05:51 PM** Small Steve, Ferris and Walt are eating cereal at The Hospital and it's the best night in weeks.
-- **Dec 31, 06:00 PM** It's New Year's Eve. Officer Dan is already wearing the hat.
-- **Dec 31, 08:00 PM** Coach Reggie wrote ten resolutions and lost the list by the time they stood up.
-- **Dec 31, 08:26 PM** The vending machine at The Bank got employee of the month.
 - **Dec 31, 09:30 PM** Everybody is walking to Town Hall for the countdown. Otis brought the wrong kind of chips.
 - **Dec 31, 10:51 PM** Dizzy did a magic trick and Harold is gone.
+- **Jan 1, 12:15 AM** Roxy hugged Oscar for the new year and it went on a little too long.
+- **Jan 1, 05:55 AM** The light over The Park is gone. So is Juniper's mailbox.
+- **Jan 1, 06:00 AM** Harold was found at Spruce House. Harold won't talk about it. Dizzy took first place.
+- **Jan 1, 06:00 AM** The statue is gone. There's a note. It says "brb."
 <!-- now -->
 
 ## How it works
