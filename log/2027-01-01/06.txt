@@ -155,3 +155,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:38 | Somebody mopped the sidewalk in front of Train Station and didn't leave a name. | {"t":29979758.25,"at":"train-station","k":"night","w":"rain"}
 01:38 | The cooler at The Library turned itself on and is very proud of it. | {"t":29979758.5,"at":"the-library","k":"night","w":"rain"}
 01:38 | Big Steve checked if the door was locked. It was. It still is. Checking again. | {"t":29979758.75,"who":["big-steve"],"k":"night","w":"rain"}
+01:39 | Earl dropped their keys, picked them up, and dropped them again. | {"t":29979759.0,"at":"lorraine-s-ice-cream","who":["earl"],"k":"small","mv":{"earl":"lorraine-s-ice-cream"},"w":"rain"}
