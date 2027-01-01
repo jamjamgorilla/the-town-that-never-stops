@@ -166,3 +166,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:41 | Agnes is lying completely still and being hopeful about it. | {"t":29979641.0,"who":["agnes"],"k":"night","mv":{"earl":"town-hall"},"w":"rain"}
 23:41 | Earl shook hands with a raccoon. It looked official. | {"t":29979641.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 23:41 | Fern woke up, said "The Arcade" very clearly, and has no memory of it. | {"t":29979641.5,"who":["fern"],"k":"night","w":"rain"}
+23:41 | Chuck dreamed of winning the lottery and spending it all on soup. | {"t":29979641.75,"who":["chuck"],"k":"night","w":"rain"}
