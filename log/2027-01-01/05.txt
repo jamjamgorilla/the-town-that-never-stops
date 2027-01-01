@@ -101,3 +101,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:24 | Moira caught a boot at Duck Pond. It fits. | {"t":29979684.75,"at":"duck-pond","who":["moira"],"k":"small","mv":{"moira":"duck-pond"},"w":"rain"}
 00:25 | Mo whispered "the best time was 3:15" to the ceiling. The ceiling has heard it before. | {"t":29979685.0,"who":["mo"],"k":"night","w":"rain"}
 00:25 | A honk came from under The Bank. | {"t":29979685.25,"at":"the-bank","k":"night","w":"rain"}
+00:25 | Harold asked to speak to whoever is in charge at The School. It was them. | {"t":29979685.5,"at":"the-school","who":["harold"],"k":"small","mv":{"harold":"the-school"},"w":"rain"}
