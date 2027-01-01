@@ -181,3 +181,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:44 | A crow is on the roof of Steve's Bakery. It got there somehow. | {"t":29979944.75,"at":"steve-s-bakery","k":"night","w":"clear"}
 04:45 | The sign at The Park buzzed, said "PEN", and went dark. | {"t":29979945.0,"at":"the-park","k":"night","w":"clear"}
 04:45 | Delphine ate a melted sundae in the dark at 100 percent speed. | {"t":29979945.25,"who":["delphine"],"k":"night","w":"clear"}
+04:45 | Mrs. Crumb turned the pillow over to the cold side. Best moment of the week. | {"t":29979945.5,"who":["mrs-crumb"],"k":"night","w":"clear"}
