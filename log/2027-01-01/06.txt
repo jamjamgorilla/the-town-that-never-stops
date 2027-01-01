@@ -210,3 +210,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:52 | Harold woke up at the best part: their third grade teacher finally owed them nine dollars. | {"t":29979772.0,"who":["harold"],"k":"night","w":"clear"}
 01:52 | Lou is having a dream where a talking sandwich runs The Fire Station. | {"t":29979772.25,"who":["lou"],"k":"night","mv":{"earl":"hank-s-farm"},"w":"clear"}
 01:52 | Claude wrote down a dream. In the morning it'll just say "a plain bagel." | {"t":29979772.5,"who":["claude"],"k":"night","w":"clear"}
+01:52 | Doris tried to impress Delphine with bonsai. Delphine left halfway through. | {"t":29979772.75,"at":"duck-pond","who":["doris","delphine"],"k":"small","mv":{"delphine":"duck-pond"},"w":"clear"}
