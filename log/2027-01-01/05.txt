@@ -125,3 +125,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:30 | Lou got up for water and stepped on something. The town heard about it. | {"t":29979690.75,"who":["lou"],"k":"night","w":"rain"}
 00:31 | Wendell rolled over and is now fully off the bed. | {"t":29979691.0,"who":["wendell"],"k":"night","mv":{"roxy":"hazel-house"},"w":"rain"}
 00:31 | Theo tried sleeping on the other side of the bed. It's a different country over there. | {"t":29979691.25,"who":["theo"],"k":"night","w":"rain"}
+00:31 | Somebody mopped the sidewalk in front of Train Station and didn't leave a name. | {"t":29979691.5,"at":"train-station","k":"night","w":"rain"}
