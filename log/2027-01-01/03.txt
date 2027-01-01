@@ -87,3 +87,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:21 | James asked a duck for advice and seems happy with it. | {"t":29979561.25,"at":"gary-s-hot-dogs","who":["james"],"k":"small","mv":{"james":"gary-s-hot-dogs"},"w":"rain"}
 22:21 | Lorraine and Beatrix started a club. The only rule is "rain is free." | {"t":29979561.5,"at":"the-observatory","who":["lorraine","beatrix"],"k":"small","fx":"heart","mv":{"wendell":"maple-house","beatrix":"the-observatory"},"w":"rain"}
 22:21 | Roxy found a telescope in a bush near The Observatory and kept it. | {"t":29979561.75,"at":"the-observatory","who":["roxy"],"k":"small","mv":{"roxy":"the-observatory"},"w":"rain"}
+22:22 | Lorraine walked into The Hospital, forgot why, and left. | {"t":29979562.0,"at":"the-hospital","who":["lorraine"],"k":"small","mv":{"coach-reggie":"birch-house","mrs-crumb":"birch-house","lorraine":"the-hospital"},"w":"rain"}
