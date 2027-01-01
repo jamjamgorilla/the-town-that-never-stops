@@ -231,3 +231,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:57 | Big Steve and Oscar are both awake and don't know it. | {"t":29980017.25,"who":["big-steve"],"k":"night","w":"clear"}
 05:57 | A crow and Earl looked at each other for a while. Earl went first. | {"t":29980017.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 05:57 | Brenda dreamed of winning the lottery and spending it all on a mystery sandwich. | {"t":29980017.75,"who":["brenda"],"k":"night","mv":{"earl":"the-library"},"w":"clear"}
+05:58 | Bucky dreamed about a second town. It had the same people but better parking. | {"t":29980018.0,"who":["bucky"],"k":"night","w":"clear"}
