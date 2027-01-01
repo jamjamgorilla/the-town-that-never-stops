@@ -102,3 +102,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 19:25 | Bucky asked Gary's Hot Dogs for a menu and read it like a novel. | {"t":29979385.0,"at":"gary-s-hot-dogs","who":["bucky"],"k":"small","mv":{"stan":"walnut-house","harold":"the-arcade","bucky":"gary-s-hot-dogs"},"w":"clear"}
 19:25 | Mo fixes cars, but not today, apparently. | {"t":29979385.25,"at":"the-school","who":["mo"],"k":"small","mv":{"dizzy":"steve-s-bakery","james":"birch-house"},"w":"clear"}
 19:25 | Nurse Kim yelled "I'm fine" from very far away. | {"t":29979385.5,"at":"the-observatory","who":["nurse-kim"],"k":"small","mv":{"lou":"elm-house","penny":"maple-house"},"w":"clear"}
+19:25 | Penny traded the waffle iron for nachos. Worth it. | {"t":29979385.75,"at":"the-school","who":["penny"],"k":"small","mv":{"penny":"the-school","harold":"elm-house"},"w":"clear"}
