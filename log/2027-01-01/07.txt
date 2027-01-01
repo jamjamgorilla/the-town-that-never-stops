@@ -149,3 +149,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:36 | Rocco laughed out loud in their sleep. Small Steve would like to know why. | {"t":29979816.75,"who":["rocco"],"k":"night","w":"clear"}
 02:37 | Moira woke up at the best part: a horse in a suit finally had their face. | {"t":29979817.0,"who":["moira"],"k":"night","w":"clear"}
 02:37 | A thud came from Lorraine's Ice Cream. Then nothing. | {"t":29979817.25,"at":"lorraine-s-ice-cream","k":"night","w":"clear"}
+02:37 | Agnes is eating a whole onion over the sink so it doesn't count. | {"t":29979817.5,"who":["agnes"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"clear"}
