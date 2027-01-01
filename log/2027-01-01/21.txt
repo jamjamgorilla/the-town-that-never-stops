@@ -115,3 +115,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:28 | Beatrix has decided to only walk in straight lines today. | {"t":29980648.25,"at":"the-school","who":["beatrix"],"k":"small","mv":{"beatrix":"the-school","lou":"the-park"},"w":"clear"}
 16:28 | Penny borrowed the lawn chair from Brenda. Brenda will never see it again. | {"t":29980648.5,"at":"suds-laundromat","who":["brenda","penny"],"k":"small","mv":{"nurse-kim":"the-diner"},"w":"clear"}
 16:28 | Harold has a new theory: the pond is deeper than it looks. | {"t":29980648.75,"at":"the-diner","who":["harold"],"k":"small","mv":{"mrs-crumb":"the-courthouse","roxy":"train-station"},"w":"clear"}
+16:29 | Stan put way too much salt on a mystery sandwich and ate it out of pride. | {"t":29980649.0,"at":"lorraine-s-ice-cream","who":["stan"],"k":"small","mv":{"gladys":"suds-laundromat","stan":"lorraine-s-ice-cream"},"w":"clear"}
