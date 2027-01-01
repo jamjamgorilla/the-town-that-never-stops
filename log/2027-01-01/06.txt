@@ -86,3 +86,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:21 | Rocco has been "about to go to bed" since nine. | {"t":29979741.0,"who":["rocco"],"k":"night","w":"rain"}
 01:21 | Oscar dreamed that the pigeons work for somebody. | {"t":29979741.25,"who":["oscar"],"k":"night","mv":{"earl":"hank-s-farm"},"w":"rain"}
 01:21 | Harold tried counting sheep and got a goat. | {"t":29979741.5,"who":["harold"],"k":"night","w":"rain"}
+01:21 | A pigeon is on the roof of Steve's Bakery. It got there somehow. | {"t":29979741.75,"at":"steve-s-bakery","k":"night","w":"rain"}
