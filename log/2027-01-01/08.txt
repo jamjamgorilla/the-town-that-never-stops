@@ -13,3 +13,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:02 | Brenda turned the pillow over to the cold side. Best moment of the week. | {"t":29979842.75,"who":["brenda"],"k":"night","mv":{"earl":"willow-house"},"w":"clear"}
 03:03 | James woke up at the best part: a polite shark finally owed them nine dollars. | {"t":29979843.0,"who":["james"],"k":"night","w":"clear"}
 03:03 | Earl left fried rice on the steps of The Arcade with a note that says "for later." | {"t":29979843.25,"at":"the-arcade","who":["earl"],"k":"night","mv":{"earl":"the-arcade"},"w":"clear"}
+03:03 | The light at Mo's Garage flickered twice. Nobody was there to see it. | {"t":29979843.5,"at":"mo-s-garage","k":"night","w":"clear"}
