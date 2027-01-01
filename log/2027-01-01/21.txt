@@ -59,3 +59,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:14 | Chuck rang the little bell at The School and ran. | {"t":29980634.25,"at":"the-school","who":["chuck"],"k":"small","mv":{"small-steve":"the-school","claude":"the-courthouse","chuck":"the-school"},"w":"clear"}
 16:14 | Mo fell asleep at Hank's Farm and woke up with a squirrel on them. | {"t":29980634.5,"at":"hank-s-farm","who":["mo"],"k":"small","mv":{"small-steve":"the-hospital","coach-reggie":"the-diner","mo":"hank-s-farm"},"w":"clear"}
 16:14 | Tobias traded the canoe for gas station sushi. Worth it. | {"t":29980634.75,"at":"mo-s-garage","who":["tobias"],"k":"small","mv":{"nurse-kim":"the-school","mo":"duck-pond"},"w":"clear"}
+16:15 | Doris bought a burrito the size of a boot for a goose. It wanted the receipt. | {"t":29980635.0,"at":"lorraine-s-ice-cream","who":["doris"],"k":"small","mv":{"claude":"the-bank","nurse-kim":"suds-laundromat"},"w":"clear"}
