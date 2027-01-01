@@ -191,3 +191,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:47 | Walt bought something online called "parkour for beginners." It's arriving in six weeks. | {"t":29979767.25,"who":["walt"],"k":"night","w":"rain"}
 01:47 | Gladys found gas station sushi in a coat pocket at a very bad time to find it. | {"t":29979767.5,"who":["gladys"],"k":"night","w":"rain"}
 01:47 | Coach Reggie gave Lou a nickname. Lou hates it. | {"t":29979767.75,"at":"hank-s-farm","who":["coach-reggie","lou"],"k":"small","mv":{"lou":"hank-s-farm"},"w":"rain"}
+01:48 | A frog tried the door at Town Hall. Then the window. Then it knocked. | {"t":29979768.0,"at":"town-hall","k":"night","w":"rain"}
