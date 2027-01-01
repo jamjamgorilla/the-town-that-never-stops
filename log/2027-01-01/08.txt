@@ -26,3 +26,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:06 | A pigeon is on the roof of The Park. It got there somehow. | {"t":29979846.0,"at":"the-park","k":"night","w":"clear"}
 03:06 | The phone at Train Station rang eleven times. On the twelfth, it stopped itself. | {"t":29979846.25,"at":"train-station","k":"night","w":"clear"}
 03:06 | The wind moved a chair outside Train Station. It looks better there. | {"t":29979846.5,"at":"train-station","k":"night","w":"clear"}
+03:06 | Tobias dreamed they were hopeful. Woke up electric. | {"t":29979846.75,"who":["tobias"],"k":"night","w":"clear"}
