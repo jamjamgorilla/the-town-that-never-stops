@@ -108,3 +108,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 19:26 | Chuck and Penny argued about whether a hot dog with no bun counts as a meal. | {"t":29979386.5,"at":"the-school","who":["chuck","penny"],"k":"small","mv":{"fern":"the-park","james":"hank-s-farm","chuck":"the-school"},"w":"clear"}
 19:26 | Bucky is burying something at Hank's Farm and humming. | {"t":29979386.75,"at":"hank-s-farm","who":["bucky"],"k":"small","mv":{"agnes":"walnut-house","priya":"elm-house","bucky":"hank-s-farm"},"w":"clear"}
 19:27 | Big Steve rang the little bell at Train Station and ran. | {"t":29979387.0,"at":"train-station","who":["big-steve"],"k":"small","mv":{"lou":"the-observatory","penny":"the-arcade","big-steve":"train-station"},"w":"clear"}
+19:27 | Hank put a sign outside The Park that just says "soon." | {"t":29979387.25,"at":"the-park","who":["hank"],"k":"small","mv":{"stan":"the-library","dizzy":"cedar-house"},"w":"clear"}
