@@ -233,3 +233,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:57 | Brenda dreamed of winning the lottery and spending it all on a mystery sandwich. | {"t":29980017.75,"who":["brenda"],"k":"night","mv":{"earl":"the-library"},"w":"clear"}
 05:58 | Bucky dreamed about a second town. It had the same people but better parking. | {"t":29980018.0,"who":["bucky"],"k":"night","w":"clear"}
 05:58 | The cooler at Mo's Garage turned itself on and is very proud of it. | {"t":29980018.25,"at":"mo-s-garage","k":"night","w":"clear"}
+05:58 | Earl is at The Diner. The Diner is closed. | {"t":29980018.5,"at":"the-diner","who":["earl"],"k":"night","mv":{"earl":"the-diner"},"w":"clear"}
