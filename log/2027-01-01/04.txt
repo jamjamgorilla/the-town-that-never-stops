@@ -68,3 +68,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:16 | Officer Dan got up for water and stepped on something. The town heard about it. | {"t":29979616.5,"who":["officer-dan"],"k":"night","w":"rain"}
 23:16 | Big Steve woke up, said "The Park" very clearly, and has no memory of it. | {"t":29979616.75,"who":["big-steve"],"k":"night","w":"rain"}
 23:17 | Rocco is snoring. Otis can hear it from across town. | {"t":29979617.0,"who":["rocco"],"k":"night","w":"rain"}
+23:17 | Otis found fried rice in a coat pocket at a very bad time to find it. | {"t":29979617.25,"who":["otis"],"k":"night","w":"rain"}
