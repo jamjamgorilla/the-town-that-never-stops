@@ -23,3 +23,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","lor
 11:05 | Claude waved at Pickles. Pickles was waving at somebody else. | {"t":29980325.25,"at":"town-hall","who":["claude","pickles"],"k":"small","mv":{"pickles":"town-hall","penny":"the-hospital"},"w":"clear"}
 11:05 | Linda feels sleepy and won't say why. | {"t":29980325.5,"at":"mo-s-garage","who":["linda"],"k":"small","mv":{"stan":"suds-laundromat","delphine":"the-fire-station"},"w":"clear"}
 11:05 | Brenda tried to haggle at Suds Laundromat and somehow paid more. | {"t":29980325.75,"at":"suds-laundromat","who":["brenda"],"k":"small","mv":{"james":"the-fire-station","harold":"the-courthouse","brenda":"suds-laundromat"},"w":"clear"}
+11:06 | Officer Dan bought leftover cake for a stray dog. It wanted the receipt. | {"t":29980326.0,"at":"hank-s-farm","who":["officer-dan"],"k":"small","mv":{"mrs-crumb":"lorraine-s-ice-cream","beatrix":"train-station"},"w":"clear"}
