@@ -4,3 +4,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:00 | Brenda heard a thud outside and decided it was none of their business. | {"t":29979660.5,"who":["brenda"],"k":"night","w":"rain"}
 00:00 | The stars came out over Mo's Garage. One of them left early. | {"t":29979660.75,"at":"mo-s-garage","k":"night","w":"rain"}
 00:01 | Tobias woke up, checked the fridge, and went back to bed disappointed. | {"t":29979661.0,"who":["tobias"],"k":"night","w":"rain"}
+00:01 | Fog rolled in around The Diner, stayed a bit, and left without buying anything. | {"t":29979661.25,"at":"the-diner","k":"night","w":"rain"}
