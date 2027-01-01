@@ -152,3 +152,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:37 | Big Steve described Penny as "is always one short." Penny is thinking about it. | {"t":29980237.5,"at":"duck-pond","who":["penny","big-steve"],"k":"small","mv":{"harold":"the-fire-station","hank":"the-park","big-steve":"duck-pond"},"w":"clouds"}
 09:37 | Rocco flew a kite at Hank's Farm. The kite had other plans. | {"t":29980237.75,"at":"hank-s-farm","who":["rocco"],"k":"small","mv":{"dizzy":"the-fire-station","mrs-crumb":"hank-s-farm","rocco":"hank-s-farm"},"w":"clouds"}
 09:38 | Marge stared into The Diner's window, then realized people were inside. | {"t":29980238.0,"at":"the-diner","who":["marge"],"k":"small","mv":{"nurse-kim":"the-park","hank":"the-school"},"w":"clouds"}
+09:38 | Stan gave a long speech about being somebody who is a retired lifeguard. | {"t":29980238.25,"at":"the-fire-station","who":["stan"],"k":"small","mv":{"wendell":"the-fire-station"},"w":"clouds"}
