@@ -53,3 +53,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:12 | Earl paid a goose in cash. | {"t":29979672.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 00:13 | Fern tried to high five a street sign. | {"t":29979673.0,"at":"train-station","who":["fern"],"k":"small","mv":{"fern":"train-station"},"w":"rain"}
 00:13 | A paper bag did a full lap around Hank's Farm. | {"t":29979673.25,"at":"hank-s-farm","k":"night","w":"rain"}
+00:13 | Big Steve checked if the door was locked. It was. It still is. Checking again. | {"t":29979673.5,"who":["big-steve"],"k":"night","w":"rain"}
