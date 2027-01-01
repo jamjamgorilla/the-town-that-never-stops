@@ -15,3 +15,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:03 | Coach Reggie made Gladys promise not to tell. Gladys told The Diner. | {"t":29980743.25,"at":"the-diner","who":["coach-reggie","gladys"],"k":"small","mv":{"coach-reggie":"the-diner","ferris":"lorraine-s-ice-cream","gladys":"the-diner"},"w":"clear"}
 18:03 | Ferris told Penny a secret. Penny already told Ferris that one. | {"t":29980743.5,"at":"lorraine-s-ice-cream","who":["ferris","penny"],"k":"small","mv":{"mrs-crumb":"steve-s-bakery","coach-reggie":"lorraine-s-ice-cream"},"w":"clear"}
 18:03 | Moira stood in the wrong line at Town Hall for forty minutes. | {"t":29980743.75,"at":"town-hall","who":["moira"],"k":"small","mv":{"lorraine":"steve-s-bakery","moira":"town-hall"},"w":"clear"}
+18:04 | Gladys tried to haggle at Mo's Garage and somehow paid more. | {"t":29980744.0,"at":"mo-s-garage","who":["gladys"],"k":"small","mv":{"gladys":"mo-s-garage"},"w":"clear"}
