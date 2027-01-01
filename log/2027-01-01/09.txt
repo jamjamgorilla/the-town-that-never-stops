@@ -2,3 +2,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:00 | Earl shook hands with a pigeon. It looked official. | {"t":29979900.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 04:00 | A cat and Earl looked at each other for a while. Earl went first. | {"t":29979900.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 04:00 | Mo is having a dream where a librarian made of fog runs The Park. | {"t":29979900.5,"who":["mo"],"k":"night","w":"clear"}
+04:00 | A goose sat outside The Arcade until the light went off, then left like its shift was over. | {"t":29979900.75,"at":"the-arcade","k":"night","w":"clear"}
