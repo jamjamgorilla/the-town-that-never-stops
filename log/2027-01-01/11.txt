@@ -46,3 +46,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:11 | Fern gave Penny a nickname. Penny hates it. | {"t":29980031.0,"at":"the-observatory","who":["fern","penny"],"k":"small","mv":{"otis":"maple-house","fern":"the-observatory","penny":"the-observatory"},"w":"clear"}
 06:11 | Wendell asked a squirrel for advice and seems happy with it. | {"t":29980031.25,"at":"the-library","who":["wendell"],"k":"small","mv":{"penny":"spruce-house","wendell":"the-library"},"w":"clear"}
 06:11 | Mrs. Crumb read a whole sign at The Library out loud, slowly. | {"t":29980031.5,"at":"the-library","who":["mrs-crumb"],"k":"small","mv":{"beatrix":"pine-house","mrs-crumb":"the-library"},"w":"clear"}
+06:11 | Gladys told Doris the story of how the mayor cut Moira's shoelaces. Doris was there. | {"t":29980031.75,"at":"lorraine-s-ice-cream","who":["gladys","doris"],"k":"small","mv":{"gladys":"lorraine-s-ice-cream","doris":"lorraine-s-ice-cream"},"w":"clear"}
