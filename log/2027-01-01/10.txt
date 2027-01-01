@@ -130,3 +130,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:32 | The stars came out over Duck Pond. One of them left early. | {"t":29979992.0,"at":"duck-pond","k":"night","mv":{"earl":"birch-house"},"w":"clear"}
 05:32 | The cooler at Steve's Bakery turned itself on and is very proud of it. | {"t":29979992.25,"at":"steve-s-bakery","k":"night","w":"clear"}
 05:32 | Big Steve dreamed about one single grape. It dreamed back. | {"t":29979992.5,"who":["big-steve"],"k":"night","w":"clear"}
+05:32 | Fern set nine alarms and turned off all of them in advance. | {"t":29979992.75,"who":["fern"],"k":"night","w":"clear"}
