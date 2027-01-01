@@ -23,3 +23,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:05 | Somebody left the door at The Diner open. The goat is inside. | {"t":29979845.25,"at":"the-diner","k":"night","w":"clear"}
 03:05 | A paper bag did a full lap around The Observatory. | {"t":29979845.5,"at":"the-observatory","k":"night","w":"clear"}
 03:05 | Laughing, then coughing came from the roof of The Observatory, then a pause, then an apology. | {"t":29979845.75,"at":"the-observatory","k":"night","w":"clear"}
+03:06 | A pigeon is on the roof of The Park. It got there somehow. | {"t":29979846.0,"at":"the-park","k":"night","w":"clear"}
