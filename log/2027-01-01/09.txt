@@ -118,3 +118,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:29 | Fog rolled in around The School, stayed a bit, and left without buying anything. | {"t":29979929.0,"at":"the-school","k":"night","w":"clear"}
 04:29 | A chicken sat outside The Observatory until the light went off, then left like its shift was over. | {"t":29979929.25,"at":"the-observatory","k":"night","w":"clear"}
 04:29 | Agnes is lying completely still and being sleepy about it. | {"t":29979929.5,"who":["agnes"],"k":"night","w":"clear"}
+04:29 | Brenda is asleep with one eye open. The other one is the problem. | {"t":29979929.75,"who":["brenda"],"k":"night","w":"clear"}
