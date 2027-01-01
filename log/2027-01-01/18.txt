@@ -51,3 +51,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:12 | Coach Reggie proposed a toast at Steve's Bakery, to toast. | {"t":29980452.25,"at":"steve-s-bakery","who":["coach-reggie"],"k":"small","mv":{"coach-reggie":"steve-s-bakery"},"w":"clear"}
 13:12 | Delphine asked Gary to describe The Library in one word. Gary used nine. | {"t":29980452.5,"at":"the-library","who":["delphine","gary"],"k":"small","mv":{"pickles":"gary-s-hot-dogs","delphine":"the-library","gary":"the-library"},"w":"clear"}
 13:12 | Mo and Agnes split cereal with orange juice and it got awkward. | {"t":29980452.75,"at":"the-diner","who":["mo","agnes"],"k":"small","mv":{"lorraine":"lorraine-s-ice-cream","gladys":"gary-s-hot-dogs","agnes":"the-diner"},"w":"clear"}
+13:13 | Fern pressed every button at Duck Pond. | {"t":29980453.0,"at":"duck-pond","who":["fern"],"k":"small","mv":{"james":"gary-s-hot-dogs"},"w":"clear"}
