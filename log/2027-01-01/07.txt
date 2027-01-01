@@ -218,3 +218,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:54 | Fern ate a plain bagel in the dark at 100 percent speed. | {"t":29979834.0,"who":["fern"],"k":"night","w":"clear"}
 02:54 | James dreamed about a second town. It had the same people but better parking. | {"t":29979834.25,"who":["james"],"k":"night","w":"clear"}
 02:54 | Earl set his watch to the clock at Steve's Bakery, then set the clock to his watch. | {"t":29979834.5,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"clear"}
+02:54 | Stan told Doris a secret. Doris already told Stan that one. | {"t":29979834.75,"at":"mo-s-garage","who":["stan","doris"],"k":"small","mv":{"stan":"mo-s-garage","doris":"mo-s-garage"},"w":"clear"}
