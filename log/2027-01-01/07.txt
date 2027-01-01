@@ -122,3 +122,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:30 | Two squirrels had a meeting outside Town Hall. | {"t":29979810.0,"at":"town-hall","k":"night","w":"clear"}
 02:30 | The streetlight by The Courthouse went pink for a second, then acted normal. | {"t":29979810.25,"at":"the-courthouse","k":"night","w":"clear"}
 02:30 | Doris ordered chili at Gary's Hot Dogs and sent it back for being "too loud." | {"t":29979810.5,"at":"gary-s-hot-dogs","who":["doris"],"k":"small","mv":{"nurse-kim":"maple-house","doris":"gary-s-hot-dogs"},"w":"clear"}
+02:30 | Oscar woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29979810.75,"who":["oscar"],"k":"night","w":"clear"}
