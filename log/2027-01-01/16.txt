@@ -187,3 +187,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","lor
 11:46 | Coach Reggie tripped over nothing and blamed Gary. | {"t":29980366.25,"at":"the-courthouse","who":["coach-reggie","gary"],"k":"small","mv":{"otis":"suds-laundromat","lou":"the-diner","gary":"the-courthouse"},"w":"clear"}
 11:46 | Oscar guessed Harold's age and had to leave Mo's Garage. | {"t":29980366.5,"at":"mo-s-garage","who":["oscar","harold"],"k":"small","mv":{"roxy":"mo-s-garage","gladys":"hank-s-farm"},"w":"clear"}
 11:46 | Dizzy applauded a stray dog for crossing the road. | {"t":29980366.75,"at":"train-station","who":["dizzy"],"k":"small","mv":{"mo":"the-school","james":"the-park","dizzy":"train-station"},"w":"clear"}
+11:47 | Claude told a stranger "rain is free" and walked off. | {"t":29980367.0,"at":"lorraine-s-ice-cream","who":["claude"],"k":"small","mv":{"officer-dan":"train-station","wendell":"the-diner","claude":"lorraine-s-ice-cream"},"w":"clear"}
