@@ -137,3 +137,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:33 | Marge asked The Courthouse for the wifi password and got a life story. | {"t":29979573.75,"at":"the-courthouse","who":["marge"],"k":"small","mv":{"marge":"the-courthouse"},"w":"rain"}
 22:34 | Mrs. Crumb said "never trust a quiet goose" to a full room at The Courthouse. Silence. | {"t":29979574.0,"at":"the-courthouse","who":["mrs-crumb"],"k":"small","mv":{"earl":"cedar-house","mrs-crumb":"the-courthouse"},"w":"rain"}
 22:34 | Mo tipped Gary's Hot Dogs in buttons. | {"t":29979574.25,"at":"gary-s-hot-dogs","who":["mo"],"k":"small","mv":{"hank":"cedar-house","walt":"pine-house","mo":"gary-s-hot-dogs"},"w":"rain"}
+22:34 | Coach Reggie caught Walt talking to a crow about them. | {"t":29979574.5,"at":"mo-s-garage","who":["walt","coach-reggie"],"k":"small","mv":{"mrs-crumb":"birch-house","walt":"mo-s-garage","coach-reggie":"mo-s-garage"},"w":"rain"}
