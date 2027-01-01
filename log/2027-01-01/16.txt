@@ -114,3 +114,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","lor
 11:28 | Officer Dan got lost inside The Library. It is one room. | {"t":29980348.0,"at":"the-library","who":["officer-dan"],"k":"small","mv":{"harold":"the-courthouse","delphine":"the-courthouse","officer-dan":"the-library"},"w":"clear"}
 11:28 | Claude got lost in Duck Pond, which has one room. | {"t":29980348.25,"at":"duck-pond","who":["claude"],"k":"small","mv":{"pickles":"town-hall","mrs-crumb":"the-park"},"w":"clear"}
 11:28 | Dizzy did one push-up and told everybody at The Diner. | {"t":29980348.5,"at":"the-diner","who":["dizzy"],"k":"small","mv":{"mo":"train-station","james":"the-courthouse","dizzy":"the-diner"},"w":"clear"}
+11:28 | Claude showed Walt a pogo stick. Walt was not ready. | {"t":29980348.75,"at":"duck-pond","who":["claude","walt"],"k":"small","mv":{"nurse-kim":"hank-s-farm","gladys":"the-hospital","walt":"duck-pond"},"w":"clear"}
