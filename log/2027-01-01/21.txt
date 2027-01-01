@@ -63,3 +63,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:15 | Juniper gave a long speech about being somebody who runs the library. | {"t":29980635.25,"at":"duck-pond","who":["juniper"],"k":"small","mv":{"small-steve":"suds-laundromat","agnes":"duck-pond"},"w":"clear"}
 16:15 | Gary tried to high five a street sign. | {"t":29980635.5,"at":"gary-s-hot-dogs","who":["gary"],"k":"small","mv":{"claude":"town-hall","walt":"lorraine-s-ice-cream"},"w":"clear"}
 16:15 | Rocco asked to speak to whoever is in charge at The Courthouse. It was them. | {"t":29980635.75,"at":"the-courthouse","who":["rocco"],"k":"small","mv":{"james":"the-bank","rocco":"the-courthouse"},"w":"clear"}
+16:16 | Mo beat Moira at rock paper scissors, nine to nothing. | {"t":29980636.0,"at":"the-bank","who":["mo","moira"],"k":"small","mv":{"james":"town-hall","stan":"the-bank","mo":"the-bank","moira":"the-bank"},"w":"clear"}
