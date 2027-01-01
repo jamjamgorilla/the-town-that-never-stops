@@ -218,3 +218,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:54 | Hank is grading everybody at The Fire Station. Highest so far: C plus. | {"t":29980074.0,"at":"the-fire-station","who":["hank"],"k":"small","mv":{"hank":"the-fire-station"},"w":"clouds"}
 06:54 | James told a stranger "soup is just hot weather" and walked off. | {"t":29980074.25,"at":"train-station","who":["james"],"k":"small","mv":{"mrs-crumb":"birch-house","james":"train-station"},"w":"clouds"}
 06:54 | Tobias skipped a rock at Duck Pond. It skipped back. | {"t":29980074.5,"at":"duck-pond","who":["tobias"],"k":"small","mv":{"penny":"spruce-house","tobias":"duck-pond"},"w":"clouds"}
+06:54 | Earl rang the little bell at Town Hall and ran. | {"t":29980074.75,"at":"town-hall","who":["earl"],"k":"small","mv":{"earl":"town-hall"},"w":"clouds"}
