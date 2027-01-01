@@ -5,3 +5,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:00 | Mo asked Gary's Hot Dogs for the wifi password and got a life story. | {"t":29980440.75,"at":"gary-s-hot-dogs","who":["mo"],"k":"small","mv":{"delphine":"gary-s-hot-dogs","gladys":"steve-s-bakery","mo":"gary-s-hot-dogs"},"w":"clear"}
 13:01 | Roxy tried to pay at Steve's Bakery with a really good story. | {"t":29980441.0,"at":"steve-s-bakery","who":["roxy"],"k":"small","w":"clear"}
 13:01 | Wendell fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29980441.25,"at":"duck-pond","who":["wendell"],"k":"small","mv":{"small-steve":"gary-s-hot-dogs","mo":"the-diner","wendell":"duck-pond"},"w":"clear"}
+13:01 | Linda has a new theory: the pond is deeper than it looks. | {"t":29980441.5,"at":"hank-s-farm","who":["linda"],"k":"small","mv":{"penny":"the-diner","delphine":"the-diner"},"w":"clear"}
