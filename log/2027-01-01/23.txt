@@ -53,3 +53,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:12 | Delphine fell asleep at Hank's Farm and woke up with a raccoon on them. | {"t":29980752.75,"at":"hank-s-farm","who":["delphine"],"k":"small","mv":{"lou":"gary-s-hot-dogs","delphine":"hank-s-farm"},"w":"clear"}
 18:13 | Pickles got a phone call and just listened. For an hour. | {"t":29980753.0,"at":"the-diner","who":["pickles"],"k":"small","mv":{"beatrix":"gary-s-hot-dogs","delphine":"the-diner"},"w":"clear"}
 18:13 | Walt can't find a frog they never told anyone about. | {"t":29980753.25,"at":"walnut-house","who":["walt"],"k":"pet","mv":{"wendell":"steve-s-bakery","penny":"gary-s-hot-dogs","walt":"walnut-house"},"w":"clear"}
+18:13 | Officer Dan is teaching Oscar competitive napping. Oscar is already better at it. | {"t":29980753.5,"at":"the-diner","who":["officer-dan","oscar"],"k":"small","mv":{"small-steve":"the-diner","nurse-kim":"the-diner","oscar":"the-diner"},"w":"clear"}
