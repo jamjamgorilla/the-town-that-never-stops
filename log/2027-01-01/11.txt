@@ -138,3 +138,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:34 | Tobias is walking backwards so the day lasts longer. | {"t":29980054.0,"at":"the-observatory","who":["tobias"],"k":"small","mv":{"small-steve":"maple-house","brenda":"hazel-house","tobias":"the-observatory"},"w":"clouds"}
 06:34 | Rocco proposed a toast at The Diner, to toast. | {"t":29980054.25,"at":"the-diner","who":["rocco"],"k":"small","mv":{"lou":"willow-house","rocco":"the-diner"},"w":"clouds"}
 06:34 | Small Steve stood in the wrong line at The Hospital for forty minutes. | {"t":29980054.5,"at":"the-hospital","who":["small-steve"],"k":"small","mv":{"small-steve":"the-hospital"},"w":"clouds"}
+06:34 | Small Steve started a slow clap at The Hospital. It never got faster. | {"t":29980054.75,"at":"the-hospital","who":["small-steve"],"k":"small","mv":{"walt":"pine-house"},"w":"clouds"}
