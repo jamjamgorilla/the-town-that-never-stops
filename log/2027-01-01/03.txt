@@ -154,3 +154,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:38 | Gladys and Earl carried a couch past The Arcade. Neither of them owns a couch. | {"t":29979578.0,"at":"the-arcade","who":["gladys","earl"],"k":"small","mv":{"earl":"the-arcade"},"w":"rain"}
 22:38 | Gladys wrote a strong letter to a stray dog. | {"t":29979578.25,"at":"train-station","who":["gladys"],"k":"small","mv":{"mrs-crumb":"birch-house","gladys":"train-station"},"w":"rain"}
 22:38 | Officer Dan forgot an umbrella and is using egg salad. | {"t":29979578.5,"at":"the-library","who":["officer-dan"],"k":"small","w":"rain"}
+22:38 | Coach Reggie had a picnic alone at The Park. A turtle made it two. | {"t":29979578.75,"at":"the-park","who":["coach-reggie"],"k":"small","mv":{"coach-reggie":"the-park"},"w":"rain"}
