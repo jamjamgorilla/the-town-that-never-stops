@@ -121,3 +121,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:29 | Earl told Penny that the bakery uses store-bought bread. Penny already knew. | {"t":29979569.75,"at":"steve-s-bakery","who":["earl","penny"],"k":"small","mv":{"mrs-crumb":"birch-house","fern":"elm-house","earl":"steve-s-bakery","penny":"steve-s-bakery"},"w":"rain"}
 22:30 | Earl finished Marge's sentence. It was the wrong sentence. | {"t":29979570.0,"at":"town-hall","who":["earl","marge"],"k":"small","mv":{"earl":"town-hall","marge":"town-hall"},"w":"rain"}
 22:30 | Juniper tried on glasses that aren't theirs and saw everything. | {"t":29979570.25,"at":"the-park","who":["juniper"],"k":"small","mv":{"beatrix":"pine-house","juniper":"the-park"},"w":"rain"}
+22:30 | Oscar borrowed the inflatable dolphin from Penny. Penny will never see it again. | {"t":29979570.5,"at":"mo-s-garage","who":["penny","oscar"],"k":"small","mv":{"penny":"mo-s-garage","oscar":"mo-s-garage"},"w":"rain"}
