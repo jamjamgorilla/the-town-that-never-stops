@@ -43,3 +43,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:10 | Quiet. Even the stray dogs are asleep. | {"t":29979670.25,"at":"pine-house","k":"night","w":"rain"}
 00:10 | Earl opened the curtains, saw a seagull, and closed the curtains. | {"t":29979670.5,"who":["earl"],"k":"night","w":"rain"}
 00:10 | The clock at The Park struck thirteen. Everyone let it. | {"t":29979670.75,"at":"the-park","k":"night","mv":{"gary":"birch-house"},"w":"rain"}
+00:11 | Doris dreamed about Beatrix. In the dream, Beatrix sold them a bridge. | {"t":29979671.0,"who":["doris"],"k":"night","w":"rain"}
