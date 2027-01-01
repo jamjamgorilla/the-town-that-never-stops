@@ -86,3 +86,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:21 | Nurse Kim rang the little bell at The Hospital and ran. | {"t":29979441.0,"at":"the-hospital","who":["nurse-kim"],"k":"small","mv":{"nurse-kim":"the-hospital","doris":"steve-s-bakery"},"w":"clear"}
 20:21 | Marge has a new theory: the clock tower runs on soup. | {"t":29979441.25,"at":"the-diner","who":["marge"],"k":"small","mv":{"claude":"willow-house","penny":"walnut-house"},"w":"clear"}
 20:21 | Stan put a sign outside Suds Laundromat that just says "soon." | {"t":29979441.5,"at":"suds-laundromat","who":["stan"],"k":"small","mv":{"wendell":"cedar-house","linda":"walnut-house","stan":"suds-laundromat"},"w":"clear"}
+20:21 | Linda did a cartwheel at The School. Most of one. | {"t":29979441.75,"at":"the-school","who":["linda"],"k":"small","mv":{"theo":"the-diner","otis":"the-observatory","linda":"the-school"},"w":"clear"}
