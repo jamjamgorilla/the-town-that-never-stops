@@ -169,3 +169,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:41 | Chuck dreamed of winning the lottery and spending it all on soup. | {"t":29979641.75,"who":["chuck"],"k":"night","w":"rain"}
 23:42 | Earl paid a goose in cash. | {"t":29979642.0,"at":"pine-house","who":["earl"],"k":"night","w":"rain"}
 23:42 | Earl set his watch to the clock at The Library, then set the clock to his watch. | {"t":29979642.25,"at":"the-library","who":["earl"],"k":"night","mv":{"earl":"the-library"},"w":"rain"}
+23:42 | Roxy waved at a mannequin at The Fire Station and waited for an answer. | {"t":29979642.5,"at":"the-fire-station","who":["roxy"],"k":"small","mv":{"roxy":"the-fire-station"},"w":"rain"}
