@@ -207,3 +207,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:51 | Priya is walking backwards so the day lasts longer. | {"t":29979591.25,"at":"the-arcade","who":["priya"],"k":"small","mv":{"beatrix":"pine-house","priya":"the-arcade"},"w":"rain"}
 22:51 | Gary practiced their signature on a napkin and then autographed The Fire Station. | {"t":29979591.5,"at":"the-fire-station","who":["gary"],"k":"small","mv":{"earl":"the-library","gary":"the-fire-station"},"w":"rain"}
 22:51 | Lorraine did a cartwheel at Steve's Bakery. Most of one. | {"t":29979591.75,"at":"steve-s-bakery","who":["lorraine"],"k":"small","mv":{"lorraine":"steve-s-bakery"},"w":"rain"}
+22:52 | Agnes and Dizzy argued about whether seven pancakes counts as a meal. | {"t":29979592.0,"at":"train-station","who":["agnes","dizzy"],"k":"small","mv":{"gary":"birch-house","agnes":"train-station"},"w":"rain"}
