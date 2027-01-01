@@ -109,3 +109,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:26 | Bucky tried to haggle at Suds Laundromat and somehow paid more. | {"t":29979566.75,"at":"suds-laundromat","who":["bucky"],"k":"small","mv":{"mrs-crumb":"birch-house","earl":"hazel-house","bucky":"suds-laundromat"},"w":"rain"}
 22:27 | Harold and James both think they invented one single grape. | {"t":29979567.0,"at":"train-station","who":["harold","james"],"k":"small","mv":{"claude":"willow-house","harold":"train-station","james":"train-station"},"w":"rain"}
 22:27 | Hank is wearing two hats in case one gets tired. | {"t":29979567.25,"at":"train-station","who":["hank"],"k":"small","mv":{"nurse-kim":"maple-house","hank":"train-station"},"w":"rain"}
+22:27 | Dizzy came to The Diner dressed for a different event. | {"t":29979567.5,"at":"the-diner","who":["dizzy"],"k":"small","mv":{"hank":"cedar-house","dizzy":"the-diner"},"w":"rain"}
