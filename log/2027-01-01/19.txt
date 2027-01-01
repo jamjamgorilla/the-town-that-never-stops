@@ -75,3 +75,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-di
 14:18 | Rocco looked at The Bank for a while and felt sleepy. | {"t":29980518.25,"at":"the-bank","who":["rocco"],"k":"small","mv":{"mo":"the-hospital","rocco":"the-bank"},"w":"clouds"}
 14:18 | Tobias got into a staring contest with a stray dog. The stray dog won. | {"t":29980518.5,"at":"duck-pond","who":["tobias"],"k":"small","mv":{"delphine":"town-hall","coach-reggie":"train-station"},"w":"clouds"}
 14:18 | Tobias did a cartwheel at Suds Laundromat. Most of one. | {"t":29980518.75,"at":"suds-laundromat","who":["tobias"],"k":"small","mv":{"lorraine":"duck-pond","stan":"the-school","tobias":"suds-laundromat"},"w":"clouds"}
+14:19 | Small Steve fell in at Duck Pond and said it was on purpose. | {"t":29980519.0,"at":"duck-pond","who":["small-steve"],"k":"small","mv":{"mo":"steve-s-bakery","roxy":"the-diner","small-steve":"duck-pond"},"w":"clouds"}
