@@ -90,3 +90,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-di
 14:22 | Roxy read a whole sign at Mo's Garage out loud, slowly. | {"t":29980522.0,"at":"mo-s-garage","who":["roxy"],"k":"small","mv":{"wendell":"the-bank","officer-dan":"duck-pond"},"w":"clouds"}
 14:22 | Marge said "watch this" at Gary's Hot Dogs. Nobody was watching. | {"t":29980522.25,"at":"gary-s-hot-dogs","who":["marge"],"k":"small","mv":{"james":"steve-s-bakery","coach-reggie":"the-diner","marge":"gary-s-hot-dogs"},"w":"clouds"}
 14:22 | Coach Reggie gave a long speech about being somebody who teaches gym. | {"t":29980522.5,"at":"the-diner","who":["coach-reggie"],"k":"small","mv":{"walt":"duck-pond","roxy":"suds-laundromat"},"w":"clouds"}
+14:22 | Marge spelled Rocco's name wrong on purpose. | {"t":29980522.75,"at":"gary-s-hot-dogs","who":["marge","rocco"],"k":"small","mv":{"nurse-kim":"lorraine-s-ice-cream","james":"the-hospital","rocco":"gary-s-hot-dogs"},"w":"clouds"}
