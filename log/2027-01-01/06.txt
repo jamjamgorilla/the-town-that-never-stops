@@ -45,3 +45,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:10 | Wendell sat up, said "you can't un-toast bread", and went back to sleep. | {"t":29979730.75,"who":["wendell"],"k":"night","w":"rain"}
 01:11 | Gladys started one chapter four chapters ago. | {"t":29979731.0,"who":["gladys"],"k":"night","mv":{"small-steve":"maple-house"},"w":"rain"}
 01:11 | Earl ate toast on a bench and checked the time every ten seconds. | {"t":29979731.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
+01:11 | Somebody is playing birdwatching music far away. Nobody knows what that means. | {"t":29979731.5,"at":"walnut-house","k":"night","w":"rain"}
