@@ -105,3 +105,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:25 | Claude walked into Gary's Hot Dogs, forgot why, and left. | {"t":29980465.75,"at":"gary-s-hot-dogs","who":["claude"],"k":"small","mv":{"ferris":"lorraine-s-ice-cream","beatrix":"the-diner"},"w":"clouds"}
 13:26 | Otis bet Oscar five bucks that a chicken could read. Oscar is five bucks richer. | {"t":29980466.0,"at":"the-park","who":["otis","oscar"],"k":"small","mv":{"gladys":"gary-s-hot-dogs","oscar":"the-park"},"w":"clouds"}
 13:26 | Delphine asked what's good at The Diner. Everybody looked at the floor. | {"t":29980466.25,"at":"the-diner","who":["delphine"],"k":"small","mv":{"gladys":"lorraine-s-ice-cream","delphine":"the-diner"},"w":"clouds"}
+13:26 | Roxy found a dollar outside The Arcade and bragged about it. | {"t":29980466.5,"at":"the-arcade","who":["roxy"],"k":"small","mv":{"roxy":"the-arcade"},"w":"clouds"}
