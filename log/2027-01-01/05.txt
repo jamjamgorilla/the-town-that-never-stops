@@ -158,3 +158,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:39 | A goose sat outside Gary's Hot Dogs until the light went off, then left like its shift was over. | {"t":29979699.0,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
 00:39 | Chuck is sleepwalking near The Arcade. Very polite about it. | {"t":29979699.25,"at":"the-arcade","who":["chuck"],"k":"night","mv":{"chuck":"the-arcade"},"w":"rain"}
 00:39 | The vending machine near The Fire Station hummed a song. | {"t":29979699.5,"at":"the-fire-station","k":"night","w":"rain"}
+00:39 | Somebody is playing puppetry music far away. Nobody knows what that means. | {"t":29979699.75,"at":"elm-house","k":"night","w":"rain"}
