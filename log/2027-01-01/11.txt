@@ -237,3 +237,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:58 | Harold got lost in Train Station, which has one room. | {"t":29980078.75,"at":"train-station","who":["harold"],"k":"small","w":"clouds"}
 06:59 | Wendell is teaching Theo bonsai. Theo is already better at it. | {"t":29980079.0,"at":"mo-s-garage","who":["wendell","theo"],"k":"small","mv":{"wendell":"mo-s-garage","theo":"mo-s-garage"},"w":"clouds"}
 06:59 | Mo said "watch this" at The Diner. Nobody was watching. | {"t":29980079.25,"at":"the-diner","who":["mo"],"k":"small","mv":{"mo":"the-diner"},"w":"clouds"}
+06:59 | Wendell and Delphine both think they invented a melted sundae. | {"t":29980079.5,"at":"mo-s-garage","who":["wendell","delphine"],"k":"small","mv":{"mo":"cedar-house","delphine":"mo-s-garage"},"w":"clouds"}
