@@ -87,3 +87,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:21 | Chuck told a stranger "a chair is a bed for sitting" and walked off. | {"t":29980041.25,"at":"hank-s-farm","who":["chuck"],"k":"small","mv":{"wendell":"maple-house"},"w":"clear"}
 06:21 | Gary gave a long speech about being somebody who sells hot dogs. | {"t":29980041.5,"at":"the-arcade","who":["gary"],"k":"small","mv":{"lorraine":"spruce-house","gary":"the-arcade"},"w":"clear"}
 06:21 | Nurse Kim pressed every button at Hank's Farm. | {"t":29980041.75,"at":"hank-s-farm","who":["nurse-kim"],"k":"small","mv":{"nurse-kim":"hank-s-farm"},"w":"clear"}
+06:22 | Delphine asked The Observatory for a refund on a good time. | {"t":29980042.0,"at":"the-observatory","who":["delphine"],"k":"small","mv":{"pickles":"willow-house"},"w":"clear"}
