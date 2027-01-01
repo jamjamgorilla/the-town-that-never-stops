@@ -114,3 +114,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:28 | Bucky dreamed about a bun with no hot dog. It dreamed back. | {"t":29979688.0,"who":["bucky"],"k":"night","w":"rain"}
 00:28 | Doris put on one sock, thought about it, and went back to bed like that. | {"t":29979688.25,"who":["doris"],"k":"night","w":"rain"}
 00:28 | Moira and Tobias had the same dream and will never find out. | {"t":29979688.5,"who":["moira"],"k":"night","w":"rain"}
+00:28 | Roxy is reading old messages from Fern and getting betrayed all over again. | {"t":29979688.75,"who":["roxy"],"k":"night","w":"rain"}
