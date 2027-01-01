@@ -136,3 +136,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:33 | Earl opened a door at Suds Laundromat that nobody has seen before. Closed it. | {"t":29979933.5,"at":"suds-laundromat","who":["earl"],"k":"night","mv":{"earl":"suds-laundromat"},"w":"clear"}
 04:33 | Earl swept the path to The Hospital and then walked on the grass. | {"t":29979933.75,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"clear"}
 04:34 | Agnes put on one sock, thought about it, and went back to bed like that. | {"t":29979934.0,"who":["agnes"],"k":"night","w":"clear"}
+04:34 | Somebody is playing competitive napping music far away. Nobody knows what that means. | {"t":29979934.25,"at":"elm-house","k":"night","w":"clear"}
