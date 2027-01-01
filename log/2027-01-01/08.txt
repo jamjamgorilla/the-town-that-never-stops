@@ -189,3 +189,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:46 | Two frogs had a meeting outside The Library. | {"t":29979886.75,"at":"the-library","k":"night","w":"clear"}
 03:47 | Tobias had a nightmare about yoga. There was a judge. | {"t":29979887.0,"who":["tobias"],"k":"night","w":"clear"}
 03:47 | Oscar is awake thinking about something they said in 2009. | {"t":29979887.25,"who":["oscar"],"k":"night","w":"clear"}
+03:47 | A car drove up to Duck Pond slowly, changed its mind, and drove back. | {"t":29979887.5,"at":"duck-pond","k":"night","w":"clear"}
