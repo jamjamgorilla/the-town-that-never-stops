@@ -93,3 +93,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-di
 14:22 | Marge spelled Rocco's name wrong on purpose. | {"t":29980522.75,"at":"gary-s-hot-dogs","who":["marge","rocco"],"k":"small","mv":{"nurse-kim":"lorraine-s-ice-cream","james":"the-hospital","rocco":"gary-s-hot-dogs"},"w":"clouds"}
 14:23 | Wendell started a slow clap at The Bank. It never got faster. | {"t":29980523.0,"at":"the-bank","who":["wendell"],"k":"small","mv":{"beatrix":"suds-laundromat","claude":"duck-pond"},"w":"clouds"}
 14:23 | Hank is playing the hero. Linda is playing the horse. | {"t":29980523.25,"at":"hank-s-farm","who":["hank","linda"],"k":"movie","mv":{"officer-dan":"steve-s-bakery","lou":"the-diner","hank":"hank-s-farm","linda":"hank-s-farm"},"w":"clouds"}
+14:23 | Gary told a frog to act natural. | {"t":29980523.5,"at":"gary-s-hot-dogs","who":["gary"],"k":"small","mv":{"stan":"the-hospital","lou":"duck-pond","gary":"gary-s-hot-dogs"},"w":"clouds"}
