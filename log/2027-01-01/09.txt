@@ -16,3 +16,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:03 | Mo and Stan had the same dream and will never find out. | {"t":29979903.5,"who":["mo"],"k":"night","mv":{"earl":"the-bank"},"w":"clear"}
 04:03 | Claude dreamed that a king with no kingdom was the mayor. | {"t":29979903.75,"who":["claude"],"k":"night","w":"clear"}
 04:04 | Stan is eating a plain bagel over the sink so it doesn't count. | {"t":29979904.0,"who":["stan"],"k":"night","w":"clear"}
+04:04 | Gladys is looking out the window at a possum. The possum is looking in. | {"t":29979904.25,"who":["gladys"],"k":"night","w":"clear"}
