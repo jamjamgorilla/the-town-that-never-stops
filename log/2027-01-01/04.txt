@@ -112,3 +112,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:27 | It's so quiet at The Hospital that you can hear the signs. | {"t":29979627.5,"at":"the-hospital","k":"night","w":"rain"}
 23:27 | Somebody mopped the sidewalk in front of The School and didn't leave a name. | {"t":29979627.75,"at":"the-school","k":"night","mv":{"earl":"hank-s-farm"},"w":"rain"}
 23:28 | Penny just remembered they left a melted sundae at The Bank. | {"t":29979628.0,"who":["penny"],"k":"night","w":"rain"}
+23:28 | Delphine set nine alarms and turned off all of them in advance. | {"t":29979628.25,"who":["delphine"],"k":"night","w":"rain"}
