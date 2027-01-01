@@ -51,3 +51,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:12 | Juniper texted Gladys "you up?" by mistake. Gladys was up. | {"t":29979972.25,"who":["juniper"],"k":"night","mv":{"hank":"cedar-house"},"w":"clear"}
 05:12 | A squirrel walked down the middle of the road like it owns The School. | {"t":29979972.5,"at":"the-school","k":"night","mv":{"earl":"hank-s-farm"},"w":"clear"}
 05:12 | The streetlight by The Park went pink for a second, then acted normal. | {"t":29979972.75,"at":"the-park","k":"night","w":"clear"}
+05:13 | The vending machine near Gary's Hot Dogs hummed a song. | {"t":29979973.0,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
