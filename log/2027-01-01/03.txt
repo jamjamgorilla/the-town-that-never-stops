@@ -155,3 +155,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:38 | Gladys wrote a strong letter to a stray dog. | {"t":29979578.25,"at":"train-station","who":["gladys"],"k":"small","mv":{"mrs-crumb":"birch-house","gladys":"train-station"},"w":"rain"}
 22:38 | Officer Dan forgot an umbrella and is using egg salad. | {"t":29979578.5,"at":"the-library","who":["officer-dan"],"k":"small","w":"rain"}
 22:38 | Coach Reggie had a picnic alone at The Park. A turtle made it two. | {"t":29979578.75,"at":"the-park","who":["coach-reggie"],"k":"small","mv":{"coach-reggie":"the-park"},"w":"rain"}
+22:39 | Mo ordered soup at Lorraine's Ice Cream and sent it back for being "too loud." | {"t":29979579.0,"at":"lorraine-s-ice-cream","who":["mo"],"k":"small","mv":{"delphine":"hazel-house","mo":"lorraine-s-ice-cream"},"w":"rain"}
