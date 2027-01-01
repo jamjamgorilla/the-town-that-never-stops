@@ -101,3 +101,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:24 | Bucky asked Penny to hold the rubber chicken for "one second." It's been an hour. | {"t":29980044.75,"at":"the-school","who":["bucky","penny"],"k":"small","mv":{"mo":"cedar-house","lou":"willow-house","bucky":"the-school","penny":"the-school"},"w":"clear"}
 06:25 | Coach Reggie challenged Small Steve to a walk-off. Neither of them knows what that is. | {"t":29980045.0,"at":"the-fire-station","who":["coach-reggie","small-steve"],"k":"small","mv":{"small-steve":"the-fire-station"},"w":"clear"}
 06:25 | Coach Reggie practiced their signature on a napkin and then autographed The Fire Station. | {"t":29980045.25,"at":"the-fire-station","who":["coach-reggie"],"k":"small","w":"clear"}
+06:25 | Bucky got stuck in a chair at The School and acted like it was on purpose. | {"t":29980045.5,"at":"the-school","who":["bucky"],"k":"small","w":"clear"}
