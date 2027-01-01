@@ -71,3 +71,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:17 | Theo challenged Brenda to a walk-off. Neither of them knows what that is. | {"t":29980217.25,"at":"steve-s-bakery","who":["theo","brenda"],"k":"small","mv":{"penny":"gary-s-hot-dogs","pickles":"the-bank","brenda":"steve-s-bakery"},"w":"clouds"}
 09:17 | Theo asked a frog for advice and seems happy with it. | {"t":29980217.5,"at":"steve-s-bakery","who":["theo"],"k":"small","mv":{"dizzy":"the-hospital","roxy":"duck-pond"},"w":"clouds"}
 09:17 | Beatrix ate a plain bagel and said it tasted like a Wednesday. | {"t":29980217.75,"at":"gary-s-hot-dogs","who":["beatrix"],"k":"small","mv":{"ferris":"gary-s-hot-dogs","dizzy":"gary-s-hot-dogs"},"w":"clouds"}
+09:18 | Moira fixed a wobbly table at The Library with waffles. | {"t":29980218.0,"at":"the-library","who":["moira"],"k":"small","mv":{"pickles":"the-diner","mrs-crumb":"the-diner"},"w":"clouds"}
