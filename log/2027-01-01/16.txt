@@ -228,3 +228,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","lor
 11:56 | Chuck got lost in Gary's Hot Dogs, which has one room. | {"t":29980376.5,"at":"gary-s-hot-dogs","who":["chuck"],"k":"small","mv":{"lou":"the-park","lorraine":"duck-pond","chuck":"gary-s-hot-dogs"},"w":"clear"}
 11:56 | Doris stared into The Library's window, then realized people were inside. | {"t":29980376.75,"at":"the-library","who":["doris"],"k":"small","mv":{"ferris":"train-station","pickles":"train-station"},"w":"clear"}
 11:57 | Lou opened an umbrella indoors at The Park. Everybody left. | {"t":29980377.0,"at":"the-park","who":["lou"],"k":"small","mv":{"theo":"the-diner","walt":"the-diner"},"w":"clear"}
+11:57 | Coach Reggie gave directions to The Courthouse. They were for a different town. | {"t":29980377.25,"at":"the-courthouse","who":["coach-reggie"],"k":"small","mv":{"wendell":"the-diner","small-steve":"the-hospital"},"w":"clear"}
