@@ -161,3 +161,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:39 | Theo stared into Hank's Farm's window, then realized people were inside. | {"t":29979939.75,"at":"hank-s-farm","who":["theo"],"k":"small","mv":{"theo":"hank-s-farm"},"w":"clear"}
 04:40 | The streetlight by The Library went pink for a second, then acted normal. | {"t":29979940.0,"at":"the-library","k":"night","mv":{"theo":"elm-house"},"w":"clear"}
 04:40 | Big Steve got up for water and stepped on something. The town heard about it. | {"t":29979940.25,"who":["big-steve"],"k":"night","w":"clear"}
+04:40 | A splash came from Lorraine's Ice Cream. Then nothing. | {"t":29979940.5,"at":"lorraine-s-ice-cream","k":"night","w":"clear"}
