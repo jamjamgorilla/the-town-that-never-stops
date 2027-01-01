@@ -231,3 +231,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:57 | Earl said "not yet" to Lorraine's Ice Cream and left. | {"t":29979837.25,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"clear"}
 02:57 | Tobias dreamed of winning the lottery and spending it all on a mystery sandwich. | {"t":29979837.5,"who":["tobias"],"k":"night","mv":{"earl":"hazel-house"},"w":"clear"}
 02:57 | The vending machine near Suds Laundromat hummed a song. | {"t":29979837.75,"at":"suds-laundromat","k":"night","w":"clear"}
+02:58 | Dizzy rehearsed a phone call to Lorraine's Ice Cream. It went badly even in rehearsal. | {"t":29979838.0,"who":["dizzy"],"k":"night","w":"clear"}
