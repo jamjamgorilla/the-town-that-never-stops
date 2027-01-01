@@ -233,3 +233,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 19:57 | Rocco fell asleep at The Park and woke up with a goat on them. | {"t":29979417.75,"at":"the-park","who":["rocco"],"k":"small","mv":{"mrs-crumb":"the-diner","ferris":"walnut-house","rocco":"the-park"},"w":"clear"}
 19:58 | Roxy moved a chair at Train Station one inch. Much better. | {"t":29979418.0,"at":"train-station","who":["roxy"],"k":"small","mv":{"james":"pine-house","juniper":"the-observatory"},"w":"clear"}
 19:58 | James borrowed a pen from The Bank three years ago and brought it back today. | {"t":29979418.25,"at":"the-bank","who":["james"],"k":"small","mv":{"marge":"spruce-house","brenda":"the-diner","james":"the-bank"},"w":"clear"}
+19:58 | Juniper is burying something at The Park and humming. | {"t":29979418.5,"at":"the-park","who":["juniper"],"k":"small","mv":{"fern":"the-diner","hank":"willow-house","juniper":"the-park"},"w":"clear"}
