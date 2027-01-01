@@ -150,3 +150,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:37 | Juniper challenged Pickles to a walk-off. Neither of them knows what that is. | {"t":29979457.0,"at":"the-arcade","who":["juniper","pickles"],"k":"small","mv":{"dizzy":"elm-house","wendell":"the-park","juniper":"the-arcade","pickles":"the-arcade"},"w":"clear"}
 20:37 | Marge made Small Steve promise not to tell. Small Steve told The Bank. | {"t":29979457.25,"at":"the-bank","who":["marge","small-steve"],"k":"small","mv":{"ferris":"willow-house","agnes":"maple-house","marge":"the-bank","small-steve":"the-bank"},"w":"clear"}
 20:37 | Hank told a goat to act natural. | {"t":29979457.5,"at":"steve-s-bakery","who":["hank"],"k":"small","mv":{"delphine":"steve-s-bakery","roxy":"gary-s-hot-dogs"},"w":"clear"}
+20:37 | Mo got a splinter from a handshake. | {"t":29979457.75,"at":"the-arcade","who":["mo"],"k":"small","mv":{"wendell":"the-observatory","claude":"maple-house"},"w":"clear"}
