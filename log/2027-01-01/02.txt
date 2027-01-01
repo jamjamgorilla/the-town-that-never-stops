@@ -124,3 +124,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","hazel-
 21:30 | James wrote a strong letter to a chicken. | {"t":29979510.5,"at":"train-station","who":["james"],"k":"small","mv":{"stan":"the-arcade","james":"train-station"},"w":"clear"}
 21:30 | Marge and Bucky raced to The Arcade. A seagull beat both. | {"t":29979510.75,"at":"the-arcade","who":["marge","bucky"],"k":"small","mv":{"claude":"maple-house","mrs-crumb":"walnut-house","marge":"the-arcade","bucky":"the-arcade"},"w":"clear"}
 21:31 | James ate egg salad and said it tasted like a Wednesday. | {"t":29979511.0,"at":"the-library","who":["james"],"k":"small","mv":{"penny":"the-observatory","theo":"birch-house","james":"the-library"},"w":"clear"}
+21:31 | Juniper said "watch this" at The Bank. Nobody was watching. | {"t":29979511.25,"at":"the-bank","who":["juniper"],"k":"small","mv":{"marge":"cedar-house","pickles":"pine-house","juniper":"the-bank"},"w":"clear"}
