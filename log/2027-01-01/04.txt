@@ -142,3 +142,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:35 | Earl opened a door at Lorraine's Ice Cream that nobody has seen before. Closed it. | {"t":29979635.0,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"rain"}
 23:35 | Coach Reggie finished Agnes's sentence. It was the wrong sentence. | {"t":29979635.25,"at":"the-school","who":["coach-reggie","agnes"],"k":"small","mv":{"agnes":"the-school"},"w":"rain"}
 23:35 | The phone at The Observatory rang eleven times. On the twelfth, it stopped itself. | {"t":29979635.5,"at":"the-observatory","k":"night","w":"rain"}
+23:35 | Dizzy had a nightmare about beatboxing. There was a judge. | {"t":29979635.75,"who":["dizzy"],"k":"night","w":"rain"}
