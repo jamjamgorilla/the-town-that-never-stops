@@ -45,3 +45,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:10 | The moon came out over Train Station for exactly one minute. | {"t":29979850.75,"at":"train-station","k":"night","w":"clear"}
 03:11 | Agnes filled out a form at The Hospital about losing a form. | {"t":29979851.0,"at":"the-hospital","who":["agnes"],"k":"small","mv":{"agnes":"the-hospital"},"w":"clear"}
 03:11 | Gladys whispered "the best time was 3:15" to the ceiling. The ceiling has heard it before. | {"t":29979851.25,"who":["gladys"],"k":"night","w":"clear"}
+03:11 | Earl is standing very still next to Steve's Bakery. A goose is copying him. | {"t":29979851.5,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"clear"}
