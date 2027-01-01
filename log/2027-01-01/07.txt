@@ -12,3 +12,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:02 | Hank looked up "can a crow hold a grudge" and is reading page nine. | {"t":29979782.5,"who":["hank"],"k":"night","mv":{"earl":"the-arcade"},"w":"clear"}
 02:02 | The vending machine near The Hospital hummed a song. | {"t":29979782.75,"at":"the-hospital","k":"night","w":"clear"}
 02:03 | A very small bell came from Suds Laundromat. Then nothing. | {"t":29979783.0,"at":"suds-laundromat","k":"night","w":"clear"}
+02:03 | Somebody mopped the sidewalk in front of Steve's Bakery and didn't leave a name. | {"t":29979783.25,"at":"steve-s-bakery","k":"night","w":"clear"}
