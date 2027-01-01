@@ -112,3 +112,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:27 | Otis and Mrs. Crumb had the same dream and will never find out. | {"t":29979987.5,"who":["otis"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"clear"}
 05:27 | Bucky dreamed The Diner was underwater and everybody was fine with it. | {"t":29979987.75,"who":["bucky"],"k":"night","w":"clear"}
 05:28 | There's a strange light over The Park. | {"t":29979988.0,"at":"the-park","k":"light","fx":"ufo","w":"clear"}
+05:28 | A duck got into the trash behind Duck Pond. It has a system. | {"t":29979988.25,"at":"duck-pond","k":"night","w":"clear"}
