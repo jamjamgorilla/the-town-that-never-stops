@@ -34,3 +34,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:08 | Otis and Penny are having a contest to see who cares less. Both are losing. | {"t":29979908.0,"at":"the-observatory","who":["otis","penny"],"k":"small","mv":{"otis":"the-observatory","penny":"the-observatory"},"w":"clear"}
 04:08 | Lorraine just remembered they left fried rice at Train Station. | {"t":29979908.25,"who":["lorraine"],"k":"night","w":"clear"}
 04:08 | Doris and Lou argued about whether a mystery sandwich counts as a meal. | {"t":29979908.5,"at":"mo-s-garage","who":["doris","lou"],"k":"small","mv":{"lou":"mo-s-garage"},"w":"clear"}
+04:08 | Gladys talked in their sleep. It was mostly the word "soup." | {"t":29979908.75,"who":["gladys"],"k":"night","w":"clear"}
