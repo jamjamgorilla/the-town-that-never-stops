@@ -50,3 +50,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:12 | Hank sent waffles to Fern's table at Lorraine's Ice Cream. With a note. The note says "eat it." | {"t":29979972.0,"at":"lorraine-s-ice-cream","who":["hank","fern"],"k":"small","mv":{"hank":"lorraine-s-ice-cream","fern":"lorraine-s-ice-cream"},"w":"clear"}
 05:12 | Juniper texted Gladys "you up?" by mistake. Gladys was up. | {"t":29979972.25,"who":["juniper"],"k":"night","mv":{"hank":"cedar-house"},"w":"clear"}
 05:12 | A squirrel walked down the middle of the road like it owns The School. | {"t":29979972.5,"at":"the-school","k":"night","mv":{"earl":"hank-s-farm"},"w":"clear"}
+05:12 | The streetlight by The Park went pink for a second, then acted normal. | {"t":29979972.75,"at":"the-park","k":"night","w":"clear"}
