@@ -183,3 +183,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:45 | Beatrix turned the pillow over to the cold side. Best moment of the week. | {"t":29979705.25,"who":["beatrix"],"k":"night","w":"rain"}
 00:45 | Earl set his watch to the clock at The Arcade, then set the clock to his watch. | {"t":29979705.5,"at":"the-arcade","who":["earl"],"k":"night","mv":{"earl":"the-arcade"},"w":"rain"}
 00:45 | Earl tapped twice on the wall of Hank's Farm. The wall tapped back once. | {"t":29979705.75,"at":"hank-s-farm","who":["earl"],"k":"night","mv":{"earl":"hank-s-farm"},"w":"rain"}
+00:46 | Earl counted the windows on Gary's Hot Dogs and got a different number than last night. | {"t":29979706.0,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"rain"}
