@@ -194,3 +194,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:48 | A frog tried the door at Town Hall. Then the window. Then it knocked. | {"t":29979768.0,"at":"town-hall","k":"night","w":"rain"}
 01:48 | Lou asked Penny to describe Hank's Farm in one word. Penny used nine. | {"t":29979768.25,"at":"hank-s-farm","who":["lou","penny"],"k":"small","mv":{"penny":"hank-s-farm"},"w":"rain"}
 01:48 | Claude tried sleeping on the other side of the bed. It's a different country over there. | {"t":29979768.5,"who":["claude"],"k":"night","w":"rain"}
+01:48 | Mrs. Crumb is eating egg salad over the sink so it doesn't count. | {"t":29979768.75,"who":["mrs-crumb"],"k":"night","w":"rain"}
