@@ -65,3 +65,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:15 | Small Steve can't sleep and has sorted every sock by how brave it looks. | {"t":29979675.75,"who":["small-steve"],"k":"night","w":"rain"}
 00:16 | Wendell has been "about to go to bed" since nine. | {"t":29979676.0,"who":["wendell"],"k":"night","w":"rain"}
 00:16 | A crow sat outside The Library until the light went off, then left like its shift was over. | {"t":29979676.25,"at":"the-library","k":"night","w":"rain"}
+00:16 | A long, slow creak came from the roof of The Observatory, then a pause, then an apology. | {"t":29979676.5,"at":"the-observatory","k":"night","w":"rain"}
