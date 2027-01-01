@@ -68,3 +68,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:16 | Gladys is having a dream where a very tall baby runs Gary's Hot Dogs. | {"t":29979736.5,"who":["gladys"],"k":"night","mv":{"stan":"spruce-house"},"w":"rain"}
 01:16 | Wendell put on one sock, thought about it, and went back to bed like that. | {"t":29979736.75,"who":["wendell"],"k":"night","w":"rain"}
 01:17 | Stan dreamed about Roxy. In the dream, Roxy asked for directions. | {"t":29979737.0,"who":["stan"],"k":"night","w":"rain"}
+01:17 | Lorraine and Roxy split cereal with orange juice and it got awkward. | {"t":29979737.25,"at":"hank-s-farm","who":["lorraine","roxy"],"k":"small","mv":{"lorraine":"hank-s-farm","roxy":"hank-s-farm"},"w":"rain"}
