@@ -228,3 +228,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:56 | One clap came from the roof of Town Hall, then a pause, then an apology. | {"t":29979896.5,"at":"town-hall","k":"night","w":"clear"}
 03:56 | All the birds on the roof of The Diner moved over by one. | {"t":29979896.75,"at":"the-diner","k":"night","w":"clear"}
 03:57 | Delphine is snoring. Penny can hear it from across town. | {"t":29979897.0,"who":["delphine"],"k":"night","w":"clear"}
+03:57 | The light at Hank's Farm flickered twice. Nobody was there to see it. | {"t":29979897.25,"at":"hank-s-farm","k":"night","w":"clear"}
