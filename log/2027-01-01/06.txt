@@ -188,3 +188,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:46 | Coach Reggie dreamed that the laundromat never closes because it can't. | {"t":29979766.5,"who":["coach-reggie"],"k":"night","w":"rain"}
 01:46 | Earl said "not yet" to The Arcade and left. | {"t":29979766.75,"at":"the-arcade","who":["earl"],"k":"night","mv":{"earl":"the-arcade"},"w":"rain"}
 01:47 | Rocco is reading old messages from Hank and getting betrayed all over again. | {"t":29979767.0,"who":["rocco"],"k":"night","w":"rain"}
+01:47 | Walt bought something online called "parkour for beginners." It's arriving in six weeks. | {"t":29979767.25,"who":["walt"],"k":"night","w":"rain"}
