@@ -66,3 +66,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:16 | James spent an hour at Suds Laundromat and bought one screw. | {"t":29979436.0,"at":"suds-laundromat","who":["james"],"k":"small","mv":{"big-steve":"pine-house","coach-reggie":"the-library","james":"suds-laundromat"},"w":"clear"}
 20:16 | Agnes lost a thumb war against themselves. | {"t":29979436.25,"at":"lorraine-s-ice-cream","who":["agnes"],"k":"small","mv":{"fern":"pine-house","james":"steve-s-bakery","agnes":"lorraine-s-ice-cream"},"w":"clear"}
 20:16 | Agnes lost a race against a paper bag. | {"t":29979436.5,"at":"the-library","who":["agnes"],"k":"small","mv":{"lou":"the-library","agnes":"the-library"},"w":"clear"}
+20:16 | Rocco thanked Pickles for something somebody else did. Pickles took it. | {"t":29979436.75,"at":"duck-pond","who":["rocco","pickles"],"k":"small","mv":{"harold":"gary-s-hot-dogs","beatrix":"steve-s-bakery","pickles":"duck-pond"},"w":"clear"}
