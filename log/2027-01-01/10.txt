@@ -155,3 +155,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:38 | Linda started one chapter four chapters ago. | {"t":29979998.25,"who":["linda"],"k":"night","w":"clear"}
 05:38 | A leaf blew all the way from The Bank to somewhere better. | {"t":29979998.5,"at":"the-bank","k":"night","w":"clear"}
 05:38 | Moira is looking out the window at a raccoon. The raccoon is looking in. | {"t":29979998.75,"who":["moira"],"k":"night","w":"clear"}
+05:39 | Otis is trying to return chili without a receipt. | {"t":29979999.0,"at":"the-courthouse","who":["otis"],"k":"small","w":"clear"}
