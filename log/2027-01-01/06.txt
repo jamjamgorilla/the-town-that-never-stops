@@ -74,3 +74,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:18 | Hank set nine alarms and turned off all of them in advance. | {"t":29979738.0,"who":["hank"],"k":"night","w":"rain"}
 01:18 | Ferris looked up "can a duck hold a grudge" and is reading page nine. | {"t":29979738.25,"who":["ferris"],"k":"night","w":"rain"}
 01:18 | Priya and Linda had the same dream and will never find out. | {"t":29979738.5,"who":["priya"],"k":"night","w":"rain"}
+01:18 | Earl swept the path to Gary's Hot Dogs and then walked on the grass. | {"t":29979738.75,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"rain"}
