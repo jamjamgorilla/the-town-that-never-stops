@@ -125,3 +125,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:30 | Ferris keeps hearing a thud. It's the pipes. It's probably the pipes. | {"t":29979930.75,"who":["ferris"],"k":"night","w":"clear"}
 04:31 | Juniper set nine alarms and turned off all of them in advance. | {"t":29979931.0,"who":["juniper"],"k":"night","w":"clear"}
 04:31 | Gladys tried counting sheep and got a squirrel. | {"t":29979931.25,"who":["gladys"],"k":"night","w":"clear"}
+04:31 | Small Steve wrote down a dream. In the morning it'll just say "nachos." | {"t":29979931.5,"who":["small-steve"],"k":"night","w":"clear"}
