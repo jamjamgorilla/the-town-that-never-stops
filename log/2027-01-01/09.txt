@@ -121,3 +121,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:29 | Brenda is asleep with one eye open. The other one is the problem. | {"t":29979929.75,"who":["brenda"],"k":"night","w":"clear"}
 04:30 | Distant accordion music came from the roof of The Bank, then a pause, then an apology. | {"t":29979930.0,"at":"the-bank","k":"night","w":"clear"}
 04:30 | Fern talked in their sleep. It was mostly the word "soup." | {"t":29979930.25,"who":["fern"],"k":"night","w":"clear"}
+04:30 | Bucky just remembered they left a baked potato at The Courthouse. | {"t":29979930.5,"who":["bucky"],"k":"night","w":"clear"}
