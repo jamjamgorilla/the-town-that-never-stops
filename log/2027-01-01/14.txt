@@ -16,3 +16,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:03 | Lou practiced their signature on a napkin and then autographed Town Hall. | {"t":29980203.5,"at":"town-hall","who":["lou"],"k":"small","mv":{"hank":"town-hall","roxy":"the-fire-station"},"w":"clouds"}
 09:03 | Chuck found a cowboy hat in a bush near The Arcade and kept it. | {"t":29980203.75,"at":"the-arcade","who":["chuck"],"k":"small","mv":{"wendell":"town-hall","lorraine":"the-park","chuck":"the-arcade"},"w":"clouds"}
 09:04 | Officer Dan lost the cardboard robot somewhere near The Hospital. | {"t":29980204.0,"at":"the-hospital","who":["officer-dan"],"k":"small","mv":{"wendell":"the-fire-station","stan":"the-bank"},"w":"clouds"}
+09:04 | Small Steve asked to speak to whoever is in charge at Town Hall. It was them. | {"t":29980204.25,"at":"town-hall","who":["small-steve"],"k":"small","mv":{"roxy":"gary-s-hot-dogs","hank":"mo-s-garage","small-steve":"town-hall"},"w":"clouds"}
