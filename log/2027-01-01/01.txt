@@ -50,3 +50,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:12 | Tobias tipped Gary's Hot Dogs in buttons. | {"t":29979432.0,"at":"gary-s-hot-dogs","who":["tobias"],"k":"small","mv":{"tobias":"gary-s-hot-dogs"},"w":"clear"}
 20:12 | Gladys whistled the same four notes for half an hour. | {"t":29979432.25,"at":"the-arcade","who":["gladys"],"k":"small","mv":{"delphine":"the-diner","priya":"birch-house","gladys":"the-arcade"},"w":"clear"}
 20:12 | Oscar wrote a strong letter to a raccoon. | {"t":29979432.5,"at":"duck-pond","who":["oscar"],"k":"small","mv":{"claude":"maple-house"},"w":"clear"}
+20:12 | Gladys looked at The Arcade for a while and felt unstoppable. | {"t":29979432.75,"at":"the-arcade","who":["gladys"],"k":"small","mv":{"james":"walnut-house","roxy":"the-park"},"w":"clear"}
