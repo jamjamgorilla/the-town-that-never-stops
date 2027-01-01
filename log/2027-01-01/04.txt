@@ -99,3 +99,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:24 | Linda thanked Stan for something somebody else did. Stan took it. | {"t":29979624.25,"at":"train-station","who":["linda","stan"],"k":"small","mv":{"linda":"train-station","stan":"train-station"},"w":"rain"}
 23:24 | Penny looked up "can a cat hold a grudge" and is reading page nine. | {"t":29979624.5,"who":["penny"],"k":"night","w":"rain"}
 23:24 | Somebody left the door at Gary's Hot Dogs open. The squirrel is inside. | {"t":29979624.75,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
+23:25 | Somebody left a chair facing the wall outside Suds Laundromat. | {"t":29979625.0,"at":"suds-laundromat","k":"night","w":"rain"}
