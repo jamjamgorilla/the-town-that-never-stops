@@ -199,3 +199,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:49 | Priya ate egg salad standing up. | {"t":29979889.25,"at":"steve-s-bakery","who":["priya"],"k":"small","mv":{"priya":"steve-s-bakery"},"w":"clear"}
 03:49 | The front window of Suds Laundromat fogged up from the inside. | {"t":29979889.5,"at":"suds-laundromat","k":"night","w":"clear"}
 03:49 | Walt ate a pickle in the dark at 100 percent speed. | {"t":29979889.75,"who":["walt"],"k":"night","w":"clear"}
+03:50 | Somebody left the door at The Bank open. The goat is inside. | {"t":29979890.0,"at":"the-bank","k":"night","mv":{"earl":"the-school"},"w":"clear"}
