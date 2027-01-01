@@ -163,3 +163,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:40 | Oscar sneezed so loud that Suds Laundromat went quiet. | {"t":29980300.25,"at":"suds-laundromat","who":["oscar"],"k":"small","mv":{"pickles":"steve-s-bakery","wendell":"lorraine-s-ice-cream"},"w":"clear"}
 10:40 | Harold lost a race against a paper bag. | {"t":29980300.5,"at":"the-diner","who":["harold"],"k":"small","mv":{"lorraine":"suds-laundromat","pickles":"suds-laundromat","harold":"the-diner"},"w":"clear"}
 10:40 | Otis started a slow clap at The School. It never got faster. | {"t":29980300.75,"at":"the-school","who":["otis"],"k":"small","mv":{"harold":"mo-s-garage","penny":"the-diner"},"w":"clear"}
+10:41 | Harold has a new theory: the park bench is worth millions. | {"t":29980301.0,"at":"the-diner","who":["harold"],"k":"small","mv":{"lou":"town-hall","roxy":"the-diner","harold":"the-diner"},"w":"clear"}
