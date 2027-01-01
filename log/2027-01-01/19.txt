@@ -171,3 +171,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-di
 14:42 | Lorraine tried to pay at Town Hall with a really good story. | {"t":29980542.25,"at":"town-hall","who":["lorraine"],"k":"small","mv":{"claude":"the-courthouse","delphine":"the-diner","lorraine":"town-hall"},"w":"clouds"}
 14:42 | Small Steve borrowed the fake moustache from Harold. Harold will never see it again. | {"t":29980542.5,"at":"suds-laundromat","who":["harold","small-steve"],"k":"small","mv":{"lorraine":"the-fire-station","gladys":"the-diner","small-steve":"suds-laundromat"},"w":"clouds"}
 14:42 | Gary got a splinter from a handshake. | {"t":29980542.75,"at":"town-hall","who":["gary"],"k":"small","mv":{"coach-reggie":"the-fire-station","claude":"duck-pond"},"w":"clouds"}
+14:43 | Roxy pushed a door that says pull. Then again. | {"t":29980543.0,"at":"lorraine-s-ice-cream","who":["roxy"],"k":"small","mv":{"mrs-crumb":"the-park","nurse-kim":"hank-s-farm"},"w":"clouds"}
