@@ -175,3 +175,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:43 | Marge is wearing two hats in case one gets tired. | {"t":29980663.25,"at":"mo-s-garage","who":["marge"],"k":"small","mv":{"james":"suds-laundromat"},"w":"clear"}
 16:43 | Moira got into a staring contest with a goose. The goose won. | {"t":29980663.5,"at":"the-observatory","who":["moira"],"k":"small","mv":{"roxy":"gary-s-hot-dogs","agnes":"mo-s-garage"},"w":"clear"}
 16:43 | Juniper fell in at Duck Pond and said it was on purpose. | {"t":29980663.75,"at":"duck-pond","who":["juniper"],"k":"small","mv":{"delphine":"hank-s-farm","wendell":"mo-s-garage"},"w":"clear"}
+16:44 | Coach Reggie found a dollar outside Suds Laundromat and bragged about it. | {"t":29980664.0,"at":"suds-laundromat","who":["coach-reggie"],"k":"small","mv":{"penny":"lorraine-s-ice-cream","coach-reggie":"suds-laundromat"},"w":"clear"}
