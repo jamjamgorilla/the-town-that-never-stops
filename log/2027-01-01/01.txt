@@ -121,3 +121,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:29 | Big Steve is carrying one shoe. It isn't theirs. | {"t":29979449.75,"at":"the-diner","who":["big-steve"],"k":"small","mv":{"delphine":"hank-s-farm","lou":"cedar-house","big-steve":"the-diner"},"w":"clear"}
 20:30 | Bucky asked The Arcade for a refund on a good time. | {"t":29979450.0,"at":"the-arcade","who":["bucky"],"k":"small","mv":{"doris":"the-library","bucky":"the-arcade"},"w":"clear"}
 20:30 | Oscar started a slow clap for Gary. It stayed slow. | {"t":29979450.25,"at":"suds-laundromat","who":["oscar","gary"],"k":"small","mv":{"linda":"the-park","agnes":"spruce-house","gary":"suds-laundromat"},"w":"clear"}
+20:30 | Linda said "watch this" at Mo's Garage. Nobody was watching. | {"t":29979450.5,"at":"mo-s-garage","who":["linda"],"k":"small","mv":{"dizzy":"spruce-house","marge":"birch-house","linda":"mo-s-garage"},"w":"clear"}
