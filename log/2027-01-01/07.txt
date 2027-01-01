@@ -42,3 +42,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:10 | The wind moved a chair outside The School. It looks better there. | {"t":29979790.0,"at":"the-school","k":"night","w":"clear"}
 02:10 | A car drove up to Steve's Bakery slowly, changed its mind, and drove back. | {"t":29979790.25,"at":"steve-s-bakery","k":"night","w":"clear"}
 02:10 | Rocco is lying completely still and being important about it. | {"t":29979790.5,"who":["rocco"],"k":"night","mv":{"earl":"maple-house"},"w":"clear"}
+02:10 | Earl walked past The Courthouse, nodded at nothing, and kept going. | {"t":29979790.75,"at":"the-courthouse","who":["earl"],"k":"night","mv":{"earl":"the-courthouse"},"w":"clear"}
