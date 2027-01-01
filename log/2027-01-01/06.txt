@@ -166,3 +166,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:41 | Hank dreamed about a second town. It had the same people but better parking. | {"t":29979761.0,"who":["hank"],"k":"night","w":"rain"}
 01:41 | Walt beat Moira at rock paper scissors, nine to nothing. | {"t":29979761.25,"at":"lorraine-s-ice-cream","who":["walt","moira"],"k":"small","mv":{"walt":"lorraine-s-ice-cream","moira":"lorraine-s-ice-cream"},"w":"rain"}
 01:41 | Earl wrote something down, looked at The Hospital, and crossed it out. | {"t":29979761.5,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"rain"}
+01:41 | James is lying completely still and being hopeful about it. | {"t":29979761.75,"who":["james"],"k":"night","w":"rain"}
