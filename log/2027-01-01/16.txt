@@ -199,3 +199,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","lor
 11:49 | Chuck asked The Observatory if it does birthdays. It does not matter what The Observatory is. | {"t":29980369.25,"at":"the-observatory","who":["chuck"],"k":"small","mv":{"wendell":"the-park","harold":"hank-s-farm"},"w":"clear"}
 11:49 | Linda asked Duck Pond how it was doing. It rippled. | {"t":29980369.5,"at":"duck-pond","who":["linda"],"k":"small","mv":{"theo":"gary-s-hot-dogs","linda":"duck-pond"},"w":"clear"}
 11:49 | Small Steve is allergic to The Hospital now, apparently. | {"t":29980369.75,"at":"the-hospital","who":["small-steve"],"k":"small","mv":{"beatrix":"the-park","mrs-crumb":"lorraine-s-ice-cream"},"w":"clear"}
+11:50 | Beatrix moved a chair at The Park one inch. Much better. | {"t":29980370.0,"at":"the-park","who":["beatrix"],"k":"small","mv":{"ferris":"town-hall","james":"train-station"},"w":"clear"}
