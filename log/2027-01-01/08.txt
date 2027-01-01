@@ -230,3 +230,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:57 | Delphine is snoring. Penny can hear it from across town. | {"t":29979897.0,"who":["delphine"],"k":"night","w":"clear"}
 03:57 | The light at Hank's Farm flickered twice. Nobody was there to see it. | {"t":29979897.25,"at":"hank-s-farm","k":"night","w":"clear"}
 03:57 | Rocco opened the curtains, saw a seagull, and closed the curtains. | {"t":29979897.5,"who":["rocco"],"k":"night","w":"clear"}
+03:57 | Beatrix is winning an argument with Moira in the shower. | {"t":29979897.75,"who":["beatrix"],"k":"night","w":"clear"}
