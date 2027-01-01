@@ -150,3 +150,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:37 | James remembered Small Steve's birthday. It was in the spring. | {"t":29979757.0,"who":["james"],"k":"night","w":"rain"}
 01:37 | Earl opened a door at Suds Laundromat that nobody has seen before. Closed it. | {"t":29979757.25,"at":"suds-laundromat","who":["earl"],"k":"night","mv":{"earl":"suds-laundromat"},"w":"rain"}
 01:37 | The mannequin in the window of The Park is facing the other way now. | {"t":29979757.5,"at":"the-park","k":"night","w":"rain"}
+01:37 | Earl tapped twice on the wall of Lorraine's Ice Cream. The wall tapped back once. | {"t":29979757.75,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"rain"}
