@@ -73,3 +73,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:17 | A paper bag did a full lap around Train Station. | {"t":29979917.75,"at":"train-station","k":"night","w":"clear"}
 04:18 | The streetlight by The Courthouse went pink for a second, then acted normal. | {"t":29979918.0,"at":"the-courthouse","k":"night","w":"clear"}
 04:18 | Agnes asked Harold "do I look betrayed to you?" and Harold said yes. | {"t":29979918.25,"at":"the-arcade","who":["agnes","harold"],"k":"small","mv":{"agnes":"the-arcade","harold":"the-arcade"},"w":"clear"}
+04:18 | The stars came out over The Library. One of them left early. | {"t":29979918.5,"at":"the-library","k":"night","w":"clear"}
