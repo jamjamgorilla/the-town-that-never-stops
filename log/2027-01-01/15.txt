@@ -77,3 +77,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:18 | Stan waved at a mannequin at Suds Laundromat and waited for an answer. | {"t":29980278.75,"at":"suds-laundromat","who":["stan"],"k":"small","mv":{"small-steve":"the-courthouse","beatrix":"steve-s-bakery"},"w":"clear"}
 10:19 | Beatrix got a splinter from a handshake. | {"t":29980279.0,"at":"steve-s-bakery","who":["beatrix"],"k":"small","mv":{"gladys":"the-fire-station","harold":"steve-s-bakery"},"w":"clear"}
 10:19 | Priya had a picnic alone at Hank's Farm. A stray dog made it two. | {"t":29980279.25,"at":"hank-s-farm","who":["priya"],"k":"small","mv":{"ferris":"the-school","priya":"hank-s-farm"},"w":"clear"}
+10:19 | Dizzy is wearing their shirt backwards. It's been hours. | {"t":29980279.5,"at":"train-station","who":["dizzy"],"k":"small","mv":{"wendell":"steve-s-bakery","james":"the-park"},"w":"clear"}
