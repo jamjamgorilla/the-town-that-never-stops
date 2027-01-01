@@ -24,3 +24,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:05 | Linda started a slow clap at Train Station. It never got faster. | {"t":29980625.5,"at":"train-station","who":["linda"],"k":"small","mv":{"lou":"the-bank","roxy":"steve-s-bakery"},"w":"clear"}
 16:05 | Beatrix proposed a toast at The Diner, to toast. | {"t":29980625.75,"at":"the-diner","who":["beatrix"],"k":"small","mv":{"delphine":"train-station","roxy":"the-park","beatrix":"the-diner"},"w":"clear"}
 16:06 | Mrs. Crumb laughed at something from last week. | {"t":29980626.0,"at":"mo-s-garage","who":["mrs-crumb"],"k":"small","mv":{"walt":"the-park","ferris":"steve-s-bakery","mrs-crumb":"mo-s-garage"},"w":"clear"}
+16:06 | Big Steve is allergic to The Hospital now, apparently. | {"t":29980626.25,"at":"the-hospital","who":["big-steve"],"k":"small","mv":{"gladys":"the-diner","penny":"the-diner"},"w":"clear"}
