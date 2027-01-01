@@ -125,3 +125,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:30 | The stars came out over Suds Laundromat. One of them left early. | {"t":29979630.75,"at":"suds-laundromat","k":"night","mv":{"earl":"steve-s-bakery"},"w":"rain"}
 23:31 | A door that isn't there closing came from The Courthouse. Then nothing. | {"t":29979631.0,"at":"the-courthouse","k":"night","mv":{"earl":"train-station"},"w":"rain"}
 23:31 | Beatrix is having a dream where an owl named Greg runs Gary's Hot Dogs. | {"t":29979631.25,"who":["beatrix"],"k":"night","w":"rain"}
+23:31 | The mannequin in the window of Mo's Garage is facing the other way now. | {"t":29979631.5,"at":"mo-s-garage","k":"night","mv":{"earl":"hank-s-farm"},"w":"rain"}
