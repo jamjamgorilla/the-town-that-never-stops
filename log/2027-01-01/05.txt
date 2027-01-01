@@ -71,3 +71,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:17 | Chuck lost the blanket at some point tonight. The investigation is open. | {"t":29979677.25,"who":["chuck"],"k":"night","w":"rain"}
 00:17 | Ferris sat up, said "every door is a maybe", and went back to sleep. | {"t":29979677.5,"who":["ferris"],"k":"night","w":"rain"}
 00:17 | Agnes remembered Ferris's birthday. It was in the spring. | {"t":29979677.75,"who":["agnes"],"k":"night","w":"rain"}
+00:18 | Earl waved up at the roof of Hank's Farm. Something waved back. | {"t":29979678.0,"at":"hank-s-farm","who":["earl"],"k":"night","mv":{"earl":"hank-s-farm"},"w":"rain"}
