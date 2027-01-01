@@ -71,3 +71,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 19:17 | Earl parked across three spaces. Earl does not have a car. | {"t":29979377.25,"at":"the-arcade","who":["earl"],"k":"small","mv":{"fern":"the-observatory","earl":"the-arcade"},"w":"clear"}
 19:17 | Mrs. Crumb is whispering to a parking meter. | {"t":29979377.5,"at":"the-school","who":["mrs-crumb"],"k":"small","mv":{"walt":"walnut-house","linda":"cedar-house","mrs-crumb":"the-school"},"w":"clear"}
 19:17 | James asked The Park if it does birthdays. It does not matter what The Park is. | {"t":29979377.75,"at":"the-park","who":["james"],"k":"small","mv":{"mrs-crumb":"the-diner","delphine":"the-observatory","james":"the-park"},"w":"clear"}
+19:18 | Ferris named the cursed teapot Beans. | {"t":29979378.0,"at":"town-hall","who":["ferris"],"k":"small","mv":{"coach-reggie":"the-park","james":"gary-s-hot-dogs","ferris":"town-hall"},"w":"clear"}
