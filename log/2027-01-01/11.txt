@@ -134,3 +134,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:33 | Fern beat Marge at rock paper scissors, nine to nothing. | {"t":29980053.0,"at":"the-arcade","who":["fern","marge"],"k":"small","mv":{"wendell":"maple-house","marge":"the-arcade"},"w":"clouds"}
 06:33 | Gladys feels electric and won't say why. | {"t":29980053.25,"at":"the-bank","who":["gladys"],"k":"small","mv":{"gladys":"the-bank"},"w":"clouds"}
 06:33 | Chuck finished Rocco's sentence. It was the wrong sentence. | {"t":29980053.5,"at":"hank-s-farm","who":["chuck","rocco"],"k":"small","mv":{"ferris":"walnut-house","rocco":"hank-s-farm"},"w":"clouds"}
+06:33 | Brenda tried on glasses that aren't theirs and saw everything. | {"t":29980053.75,"at":"the-hospital","who":["brenda"],"k":"small","mv":{"mo":"cedar-house","brenda":"the-hospital"},"w":"clouds"}
