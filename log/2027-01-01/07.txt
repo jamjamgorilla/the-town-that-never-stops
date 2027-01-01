@@ -227,3 +227,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:56 | Two chickens had a meeting outside Train Station. | {"t":29979836.25,"at":"train-station","k":"night","w":"clear"}
 02:56 | A leaf blew all the way from The Courthouse to somewhere better. | {"t":29979836.5,"at":"the-courthouse","k":"night","w":"clear"}
 02:56 | The front window of The Courthouse fogged up from the inside. | {"t":29979836.75,"at":"the-courthouse","k":"night","w":"clear"}
+02:57 | Mo is winning an argument with Coach Reggie in the shower. | {"t":29979837.0,"who":["mo"],"k":"night","w":"clear"}
