@@ -209,3 +209,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:51 | Claude asked Mo's Garage if they had this in blue. It was a wall. | {"t":29980671.75,"at":"mo-s-garage","who":["claude"],"k":"small","mv":{"walt":"the-hospital","nurse-kim":"steve-s-bakery","claude":"mo-s-garage"},"w":"clear"}
 16:52 | Coach Reggie is whispering to a parking meter. | {"t":29980672.0,"at":"hank-s-farm","who":["coach-reggie"],"k":"small","mv":{"coach-reggie":"hank-s-farm","james":"the-park"},"w":"clear"}
 16:52 | Pickles told a stranger "you can't un-toast bread" and walked off. | {"t":29980672.25,"at":"mo-s-garage","who":["pickles"],"k":"small","mv":{"mrs-crumb":"mo-s-garage","roxy":"the-bank"},"w":"clear"}
+16:52 | Otis did a cartwheel at Lorraine's Ice Cream. Most of one. | {"t":29980672.5,"at":"lorraine-s-ice-cream","who":["otis"],"k":"small","mv":{"penny":"steve-s-bakery","coach-reggie":"the-bank"},"w":"clear"}
