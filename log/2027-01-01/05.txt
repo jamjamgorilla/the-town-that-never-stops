@@ -63,3 +63,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:15 | Dizzy is practicing yoga in the dark. The neighbors know. | {"t":29979675.25,"who":["dizzy"],"k":"night","w":"rain"}
 00:15 | Tobias called Brenda about seven pancakes. It couldn't wait. | {"t":29979675.5,"who":["tobias"],"k":"night","w":"rain"}
 00:15 | Small Steve can't sleep and has sorted every sock by how brave it looks. | {"t":29979675.75,"who":["small-steve"],"k":"night","w":"rain"}
+00:16 | Wendell has been "about to go to bed" since nine. | {"t":29979676.0,"who":["wendell"],"k":"night","w":"rain"}
