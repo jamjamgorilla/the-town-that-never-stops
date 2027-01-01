@@ -144,3 +144,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-di
 14:35 | Pickles came to The Bank dressed for a different event. | {"t":29980535.5,"at":"the-bank","who":["pickles"],"k":"small","mv":{"ferris":"suds-laundromat","coach-reggie":"the-hospital","pickles":"the-bank"},"w":"clouds"}
 14:35 | Beatrix did a very slow lap around The Diner. | {"t":29980535.75,"at":"the-diner","who":["beatrix"],"k":"small","mv":{"gladys":"lorraine-s-ice-cream","coach-reggie":"the-fire-station"},"w":"clouds"}
 14:36 | Theo got banned from The Observatory, apologized, and got un-banned. | {"t":29980536.0,"at":"the-observatory","who":["theo"],"k":"small","mv":{"officer-dan":"train-station","stan":"gary-s-hot-dogs","theo":"the-observatory"},"w":"clouds"}
+14:36 | James started learning bagpipes. It is not going well. | {"t":29980536.25,"at":"the-bank","who":["james"],"k":"small","mv":{"roxy":"duck-pond","james":"the-bank"},"w":"clouds"}
