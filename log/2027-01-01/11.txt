@@ -28,3 +28,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:06 | Penny took the long way to The School and is proud of it. | {"t":29980026.5,"at":"the-school","who":["penny"],"k":"small","mv":{"penny":"the-school"},"w":"clear"}
 06:06 | Earl asked what's good at Steve's Bakery. Everybody looked at the floor. | {"t":29980026.75,"at":"steve-s-bakery","who":["earl"],"k":"small","mv":{"theo":"elm-house","earl":"steve-s-bakery"},"w":"clear"}
 06:07 | Bucky got banned from The Library, apologized, and got un-banned. | {"t":29980027.0,"at":"the-library","who":["bucky"],"k":"small","mv":{"bucky":"the-library"},"w":"clear"}
+06:07 | Pickles finished Roxy's sentence. It was the wrong sentence. | {"t":29980027.25,"at":"hank-s-farm","who":["pickles","roxy"],"k":"small","mv":{"penny":"spruce-house","pickles":"hank-s-farm","roxy":"hank-s-farm"},"w":"clear"}
