@@ -142,3 +142,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:35 | Earl sat up, said "a wet sock teaches twice", and went back to sleep. | {"t":29979755.0,"who":["earl"],"k":"night","w":"rain"}
 01:35 | A car drove up to The Observatory slowly, changed its mind, and drove back. | {"t":29979755.25,"at":"the-observatory","k":"night","w":"rain"}
 01:35 | The front window of Lorraine's Ice Cream fogged up from the inside. | {"t":29979755.5,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
+01:35 | Earl waved up at the roof of The Observatory. Something waved back. | {"t":29979755.75,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"rain"}
