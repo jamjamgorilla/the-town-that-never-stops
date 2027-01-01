@@ -86,3 +86,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:21 | Beatrix pushed a door that says pull. Then again. | {"t":29980461.0,"at":"the-diner","who":["beatrix"],"k":"small","mv":{"lou":"the-diner","beatrix":"the-diner"},"w":"clear"}
 13:21 | Lou and Rocco both think they invented a burrito the size of a boot. | {"t":29980461.25,"at":"the-diner","who":["lou","rocco"],"k":"small","mv":{"nurse-kim":"the-diner","rocco":"the-diner"},"w":"clear"}
 13:21 | Earl has been walking behind Brenda for ten minutes and it's too late to say anything. | {"t":29980461.5,"at":"the-diner","who":["earl","brenda"],"k":"small","mv":{"roxy":"gary-s-hot-dogs","stan":"the-diner","brenda":"the-diner"},"w":"clear"}
+13:21 | Priya bowed after sitting down at Mo's Garage. | {"t":29980461.75,"at":"mo-s-garage","who":["priya"],"k":"small","mv":{"small-steve":"steve-s-bakery","mrs-crumb":"gary-s-hot-dogs","priya":"mo-s-garage"},"w":"clear"}
