@@ -5,7 +5,7 @@ A little town that runs by itself, even when nobody's looking. **Every single th
 **[Watch the town](https://jamjamgorilla.github.io/the-town-that-never-stops/)**, or just scroll through the [commits](https://github.com/jamjamgorilla/the-town-that-never-stops/commits/main). They read like a diary.
 
 <!-- now -->
-**9,156** things have happened so far. **42** people, **28** places. Mayor: **James**.
+**9,400** things have happened so far. **42** people, **28** places. Mayor: **James**.
 
 ### Latest big news
 
