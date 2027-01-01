@@ -47,3 +47,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:11 | Gladys whispered "the best time was 3:15" to the ceiling. The ceiling has heard it before. | {"t":29979851.25,"who":["gladys"],"k":"night","w":"clear"}
 03:11 | Earl is standing very still next to Steve's Bakery. A goose is copying him. | {"t":29979851.5,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"clear"}
 03:11 | Lorraine tried sleeping on the other side of the bed. It's a different country over there. | {"t":29979851.75,"who":["lorraine"],"k":"night","w":"clear"}
+03:12 | Chuck lost the blanket at some point tonight. The investigation is open. | {"t":29979852.0,"who":["chuck"],"k":"night","mv":{"marge":"cedar-house"},"w":"clear"}
