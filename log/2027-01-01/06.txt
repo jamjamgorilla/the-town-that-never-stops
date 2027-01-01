@@ -163,3 +163,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:40 | Walt dreamed they were suspicious. Woke up hungry. | {"t":29979760.25,"who":["walt"],"k":"night","w":"rain"}
 01:40 | A shopping cart rolled past Mo's Garage on its own. | {"t":29979760.5,"at":"mo-s-garage","k":"night","w":"rain"}
 01:40 | Otis opened the curtains, saw a duck, and closed the curtains. | {"t":29979760.75,"who":["otis"],"k":"night","w":"rain"}
+01:41 | Hank dreamed about a second town. It had the same people but better parking. | {"t":29979761.0,"who":["hank"],"k":"night","w":"rain"}
