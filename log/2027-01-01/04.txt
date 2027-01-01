@@ -216,3 +216,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:53 | The vending machine near Lorraine's Ice Cream hummed a song. | {"t":29979653.5,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
 23:53 | Big Steve bowed after sitting down at Suds Laundromat. | {"t":29979653.75,"at":"suds-laundromat","who":["big-steve"],"k":"small","w":"rain"}
 23:54 | Doris has been "about to go to bed" since nine. | {"t":29979654.0,"who":["doris"],"k":"night","w":"rain"}
+23:54 | Tobias found cereal with orange juice in a coat pocket at a very bad time to find it. | {"t":29979654.25,"who":["tobias"],"k":"night","w":"rain"}
