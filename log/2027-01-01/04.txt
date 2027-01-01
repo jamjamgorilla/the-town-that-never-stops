@@ -42,3 +42,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:10 | Dizzy had a nightmare about bird calls. There was a judge. | {"t":29979610.0,"who":["dizzy"],"k":"night","mv":{"earl":"maple-house"},"w":"rain"}
 23:10 | Agnes is winning an argument with Gladys in the shower. | {"t":29979610.25,"who":["agnes"],"k":"night","w":"rain"}
 23:10 | A bus nobody has a schedule for stopped at The Diner. No one got off. | {"t":29979610.5,"at":"the-diner","k":"night","mv":{"earl":"cedar-house"},"w":"rain"}
+23:10 | A goat is on the roof of The Library. It got there somehow. | {"t":29979610.75,"at":"the-library","k":"night","w":"rain"}
