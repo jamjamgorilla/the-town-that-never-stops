@@ -219,3 +219,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:54 | Tobias found cereal with orange juice in a coat pocket at a very bad time to find it. | {"t":29979654.25,"who":["tobias"],"k":"night","w":"rain"}
 23:54 | Roxy woke up at the best part: the moon finally owed them nine dollars. | {"t":29979654.5,"who":["roxy"],"k":"night","w":"rain"}
 23:54 | Claude remembered Beatrix's birthday. It was in the spring. | {"t":29979654.75,"who":["claude"],"k":"night","w":"rain"}
+23:55 | Penny told Coach Reggie the story of how the mayor did an impression of a road. Coach Reggie was there. | {"t":29979655.0,"at":"hank-s-farm","who":["penny","coach-reggie"],"k":"small","mv":{"penny":"hank-s-farm","coach-reggie":"hank-s-farm"},"w":"rain"}
