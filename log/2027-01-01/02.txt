@@ -237,3 +237,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","hazel-
 21:58 | Ferris tried to haggle at Suds Laundromat and somehow paid more. | {"t":29979538.75,"at":"suds-laundromat","who":["ferris"],"k":"small","mv":{"small-steve":"lorraine-s-ice-cream","linda":"the-park","ferris":"suds-laundromat"},"w":"clear"}
 21:59 | Gary bowed after sitting down at Train Station. | {"t":29979539.0,"at":"train-station","who":["gary"],"k":"small","mv":{"earl":"the-observatory","nurse-kim":"hank-s-farm"},"w":"clear"}
 21:59 | Marge parked across three spaces. Marge does not have a car. | {"t":29979539.25,"at":"suds-laundromat","who":["marge"],"k":"small","mv":{"big-steve":"the-observatory","nurse-kim":"the-park","marge":"suds-laundromat"},"w":"clear"}
+21:59 | Beatrix and Big Steve both think they invented nachos. | {"t":29979539.5,"at":"the-diner","who":["beatrix","big-steve"],"k":"small","mv":{"big-steve":"the-diner","doris":"the-library"},"w":"clear"}
