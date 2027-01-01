@@ -12,3 +12,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","lor
 11:02 | Moira did a cartwheel at Mo's Garage. Most of one. | {"t":29980322.5,"at":"mo-s-garage","who":["moira"],"k":"small","mv":{"otis":"the-park","wendell":"suds-laundromat"},"w":"clear"}
 11:02 | Gladys got stuck in a chair at Lorraine's Ice Cream and acted like it was on purpose. | {"t":29980322.75,"at":"lorraine-s-ice-cream","who":["gladys"],"k":"small","mv":{"mrs-crumb":"the-hospital","officer-dan":"train-station"},"w":"clear"}
 11:03 | Brenda held a tiny funeral for a pickle. | {"t":29980323.0,"at":"duck-pond","who":["brenda"],"k":"small","mv":{"pickles":"lorraine-s-ice-cream","mo":"the-courthouse"},"w":"clear"}
+11:03 | Penny applauded a possum for crossing the road. | {"t":29980323.25,"at":"the-diner","who":["penny"],"k":"small","mv":{"harold":"the-fire-station","mrs-crumb":"the-school","penny":"the-diner"},"w":"clear"}
