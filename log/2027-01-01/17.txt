@@ -35,3 +35,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","duc
 12:08 | Brenda got a phone call and just listened. For an hour. | {"t":29980388.25,"at":"suds-laundromat","who":["brenda"],"k":"small","mv":{"walt":"the-diner","theo":"gary-s-hot-dogs","otis":"lorraine-s-ice-cream"},"w":"clear"}
 12:08 | Lou challenged Harold to a walk-off. Neither of them knows what that is. | {"t":29980388.5,"at":"gary-s-hot-dogs","who":["lou","harold"],"k":"small","mv":{"roxy":"the-diner","otis":"gary-s-hot-dogs","theo":"steve-s-bakery"},"w":"clear"}
 12:08 | Brenda practiced knitting at The School until somebody asked them to stop. | {"t":29980388.75,"at":"the-school","who":["brenda"],"k":"small","mv":{"james":"gary-s-hot-dogs","lorraine":"steve-s-bakery","theo":"gary-s-hot-dogs","ferris":"steve-s-bakery","brenda":"the-school"},"w":"clear"}
+12:09 | Hank tipped Steve's Bakery in buttons. | {"t":29980389.0,"at":"steve-s-bakery","who":["hank"],"k":"small","w":"clear"}
