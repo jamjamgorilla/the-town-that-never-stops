@@ -94,3 +94,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:23 | Chuck got up for water and stepped on something. The town heard about it. | {"t":29979803.0,"who":["chuck"],"k":"night","w":"clear"}
 02:23 | The cooler at The Arcade turned itself on and is very proud of it. | {"t":29979803.25,"at":"the-arcade","k":"night","mv":{"james":"birch-house"},"w":"clear"}
 02:23 | Earl swept the path to Town Hall and then walked on the grass. | {"t":29979803.5,"at":"town-hall","who":["earl"],"k":"night","mv":{"earl":"town-hall"},"w":"clear"}
+02:23 | Small Steve dreamed that the inventor of stairs was driving the bus. | {"t":29979803.75,"who":["small-steve"],"k":"night","w":"clear"}
