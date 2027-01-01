@@ -121,3 +121,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:29 | Beatrix got a splinter from a handshake. | {"t":29980469.75,"at":"the-school","who":["beatrix"],"k":"small","mv":{"officer-dan":"steve-s-bakery","stan":"lorraine-s-ice-cream","beatrix":"the-school"},"w":"clouds"}
 13:30 | Harold got stuck in a chair at The Courthouse and acted like it was on purpose. | {"t":29980470.0,"at":"the-courthouse","who":["harold"],"k":"small","mv":{"nurse-kim":"gary-s-hot-dogs"},"w":"clouds"}
 13:30 | Linda gave directions to Duck Pond. They were for a different town. | {"t":29980470.25,"at":"duck-pond","who":["linda"],"k":"small","mv":{"beatrix":"the-diner"},"w":"clouds"}
+13:30 | Officer Dan stood in the wrong line at Town Hall for forty minutes. | {"t":29980470.5,"at":"town-hall","who":["officer-dan"],"k":"small","mv":{"lou":"steve-s-bakery","wendell":"the-diner","officer-dan":"town-hall"},"w":"clouds"}
