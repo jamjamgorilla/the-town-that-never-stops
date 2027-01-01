@@ -81,3 +81,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:19 | Otis started a slow clap at The Diner. It never got faster. | {"t":29980759.75,"at":"the-diner","who":["otis"],"k":"small","mv":{"mo":"steve-s-bakery"},"w":"clear"}
 18:20 | James is whispering to a parking meter. | {"t":29980760.0,"at":"lorraine-s-ice-cream","who":["james"],"k":"small","mv":{"delphine":"steve-s-bakery","small-steve":"lorraine-s-ice-cream"},"w":"clear"}
 18:20 | Nurse Kim asked Beatrix for help. Beatrix said "it looked lonely." | {"t":29980760.25,"at":"suds-laundromat","who":["beatrix","nurse-kim"],"k":"small","mv":{"ferris":"steve-s-bakery","beatrix":"suds-laundromat","nurse-kim":"suds-laundromat"},"w":"clear"}
+18:20 | Walt and Dizzy high fived and missed. They are both pretending it was planned. | {"t":29980760.5,"at":"the-school","who":["walt","dizzy"],"k":"small","mv":{"agnes":"steve-s-bakery","dizzy":"the-school"},"w":"clear"}
