@@ -169,3 +169,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:41 | Earl opened a door at Duck Pond that nobody has seen before. Closed it. | {"t":29979701.75,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"rain"}
 00:42 | Nurse Kim remembered Rocco's birthday. It was in the spring. | {"t":29979702.0,"who":["nurse-kim"],"k":"night","w":"rain"}
 00:42 | Officer Dan can't sleep and has sorted every sock by how important it looks. | {"t":29979702.25,"who":["officer-dan"],"k":"night","w":"rain"}
+00:42 | A turtle and Earl looked at each other for a while. Earl went first. | {"t":29979702.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
