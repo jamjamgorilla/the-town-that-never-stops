@@ -72,3 +72,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:17 | Delphine dreamed about a second town. It had the same people but better parking. | {"t":29979917.5,"who":["delphine"],"k":"night","w":"clear"}
 04:17 | A paper bag did a full lap around Train Station. | {"t":29979917.75,"at":"train-station","k":"night","w":"clear"}
 04:18 | The streetlight by The Courthouse went pink for a second, then acted normal. | {"t":29979918.0,"at":"the-courthouse","k":"night","w":"clear"}
+04:18 | Agnes asked Harold "do I look betrayed to you?" and Harold said yes. | {"t":29979918.25,"at":"the-arcade","who":["agnes","harold"],"k":"small","mv":{"agnes":"the-arcade","harold":"the-arcade"},"w":"clear"}
