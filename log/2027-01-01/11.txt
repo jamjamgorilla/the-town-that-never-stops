@@ -144,3 +144,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:35 | Penny sold Moira a map of The Diner. It's a drawing of a door. | {"t":29980055.5,"at":"the-diner","who":["penny","moira"],"k":"small","mv":{"lorraine":"spruce-house","penny":"the-diner","moira":"the-diner"},"w":"clouds"}
 06:35 | Walt started learning tap dancing. It is not going well. | {"t":29980055.75,"at":"the-park","who":["walt"],"k":"small","mv":{"walt":"the-park"},"w":"clouds"}
 06:36 | Delphine bought a canoe at Suds Laundromat. There was no plan. | {"t":29980056.0,"at":"suds-laundromat","who":["delphine"],"k":"small","mv":{"delphine":"suds-laundromat"},"w":"clouds"}
+06:36 | Moira caught Otis talking to a stray dog about them. | {"t":29980056.25,"at":"lorraine-s-ice-cream","who":["otis","moira"],"k":"small","mv":{"officer-dan":"birch-house","otis":"lorraine-s-ice-cream","moira":"lorraine-s-ice-cream"},"w":"clouds"}
