@@ -231,3 +231,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:57 | Priya practiced falconry without the falcon at Hank's Farm until somebody asked them to stop. | {"t":29979597.25,"at":"hank-s-farm","who":["priya"],"k":"small","mv":{"earl":"the-park","delphine":"hazel-house"},"w":"rain"}
 22:57 | Mrs. Crumb borrowed a pen from The Hospital three years ago and brought it back today. | {"t":29979597.5,"at":"the-hospital","who":["mrs-crumb"],"k":"small","mv":{"mrs-crumb":"the-hospital"},"w":"rain"}
 22:57 | Gladys pushed a door that says pull. Then again. | {"t":29979597.75,"at":"the-courthouse","who":["gladys"],"k":"small","w":"rain"}
+22:58 | Fern came to Steve's Bakery dressed for a different event. | {"t":29979598.0,"at":"steve-s-bakery","who":["fern"],"k":"small","w":"rain"}
