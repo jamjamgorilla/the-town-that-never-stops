@@ -138,3 +138,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:34 | Two seagulls had a meeting outside The Arcade. | {"t":29979754.0,"at":"the-arcade","k":"night","w":"rain"}
 01:34 | Marge woke up, checked the fridge, and went back to bed disappointed. | {"t":29979754.25,"who":["marge"],"k":"night","w":"rain"}
 01:34 | A stray dog walked down the middle of the road like it owns The Courthouse. | {"t":29979754.5,"at":"the-courthouse","k":"night","w":"rain"}
+01:34 | James just remembered they left waffles at Suds Laundromat. | {"t":29979754.75,"who":["james"],"k":"night","w":"rain"}
