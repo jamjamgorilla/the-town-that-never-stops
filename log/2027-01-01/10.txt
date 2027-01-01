@@ -80,3 +80,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:19 | Lou dreamed about Tobias. In the dream, Tobias was driving the bus. | {"t":29979979.5,"who":["lou"],"k":"night","w":"clear"}
 05:19 | Priya heard a thud outside and decided it was none of their business. | {"t":29979979.75,"who":["priya"],"k":"night","w":"clear"}
 05:20 | Chuck dreamed that a king with no kingdom gave them a parade. | {"t":29979980.0,"who":["chuck"],"k":"night","w":"clear"}
+05:20 | Officer Dan tried counting sheep and got a seagull. | {"t":29979980.25,"who":["officer-dan"],"k":"night","w":"clear"}
