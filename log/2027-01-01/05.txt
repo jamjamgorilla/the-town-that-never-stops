@@ -179,3 +179,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:44 | Roxy fell asleep with the TV on. The TV is watching Roxy now. | {"t":29979704.25,"who":["roxy"],"k":"night","w":"rain"}
 00:44 | Moira found a plain bagel in a coat pocket at a very bad time to find it. | {"t":29979704.5,"who":["moira"],"k":"night","w":"rain"}
 00:44 | The cooler at Suds Laundromat turned itself on and is very proud of it. | {"t":29979704.75,"at":"suds-laundromat","k":"night","w":"rain"}
+00:45 | Earl said "not yet" to Mo's Garage and left. | {"t":29979705.0,"at":"mo-s-garage","who":["earl"],"k":"night","w":"rain"}
