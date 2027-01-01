@@ -105,3 +105,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:25 | Walt yelled "I'm fine" from very far away. | {"t":29980045.75,"at":"the-fire-station","who":["walt"],"k":"small","mv":{"walt":"the-fire-station"},"w":"clear"}
 06:26 | Marge works at Mo's Garage now, because they stood there too long. | {"t":29980046.0,"at":"mo-s-garage","who":["marge"],"k":"small","mv":{"marge":"mo-s-garage"},"w":"clear"}
 06:26 | Small Steve is carrying one shoe. It isn't theirs. | {"t":29980046.25,"at":"the-fire-station","who":["small-steve"],"k":"small","mv":{"walt":"pine-house","delphine":"hazel-house"},"w":"clear"}
+06:26 | Coach Reggie and Officer Dan are having a contest to see who cares less. Both are losing. | {"t":29980046.5,"at":"the-fire-station","who":["coach-reggie","officer-dan"],"k":"small","mv":{"wendell":"maple-house","officer-dan":"the-fire-station"},"w":"clear"}
