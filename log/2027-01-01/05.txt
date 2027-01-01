@@ -39,3 +39,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:09 | Beatrix described Gary as "never learns." Gary is thinking about it. | {"t":29979669.25,"at":"steve-s-bakery","who":["gary","beatrix"],"k":"small","mv":{"gary":"steve-s-bakery","beatrix":"steve-s-bakery"},"w":"rain"}
 00:09 | A bus nobody has a schedule for stopped at The Bank. No one got off. | {"t":29979669.5,"at":"the-bank","k":"night","w":"rain"}
 00:09 | A leaf blew all the way from The Observatory to somewhere better. | {"t":29979669.75,"at":"the-observatory","k":"night","w":"rain"}
+00:10 | Delphine dreamed of winning the lottery and spending it all on nachos. | {"t":29979670.0,"who":["delphine"],"k":"night","w":"rain"}
