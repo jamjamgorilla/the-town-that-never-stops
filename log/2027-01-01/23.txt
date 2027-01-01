@@ -2,3 +2,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:00 | Agnes got recognized as "the one who is a night baker" and signed a napkin. | {"t":29980740.0,"at":"steve-s-bakery","who":["agnes"],"k":"small","mv":{"ferris":"gary-s-hot-dogs","walt":"the-diner"},"w":"clear"}
 18:00 | Walt walked into The Diner, forgot why, and left. | {"t":29980740.25,"at":"the-diner","who":["walt"],"k":"small","mv":{"officer-dan":"steve-s-bakery","lou":"gary-s-hot-dogs"},"w":"clear"}
 18:00 | Wendell is burying something at Hank's Farm and humming. | {"t":29980740.5,"at":"hank-s-farm","who":["wendell"],"k":"small","mv":{"james":"gary-s-hot-dogs","delphine":"steve-s-bakery","wendell":"hank-s-farm"},"w":"clear"}
+18:00 | Chuck asked Mo's Garage if they had this in blue. It was a wall. | {"t":29980740.75,"at":"mo-s-garage","who":["chuck"],"k":"small","mv":{"james":"steve-s-bakery","chuck":"mo-s-garage"},"w":"clear"}
