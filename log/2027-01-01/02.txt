@@ -59,3 +59,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","hazel-
 21:14 | Coach Reggie found a dollar outside The Observatory and bragged about it. | {"t":29979494.25,"at":"the-observatory","who":["coach-reggie"],"k":"small","mv":{"earl":"mo-s-garage","pickles":"birch-house"},"w":"clear"}
 21:14 | Mo beat Stan at rock paper scissors, nine to nothing. | {"t":29979494.5,"at":"the-diner","who":["mo","stan"],"k":"small","mv":{"ferris":"the-observatory","lou":"pine-house"},"w":"clear"}
 21:14 | Stan sat on a bench and told the bench everything. | {"t":29979494.75,"at":"steve-s-bakery","who":["stan"],"k":"small","mv":{"coach-reggie":"elm-house","beatrix":"the-arcade","stan":"steve-s-bakery"},"w":"clear"}
+21:15 | Hank tried on glasses that aren't theirs and saw everything. | {"t":29979495.0,"at":"lorraine-s-ice-cream","who":["hank"],"k":"small","mv":{"priya":"birch-house","doris":"the-library","hank":"lorraine-s-ice-cream"},"w":"clear"}
