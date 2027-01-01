@@ -216,3 +216,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:53 | Gary skipped a rock at Duck Pond. It skipped back. | {"t":29979593.5,"at":"duck-pond","who":["gary"],"k":"small","mv":{"theo":"elm-house","gary":"duck-pond"},"w":"rain"}
 22:53 | Agnes asked Oscar "do I look nostalgic to you?" and Oscar said yes. | {"t":29979593.75,"at":"the-fire-station","who":["agnes","oscar"],"k":"small","mv":{"walt":"pine-house","marge":"cedar-house","agnes":"the-fire-station","oscar":"the-fire-station"},"w":"rain"}
 22:54 | Big Steve found a note that says "you only drop it once." It's in their own handwriting. | {"t":29979594.0,"at":"suds-laundromat","who":["big-steve"],"k":"small","mv":{"lou":"willow-house"},"w":"rain"}
+22:54 | Wendell is wearing their shirt backwards. It's been hours. | {"t":29979594.25,"at":"suds-laundromat","who":["wendell"],"k":"small","mv":{"wendell":"suds-laundromat"},"w":"rain"}
