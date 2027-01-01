@@ -64,3 +64,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:15 | Two stray dogs had a meeting outside The Arcade. | {"t":29979915.5,"at":"the-arcade","k":"night","w":"clear"}
 04:15 | Earl returned a library book through the mail slot at Suds Laundromat. It isn't the library. | {"t":29979915.75,"at":"suds-laundromat","who":["earl"],"k":"night","mv":{"earl":"suds-laundromat"},"w":"clear"}
 04:16 | Roxy heard marbles from the kitchen and blamed the kitchen. | {"t":29979916.0,"who":["roxy"],"k":"night","w":"clear"}
+04:16 | Moira turned the pillow over to the cold side. Best moment of the week. | {"t":29979916.25,"who":["moira"],"k":"night","w":"clear"}
