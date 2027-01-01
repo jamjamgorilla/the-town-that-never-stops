@@ -22,3 +22,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:05 | Marge just remembered they left cold pizza at Town Hall. | {"t":29979845.0,"who":["marge"],"k":"night","w":"clear"}
 03:05 | Somebody left the door at The Diner open. The goat is inside. | {"t":29979845.25,"at":"the-diner","k":"night","w":"clear"}
 03:05 | A paper bag did a full lap around The Observatory. | {"t":29979845.5,"at":"the-observatory","k":"night","w":"clear"}
+03:05 | Laughing, then coughing came from the roof of The Observatory, then a pause, then an apology. | {"t":29979845.75,"at":"the-observatory","k":"night","w":"clear"}
