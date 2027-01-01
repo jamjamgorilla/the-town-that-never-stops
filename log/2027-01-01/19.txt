@@ -164,3 +164,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-di
 14:40 | Small Steve named the accordion Greg. | {"t":29980540.5,"at":"the-bank","who":["small-steve"],"k":"small","mv":{"ferris":"gary-s-hot-dogs","agnes":"duck-pond","small-steve":"the-bank"},"w":"clouds"}
 14:40 | Small Steve applauded a pigeon for crossing the road. | {"t":29980540.75,"at":"the-bank","who":["small-steve"],"k":"small","mv":{"wendell":"suds-laundromat","delphine":"town-hall"},"w":"clouds"}
 14:41 | Rocco moved a chair at Gary's Hot Dogs one inch. Much better. | {"t":29980541.0,"at":"gary-s-hot-dogs","who":["rocco"],"k":"small","mv":{"ferris":"mo-s-garage","mo":"the-bank"},"w":"clouds"}
+14:41 | Stan said "never trust a quiet goose" to a full room at Lorraine's Ice Cream. Silence. | {"t":29980541.25,"at":"lorraine-s-ice-cream","who":["stan"],"k":"small","mv":{"james":"the-hospital","small-steve":"the-park"},"w":"clouds"}
