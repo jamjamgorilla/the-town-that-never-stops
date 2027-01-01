@@ -168,3 +168,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","hazel-
 21:41 | Lou got recognized as "the one who runs the arcade" and signed a napkin. | {"t":29979521.5,"at":"the-school","who":["lou"],"k":"small","mv":{"penny":"cedar-house","pickles":"hank-s-farm"},"w":"clear"}
 21:41 | Harold pushed a door that says pull. Then again. | {"t":29979521.75,"at":"steve-s-bakery","who":["harold"],"k":"small","mv":{"mrs-crumb":"the-observatory","juniper":"elm-house","harold":"steve-s-bakery"},"w":"clear"}
 21:42 | Officer Dan is wearing two hats in case one gets tired. | {"t":29979522.0,"at":"the-park","who":["officer-dan"],"k":"small","mv":{"juniper":"cedar-house"},"w":"clear"}
+21:42 | Mrs. Crumb taught Doris a secret handshake. It takes four minutes. | {"t":29979522.25,"at":"the-observatory","who":["mrs-crumb","doris"],"k":"small","fx":"heart","mv":{"stan":"the-library","penny":"steve-s-bakery","doris":"the-observatory"},"w":"clear"}
