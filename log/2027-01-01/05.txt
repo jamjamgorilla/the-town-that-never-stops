@@ -154,3 +154,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:38 | One clap came from Town Hall. Then nothing. | {"t":29979698.0,"at":"town-hall","k":"night","w":"rain"}
 00:38 | James started one chapter four chapters ago. | {"t":29979698.25,"who":["james"],"k":"night","w":"rain"}
 00:38 | Fern lost the blanket at some point tonight. The investigation is open. | {"t":29979698.5,"who":["fern"],"k":"night","w":"rain"}
+00:38 | Dizzy called Oscar about gas station sushi. It couldn't wait. | {"t":29979698.75,"who":["dizzy"],"k":"night","w":"rain"}
