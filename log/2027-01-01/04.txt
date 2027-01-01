@@ -47,3 +47,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:11 | Moira ate a baked potato in the dark at 100 percent speed. | {"t":29979611.25,"who":["moira"],"k":"night","w":"rain"}
 23:11 | Somebody is playing birdwatching music far away. Nobody knows what that means. | {"t":29979611.5,"at":"cedar-house","k":"night","w":"rain"}
 23:11 | Hank put on one sock, thought about it, and went back to bed like that. | {"t":29979611.75,"who":["hank"],"k":"night","w":"rain"}
+23:12 | Earl ate chili on a bench and checked the time every ten seconds. | {"t":29979612.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
