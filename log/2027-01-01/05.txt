@@ -207,3 +207,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:51 | A crow tried the door at The Hospital. Then the window. Then it knocked. | {"t":29979711.25,"at":"the-hospital","k":"night","w":"rain"}
 00:51 | Linda is snoring. Beatrix can hear it from across town. | {"t":29979711.5,"who":["linda"],"k":"night","mv":{"stan":"spruce-house"},"w":"rain"}
 00:51 | Nurse Kim woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29979711.75,"who":["nurse-kim"],"k":"night","w":"rain"}
+00:52 | Rocco is reading old messages from Brenda and getting proud all over again. | {"t":29979712.0,"who":["rocco"],"k":"night","w":"rain"}
