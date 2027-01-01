@@ -237,3 +237,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:58 | Gary brought a disco ball to Hank's Farm and won't explain. | {"t":29979478.75,"at":"hank-s-farm","who":["gary"],"k":"small","mv":{"priya":"the-park"},"w":"clear"}
 20:59 | Ferris asked Chuck "do I look brave to you?" and Chuck said yes. | {"t":29979479.0,"at":"lorraine-s-ice-cream","who":["ferris","chuck"],"k":"small","mv":{"doris":"spruce-house","stan":"maple-house","chuck":"lorraine-s-ice-cream"},"w":"clear"}
 20:59 | Rocco spelled Hank's name wrong on purpose. | {"t":29979479.25,"at":"the-library","who":["rocco","hank"],"k":"small","mv":{"linda":"hazel-house","walt":"the-diner","hank":"the-library"},"w":"clear"}
+20:59 | Officer Dan got banned from The Arcade, apologized, and got un-banned. | {"t":29979479.5,"at":"the-arcade","who":["officer-dan"],"k":"small","mv":{"delphine":"hank-s-farm","mrs-crumb":"the-park","officer-dan":"the-arcade"},"w":"clear"}
