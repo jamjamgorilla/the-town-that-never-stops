@@ -233,3 +233,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:57 | Earl opened a door at Steve's Bakery that nobody has seen before. Closed it. | {"t":29979657.75,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"rain"}
 23:58 | Beatrix wrote down a dream. In the morning it'll just say "a plain bagel." | {"t":29979658.0,"who":["beatrix"],"k":"night","w":"rain"}
 23:58 | Marge tried counting sheep and got a raccoon. | {"t":29979658.25,"who":["marge"],"k":"night","w":"rain"}
+23:58 | Dizzy tried sleeping on the other side of the bed. It's a different country over there. | {"t":29979658.5,"who":["dizzy"],"k":"night","w":"rain"}
