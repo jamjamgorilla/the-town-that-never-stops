@@ -142,3 +142,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:35 | A seagull walked down the middle of the road like it owns The Bank. | {"t":29979935.0,"at":"the-bank","k":"night","w":"clear"}
 04:35 | Earl woke up at the best part: a polite shark finally wouldn't stop clapping. | {"t":29979935.25,"who":["earl"],"k":"night","w":"clear"}
 04:35 | Earl is at Mo's Garage. Mo's Garage is closed. | {"t":29979935.5,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"clear"}
+04:35 | Stan lost the blanket at some point tonight. The investigation is open. | {"t":29979935.75,"who":["stan"],"k":"night","mv":{"small-steve":"maple-house"},"w":"clear"}
