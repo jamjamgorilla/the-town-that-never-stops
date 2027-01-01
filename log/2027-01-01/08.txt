@@ -51,3 +51,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:12 | Marge is lying completely still and being important about it. | {"t":29979852.25,"who":["marge"],"k":"night","w":"clear"}
 03:12 | Roxy woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29979852.5,"who":["roxy"],"k":"night","w":"clear"}
 03:12 | Chuck started one chapter four chapters ago. | {"t":29979852.75,"who":["chuck"],"k":"night","w":"clear"}
+03:13 | All the birds on the roof of The Arcade moved over by one. | {"t":29979853.0,"at":"the-arcade","k":"night","w":"clear"}
