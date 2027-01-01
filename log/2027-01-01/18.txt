@@ -35,3 +35,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:08 | Gladys is carrying one shoe. It isn't theirs. | {"t":29980448.25,"at":"gary-s-hot-dogs","who":["gladys"],"k":"small","mv":{"lou":"the-diner","walt":"steve-s-bakery"},"w":"clear"}
 13:08 | Gary tried to high five a street sign. | {"t":29980448.5,"at":"the-school","who":["gary"],"k":"small","mv":{"mrs-crumb":"the-diner","roxy":"gary-s-hot-dogs"},"w":"clear"}
 13:08 | Oscar and Marge started a club. The only rule is "soup is just hot weather." | {"t":29980448.75,"at":"the-fire-station","who":["oscar","marge"],"k":"small","fx":"heart","mv":{"james":"lorraine-s-ice-cream","oscar":"the-fire-station","marge":"the-fire-station"},"w":"clear"}
+13:09 | James said "a wet sock teaches twice" to a full room at Lorraine's Ice Cream. Silence. | {"t":29980449.0,"at":"lorraine-s-ice-cream","who":["james"],"k":"small","mv":{"walt":"the-diner","lorraine":"the-diner"},"w":"clear"}
