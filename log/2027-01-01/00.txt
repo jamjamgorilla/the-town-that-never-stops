@@ -23,3 +23,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 19:05 | Delphine said "you too" when nobody had said anything. | {"t":29979365.25,"at":"the-library","who":["delphine"],"k":"small","mv":{"dizzy":"pine-house","lou":"birch-house"},"w":"clear"}
 19:05 | Otis proposed a toast at Steve's Bakery, to toast. | {"t":29979365.5,"at":"steve-s-bakery","who":["otis"],"k":"small","mv":{"mrs-crumb":"hazel-house","marge":"spruce-house"},"w":"clear"}
 19:05 | Stan counted the windows at Steve's Bakery twice and got two answers. | {"t":29979365.75,"at":"steve-s-bakery","who":["stan"],"k":"small","mv":{"james":"the-observatory","nurse-kim":"walnut-house"},"w":"clear"}
+19:06 | Earl practiced their signature on a napkin and then autographed The Hospital. | {"t":29979366.0,"at":"the-hospital","who":["earl"],"k":"small","mv":{"hank":"willow-house","ferris":"willow-house","earl":"the-hospital"},"w":"clear"}
