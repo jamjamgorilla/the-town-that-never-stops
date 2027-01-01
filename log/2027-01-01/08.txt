@@ -81,3 +81,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:19 | Tobias and Pickles are both awake and don't know it. | {"t":29979859.75,"who":["tobias"],"k":"night","w":"clear"}
 03:20 | Mo woke up, checked the fridge, and went back to bed disappointed. | {"t":29979860.0,"who":["mo"],"k":"night","w":"clear"}
 03:20 | Marge is winning an argument with James in the shower. | {"t":29979860.25,"who":["marge"],"k":"night","w":"clear"}
+03:20 | The sign at Gary's Hot Dogs buzzed, said "PEN", and went dark. | {"t":29979860.5,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
