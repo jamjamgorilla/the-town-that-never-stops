@@ -40,3 +40,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 19:09 | A possum followed Mo all the way to The School. | {"t":29979369.5,"at":"the-school","who":["mo"],"k":"small","mv":{"agnes":"the-park","brenda":"gary-s-hot-dogs","mo":"the-school"},"w":"clear"}
 19:09 | Juniper stood in the wrong line at Town Hall for forty minutes. | {"t":29979369.75,"at":"town-hall","who":["juniper"],"k":"small","mv":{"brenda":"steve-s-bakery","juniper":"town-hall"},"w":"clear"}
 19:10 | Small Steve tipped Gary's Hot Dogs in buttons. | {"t":29979370.0,"at":"gary-s-hot-dogs","who":["small-steve"],"k":"small","mv":{"pickles":"walnut-house","claude":"the-arcade","small-steve":"gary-s-hot-dogs"},"w":"clear"}
+19:10 | Penny fixed a wobbly table at The Bank with a plain bagel. | {"t":29979370.25,"at":"the-bank","who":["penny"],"k":"small","mv":{"gary":"hazel-house","nurse-kim":"pine-house","penny":"the-bank"},"w":"clear"}
