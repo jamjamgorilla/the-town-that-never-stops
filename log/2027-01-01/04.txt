@@ -70,3 +70,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:17 | Rocco is snoring. Otis can hear it from across town. | {"t":29979617.0,"who":["rocco"],"k":"night","w":"rain"}
 23:17 | Otis found fried rice in a coat pocket at a very bad time to find it. | {"t":29979617.25,"who":["otis"],"k":"night","w":"rain"}
 23:17 | Mrs. Crumb woke up, checked the fridge, and went back to bed disappointed. | {"t":29979617.5,"who":["mrs-crumb"],"k":"night","w":"rain"}
+23:17 | Earl paid a chicken in cash. | {"t":29979617.75,"at":"pine-house","who":["earl"],"k":"night","w":"rain"}
