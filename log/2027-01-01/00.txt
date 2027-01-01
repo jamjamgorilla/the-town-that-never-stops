@@ -91,3 +91,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 19:22 | Dizzy found a map of a different town in a bush near The Park and kept it. | {"t":29979382.25,"at":"the-park","who":["dizzy"],"k":"small","mv":{"otis":"walnut-house","officer-dan":"the-library"},"w":"clear"}
 19:22 | Nurse Kim got lost inside The Arcade. It is one room. | {"t":29979382.5,"at":"the-arcade","who":["nurse-kim"],"k":"small","mv":{"agnes":"maple-house","nurse-kim":"the-arcade"},"w":"clear"}
 19:22 | Theo and Marge raced to Lorraine's Ice Cream. A goose beat both. | {"t":29979382.75,"at":"lorraine-s-ice-cream","who":["theo","marge"],"k":"small","mv":{"delphine":"maple-house","marge":"lorraine-s-ice-cream"},"w":"clear"}
+19:23 | Priya got banned from The Library, apologized, and got un-banned. | {"t":29979383.0,"at":"the-library","who":["priya"],"k":"small","mv":{"priya":"the-library","wendell":"hank-s-farm"},"w":"clear"}
