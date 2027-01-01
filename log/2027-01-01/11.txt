@@ -50,3 +50,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:12 | Gladys found a sword from a gift shop in a bush near Mo's Garage and kept it. | {"t":29980032.0,"at":"mo-s-garage","who":["gladys"],"k":"small","mv":{"gladys":"mo-s-garage"},"w":"clear"}
 06:12 | Hank started a slow clap for Oscar. It stayed slow. | {"t":29980032.25,"at":"the-observatory","who":["hank","oscar"],"k":"small","mv":{"harold":"walnut-house"},"w":"clear"}
 06:12 | Agnes and Big Steve carried a couch past Suds Laundromat. Neither of them owns a couch. | {"t":29980032.5,"at":"suds-laundromat","who":["agnes","big-steve"],"k":"small","mv":{"linda":"cedar-house","agnes":"suds-laundromat","big-steve":"suds-laundromat"},"w":"clear"}
+06:12 | James and Marge both think they invented leftover cake. | {"t":29980032.75,"at":"suds-laundromat","who":["james","marge"],"k":"small","mv":{"james":"suds-laundromat","marge":"suds-laundromat"},"w":"clear"}
