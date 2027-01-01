@@ -63,3 +63,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-di
 14:15 | Linda is walking backwards so the day lasts longer. | {"t":29980515.25,"at":"the-courthouse","who":["linda"],"k":"small","mv":{"ferris":"gary-s-hot-dogs","walt":"mo-s-garage","linda":"the-courthouse"},"w":"clouds"}
 14:15 | Gary is carrying one shoe. It isn't theirs. | {"t":29980515.5,"at":"the-library","who":["gary"],"k":"small","mv":{"lou":"the-bank","james":"train-station"},"w":"clouds"}
 14:15 | Mo tried to pay at The Diner with a really good story. | {"t":29980515.75,"at":"the-diner","who":["mo"],"k":"small","mv":{"small-steve":"train-station","pickles":"the-bank"},"w":"clouds"}
+14:16 | Lou took a picture of The School. It's mostly thumb. | {"t":29980516.0,"at":"the-school","who":["lou"],"k":"small","mv":{"mo":"mo-s-garage","agnes":"lorraine-s-ice-cream","lou":"the-school"},"w":"clouds"}
