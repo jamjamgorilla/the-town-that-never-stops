@@ -197,3 +197,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:48 | Harold dropped their keys, picked them up, and dropped them again. | {"t":29979468.75,"at":"gary-s-hot-dogs","who":["harold"],"k":"small","mv":{"beatrix":"willow-house","harold":"gary-s-hot-dogs"},"w":"clear"}
 20:49 | A tourist asked Otis if it's true that the town ran out of lemons. Otis charged them two bucks. | {"t":29979469.0,"at":"hank-s-farm","who":["otis"],"k":"small","mv":{"brenda":"cedar-house","theo":"cedar-house","otis":"hank-s-farm"},"w":"clear"}
 20:49 | Bucky wrote a strongly worded letter to a crow. | {"t":29979469.25,"at":"town-hall","who":["bucky"],"k":"small","mv":{"small-steve":"hank-s-farm","priya":"birch-house"},"w":"clear"}
+20:49 | Priya held a tiny funeral for one single grape. | {"t":29979469.5,"at":"mo-s-garage","who":["priya"],"k":"small","mv":{"otis":"steve-s-bakery","theo":"pine-house","priya":"mo-s-garage"},"w":"clear"}
