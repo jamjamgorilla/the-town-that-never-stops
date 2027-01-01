@@ -112,3 +112,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:27 | Mo heard marbles from the kitchen and blamed the kitchen. | {"t":29979867.5,"who":["mo"],"k":"night","mv":{"earl":"the-library"},"w":"clear"}
 03:27 | Beatrix is eating toast over the sink so it doesn't count. | {"t":29979867.75,"who":["beatrix"],"k":"night","w":"clear"}
 03:28 | Mo is having a dream where a talking sandwich runs Gary's Hot Dogs. | {"t":29979868.0,"who":["mo"],"k":"night","w":"clear"}
+03:28 | Big Steve remembered Mo's birthday. It was in the spring. | {"t":29979868.25,"who":["big-steve"],"k":"night","w":"clear"}
