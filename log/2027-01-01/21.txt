@@ -5,3 +5,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:00 | Agnes bought Otis a hot dog with no bun. Otis cried a little. | {"t":29980620.75,"at":"town-hall","who":["agnes","otis"],"k":"small","fx":"heart","mv":{"stan":"suds-laundromat","james":"the-park","otis":"town-hall"},"w":"clear"}
 16:01 | Oscar did one push-up and told everybody at Steve's Bakery. | {"t":29980621.0,"at":"steve-s-bakery","who":["oscar"],"k":"small","mv":{"nurse-kim":"steve-s-bakery","ferris":"the-park","oscar":"steve-s-bakery"},"w":"clear"}
 16:01 | Chuck is whispering to a parking meter. | {"t":29980621.25,"at":"the-school","who":["chuck"],"k":"small","mv":{"ferris":"town-hall","coach-reggie":"suds-laundromat"},"w":"clear"}
+16:01 | Moira opened an umbrella indoors at Suds Laundromat. Everybody left. | {"t":29980621.5,"at":"suds-laundromat","who":["moira"],"k":"small","mv":{"officer-dan":"duck-pond","claude":"the-courthouse","moira":"suds-laundromat"},"w":"clear"}
