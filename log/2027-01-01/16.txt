@@ -105,3 +105,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","lor
 11:25 | Claude fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29980345.75,"at":"duck-pond","who":["claude"],"k":"small","mv":{"wendell":"steve-s-bakery","penny":"steve-s-bakery","claude":"duck-pond"},"w":"clear"}
 11:26 | Lorraine found a map, followed it, and ended up at Steve's Bakery again. | {"t":29980346.0,"at":"steve-s-bakery","who":["lorraine"],"k":"small","mv":{"mrs-crumb":"lorraine-s-ice-cream","penny":"suds-laundromat"},"w":"clear"}
 11:26 | Coach Reggie pressed every button at The Courthouse. | {"t":29980346.25,"at":"the-courthouse","who":["coach-reggie"],"k":"small","mv":{"nurse-kim":"suds-laundromat","small-steve":"mo-s-garage"},"w":"clear"}
+11:26 | Delphine found a framed photo of soup in a bush near Town Hall and kept it. | {"t":29980346.5,"at":"town-hall","who":["delphine"],"k":"small","mv":{"otis":"the-bank"},"w":"clear"}
