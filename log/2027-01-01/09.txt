@@ -172,3 +172,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:42 | Rocco is allergic to The Hospital now, apparently. | {"t":29979942.5,"at":"the-hospital","who":["rocco"],"k":"small","mv":{"rocco":"the-hospital"},"w":"clear"}
 04:42 | Coach Reggie bought something online called "karate for beginners." It's arriving in six weeks. | {"t":29979942.75,"who":["coach-reggie"],"k":"night","w":"clear"}
 04:43 | Moira lost a thumb war against themselves. | {"t":29979943.0,"at":"lorraine-s-ice-cream","who":["moira"],"k":"small","w":"clear"}
+04:43 | The wind moved a chair outside Duck Pond. It looks better there. | {"t":29979943.25,"at":"duck-pond","k":"night","mv":{"earl":"the-fire-station"},"w":"clear"}
