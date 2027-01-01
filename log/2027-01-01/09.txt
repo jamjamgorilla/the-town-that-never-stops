@@ -147,3 +147,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:36 | A cat looked at the moon for a long time. | {"t":29979936.25,"at":"willow-house","k":"night","w":"clear"}
 04:36 | Rocco dreamed that the bank is out of pens. | {"t":29979936.5,"who":["rocco"],"k":"night","w":"clear"}
 04:36 | A possum is asleep on the steps of The Diner. | {"t":29979936.75,"at":"the-diner","k":"night","w":"clear"}
+04:37 | A leaf blew all the way from Lorraine's Ice Cream to somewhere better. | {"t":29979937.0,"at":"lorraine-s-ice-cream","k":"night","w":"clear"}
