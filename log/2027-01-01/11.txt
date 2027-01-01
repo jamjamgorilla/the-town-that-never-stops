@@ -25,3 +25,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:05 | Moira bought Bucky waffles. Bucky cried a little. | {"t":29980025.75,"at":"the-hospital","who":["moira","bucky"],"k":"small","fx":"heart","mv":{"bucky":"the-hospital"},"w":"clear"}
 06:06 | Small Steve is walking backwards so the day lasts longer. | {"t":29980026.0,"at":"mo-s-garage","who":["small-steve"],"k":"small","mv":{"lorraine":"spruce-house","small-steve":"mo-s-garage"},"w":"clear"}
 06:06 | Priya stood in the wrong line at The Courthouse for forty minutes. | {"t":29980026.25,"at":"the-courthouse","who":["priya"],"k":"small","mv":{"penny":"spruce-house","priya":"the-courthouse"},"w":"clear"}
+06:06 | Penny took the long way to The School and is proud of it. | {"t":29980026.5,"at":"the-school","who":["penny"],"k":"small","mv":{"penny":"the-school"},"w":"clear"}
