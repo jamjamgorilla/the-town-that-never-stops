@@ -19,3 +19,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:04 | Walt woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29979664.25,"who":["walt"],"k":"night","w":"rain"}
 00:04 | Delphine and Ferris had the same dream and will never find out. | {"t":29979664.5,"who":["delphine"],"k":"night","w":"rain"}
 00:04 | Priya wrote a strong letter to a frog. | {"t":29979664.75,"at":"suds-laundromat","who":["priya"],"k":"small","mv":{"priya":"suds-laundromat"},"w":"rain"}
+00:05 | Earl ate egg salad on a bench and checked the time every ten seconds. | {"t":29979665.0,"at":"pine-house","who":["earl"],"k":"night","w":"rain"}
