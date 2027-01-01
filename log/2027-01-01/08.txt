@@ -160,3 +160,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:39 | Agnes tried counting sheep and got a cat. | {"t":29979879.5,"who":["agnes"],"k":"night","w":"clear"}
 03:39 | Delphine set nine alarms and turned off all of them in advance. | {"t":29979879.75,"who":["delphine"],"k":"night","w":"clear"}
 03:40 | Chuck and Mrs. Crumb raced to The Arcade. A pigeon beat both. | {"t":29979880.0,"at":"the-arcade","who":["chuck","mrs-crumb"],"k":"small","mv":{"mrs-crumb":"the-arcade"},"w":"clear"}
+03:40 | Gladys is asleep with one eye open. The other one is the problem. | {"t":29979880.25,"who":["gladys"],"k":"night","mv":{"earl":"walnut-house"},"w":"clear"}
