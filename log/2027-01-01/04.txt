@@ -78,3 +78,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:19 | Priya talked in their sleep. It was mostly the word "soup." | {"t":29979619.0,"who":["priya"],"k":"night","w":"rain"}
 23:19 | Officer Dan called Fern about leftover cake. It couldn't wait. | {"t":29979619.25,"who":["officer-dan"],"k":"night","w":"rain"}
 23:19 | Big Steve dreamed about a burrito the size of a boot. It dreamed back. | {"t":29979619.5,"who":["big-steve"],"k":"night","w":"rain"}
+23:19 | Roxy opened the curtains, saw a duck, and closed the curtains. | {"t":29979619.75,"who":["roxy"],"k":"night","w":"rain"}
