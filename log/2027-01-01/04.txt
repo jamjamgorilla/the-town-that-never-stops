@@ -120,3 +120,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:29 | The cooler at The Observatory turned itself on and is very proud of it. | {"t":29979629.5,"at":"the-observatory","k":"night","w":"rain"}
 23:29 | Distant accordion music came from the roof of Train Station, then a pause, then an apology. | {"t":29979629.75,"at":"train-station","k":"night","w":"rain"}
 23:30 | The vending machine near The Hospital hummed a song. | {"t":29979630.0,"at":"the-hospital","k":"night","mv":{"earl":"the-fire-station"},"w":"rain"}
+23:30 | Officer Dan remembered Dizzy's birthday. It was in the spring. | {"t":29979630.25,"who":["officer-dan"],"k":"night","w":"rain"}
