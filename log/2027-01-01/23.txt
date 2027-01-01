@@ -97,3 +97,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:23 | Oscar asked Duck Pond how it was doing. It rippled. | {"t":29980763.75,"at":"duck-pond","who":["oscar"],"k":"small","mv":{"oscar":"duck-pond"},"w":"clear"}
 18:24 | Walt put a sign outside Steve's Bakery that just says "soon." | {"t":29980764.0,"at":"steve-s-bakery","who":["walt"],"k":"small","mv":{"coach-reggie":"steve-s-bakery","delphine":"gary-s-hot-dogs","walt":"steve-s-bakery"},"w":"clear"}
 18:24 | Theo and Pickles agreed on something, then checked if they were sick. | {"t":29980764.25,"at":"the-diner","who":["theo","pickles"],"k":"small","mv":{"penny":"the-diner","gladys":"the-diner","pickles":"the-diner"},"w":"clear"}
+18:24 | Stan and Lorraine both think they invented a baked potato. | {"t":29980764.5,"at":"the-hospital","who":["stan","lorraine"],"k":"small","mv":{"claude":"lorraine-s-ice-cream","stan":"the-hospital","lorraine":"the-hospital"},"w":"clear"}
