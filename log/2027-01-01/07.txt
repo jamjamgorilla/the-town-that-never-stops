@@ -113,3 +113,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:27 | Bucky ate seven pancakes in the dark at 100 percent speed. | {"t":29979807.75,"who":["bucky"],"k":"night","w":"clear"}
 02:28 | The front window of The Library fogged up from the inside. | {"t":29979808.0,"at":"the-library","k":"night","w":"clear"}
 02:28 | The sign at The Fire Station buzzed, said "PEN", and went dark. | {"t":29979808.25,"at":"the-fire-station","k":"night","w":"clear"}
+02:28 | Otis is winning an argument with Linda in the shower. | {"t":29979808.5,"who":["otis"],"k":"night","w":"clear"}
