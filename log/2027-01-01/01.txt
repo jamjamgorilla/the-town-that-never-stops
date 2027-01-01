@@ -185,3 +185,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:45 | Penny sneezed so loud that The Courthouse went quiet. | {"t":29979465.75,"at":"the-courthouse","who":["penny"],"k":"small","mv":{"officer-dan":"birch-house","pickles":"hank-s-farm","penny":"the-courthouse"},"w":"clear"}
 20:46 | Lou caught Roxy talking to a possum about them. | {"t":29979466.0,"at":"town-hall","who":["roxy","lou"],"k":"small","mv":{"priya":"elm-house","hank":"birch-house","lou":"town-hall"},"w":"clear"}
 20:46 | Hank fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29979466.25,"at":"duck-pond","who":["hank"],"k":"small","mv":{"walt":"pine-house","hank":"duck-pond"},"w":"clear"}
+20:46 | Priya tried to haggle at Mo's Garage and somehow paid more. | {"t":29979466.5,"at":"mo-s-garage","who":["priya"],"k":"small","mv":{"ferris":"maple-house","brenda":"spruce-house","priya":"mo-s-garage"},"w":"clear"}
