@@ -164,3 +164,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:40 | Priya got lost in Mo's Garage, which has one room. | {"t":29980240.5,"at":"mo-s-garage","who":["priya"],"k":"small","mv":{"small-steve":"the-diner","theo":"suds-laundromat"},"w":"clouds"}
 09:40 | Pickles returned something to Suds Laundromat that was never from Suds Laundromat. | {"t":29980240.75,"at":"suds-laundromat","who":["pickles"],"k":"small","mv":{"lorraine":"town-hall","wendell":"mo-s-garage"},"w":"clouds"}
 09:41 | Claude tripped over nothing and blamed Big Steve. | {"t":29980241.0,"at":"the-arcade","who":["claude","big-steve"],"k":"small","mv":{"beatrix":"mo-s-garage","hank":"the-courthouse","claude":"the-arcade","big-steve":"the-arcade"},"w":"clouds"}
+09:41 | Bucky walked into The School, forgot why, and left. | {"t":29980241.25,"at":"the-school","who":["bucky"],"k":"small","mv":{"james":"the-school","penny":"the-diner","bucky":"the-school"},"w":"clouds"}
