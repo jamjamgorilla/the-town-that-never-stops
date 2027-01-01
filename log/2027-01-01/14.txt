@@ -142,3 +142,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:35 | Small Steve feels calm and won't say why. | {"t":29980235.0,"at":"the-bank","who":["small-steve"],"k":"small","mv":{"james":"hank-s-farm","lorraine":"the-hospital","small-steve":"the-bank"},"w":"clouds"}
 09:35 | Mrs. Crumb fell in at Duck Pond and said it was on purpose. | {"t":29980235.25,"at":"duck-pond","who":["mrs-crumb"],"k":"small","mv":{"lorraine":"mo-s-garage","small-steve":"the-park","mrs-crumb":"duck-pond"},"w":"clouds"}
 09:35 | Doris spelled Mo's name wrong on purpose. | {"t":29980235.5,"at":"the-hospital","who":["doris","mo"],"k":"small","mv":{"walt":"the-park","linda":"town-hall","mo":"the-hospital"},"w":"clouds"}
+09:35 | Stan held the door at The Park for eleven people and is now stuck there. | {"t":29980235.75,"at":"the-park","who":["stan"],"k":"small","mv":{"nurse-kim":"the-diner","ferris":"town-hall","stan":"the-park"},"w":"clouds"}
