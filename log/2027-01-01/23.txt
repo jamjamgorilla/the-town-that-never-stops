@@ -73,3 +73,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:17 | Lorraine tried to pet a chicken that turned out to be a hat. | {"t":29980757.75,"at":"the-park","who":["lorraine"],"k":"small","w":"clear"}
 18:18 | Hank practiced their signature on a napkin and then autographed The Observatory. | {"t":29980758.0,"at":"the-observatory","who":["hank"],"k":"small","mv":{"lorraine":"steve-s-bakery","hank":"the-observatory"},"w":"clear"}
 18:18 | Otis took a picture of The Diner. It's mostly thumb. | {"t":29980758.25,"at":"the-diner","who":["otis"],"k":"small","mv":{"pickles":"steve-s-bakery","lorraine":"the-diner"},"w":"clear"}
+18:18 | Wendell found a note that says "never trust a quiet goose." It's in their own handwriting. | {"t":29980758.5,"at":"mo-s-garage","who":["wendell"],"k":"small","mv":{"agnes":"gary-s-hot-dogs","penny":"steve-s-bakery","wendell":"mo-s-garage"},"w":"clear"}
