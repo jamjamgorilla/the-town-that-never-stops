@@ -99,3 +99,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:24 | Chuck had the same dream again: a librarian made of fog sold them a bridge. | {"t":29979984.25,"who":["chuck"],"k":"night","w":"clear"}
 05:24 | Agnes and Moira are both awake and don't know it. | {"t":29979984.5,"who":["agnes"],"k":"night","w":"clear"}
 05:24 | Agnes is carrying one shoe. It isn't theirs. | {"t":29979984.75,"at":"mo-s-garage","who":["agnes"],"k":"small","mv":{"agnes":"mo-s-garage"},"w":"clear"}
+05:25 | Earl waved up at the roof of The Park. Something waved back. | {"t":29979985.0,"at":"the-park","who":["earl"],"k":"night","w":"clear"}
