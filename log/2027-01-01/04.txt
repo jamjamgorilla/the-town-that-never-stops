@@ -171,3 +171,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:42 | Earl set his watch to the clock at The Library, then set the clock to his watch. | {"t":29979642.25,"at":"the-library","who":["earl"],"k":"night","mv":{"earl":"the-library"},"w":"rain"}
 23:42 | Roxy waved at a mannequin at The Fire Station and waited for an answer. | {"t":29979642.5,"at":"the-fire-station","who":["roxy"],"k":"small","mv":{"roxy":"the-fire-station"},"w":"rain"}
 23:42 | Roxy turned the pillow over to the cold side. Best moment of the week. | {"t":29979642.75,"who":["roxy"],"k":"night","w":"rain"}
+23:43 | Beatrix texted Marge "you up?" by mistake. Marge was up. | {"t":29979643.0,"who":["beatrix"],"k":"night","mv":{"roxy":"hazel-house"},"w":"rain"}
