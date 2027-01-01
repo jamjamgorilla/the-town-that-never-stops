@@ -192,3 +192,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:47 | Wendell asked The Diner if it does birthdays. It does not matter what The Diner is. | {"t":29980787.5,"at":"the-diner","who":["wendell"],"k":"small","mv":{"penny":"the-diner","mrs-crumb":"steve-s-bakery"},"w":"clear"}
 18:47 | Harold has a new theory: the mayor is two kids in a coat. | {"t":29980787.75,"at":"the-school","who":["harold"],"k":"small","w":"clear"}
 18:48 | Juniper finished Gary's sentence. It was the wrong sentence. | {"t":29980788.0,"at":"the-park","who":["juniper","gary"],"k":"small","mv":{"agnes":"gary-s-hot-dogs","gary":"the-park"},"w":"clear"}
+18:48 | Hank got lost in Gary's Hot Dogs, which has one room. | {"t":29980788.25,"at":"gary-s-hot-dogs","who":["hank"],"k":"small","mv":{"mo":"lorraine-s-ice-cream","hank":"gary-s-hot-dogs"},"w":"clear"}
