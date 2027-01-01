@@ -171,3 +171,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:42 | Beatrix stood in the wrong line at The Bank for forty minutes. | {"t":29980302.25,"at":"the-bank","who":["beatrix"],"k":"small","mv":{"small-steve":"the-fire-station","harold":"the-fire-station","beatrix":"the-bank"},"w":"clear"}
 10:42 | Theo laughed at something from last week. | {"t":29980302.5,"at":"steve-s-bakery","who":["theo"],"k":"small","mv":{"ferris":"hank-s-farm","beatrix":"the-hospital"},"w":"clear"}
 10:42 | Stan flew a kite at Hank's Farm. The kite had other plans. | {"t":29980302.75,"at":"hank-s-farm","who":["stan"],"k":"small","mv":{"mo":"the-fire-station","nurse-kim":"the-school","stan":"hank-s-farm"},"w":"clear"}
+10:43 | Lorraine proposed a toast at Steve's Bakery, to toast. | {"t":29980303.0,"at":"steve-s-bakery","who":["lorraine"],"k":"small","mv":{"harold":"the-school","james":"the-school","lorraine":"steve-s-bakery"},"w":"clear"}
