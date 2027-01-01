@@ -227,3 +227,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:56 | Marge stared into The Park's window, then realized people were inside. | {"t":29980316.25,"at":"the-park","who":["marge"],"k":"small","mv":{"lou":"gary-s-hot-dogs","roxy":"steve-s-bakery","marge":"the-park"},"w":"clear"}
 10:56 | Lorraine got lost inside The Library. It is one room. | {"t":29980316.5,"at":"the-library","who":["lorraine"],"k":"small","mv":{"delphine":"the-hospital","gladys":"the-bank","lorraine":"the-library"},"w":"clear"}
 10:56 | Bucky digs holes, but not today, apparently. | {"t":29980316.75,"at":"the-arcade","who":["bucky"],"k":"small","mv":{"lorraine":"steve-s-bakery","roxy":"town-hall"},"w":"clear"}
+10:57 | Big Steve and Delphine split toast and it got awkward. | {"t":29980317.0,"at":"train-station","who":["big-steve","delphine"],"k":"small","mv":{"mo":"the-school","wendell":"the-bank","delphine":"train-station"},"w":"clear"}
