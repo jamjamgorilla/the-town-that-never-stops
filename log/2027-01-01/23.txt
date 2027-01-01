@@ -63,3 +63,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:15 | James asked what's good at The Diner. Everybody looked at the floor. | {"t":29980755.25,"at":"the-diner","who":["james"],"k":"small","mv":{"wendell":"lorraine-s-ice-cream","james":"the-diner"},"w":"clear"}
 18:15 | James made a sandcastle at The Diner. There's no sand there. | {"t":29980755.5,"at":"the-diner","who":["james"],"k":"small","mv":{"delphine":"gary-s-hot-dogs"},"w":"clear"}
 18:15 | Fern got lost inside The Arcade. It is one room. | {"t":29980755.75,"at":"the-arcade","who":["fern"],"k":"small","mv":{"small-steve":"the-diner","roxy":"the-diner","fern":"the-arcade"},"w":"clear"}
+18:16 | Lorraine flew a kite at The Park. The kite had other plans. | {"t":29980756.0,"at":"the-park","who":["lorraine"],"k":"small","mv":{"stan":"the-diner","delphine":"lorraine-s-ice-cream","lorraine":"the-park"},"w":"clear"}
