@@ -128,3 +128,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:31 | Somebody mopped the sidewalk in front of Train Station and didn't leave a name. | {"t":29979691.5,"at":"train-station","k":"night","w":"rain"}
 00:31 | Fog rolled in around Train Station, stayed a bit, and left without buying anything. | {"t":29979691.75,"at":"train-station","k":"night","w":"rain"}
 00:32 | Earl is at The Observatory. The Observatory is closed. | {"t":29979692.0,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"rain"}
+00:32 | A leaf blew all the way from The Hospital to somewhere better. | {"t":29979692.25,"at":"the-hospital","k":"night","w":"rain"}
