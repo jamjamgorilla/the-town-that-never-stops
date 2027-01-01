@@ -30,3 +30,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:07 | Pickles is on a third plate of something at Steve's Bakery. Nobody knows what it is. | {"t":29980447.0,"at":"steve-s-bakery","who":["pickles"],"k":"small","mv":{"pickles":"steve-s-bakery"},"w":"clear"}
 13:07 | Nurse Kim made a sandcastle at The Bank. There's no sand there. | {"t":29980447.25,"at":"the-bank","who":["nurse-kim"],"k":"small","mv":{"ferris":"gary-s-hot-dogs"},"w":"clear"}
 13:07 | Penny waved at Dizzy. Dizzy was waving at somebody else. | {"t":29980447.5,"at":"gary-s-hot-dogs","who":["penny","dizzy"],"k":"small","mv":{"penny":"gary-s-hot-dogs","walt":"the-diner","dizzy":"gary-s-hot-dogs"},"w":"clear"}
+13:07 | Juniper is burying something at The Park and humming. | {"t":29980447.75,"at":"the-park","who":["juniper"],"k":"small","mv":{"penny":"lorraine-s-ice-cream","lorraine":"gary-s-hot-dogs","juniper":"the-park"},"w":"clear"}
