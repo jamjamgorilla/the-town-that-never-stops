@@ -222,3 +222,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:55 | Tobias heard a microwave finishing outside and decided it was none of their business. | {"t":29979895.0,"who":["tobias"],"k":"night","w":"clear"}
 03:55 | Delphine dreamed The Diner was underwater and everybody was fine with it. | {"t":29979895.25,"who":["delphine"],"k":"night","w":"clear"}
 03:55 | Nurse Kim is reading old messages from Earl and getting dizzy all over again. | {"t":29979895.5,"who":["nurse-kim"],"k":"night","w":"clear"}
+03:55 | The stars came out over Mo's Garage. One of them left early. | {"t":29979895.75,"at":"mo-s-garage","k":"night","w":"clear"}
