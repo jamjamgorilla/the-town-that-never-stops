@@ -230,3 +230,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:57 | Otis ordered a plain bagel at Steve's Bakery and sent it back for being "too loud." | {"t":29980257.0,"at":"steve-s-bakery","who":["otis"],"k":"small","mv":{"mo":"steve-s-bakery","gladys":"the-bank"},"w":"clear"}
 09:57 | Coach Reggie gave directions to Town Hall. They were for a different town. | {"t":29980257.25,"at":"town-hall","who":["coach-reggie"],"k":"small","mv":{"officer-dan":"town-hall","theo":"the-fire-station","coach-reggie":"town-hall"},"w":"clear"}
 09:57 | Roxy told Lorraine "we need to talk", then forgot about what. | {"t":29980257.5,"at":"the-observatory","who":["roxy","lorraine"],"k":"small","mv":{"lorraine":"the-observatory","mrs-crumb":"the-bank"},"w":"clear"}
+09:57 | Big Steve told a raccoon to act natural. | {"t":29980257.75,"at":"the-courthouse","who":["big-steve"],"k":"small","mv":{"wendell":"the-hospital","penny":"the-courthouse"},"w":"clear"}
