@@ -4,3 +4,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:00 | Gary told Fern "we need to talk", then forgot about what. | {"t":29979420.5,"at":"duck-pond","who":["gary","fern"],"k":"small","mv":{"nurse-kim":"hank-s-farm","pickles":"the-observatory","gary":"duck-pond","fern":"duck-pond"},"w":"clear"}
 20:00 | Linda filled out a form at The Hospital about losing a form. | {"t":29979420.75,"at":"the-hospital","who":["linda"],"k":"small","mv":{"brenda":"the-library","walt":"hazel-house","linda":"the-hospital"},"w":"clear"}
 20:01 | Marge bought a unicycle at The Diner. There was no plan. | {"t":29979421.0,"at":"the-diner","who":["marge"],"k":"small","mv":{"lou":"lorraine-s-ice-cream","stan":"walnut-house","marge":"the-diner"},"w":"clear"}
+20:01 | Agnes found a map, followed it, and ended up at Duck Pond again. | {"t":29979421.25,"at":"duck-pond","who":["agnes"],"k":"small","mv":{"big-steve":"pine-house"},"w":"clear"}
