@@ -186,3 +186,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:46 | Earl counted the windows on Gary's Hot Dogs and got a different number than last night. | {"t":29979706.0,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"rain"}
 00:46 | A balloon came down behind The Park. It's from a party nobody remembers. | {"t":29979706.25,"at":"the-park","k":"night","w":"rain"}
 00:46 | Lou and Roxy are both awake and don't know it. | {"t":29979706.5,"who":["lou"],"k":"night","w":"rain"}
+00:46 | A paper bag did a full lap around The Fire Station. | {"t":29979706.75,"at":"the-fire-station","k":"night","w":"rain"}
