@@ -173,3 +173,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:42 | Rocco lost the blanket at some point tonight. The investigation is open. | {"t":29979882.75,"who":["rocco"],"k":"night","w":"clear"}
 03:43 | Tobias did a cartwheel at Steve's Bakery. Most of one. | {"t":29979883.0,"at":"steve-s-bakery","who":["tobias"],"k":"small","w":"clear"}
 03:43 | A goose walked down the middle of the road like it owns The Hospital. | {"t":29979883.25,"at":"the-hospital","k":"night","w":"clear"}
+03:43 | Nurse Kim put on one sock, thought about it, and went back to bed like that. | {"t":29979883.5,"who":["nurse-kim"],"k":"night","mv":{"mrs-crumb":"birch-house"},"w":"clear"}
