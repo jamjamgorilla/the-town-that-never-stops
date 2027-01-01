@@ -187,3 +187,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:46 | Nurse Kim looked up "can a goat hold a grudge" and is reading page nine. | {"t":29979646.25,"who":["nurse-kim"],"k":"night","w":"rain"}
 23:46 | A squirrel and Earl looked at each other for a while. Earl went first. | {"t":29979646.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 23:46 | A pigeon sat outside Mo's Garage until the light went off, then left like its shift was over. | {"t":29979646.75,"at":"mo-s-garage","k":"night","mv":{"earl":"the-fire-station"},"w":"rain"}
+23:47 | Earl returned a library book through the mail slot at The Bank. It isn't the library. | {"t":29979647.0,"at":"the-bank","who":["earl"],"k":"night","mv":{"earl":"the-bank"},"w":"rain"}
