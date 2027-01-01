@@ -79,3 +79,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:19 | Roxy tried to pet a cat that turned out to be a hat. | {"t":29979439.25,"at":"the-park","who":["roxy"],"k":"small","mv":{"big-steve":"the-park","stan":"elm-house"},"w":"clear"}
 20:19 | Big Steve fixed a wobbly table at The Park with a melted sundae. | {"t":29979439.5,"at":"the-park","who":["big-steve"],"k":"small","mv":{"beatrix":"birch-house","ferris":"cedar-house"},"w":"clear"}
 20:19 | Brenda is wearing two hats in case one gets tired. | {"t":29979439.75,"at":"the-courthouse","who":["brenda"],"k":"small","mv":{"mrs-crumb":"hazel-house","officer-dan":"the-park","brenda":"the-courthouse"},"w":"clear"}
+20:20 | Linda found a dollar outside Steve's Bakery and bragged about it. | {"t":29979440.0,"at":"steve-s-bakery","who":["linda"],"k":"small","mv":{"juniper":"lorraine-s-ice-cream","beatrix":"the-library"},"w":"clear"}
