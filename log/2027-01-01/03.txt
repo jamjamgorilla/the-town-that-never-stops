@@ -44,3 +44,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:10 | Big Steve and Roxy raced to Suds Laundromat. A raccoon beat both. | {"t":29979550.5,"at":"suds-laundromat","who":["big-steve","roxy"],"k":"small","mv":{"walt":"pine-house","agnes":"walnut-house","big-steve":"suds-laundromat","roxy":"suds-laundromat"},"w":"clear"}
 22:10 | Pickles and Beatrix carried a couch past Hank's Farm. Neither of them owns a couch. | {"t":29979550.75,"at":"hank-s-farm","who":["pickles","beatrix"],"k":"small","mv":{"pickles":"hank-s-farm"},"w":"clear"}
 22:11 | Wendell wrote a strongly worded letter to a crow. | {"t":29979551.0,"at":"mo-s-garage","who":["wendell"],"k":"small","mv":{"wendell":"mo-s-garage"},"w":"clear"}
+22:11 | Chuck got a phone call and just listened. For an hour. | {"t":29979551.25,"at":"the-observatory","who":["chuck"],"k":"small","mv":{"earl":"lorraine-s-ice-cream"},"w":"clear"}
