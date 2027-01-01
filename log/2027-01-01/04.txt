@@ -234,3 +234,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:58 | Beatrix wrote down a dream. In the morning it'll just say "a plain bagel." | {"t":29979658.0,"who":["beatrix"],"k":"night","w":"rain"}
 23:58 | Marge tried counting sheep and got a raccoon. | {"t":29979658.25,"who":["marge"],"k":"night","w":"rain"}
 23:58 | Dizzy tried sleeping on the other side of the bed. It's a different country over there. | {"t":29979658.5,"who":["dizzy"],"k":"night","w":"rain"}
+23:58 | Theo dreamed that Lou was a goose. Nothing else was different. | {"t":29979658.75,"who":["theo"],"k":"night","w":"rain"}
