@@ -206,3 +206,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:51 | Fog rolled in around Town Hall, stayed a bit, and left without buying anything. | {"t":29979951.0,"at":"town-hall","k":"night","w":"clear"}
 04:51 | Gary saved Claude a seat at The Courthouse. | {"t":29979951.25,"at":"the-courthouse","who":["gary","claude"],"k":"small","mv":{"gary":"the-courthouse","claude":"the-courthouse"},"w":"clear"}
 04:51 | Penny and Coach Reggie are both awake and don't know it. | {"t":29979951.5,"who":["penny"],"k":"night","w":"clear"}
+04:51 | Lou is sleepwalking near Gary's Hot Dogs. Very polite about it. | {"t":29979951.75,"at":"gary-s-hot-dogs","who":["lou"],"k":"night","mv":{"lou":"gary-s-hot-dogs"},"w":"clear"}
