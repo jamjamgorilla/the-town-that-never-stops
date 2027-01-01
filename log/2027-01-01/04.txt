@@ -6,3 +6,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:01 | Harold is having a dream where their own elbow runs The Fire Station. | {"t":29979601.0,"who":["harold"],"k":"night","w":"rain"}
 23:01 | Marge and Priya are both awake and don't know it. | {"t":29979601.25,"who":["marge"],"k":"night","w":"rain"}
 23:01 | Stan keeps hearing a very small bell. It's the pipes. It's probably the pipes. | {"t":29979601.5,"who":["stan"],"k":"night","w":"rain"}
+23:01 | The awning at The Courthouse let go of all its water at once. | {"t":29979601.75,"at":"the-courthouse","k":"night","w":"rain"}
