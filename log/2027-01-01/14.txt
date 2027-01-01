@@ -25,3 +25,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:05 | Lou set a record at The Observatory. Nobody was keeping records. | {"t":29980205.75,"at":"the-observatory","who":["lou"],"k":"small","mv":{"nurse-kim":"the-diner","penny":"steve-s-bakery","lou":"the-observatory"},"w":"clouds"}
 09:06 | Coach Reggie is telling people that there are only 11 real trees. | {"t":29980206.0,"at":"the-hospital","who":["coach-reggie"],"k":"small","mv":{"mrs-crumb":"the-diner","coach-reggie":"the-hospital"},"w":"clouds"}
 09:06 | Oscar is whispering to a parking meter. | {"t":29980206.25,"at":"the-library","who":["oscar"],"k":"small","mv":{"theo":"the-fire-station","lou":"suds-laundromat"},"w":"clouds"}
+09:06 | Mo is allergic to Steve's Bakery now, apparently. | {"t":29980206.5,"at":"steve-s-bakery","who":["mo"],"k":"small","mv":{"ferris":"town-hall","theo":"the-bank","mo":"steve-s-bakery"},"w":"clouds"}
