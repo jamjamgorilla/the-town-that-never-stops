@@ -42,3 +42,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:10 | A leaf blew all the way from The Arcade to somewhere better. | {"t":29979970.0,"at":"the-arcade","k":"night","w":"clear"}
 05:10 | Gary woke up at the best part: a horse in a suit finally taught them to fly, badly. | {"t":29979970.25,"who":["gary"],"k":"night","w":"clear"}
 05:10 | Juniper started one chapter four chapters ago. | {"t":29979970.5,"who":["juniper"],"k":"night","w":"clear"}
+05:10 | Dizzy dreamed they were damp. Woke up hopeful. | {"t":29979970.75,"who":["dizzy"],"k":"night","w":"clear"}
