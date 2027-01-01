@@ -37,3 +37,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:08 | Agnes tried to impress Oscar with karate. Oscar left halfway through. | {"t":29979548.75,"at":"mo-s-garage","who":["agnes","oscar"],"k":"small","mv":{"coach-reggie":"birch-house","agnes":"mo-s-garage","oscar":"mo-s-garage"},"w":"clear"}
 22:09 | Walt ordered cold pizza at Gary's Hot Dogs and sent it back for being "too loud." | {"t":29979549.0,"at":"gary-s-hot-dogs","who":["walt"],"k":"small","mv":{"delphine":"hazel-house","walt":"gary-s-hot-dogs"},"w":"clear"}
 22:09 | Gary waved at a mannequin at The Diner and waited for an answer. | {"t":29979549.25,"at":"the-diner","who":["gary"],"k":"small","mv":{"gary":"the-diner"},"w":"clear"}
+22:09 | Marge is still talking about the time Stan sued a fire and won. | {"t":29979549.5,"at":"the-courthouse","who":["marge"],"k":"small","mv":{"marge":"the-courthouse"},"w":"clear"}
