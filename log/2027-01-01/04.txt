@@ -5,3 +5,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:00 | A balloon came down behind The Library. It's from a party nobody remembers. | {"t":29979600.75,"at":"the-library","k":"night","mv":{"small-steve":"maple-house"},"w":"rain"}
 23:01 | Harold is having a dream where their own elbow runs The Fire Station. | {"t":29979601.0,"who":["harold"],"k":"night","w":"rain"}
 23:01 | Marge and Priya are both awake and don't know it. | {"t":29979601.25,"who":["marge"],"k":"night","w":"rain"}
+23:01 | Stan keeps hearing a very small bell. It's the pipes. It's probably the pipes. | {"t":29979601.5,"who":["stan"],"k":"night","w":"rain"}
