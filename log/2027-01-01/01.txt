@@ -58,3 +58,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:14 | Ferris is walking backwards so the day lasts longer. | {"t":29979434.0,"at":"gary-s-hot-dogs","who":["ferris"],"k":"small","mv":{"doris":"pine-house","harold":"maple-house","ferris":"gary-s-hot-dogs"},"w":"clear"}
 20:14 | Agnes caught a boot at Duck Pond. It fits. | {"t":29979434.25,"at":"duck-pond","who":["agnes"],"k":"small","mv":{"claude":"the-arcade","brenda":"elm-house","agnes":"duck-pond"},"w":"clear"}
 20:14 | Beatrix gave Theo a compliment by accident. | {"t":29979434.5,"at":"the-courthouse","who":["beatrix","theo"],"k":"small","mv":{"harold":"hank-s-farm","beatrix":"the-courthouse","theo":"the-courthouse"},"w":"clear"}
+20:14 | Oscar opened an umbrella indoors at Duck Pond. Everybody left. | {"t":29979434.75,"at":"duck-pond","who":["oscar"],"k":"small","mv":{"mrs-crumb":"lorraine-s-ice-cream","wendell":"elm-house"},"w":"clear"}
