@@ -151,3 +151,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:37 | A seagull looked at the moon for a long time. | {"t":29979877.25,"at":"spruce-house","k":"night","w":"clear"}
 03:37 | Small Steve started a slow clap at The Fire Station. It never got faster. | {"t":29979877.5,"at":"the-fire-station","who":["small-steve"],"k":"small","mv":{"small-steve":"the-fire-station"},"w":"clear"}
 03:37 | Nurse Kim rolled over and is now fully off the bed. | {"t":29979877.75,"who":["nurse-kim"],"k":"night","w":"clear"}
+03:38 | Chuck checked if the door was locked. It was. It still is. Checking again. | {"t":29979878.0,"who":["chuck"],"k":"night","w":"clear"}
