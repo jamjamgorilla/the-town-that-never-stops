@@ -131,3 +131,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:32 | The vending machine near The Diner hummed a song. | {"t":29979812.25,"at":"the-diner","k":"night","w":"clear"}
 02:32 | Marbles came from under The Diner. | {"t":29979812.5,"at":"the-diner","k":"night","w":"clear"}
 02:32 | Officer Dan has been "about to go to bed" since nine. | {"t":29979812.75,"who":["officer-dan"],"k":"night","w":"clear"}
+02:33 | Lou dreamed about a corn dog. It dreamed back. | {"t":29979813.0,"who":["lou"],"k":"night","w":"clear"}
