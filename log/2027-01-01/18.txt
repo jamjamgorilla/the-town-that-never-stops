@@ -56,3 +56,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:13 | Bucky brought a rubber chicken to Steve's Bakery and won't explain. | {"t":29980453.5,"at":"steve-s-bakery","who":["bucky"],"k":"small","mv":{"pickles":"lorraine-s-ice-cream","bucky":"steve-s-bakery"},"w":"clear"}
 13:13 | Dizzy started a slow clap at Gary's Hot Dogs. It never got faster. | {"t":29980453.75,"at":"gary-s-hot-dogs","who":["dizzy"],"k":"small","mv":{"penny":"steve-s-bakery"},"w":"clear"}
 13:14 | Officer Dan tripped over nothing and blamed Rocco. | {"t":29980454.0,"at":"gary-s-hot-dogs","who":["officer-dan","rocco"],"k":"small","mv":{"lorraine":"gary-s-hot-dogs","walt":"gary-s-hot-dogs","rocco":"gary-s-hot-dogs"},"w":"clear"}
+13:14 | Earl asked The Diner for a menu and read it like a novel. | {"t":29980454.25,"at":"the-diner","who":["earl"],"k":"small","mv":{"small-steve":"the-diner","lorraine":"lorraine-s-ice-cream","earl":"the-diner"},"w":"clear"}
