@@ -34,3 +34,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:08 | Officer Dan opened the curtains, saw a goose, and closed the curtains. | {"t":29979788.0,"who":["officer-dan"],"k":"night","w":"clear"}
 02:08 | Two frogs had a meeting outside The Diner. | {"t":29979788.25,"at":"the-diner","k":"night","w":"clear"}
 02:08 | Otis laughed out loud in their sleep. Theo would like to know why. | {"t":29979788.5,"who":["otis"],"k":"night","w":"clear"}
+02:08 | Officer Dan dreamed that Earl is actually three people. | {"t":29979788.75,"who":["officer-dan"],"k":"night","w":"clear"}
