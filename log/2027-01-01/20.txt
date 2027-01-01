@@ -46,3 +46,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 15:11 | Fern and Stan argued about whether a cheese wheel counts as a meal. | {"t":29980571.0,"at":"the-arcade","who":["fern","stan"],"k":"small","mv":{"walt":"town-hall","nurse-kim":"hank-s-farm","stan":"the-arcade"},"w":"clouds"}
 15:11 | Walt came to The Fire Station dressed for a different event. | {"t":29980571.25,"at":"the-fire-station","who":["walt"],"k":"small","mv":{"walt":"the-fire-station","roxy":"hank-s-farm"},"w":"clouds"}
 15:11 | Priya sold Stan a map of The Arcade. It's a drawing of a door. | {"t":29980571.5,"at":"the-arcade","who":["priya","stan"],"k":"small","mv":{"roxy":"suds-laundromat","pickles":"duck-pond","priya":"the-arcade"},"w":"clouds"}
+15:11 | Bucky applauded a frog for crossing the road. | {"t":29980571.75,"at":"gary-s-hot-dogs","who":["bucky"],"k":"small","mv":{"mrs-crumb":"the-park","pickles":"town-hall","bucky":"gary-s-hot-dogs"},"w":"clouds"}
