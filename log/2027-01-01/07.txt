@@ -58,3 +58,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:14 | Otis bought something online called "bagpipes for beginners." It's arriving in six weeks. | {"t":29979794.0,"who":["otis"],"k":"night","w":"clear"}
 02:14 | The light at The Courthouse flickered twice. Nobody was there to see it. | {"t":29979794.25,"at":"the-courthouse","k":"night","w":"clear"}
 02:14 | Earl paid a goat in cash. | {"t":29979794.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
+02:14 | Earl tapped twice on the wall of The Bank. The wall tapped back once. | {"t":29979794.75,"at":"the-bank","who":["earl"],"k":"night","mv":{"earl":"the-bank"},"w":"clear"}
