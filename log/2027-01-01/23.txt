@@ -189,3 +189,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:46 | Theo found a jet ski in a bush near The Bank and kept it. | {"t":29980786.75,"at":"the-bank","who":["theo"],"k":"small","mv":{"delphine":"gary-s-hot-dogs","stan":"lorraine-s-ice-cream"},"w":"clear"}
 18:47 | Bucky asked The Courthouse for the wifi password and got a life story. | {"t":29980787.0,"at":"the-courthouse","who":["bucky"],"k":"small","mv":{"ferris":"the-diner","wendell":"the-diner"},"w":"clear"}
 18:47 | Bucky tripped over nothing and blamed Linda. | {"t":29980787.25,"at":"the-courthouse","who":["bucky","linda"],"k":"small","mv":{"small-steve":"lorraine-s-ice-cream","linda":"the-courthouse"},"w":"clear"}
+18:47 | Wendell asked The Diner if it does birthdays. It does not matter what The Diner is. | {"t":29980787.5,"at":"the-diner","who":["wendell"],"k":"small","mv":{"penny":"the-diner","mrs-crumb":"steve-s-bakery"},"w":"clear"}
