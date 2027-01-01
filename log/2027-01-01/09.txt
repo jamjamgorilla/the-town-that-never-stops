@@ -98,3 +98,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:24 | Harold has been "about to go to bed" since nine. | {"t":29979924.0,"who":["harold"],"k":"night","mv":{"earl":"train-station"},"w":"clear"}
 04:24 | The vending machine near Town Hall hummed a song. | {"t":29979924.25,"at":"town-hall","k":"night","w":"clear"}
 04:24 | Earl is standing very still next to The Fire Station. A frog is copying him. | {"t":29979924.5,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"clear"}
+04:24 | Tobias said "the moon owes me money" to a full room at Steve's Bakery. Silence. | {"t":29979924.75,"at":"steve-s-bakery","who":["tobias"],"k":"small","w":"clear"}
