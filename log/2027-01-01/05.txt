@@ -91,3 +91,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:22 | Coach Reggie heard a door that isn't there closing outside and decided it was none of their business. | {"t":29979682.25,"who":["coach-reggie"],"k":"night","w":"rain"}
 00:22 | Penny is asleep with one eye open. The other one is the problem. | {"t":29979682.5,"who":["penny"],"k":"night","w":"rain"}
 00:22 | Mrs. Crumb laughed out loud in their sleep. Harold would like to know why. | {"t":29979682.75,"who":["mrs-crumb"],"k":"night","w":"rain"}
+00:23 | Rocco had the same dream again: their own elbow taught them to fly, badly. | {"t":29979683.0,"who":["rocco"],"k":"night","mv":{"earl":"mo-s-garage","ferris":"walnut-house"},"w":"rain"}
