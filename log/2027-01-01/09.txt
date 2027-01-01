@@ -79,3 +79,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:19 | Small Steve checked if the door was locked. It was. It still is. Checking again. | {"t":29979919.25,"who":["small-steve"],"k":"night","w":"clear"}
 04:19 | Mrs. Crumb dreamed that Beatrix was a seagull. Nothing else was different. | {"t":29979919.5,"who":["mrs-crumb"],"k":"night","w":"clear"}
 04:19 | The light at Suds Laundromat flickered twice. Nobody was there to see it. | {"t":29979919.75,"at":"suds-laundromat","k":"night","w":"clear"}
+04:20 | Earl had a nightmare about chess. There was a judge. | {"t":29979920.0,"who":["earl"],"k":"night","w":"clear"}
