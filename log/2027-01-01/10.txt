@@ -127,3 +127,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:31 | Earl left leftover cake on the steps of The Arcade with a note that says "for later." | {"t":29979991.25,"at":"the-arcade","who":["earl"],"k":"night","mv":{"earl":"the-arcade"},"w":"clear"}
 05:31 | Bucky got up for water and stepped on something. The town heard about it. | {"t":29979991.5,"who":["bucky"],"k":"night","w":"clear"}
 05:31 | Gary talked in their sleep. It was mostly the word "soup." | {"t":29979991.75,"who":["gary"],"k":"night","w":"clear"}
+05:32 | The stars came out over Duck Pond. One of them left early. | {"t":29979992.0,"at":"duck-pond","k":"night","mv":{"earl":"birch-house"},"w":"clear"}
