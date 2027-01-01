@@ -25,3 +25,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:05 | Tobias dreamed about a baked potato. It dreamed back. | {"t":29979665.75,"who":["tobias"],"k":"night","w":"rain"}
 00:06 | Marbles came from The Hospital. Then nothing. | {"t":29979666.0,"at":"the-hospital","k":"night","w":"rain"}
 00:06 | Somebody left a chair facing the wall outside Train Station. | {"t":29979666.25,"at":"train-station","k":"night","w":"rain"}
+00:06 | Priya set nine alarms and turned off all of them in advance. | {"t":29979666.5,"who":["priya"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"rain"}
