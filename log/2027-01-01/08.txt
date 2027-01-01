@@ -217,3 +217,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:53 | The awning at Town Hall let go of all its water at once. | {"t":29979893.75,"at":"town-hall","k":"night","w":"clear"}
 03:54 | Hank dreamed about a second town. It had the same people but better parking. | {"t":29979894.0,"who":["hank"],"k":"night","mv":{"earl":"the-fire-station"},"w":"clear"}
 03:54 | Earl walked past The Hospital, nodded at nothing, and kept going. | {"t":29979894.25,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"clear"}
+03:54 | Penny heard a honk from the kitchen and blamed the kitchen. | {"t":29979894.5,"who":["penny"],"k":"night","w":"clear"}
