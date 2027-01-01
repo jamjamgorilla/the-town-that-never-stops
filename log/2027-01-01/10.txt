@@ -212,3 +212,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:52 | Fern tried sleeping on the other side of the bed. It's a different country over there. | {"t":29980012.5,"who":["fern"],"k":"night","mv":{"brenda":"hazel-house"},"w":"clear"}
 05:52 | Ferris put on one sock, thought about it, and went back to bed like that. | {"t":29980012.75,"who":["ferris"],"k":"night","w":"clear"}
 05:53 | Earl is standing very still next to The Observatory. A squirrel is copying him. | {"t":29980013.0,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"clear"}
+05:53 | Gladys is having a dream where their own elbow runs The School. | {"t":29980013.25,"who":["gladys"],"k":"night","w":"clear"}
