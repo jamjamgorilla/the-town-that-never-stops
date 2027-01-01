@@ -36,3 +36,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:08 | Earl returned a library book through the mail slot at Hank's Farm. It isn't the library. | {"t":29979848.5,"at":"hank-s-farm","who":["earl"],"k":"night","mv":{"earl":"hank-s-farm"},"w":"clear"}
 03:08 | Marge got a splinter from a handshake. | {"t":29979848.75,"at":"the-park","who":["marge"],"k":"small","mv":{"earl":"pine-house","marge":"the-park"},"w":"clear"}
 03:09 | A balloon came down behind Train Station. It's from a party nobody remembers. | {"t":29979849.0,"at":"train-station","k":"night","w":"clear"}
+03:09 | A turtle walked down the middle of the road like it owns Steve's Bakery. | {"t":29979849.25,"at":"steve-s-bakery","k":"night","w":"clear"}
