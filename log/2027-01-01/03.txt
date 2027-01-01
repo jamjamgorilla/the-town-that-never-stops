@@ -61,3 +61,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:14 | Officer Dan and Linda agreed to meet at The Library and waited on opposite sides of it. | {"t":29979554.75,"at":"the-library","who":["officer-dan","linda"],"k":"small","mv":{"officer-dan":"the-library"},"w":"clear"}
 22:15 | Big Steve skipped a rock at Duck Pond. It skipped back. | {"t":29979555.0,"at":"duck-pond","who":["big-steve"],"k":"small","mv":{"officer-dan":"birch-house","wendell":"maple-house","big-steve":"duck-pond"},"w":"clear"}
 22:15 | Pickles set a record at The Arcade. Nobody was keeping records. | {"t":29979555.25,"at":"the-arcade","who":["pickles"],"k":"small","mv":{"earl":"birch-house"},"w":"clear"}
+22:15 | Brenda said "watch this" at Gary's Hot Dogs. Nobody was watching. | {"t":29979555.5,"at":"gary-s-hot-dogs","who":["brenda"],"k":"small","mv":{"brenda":"gary-s-hot-dogs"},"w":"clear"}
