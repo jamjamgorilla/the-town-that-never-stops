@@ -224,3 +224,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:55 | Wendell rang the little bell at The School and ran. | {"t":29980495.5,"at":"the-school","who":["wendell"],"k":"small","mv":{"lou":"lorraine-s-ice-cream","lorraine":"steve-s-bakery","wendell":"the-school"},"w":"clouds"}
 13:55 | Chuck read a whole sign at The Library out loud, slowly. | {"t":29980495.75,"at":"the-library","who":["chuck"],"k":"small","mv":{"officer-dan":"gary-s-hot-dogs","chuck":"the-library"},"w":"clouds"}
 13:56 | Linda is trying to return a baked potato without a receipt. | {"t":29980496.0,"at":"the-bank","who":["linda"],"k":"small","mv":{"mrs-crumb":"the-diner","lou":"gary-s-hot-dogs","linda":"the-bank"},"w":"clouds"}
+13:56 | Delphine got a splinter from a handshake. | {"t":29980496.25,"at":"suds-laundromat","who":["delphine"],"k":"small","mv":{"roxy":"lorraine-s-ice-cream","delphine":"suds-laundromat"},"w":"clouds"}
