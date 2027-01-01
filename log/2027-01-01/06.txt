@@ -102,3 +102,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:25 | Oscar keeps hearing laughing, then coughing. It's the pipes. It's probably the pipes. | {"t":29979745.0,"who":["oscar"],"k":"night","w":"rain"}
 01:25 | The stars came out over The Hospital. One of them left early. | {"t":29979745.25,"at":"the-hospital","k":"night","w":"rain"}
 01:25 | A balloon came down behind The Library. It's from a party nobody remembers. | {"t":29979745.5,"at":"the-library","k":"night","w":"rain"}
+01:25 | Earl rehearsed a phone call to Gary's Hot Dogs. It went badly even in rehearsal. | {"t":29979745.75,"who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
