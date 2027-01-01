@@ -157,3 +157,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","hazel-
 21:38 | Mo told a stranger "a wet sock teaches twice" and walked off. | {"t":29979518.75,"at":"the-diner","who":["mo"],"k":"small","mv":{"brenda":"lorraine-s-ice-cream","claude":"hazel-house"},"w":"clear"}
 21:39 | Bucky counted the windows at The Arcade twice and got two answers. | {"t":29979519.0,"at":"the-arcade","who":["bucky"],"k":"small","mv":{"penny":"the-park","gary":"the-park"},"w":"clear"}
 21:39 | Marge gave a long speech about being somebody who runs the diner. | {"t":29979519.25,"at":"steve-s-bakery","who":["marge"],"k":"small","mv":{"earl":"spruce-house","officer-dan":"the-observatory"},"w":"clear"}
+21:39 | Nurse Kim is telling people that there are only 11 real trees. | {"t":29979519.5,"at":"hank-s-farm","who":["nurse-kim"],"k":"small","mv":{"roxy":"birch-house","officer-dan":"maple-house"},"w":"clear"}
