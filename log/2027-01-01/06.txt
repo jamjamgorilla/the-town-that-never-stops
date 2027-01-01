@@ -132,3 +132,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:32 | Somebody left a chair facing the wall outside Gary's Hot Dogs. | {"t":29979752.5,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
 01:32 | Lorraine texted Oscar "you up?" by mistake. Oscar was up. | {"t":29979752.75,"who":["lorraine"],"k":"night","w":"rain"}
 01:33 | Stan is awake thinking about something they said in 2009. | {"t":29979753.0,"who":["stan"],"k":"night","w":"rain"}
+01:33 | The awning at The Observatory let go of all its water at once. | {"t":29979753.25,"at":"the-observatory","k":"night","w":"rain"}
