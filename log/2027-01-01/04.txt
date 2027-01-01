@@ -66,3 +66,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:16 | The wind moved a chair outside Lorraine's Ice Cream. It looks better there. | {"t":29979616.0,"at":"lorraine-s-ice-cream","k":"night","mv":{"earl":"willow-house"},"w":"rain"}
 23:16 | Earl shook hands with a possum. It looked official. | {"t":29979616.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 23:16 | Officer Dan got up for water and stepped on something. The town heard about it. | {"t":29979616.5,"who":["officer-dan"],"k":"night","w":"rain"}
+23:16 | Big Steve woke up, said "The Park" very clearly, and has no memory of it. | {"t":29979616.75,"who":["big-steve"],"k":"night","w":"rain"}
