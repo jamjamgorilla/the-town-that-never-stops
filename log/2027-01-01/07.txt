@@ -77,3 +77,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:18 | Stan lost the blanket at some point tonight. The investigation is open. | {"t":29979798.75,"who":["stan"],"k":"night","w":"clear"}
 02:19 | Earl shook hands with a turtle. It looked official. | {"t":29979799.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 02:19 | A raccoon got into the trash behind The Hospital. It has a system. | {"t":29979799.25,"at":"the-hospital","k":"night","w":"clear"}
+02:19 | A goose walked down the middle of the road like it owns The Observatory. | {"t":29979799.5,"at":"the-observatory","k":"night","w":"clear"}
