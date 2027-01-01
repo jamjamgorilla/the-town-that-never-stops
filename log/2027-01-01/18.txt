@@ -103,3 +103,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:25 | Fern named a crow Gravy. The crow did not agree to this. | {"t":29980465.25,"at":"duck-pond","who":["fern"],"k":"small","mv":{"james":"the-diner","stan":"the-diner"},"w":"clouds"}
 13:25 | Marge described Linda as "keeps a list of everyone's mistakes." Linda is thinking about it. | {"t":29980465.5,"at":"duck-pond","who":["linda","marge"],"k":"small","mv":{"stan":"gary-s-hot-dogs","penny":"the-diner","marge":"duck-pond"},"w":"clouds"}
 13:25 | Claude walked into Gary's Hot Dogs, forgot why, and left. | {"t":29980465.75,"at":"gary-s-hot-dogs","who":["claude"],"k":"small","mv":{"ferris":"lorraine-s-ice-cream","beatrix":"the-diner"},"w":"clouds"}
+13:26 | Otis bet Oscar five bucks that a chicken could read. Oscar is five bucks richer. | {"t":29980466.0,"at":"the-park","who":["otis","oscar"],"k":"small","mv":{"gladys":"gary-s-hot-dogs","oscar":"the-park"},"w":"clouds"}
