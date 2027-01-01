@@ -47,3 +47,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 19:11 | Gary asked Hank's Farm for the wifi password and got a life story. | {"t":29979371.25,"at":"hank-s-farm","who":["gary"],"k":"small","mv":{"mrs-crumb":"walnut-house","hank":"cedar-house"},"w":"clear"}
 19:11 | Penny is on a third plate of something at The Diner. Nobody knows what it is. | {"t":29979371.5,"at":"the-diner","who":["penny"],"k":"small","mv":{"ferris":"hank-s-farm","brenda":"birch-house","penny":"the-diner"},"w":"clear"}
 19:11 | Beatrix found a dollar outside The Bank and bragged about it. | {"t":29979371.75,"at":"the-bank","who":["beatrix"],"k":"small","mv":{"delphine":"gary-s-hot-dogs","beatrix":"the-bank"},"w":"clear"}
+19:12 | Wendell got into a staring contest with a raccoon. The raccoon won. | {"t":29979372.0,"at":"the-library","who":["wendell"],"k":"small","mv":{"juniper":"maple-house","theo":"birch-house","wendell":"the-library"},"w":"clear"}
