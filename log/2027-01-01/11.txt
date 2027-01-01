@@ -11,3 +11,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:02 | Gladys opened an umbrella indoors at The Bank. Everybody left. | {"t":29980022.25,"at":"the-bank","who":["gladys"],"k":"small","mv":{"theo":"elm-house"},"w":"clear"}
 06:02 | Theo bet Earl five bucks that a seagull could read. Earl is five bucks richer. | {"t":29980022.5,"at":"gary-s-hot-dogs","who":["theo","earl"],"k":"small","mv":{"theo":"gary-s-hot-dogs","earl":"gary-s-hot-dogs"},"w":"clear"}
 06:02 | Otis came to Mo's Garage dressed for a different event. | {"t":29980022.75,"at":"mo-s-garage","who":["otis"],"k":"small","mv":{"otis":"mo-s-garage"},"w":"clear"}
+06:03 | Mo moved a chair at Steve's Bakery one inch. Much better. | {"t":29980023.0,"at":"steve-s-bakery","who":["mo"],"k":"small","mv":{"theo":"elm-house"},"w":"clear"}
