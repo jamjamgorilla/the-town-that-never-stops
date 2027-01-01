@@ -50,3 +50,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:12 | Chuck lost the blanket at some point tonight. The investigation is open. | {"t":29979852.0,"who":["chuck"],"k":"night","mv":{"marge":"cedar-house"},"w":"clear"}
 03:12 | Marge is lying completely still and being important about it. | {"t":29979852.25,"who":["marge"],"k":"night","w":"clear"}
 03:12 | Roxy woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29979852.5,"who":["roxy"],"k":"night","w":"clear"}
+03:12 | Chuck started one chapter four chapters ago. | {"t":29979852.75,"who":["chuck"],"k":"night","w":"clear"}
