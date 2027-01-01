@@ -101,3 +101,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:24 | Earl sold Otis a map of Train Station. It's a drawing of a door. | {"t":29980644.75,"at":"train-station","who":["earl","otis"],"k":"small","mv":{"roxy":"the-school","small-steve":"suds-laundromat","earl":"train-station","otis":"train-station"},"w":"clear"}
 16:25 | Dizzy waved at James. James was waving at somebody else. | {"t":29980645.0,"at":"duck-pond","who":["dizzy","james"],"k":"small","mv":{"delphine":"the-courthouse","james":"duck-pond","dizzy":"duck-pond"},"w":"clear"}
 16:25 | Nurse Kim returned something to Mo's Garage that was never from Mo's Garage. | {"t":29980645.25,"at":"mo-s-garage","who":["nurse-kim"],"k":"small","mv":{"nurse-kim":"mo-s-garage","walt":"the-bank"},"w":"clear"}
+16:25 | Bucky is trying to return chili without a receipt. | {"t":29980645.5,"at":"gary-s-hot-dogs","who":["bucky"],"k":"small","mv":{"james":"the-bank"},"w":"clear"}
