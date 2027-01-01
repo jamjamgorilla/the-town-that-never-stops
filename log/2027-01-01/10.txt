@@ -145,3 +145,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:35 | Beatrix took a picture of Duck Pond. It's mostly thumb. | {"t":29979995.75,"at":"duck-pond","who":["beatrix"],"k":"small","mv":{"beatrix":"duck-pond"},"w":"clear"}
 05:36 | The mannequin in the window of Hank's Farm is facing the other way now. | {"t":29979996.0,"at":"hank-s-farm","k":"night","mv":{"earl":"the-school"},"w":"clear"}
 05:36 | Earl is awake thinking about something they said in 2009. | {"t":29979996.25,"who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
+05:36 | Earl ate toast on a bench and checked the time every ten seconds. | {"t":29979996.5,"at":"pine-house","who":["earl"],"k":"night","w":"clear"}
