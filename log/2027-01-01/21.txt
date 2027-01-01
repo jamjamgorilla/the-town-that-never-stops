@@ -38,3 +38,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:09 | Theo asked Mo's Garage if they had this in blue. It was a wall. | {"t":29980629.0,"at":"mo-s-garage","who":["theo"],"k":"small","mv":{"mrs-crumb":"the-school","penny":"the-park","theo":"mo-s-garage"},"w":"clear"}
 16:09 | Walt brought a typewriter to The Park and won't explain. | {"t":29980629.25,"at":"the-park","who":["walt"],"k":"small","mv":{"james":"town-hall","mrs-crumb":"the-courthouse"},"w":"clear"}
 16:09 | Stan fixed a wobbly table at The School with toast. | {"t":29980629.5,"at":"the-school","who":["stan"],"k":"small","mv":{"lorraine":"the-park","nurse-kim":"the-hospital","stan":"the-school"},"w":"clear"}
+16:09 | Ferris described Lou as "undefeated at one game." Lou is thinking about it. | {"t":29980629.75,"at":"the-bank","who":["lou","ferris"],"k":"small","mv":{"pickles":"hank-s-farm","nurse-kim":"gary-s-hot-dogs","ferris":"the-bank"},"w":"clear"}
