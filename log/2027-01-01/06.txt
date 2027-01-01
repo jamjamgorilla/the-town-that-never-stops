@@ -107,3 +107,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:26 | The light at The Fire Station flickered twice. Nobody was there to see it. | {"t":29979746.25,"at":"the-fire-station","k":"night","w":"rain"}
 01:26 | Lorraine is looking out the window at a chicken. The chicken is looking in. | {"t":29979746.5,"who":["lorraine"],"k":"night","mv":{"earl":"the-school"},"w":"rain"}
 01:26 | Small Steve dreamed about cold pizza. It dreamed back. | {"t":29979746.75,"who":["small-steve"],"k":"night","w":"rain"}
+01:27 | Fern held the door at Train Station for eleven people and is now stuck there. | {"t":29979747.0,"at":"train-station","who":["fern"],"k":"small","w":"rain"}
