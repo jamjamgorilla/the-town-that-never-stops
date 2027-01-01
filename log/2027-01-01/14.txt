@@ -55,3 +55,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:13 | Walt fishes, but not today, apparently. | {"t":29980213.25,"at":"the-hospital","who":["walt"],"k":"small","mv":{"pickles":"the-school","otis":"the-diner"},"w":"clouds"}
 09:13 | Linda lost a race against a paper bag. | {"t":29980213.5,"at":"the-fire-station","who":["linda"],"k":"small","mv":{"roxy":"the-courthouse","mo":"the-courthouse"},"w":"clouds"}
 09:13 | Brenda got a splinter from a handshake. | {"t":29980213.75,"at":"the-observatory","who":["brenda"],"k":"small","mv":{"wendell":"the-fire-station","small-steve":"the-park","brenda":"the-observatory"},"w":"clouds"}
+09:14 | Fern finished Mo's sentence. It was the wrong sentence. | {"t":29980214.0,"at":"the-fire-station","who":["fern","mo"],"k":"small","mv":{"stan":"mo-s-garage","lorraine":"town-hall","mo":"the-fire-station"},"w":"clouds"}
