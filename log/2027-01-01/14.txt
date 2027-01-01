@@ -236,3 +236,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:58 | Mrs. Crumb thanked Lorraine for something somebody else did. Lorraine took it. | {"t":29980258.5,"at":"the-bank","who":["mrs-crumb","lorraine"],"k":"small","mv":{"wendell":"the-bank","walt":"the-hospital","lorraine":"the-bank"},"w":"clear"}
 09:58 | James came to Steve's Bakery dressed for a different event. | {"t":29980258.75,"at":"steve-s-bakery","who":["james"],"k":"small","mv":{"lou":"gary-s-hot-dogs","pickles":"the-hospital"},"w":"clear"}
 09:59 | Chuck set a record at The Arcade. Nobody was keeping records. | {"t":29980259.0,"at":"the-arcade","who":["chuck"],"k":"small","mv":{"small-steve":"the-park","theo":"the-diner","chuck":"the-arcade"},"w":"clear"}
+09:59 | Juniper ate ice cream in the rain standing up. | {"t":29980259.25,"at":"the-school","who":["juniper"],"k":"small","mv":{"mo":"train-station","ferris":"the-bank","juniper":"the-school"},"w":"clear"}
