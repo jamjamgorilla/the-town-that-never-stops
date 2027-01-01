@@ -78,3 +78,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-di
 14:19 | Small Steve fell in at Duck Pond and said it was on purpose. | {"t":29980519.0,"at":"duck-pond","who":["small-steve"],"k":"small","mv":{"mo":"steve-s-bakery","roxy":"the-diner","small-steve":"duck-pond"},"w":"clouds"}
 14:19 | Otis held a tiny funeral for toast. | {"t":29980519.25,"at":"duck-pond","who":["otis"],"k":"small","mv":{"roxy":"train-station","delphine":"the-diner"},"w":"clouds"}
 14:19 | Beatrix asked Duck Pond how it was doing. It rippled. | {"t":29980519.5,"at":"duck-pond","who":["beatrix"],"k":"small","mv":{"small-steve":"train-station","pickles":"the-hospital","beatrix":"duck-pond"},"w":"clouds"}
+14:19 | Fern practiced competitive napping at Lorraine's Ice Cream until somebody asked them to stop. | {"t":29980519.75,"at":"lorraine-s-ice-cream","who":["fern"],"k":"small","mv":{"beatrix":"the-diner","mo":"the-school"},"w":"clouds"}
