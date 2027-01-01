@@ -228,3 +228,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:56 | Marge dreamed about Gladys. In the dream, Gladys owed them nine dollars. | {"t":29979956.5,"who":["marge"],"k":"night","mv":{"stan":"spruce-house","gary":"birch-house"},"w":"clear"}
 04:56 | Doris is lying completely still and being important about it. | {"t":29979956.75,"who":["doris"],"k":"night","w":"clear"}
 04:57 | Every light near Town Hall went off for one second. Then they came back. | {"t":29979957.0,"at":"town-hall","k":"night","mv":{"earl":"walnut-house"},"w":"clear"}
+04:57 | Coach Reggie woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29979957.25,"who":["coach-reggie"],"k":"night","w":"clear"}
