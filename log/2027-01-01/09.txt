@@ -47,3 +47,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:11 | Earl opened a door at The Hospital that nobody has seen before. Closed it. | {"t":29979911.25,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"clear"}
 04:11 | Somebody mopped the sidewalk in front of Train Station and didn't leave a name. | {"t":29979911.5,"at":"train-station","k":"night","w":"clear"}
 04:11 | Nurse Kim is awake thinking about something they said in 2009. | {"t":29979911.75,"who":["nurse-kim"],"k":"night","w":"clear"}
+04:12 | Somebody is playing tap dancing music far away. Nobody knows what that means. | {"t":29979912.0,"at":"cedar-house","k":"night","w":"clear"}
