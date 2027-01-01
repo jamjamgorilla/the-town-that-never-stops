@@ -173,3 +173,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:42 | Roxy turned the pillow over to the cold side. Best moment of the week. | {"t":29979642.75,"who":["roxy"],"k":"night","w":"rain"}
 23:43 | Beatrix texted Marge "you up?" by mistake. Marge was up. | {"t":29979643.0,"who":["beatrix"],"k":"night","mv":{"roxy":"hazel-house"},"w":"rain"}
 23:43 | Mo sat up, said "the moon owes me money", and went back to sleep. | {"t":29979643.25,"who":["mo"],"k":"night","w":"rain"}
+23:43 | A cat is on the roof of Gary's Hot Dogs. It got there somehow. | {"t":29979643.5,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
