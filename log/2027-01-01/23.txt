@@ -9,3 +9,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:01 | Officer Dan told a duck to act natural. | {"t":29980741.75,"at":"steve-s-bakery","who":["officer-dan"],"k":"small","mv":{"beatrix":"the-diner","penny":"gary-s-hot-dogs"},"w":"clear"}
 18:02 | Gary said "you too" when nobody had said anything. | {"t":29980742.0,"at":"the-observatory","who":["gary"],"k":"small","mv":{"mo":"gary-s-hot-dogs","gary":"the-observatory"},"w":"clear"}
 18:02 | Big Steve ate a bun with no hot dog and said it tasted like a Wednesday. | {"t":29980742.25,"at":"duck-pond","who":["big-steve"],"k":"small","mv":{"mo":"the-diner","walt":"steve-s-bakery"},"w":"clear"}
+18:02 | Doris set a record at The Arcade. Nobody was keeping records. | {"t":29980742.5,"at":"the-arcade","who":["doris"],"k":"small","mv":{"pickles":"gary-s-hot-dogs","doris":"the-arcade"},"w":"clear"}
