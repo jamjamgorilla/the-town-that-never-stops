@@ -134,3 +134,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","hazel-
 21:33 | Stan parked across three spaces. Stan does not have a car. | {"t":29979513.0,"at":"the-arcade","who":["stan"],"k":"small","mv":{"earl":"suds-laundromat","priya":"maple-house"},"w":"clear"}
 21:33 | Earl has a new theory: the library has a basement. | {"t":29979513.25,"at":"mo-s-garage","who":["earl"],"k":"small","mv":{"doris":"hank-s-farm","beatrix":"gary-s-hot-dogs","earl":"mo-s-garage"},"w":"clear"}
 21:33 | Mrs. Crumb traded the typewriter for a cheese wheel. Worth it. | {"t":29979513.5,"at":"the-park","who":["mrs-crumb"],"k":"small","mv":{"lou":"the-library","claude":"maple-house","mrs-crumb":"the-park"},"w":"clear"}
+21:33 | Gary asked The Park if it does birthdays. It does not matter what The Park is. | {"t":29979513.75,"at":"the-park","who":["gary"],"k":"small","mv":{"gary":"the-park","officer-dan":"maple-house"},"w":"clear"}
