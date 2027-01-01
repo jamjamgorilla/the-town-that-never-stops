@@ -4,3 +4,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:00 | Pickles dropped their keys, picked them up, and dropped them again. | {"t":29980260.5,"at":"the-hospital","who":["pickles"],"k":"small","mv":{"stan":"the-diner","roxy":"suds-laundromat"},"w":"clear"}
 10:00 | Theo paints things, but not today, apparently. | {"t":29980260.75,"at":"train-station","who":["theo"],"k":"small","mv":{"officer-dan":"duck-pond","small-steve":"the-school"},"w":"clear"}
 10:01 | Claude tipped Steve's Bakery in buttons. | {"t":29980261.0,"at":"steve-s-bakery","who":["claude"],"k":"small","mv":{"delphine":"the-school","lorraine":"hank-s-farm","claude":"steve-s-bakery"},"w":"clear"}
+10:01 | Dizzy is making a movie at Hank's Farm. The script is one page. The page says "explosion?" | {"t":29980261.25,"at":"hank-s-farm","who":["dizzy"],"k":"movie","mv":{"lou":"the-park","walt":"the-diner","dizzy":"hank-s-farm"},"w":"clear"}
