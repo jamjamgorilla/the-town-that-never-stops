@@ -75,3 +75,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:18 | Brenda found a map, followed it, and ended up at Gary's Hot Dogs again. | {"t":29979558.25,"at":"gary-s-hot-dogs","who":["brenda"],"k":"small","mv":{"brenda":"gary-s-hot-dogs","linda":"cedar-house","claude":"willow-house"},"w":"clear"}
 22:18 | A turtle followed Stan all the way to The Arcade. | {"t":29979558.5,"at":"the-arcade","who":["stan"],"k":"small","mv":{"officer-dan":"birch-house"},"w":"clear"}
 22:18 | Tobias and Wendell split leftover cake and it got awkward. | {"t":29979558.75,"at":"the-fire-station","who":["tobias","wendell"],"k":"small","mv":{"stan":"spruce-house","tobias":"the-fire-station","wendell":"the-fire-station"},"w":"clear"}
+22:19 | Hank fell in at Duck Pond and said it was on purpose. | {"t":29979559.0,"at":"duck-pond","who":["hank"],"k":"small","mv":{"hank":"duck-pond"},"w":"clear"}
