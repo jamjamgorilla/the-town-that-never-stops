@@ -56,3 +56,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:13 | Marge gave directions to The Arcade. They were for a different town. | {"t":29979553.5,"at":"the-arcade","who":["marge"],"k":"small","mv":{"earl":"suds-laundromat","marge":"the-arcade"},"w":"clear"}
 22:13 | Chuck put a sign outside The Observatory that just says "soon." | {"t":29979553.75,"at":"the-observatory","who":["chuck"],"k":"small","mv":{"james":"birch-house","beatrix":"pine-house"},"w":"clear"}
 22:14 | Chuck waved at Mo. Mo was waving at somebody else. | {"t":29979554.0,"at":"the-park","who":["chuck","mo"],"k":"small","mv":{"chuck":"the-park","mo":"the-park"},"w":"clear"}
+22:14 | Wendell told Stan a secret. Stan already told Wendell that one. | {"t":29979554.25,"at":"the-observatory","who":["wendell","stan"],"k":"small","mv":{"wendell":"the-observatory","stan":"the-observatory"},"w":"clear"}
