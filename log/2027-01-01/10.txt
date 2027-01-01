@@ -210,3 +210,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:52 | Somebody mopped the sidewalk in front of Steve's Bakery and didn't leave a name. | {"t":29980012.0,"at":"steve-s-bakery","k":"night","w":"clear"}
 05:52 | Fern has been walking behind Pickles for ten minutes and it's too late to say anything. | {"t":29980012.25,"at":"steve-s-bakery","who":["fern","pickles"],"k":"small","mv":{"fern":"steve-s-bakery","pickles":"steve-s-bakery"},"w":"clear"}
 05:52 | Fern tried sleeping on the other side of the bed. It's a different country over there. | {"t":29980012.5,"who":["fern"],"k":"night","mv":{"brenda":"hazel-house"},"w":"clear"}
+05:52 | Ferris put on one sock, thought about it, and went back to bed like that. | {"t":29980012.75,"who":["ferris"],"k":"night","w":"clear"}
