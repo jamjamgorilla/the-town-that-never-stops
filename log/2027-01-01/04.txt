@@ -57,3 +57,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:13 | A shopping cart rolled past The Fire Station on its own. | {"t":29979613.75,"at":"the-fire-station","k":"night","w":"rain"}
 23:14 | Quiet. Even the pigeons are asleep. | {"t":29979614.0,"at":"birch-house","k":"night","w":"rain"}
 23:14 | Linda is eating a corn dog over the sink so it doesn't count. | {"t":29979614.25,"who":["linda"],"k":"night","w":"rain"}
+23:14 | A paper bag did a full lap around Steve's Bakery. | {"t":29979614.5,"at":"steve-s-bakery","k":"night","w":"rain"}
