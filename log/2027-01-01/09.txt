@@ -89,3 +89,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:21 | Walt is snoring. Big Steve can hear it from across town. | {"t":29979921.75,"who":["walt"],"k":"night","w":"clear"}
 04:22 | A balloon came down behind Train Station. It's from a party nobody remembers. | {"t":29979922.0,"at":"train-station","k":"night","w":"clear"}
 04:22 | The clock at Hank's Farm struck thirteen. Everyone let it. | {"t":29979922.25,"at":"hank-s-farm","k":"night","w":"clear"}
+04:22 | Quiet. Even the possums are asleep. | {"t":29979922.5,"at":"pine-house","k":"night","w":"clear"}
