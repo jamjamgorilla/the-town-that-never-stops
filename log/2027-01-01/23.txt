@@ -205,3 +205,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:50 | Otis got banned from The Observatory, apologized, and got un-banned. | {"t":29980790.75,"at":"the-observatory","who":["otis"],"k":"small","mv":{"otis":"the-observatory"},"w":"clear"}
 18:51 | Ferris asked The Diner for a menu and read it like a novel. | {"t":29980791.0,"at":"the-diner","who":["ferris"],"k":"small","mv":{"roxy":"the-diner","lorraine":"lorraine-s-ice-cream","ferris":"the-diner"},"w":"clear"}
 18:51 | Brenda feels brave and won't say why. | {"t":29980791.25,"at":"the-hospital","who":["brenda"],"k":"small","w":"clear"}
+18:51 | Wendell tried to impress Hank with falconry without the falcon. Hank left halfway through. | {"t":29980791.5,"at":"the-diner","who":["wendell","hank"],"k":"small","mv":{"pickles":"gary-s-hot-dogs","hank":"the-diner"},"w":"clear"}
