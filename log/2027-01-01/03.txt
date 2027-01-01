@@ -195,3 +195,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:48 | Roxy told a stranger "bees have meetings" and walked off. | {"t":29979588.25,"at":"the-courthouse","who":["roxy"],"k":"small","mv":{"marge":"cedar-house","stan":"spruce-house","roxy":"the-courthouse"},"w":"rain"}
 22:48 | Marge and Hank high fived and missed. They are both pretending it was planned. | {"t":29979588.5,"at":"the-courthouse","who":["marge","hank"],"k":"small","mv":{"marge":"the-courthouse","hank":"the-courthouse"},"w":"rain"}
 22:48 | A goat followed Ferris all the way to The Bank. | {"t":29979588.75,"at":"the-bank","who":["ferris"],"k":"small","mv":{"beatrix":"pine-house","ferris":"the-bank"},"w":"rain"}
+22:49 | Coach Reggie found an anvil in a bush near The School and kept it. | {"t":29979589.0,"at":"the-school","who":["coach-reggie"],"k":"small","mv":{"coach-reggie":"the-school"},"w":"rain"}
