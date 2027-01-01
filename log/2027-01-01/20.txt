@@ -49,3 +49,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 15:11 | Bucky applauded a frog for crossing the road. | {"t":29980571.75,"at":"gary-s-hot-dogs","who":["bucky"],"k":"small","mv":{"mrs-crumb":"the-park","pickles":"town-hall","bucky":"gary-s-hot-dogs"},"w":"clouds"}
 15:12 | Coach Reggie got lost in Steve's Bakery, which has one room. | {"t":29980572.0,"at":"steve-s-bakery","who":["coach-reggie"],"k":"small","mv":{"delphine":"town-hall","penny":"suds-laundromat","coach-reggie":"steve-s-bakery"},"w":"clouds"}
 15:12 | Delphine flew a kite at The Park. The kite had other plans. | {"t":29980572.25,"at":"the-park","who":["delphine"],"k":"small","mv":{"roxy":"the-bank","delphine":"the-park"},"w":"clouds"}
+15:12 | Priya got a splinter from a handshake. | {"t":29980572.5,"at":"the-arcade","who":["priya"],"k":"small","mv":{"agnes":"the-school"},"w":"clouds"}
