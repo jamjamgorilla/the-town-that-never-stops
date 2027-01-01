@@ -154,3 +154,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:38 | A bus nobody has a schedule for stopped at The School. No one got off. | {"t":29979938.0,"at":"the-school","k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 04:38 | Somebody mopped the sidewalk in front of The Courthouse and didn't leave a name. | {"t":29979938.25,"at":"the-courthouse","k":"night","w":"clear"}
 04:38 | Penny is having a dream where the inventor of stairs runs Train Station. | {"t":29979938.5,"who":["penny"],"k":"night","w":"clear"}
+04:38 | Mrs. Crumb remembered Linda's birthday. It was in the spring. | {"t":29979938.75,"who":["mrs-crumb"],"k":"night","w":"clear"}
