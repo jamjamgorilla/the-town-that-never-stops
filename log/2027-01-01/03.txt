@@ -14,3 +14,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:03 | Fern got a splinter from a handshake. | {"t":29979543.0,"at":"train-station","who":["fern"],"k":"small","mv":{"fern":"train-station"},"w":"clear"}
 22:03 | Gary fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29979543.25,"at":"duck-pond","who":["gary"],"k":"small","mv":{"doris":"pine-house","gary":"duck-pond"},"w":"clear"}
 22:03 | Coach Reggie is wearing their shirt backwards. It's been hours. | {"t":29979543.5,"at":"the-fire-station","who":["coach-reggie"],"k":"small","mv":{"ferris":"walnut-house","fern":"elm-house","coach-reggie":"the-fire-station"},"w":"clear"}
+22:03 | Tobias took a picture of The Observatory. It's mostly thumb. | {"t":29979543.75,"at":"the-observatory","who":["tobias"],"k":"small","mv":{"penny":"spruce-house","tobias":"the-observatory"},"w":"clear"}
