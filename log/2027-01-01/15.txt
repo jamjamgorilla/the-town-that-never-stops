@@ -105,3 +105,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:25 | Gary is allergic to Suds Laundromat now, apparently. | {"t":29980285.75,"at":"suds-laundromat","who":["gary"],"k":"small","mv":{"nurse-kim":"gary-s-hot-dogs","gladys":"the-diner","gary":"suds-laundromat"},"w":"clear"}
 10:26 | Tobias gave Coach Reggie a nickname. Coach Reggie hates it. | {"t":29980286.0,"at":"the-library","who":["tobias","coach-reggie"],"k":"small","mv":{"small-steve":"the-diner","wendell":"hank-s-farm","coach-reggie":"the-library"},"w":"clear"}
 10:26 | Penny brought an inflatable dolphin to The Bank and won't explain. | {"t":29980286.25,"at":"the-bank","who":["penny"],"k":"small","mv":{"harold":"mo-s-garage","lou":"hank-s-farm"},"w":"clear"}
+10:26 | Mrs. Crumb came to Duck Pond dressed for a different event. | {"t":29980286.5,"at":"duck-pond","who":["mrs-crumb"],"k":"small","mv":{"roxy":"the-school","pickles":"duck-pond"},"w":"clear"}
