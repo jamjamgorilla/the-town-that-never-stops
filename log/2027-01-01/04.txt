@@ -117,3 +117,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:28 | Small Steve rehearsed a phone call to The Courthouse. It went badly even in rehearsal. | {"t":29979628.75,"who":["small-steve"],"k":"night","w":"rain"}
 23:29 | Every light near Gary's Hot Dogs went off for one second. Then they came back. | {"t":29979629.0,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
 23:29 | Earl counted the windows on The Bank and got a different number than last night. | {"t":29979629.25,"at":"the-bank","who":["earl"],"k":"night","mv":{"earl":"the-bank"},"w":"rain"}
+23:29 | The cooler at The Observatory turned itself on and is very proud of it. | {"t":29979629.5,"at":"the-observatory","k":"night","w":"rain"}
