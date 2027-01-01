@@ -171,3 +171,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:42 | Officer Dan can't sleep and has sorted every sock by how important it looks. | {"t":29979702.25,"who":["officer-dan"],"k":"night","w":"rain"}
 00:42 | A turtle and Earl looked at each other for a while. Earl went first. | {"t":29979702.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 00:42 | Brenda texted Delphine "you up?" by mistake. Delphine was up. | {"t":29979702.75,"who":["brenda"],"k":"night","w":"rain"}
+00:43 | Chuck is practicing whittling in the dark. The neighbors know. | {"t":29979703.0,"who":["chuck"],"k":"night","w":"rain"}
