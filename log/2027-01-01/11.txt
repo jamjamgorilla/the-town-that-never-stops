@@ -126,3 +126,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:31 | Priya tried to high five a street sign. | {"t":29980051.0,"at":"suds-laundromat","who":["priya"],"k":"small","mv":{"stan":"spruce-house"},"w":"clouds"}
 06:31 | Rocco asked Suds Laundromat if they had this in blue. It was a wall. | {"t":29980051.25,"at":"suds-laundromat","who":["rocco"],"k":"small","mv":{"rocco":"suds-laundromat"},"w":"clouds"}
 06:31 | Fern described Mo as "also fixes things that aren't broken." Mo is thinking about it. | {"t":29980051.5,"at":"the-arcade","who":["mo","fern"],"k":"small","mv":{"mo":"the-arcade","fern":"the-arcade"},"w":"clouds"}
+06:31 | Small Steve bet Wendell five bucks that a seagull could read. Wendell is five bucks richer. | {"t":29980051.75,"at":"the-fire-station","who":["small-steve","wendell"],"k":"small","mv":{"small-steve":"the-fire-station","wendell":"the-fire-station"},"w":"clouds"}
