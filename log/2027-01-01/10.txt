@@ -202,3 +202,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:50 | A frog tried the door at Town Hall. Then the window. Then it knocked. | {"t":29980010.0,"at":"town-hall","k":"night","w":"clear"}
 05:50 | Nurse Kim is asleep with one eye open. The other one is the problem. | {"t":29980010.25,"who":["nurse-kim"],"k":"night","w":"clear"}
 05:50 | Laughing, then coughing came from The Hospital. Then nothing. | {"t":29980010.5,"at":"the-hospital","k":"night","w":"clear"}
+05:50 | Pickles dreamed about Bucky. In the dream, Bucky won an argument. | {"t":29980010.75,"who":["pickles"],"k":"night","w":"clear"}
