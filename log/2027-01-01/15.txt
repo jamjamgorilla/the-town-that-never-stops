@@ -128,3 +128,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:31 | Moira caught a boot at Duck Pond. It fits. | {"t":29980291.5,"at":"duck-pond","who":["moira"],"k":"small","mv":{"mrs-crumb":"gary-s-hot-dogs","pickles":"the-park","moira":"duck-pond"},"w":"clear"}
 10:31 | James yelled "I'm fine" from very far away. | {"t":29980291.75,"at":"the-fire-station","who":["james"],"k":"small","mv":{"roxy":"lorraine-s-ice-cream","nurse-kim":"the-hospital","james":"the-fire-station"},"w":"clear"}
 10:32 | Agnes filled out a form at The Fire Station about losing a form. | {"t":29980292.0,"at":"the-fire-station","who":["agnes"],"k":"small","mv":{"roxy":"train-station","lou":"the-school","agnes":"the-fire-station"},"w":"clear"}
+10:32 | Walt feels unstoppable and won't say why. | {"t":29980292.25,"at":"the-hospital","who":["walt"],"k":"small","mv":{"beatrix":"suds-laundromat","walt":"the-hospital"},"w":"clear"}
