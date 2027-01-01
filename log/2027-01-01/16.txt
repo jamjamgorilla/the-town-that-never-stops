@@ -64,3 +64,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","lor
 11:15 | Delphine told a stranger "every door is a maybe" and walked off. | {"t":29980335.5,"at":"the-hospital","who":["delphine"],"k":"small","mv":{"gladys":"the-school","small-steve":"the-bank"},"w":"clear"}
 11:15 | Gladys took a picture of The Bank. It's mostly thumb. | {"t":29980335.75,"at":"the-bank","who":["gladys"],"k":"small","mv":{"wendell":"gary-s-hot-dogs","lou":"duck-pond","gladys":"the-bank"},"w":"clear"}
 11:16 | Otis asked Lorraine's Ice Cream for a menu and read it like a novel. | {"t":29980336.0,"at":"lorraine-s-ice-cream","who":["otis"],"k":"small","mv":{"delphine":"gary-s-hot-dogs","otis":"lorraine-s-ice-cream"},"w":"clear"}
+11:16 | Coach Reggie finished Mo's sentence. It was the wrong sentence. | {"t":29980336.25,"at":"the-courthouse","who":["coach-reggie","mo"],"k":"small","mv":{"ferris":"duck-pond","penny":"lorraine-s-ice-cream","mo":"the-courthouse"},"w":"clear"}
