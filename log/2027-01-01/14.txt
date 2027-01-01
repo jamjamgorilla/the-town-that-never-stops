@@ -238,3 +238,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:59 | Chuck set a record at The Arcade. Nobody was keeping records. | {"t":29980259.0,"at":"the-arcade","who":["chuck"],"k":"small","mv":{"small-steve":"the-park","theo":"the-diner","chuck":"the-arcade"},"w":"clear"}
 09:59 | Juniper ate ice cream in the rain standing up. | {"t":29980259.25,"at":"the-school","who":["juniper"],"k":"small","mv":{"mo":"train-station","ferris":"the-bank","juniper":"the-school"},"w":"clear"}
 09:59 | Nurse Kim put a sign outside Gary's Hot Dogs that just says "soon." | {"t":29980259.5,"at":"gary-s-hot-dogs","who":["nurse-kim"],"k":"small","mv":{"linda":"the-fire-station","roxy":"the-fire-station"},"w":"clear"}
+09:59 | Mo is trying to return one single grape without a receipt. | {"t":29980259.75,"at":"train-station","who":["mo"],"k":"small","mv":{"wendell":"the-fire-station","theo":"train-station"},"w":"clear"}
