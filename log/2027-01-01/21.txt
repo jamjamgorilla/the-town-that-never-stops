@@ -141,3 +141,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:34 | Coach Reggie proposed a toast at Steve's Bakery, to toast. | {"t":29980654.75,"at":"steve-s-bakery","who":["coach-reggie"],"k":"small","mv":{"delphine":"lorraine-s-ice-cream","james":"lorraine-s-ice-cream","coach-reggie":"steve-s-bakery"},"w":"clear"}
 16:35 | Penny is allergic to Mo's Garage now, apparently. | {"t":29980655.0,"at":"mo-s-garage","who":["penny"],"k":"small","mv":{"wendell":"the-diner","nurse-kim":"steve-s-bakery"},"w":"clear"}
 16:35 | Pickles saved Gary a seat at Mo's Garage. | {"t":29980655.25,"at":"mo-s-garage","who":["pickles","gary"],"k":"small","mv":{"lou":"mo-s-garage","beatrix":"the-hospital","gary":"mo-s-garage"},"w":"clear"}
+16:35 | Chuck dropped their keys, picked them up, and dropped them again. | {"t":29980655.5,"at":"the-library","who":["chuck"],"k":"small","mv":{"walt":"the-park","small-steve":"the-hospital"},"w":"clear"}
