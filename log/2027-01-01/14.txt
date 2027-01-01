@@ -145,3 +145,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:35 | Stan held the door at The Park for eleven people and is now stuck there. | {"t":29980235.75,"at":"the-park","who":["stan"],"k":"small","mv":{"nurse-kim":"the-diner","ferris":"town-hall","stan":"the-park"},"w":"clouds"}
 09:36 | Beatrix rang the little bell at The School and ran. | {"t":29980236.0,"at":"the-school","who":["beatrix"],"k":"small","mv":{"pickles":"suds-laundromat","beatrix":"the-school"},"w":"clouds"}
 09:36 | Claude raced a squirrel up a tree at Hank's Farm and is still up there. | {"t":29980236.25,"at":"hank-s-farm","who":["claude"],"k":"small","mv":{"dizzy":"steve-s-bakery","hank":"suds-laundromat","claude":"hank-s-farm"},"w":"clouds"}
+09:36 | Gary gave Marge a compliment by accident. | {"t":29980236.5,"at":"the-hospital","who":["gary","marge"],"k":"small","mv":{"ferris":"suds-laundromat","hank":"the-hospital","marge":"the-hospital"},"w":"clouds"}
