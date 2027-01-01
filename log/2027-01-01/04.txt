@@ -104,3 +104,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:25 | A seagull sat outside Lorraine's Ice Cream until the light went off, then left like its shift was over. | {"t":29979625.5,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
 23:25 | A frog and Earl looked at each other for a while. Earl went first. | {"t":29979625.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 23:26 | Rocco asked Duck Pond how it was doing. It rippled. | {"t":29979626.0,"at":"duck-pond","who":["rocco"],"k":"small","mv":{"earl":"the-library","rocco":"duck-pond"},"w":"rain"}
+23:26 | Claude wrote down a dream. In the morning it'll just say "a bun with no hot dog." | {"t":29979626.25,"who":["claude"],"k":"night","mv":{"marge":"cedar-house"},"w":"rain"}
