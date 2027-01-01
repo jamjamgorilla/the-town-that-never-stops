@@ -58,3 +58,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:14 | The sign at The Arcade buzzed, said "PEN", and went dark. | {"t":29979914.0,"at":"the-arcade","k":"night","w":"clear"}
 04:14 | Big Steve laughed out loud in their sleep. Stan would like to know why. | {"t":29979914.25,"who":["big-steve"],"k":"night","w":"clear"}
 04:14 | Dizzy remembered Otis's birthday. It was in the spring. | {"t":29979914.5,"who":["dizzy"],"k":"night","w":"clear"}
+04:14 | Delphine looked up "can a pigeon hold a grudge" and is reading page nine. | {"t":29979914.75,"who":["delphine"],"k":"night","w":"clear"}
