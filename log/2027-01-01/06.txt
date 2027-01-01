@@ -221,3 +221,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:54 | Earl shook hands with a possum. It looked official. | {"t":29979774.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 01:55 | James is sleepwalking near The School. Very polite about it. | {"t":29979775.0,"at":"the-school","who":["james"],"k":"night","mv":{"james":"the-school"},"w":"clear"}
 01:55 | Ferris rehearsed a phone call to Suds Laundromat. It went badly even in rehearsal. | {"t":29979775.25,"who":["ferris"],"k":"night","mv":{"lou":"willow-house"},"w":"clear"}
+01:55 | A leaf blew all the way from Mo's Garage to somewhere better. | {"t":29979775.5,"at":"mo-s-garage","k":"night","w":"clear"}
