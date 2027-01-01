@@ -188,3 +188,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:46 | Juniper beat Oscar at rock paper scissors, nine to nothing. | {"t":29980306.5,"at":"the-arcade","who":["juniper","oscar"],"k":"small","mv":{"delphine":"the-courthouse","oscar":"the-arcade"},"w":"clear"}
 10:46 | Mo is carrying one shoe. It isn't theirs. | {"t":29980306.75,"at":"the-fire-station","who":["mo"],"k":"small","mv":{"lorraine":"lorraine-s-ice-cream","otis":"train-station"},"w":"clear"}
 10:47 | Dizzy finished Agnes's sentence. It was the wrong sentence. | {"t":29980307.0,"at":"gary-s-hot-dogs","who":["dizzy","agnes"],"k":"small","mv":{"lorraine":"steve-s-bakery","roxy":"the-bank","agnes":"gary-s-hot-dogs"},"w":"clear"}
+10:47 | Lou pressed every button at The Park. | {"t":29980307.25,"at":"the-park","who":["lou"],"k":"small","mv":{"otis":"town-hall","nurse-kim":"the-bank"},"w":"clear"}
