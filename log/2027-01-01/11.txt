@@ -15,3 +15,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:03 | Moira and Priya agreed to meet at The Hospital and waited on opposite sides of it. | {"t":29980023.25,"at":"the-hospital","who":["moira","priya"],"k":"small","mv":{"moira":"the-hospital","priya":"the-hospital"},"w":"clear"}
 06:03 | Stan rang the little bell at Town Hall and ran. | {"t":29980023.5,"at":"town-hall","who":["stan"],"k":"small","mv":{"mo":"cedar-house","stan":"town-hall"},"w":"clear"}
 06:03 | Hank found a map, followed it, and ended up at The Observatory again. | {"t":29980023.75,"at":"the-observatory","who":["hank"],"k":"small","mv":{"gladys":"cedar-house","hank":"the-observatory"},"w":"clear"}
+06:04 | Harold is teaching James yoga. James is already better at it. | {"t":29980024.0,"at":"train-station","who":["harold","james"],"k":"small","mv":{"james":"train-station"},"w":"clear"}
