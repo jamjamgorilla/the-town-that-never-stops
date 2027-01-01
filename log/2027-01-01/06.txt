@@ -146,3 +146,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:36 | Wendell talked in their sleep. It was mostly the word "soup." | {"t":29979756.0,"who":["wendell"],"k":"night","w":"rain"}
 01:36 | The clock at The Library struck thirteen. Everyone let it. | {"t":29979756.25,"at":"the-library","k":"night","w":"rain"}
 01:36 | Big Steve is practicing pottery in the dark. The neighbors know. | {"t":29979756.5,"who":["big-steve"],"k":"night","mv":{"earl":"the-bank"},"w":"rain"}
+01:36 | Earl heard distant accordion music from the kitchen and blamed the kitchen. | {"t":29979756.75,"who":["earl"],"k":"night","mv":{"priya":"elm-house"},"w":"rain"}
