@@ -58,3 +58,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:14 | Rocco tried to impress Small Steve with whittling. Small Steve left halfway through. | {"t":29980034.0,"at":"gary-s-hot-dogs","who":["rocco","small-steve"],"k":"small","mv":{"small-steve":"gary-s-hot-dogs"},"w":"clear"}
 06:14 | Pickles set a record at The Observatory. Nobody was keeping records. | {"t":29980034.25,"at":"the-observatory","who":["pickles"],"k":"small","mv":{"mo":"cedar-house","pickles":"the-observatory"},"w":"clear"}
 06:14 | Lorraine filled out a form at The Courthouse about losing a form. | {"t":29980034.5,"at":"the-courthouse","who":["lorraine"],"k":"small","mv":{"small-steve":"maple-house","lorraine":"the-courthouse"},"w":"clear"}
+06:14 | Rocco applauded a pigeon for crossing the road. | {"t":29980034.75,"at":"the-fire-station","who":["rocco"],"k":"small","mv":{"mrs-crumb":"birch-house","rocco":"the-fire-station"},"w":"clear"}
