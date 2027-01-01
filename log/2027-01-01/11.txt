@@ -178,3 +178,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:44 | Otis tried to pet a possum that turned out to be a hat. | {"t":29980064.0,"at":"duck-pond","who":["otis"],"k":"small","mv":{"otis":"duck-pond"},"w":"clouds"}
 06:44 | Gary tried to haggle at Mo's Garage and somehow paid more. | {"t":29980064.25,"at":"mo-s-garage","who":["gary"],"k":"small","mv":{"theo":"elm-house","gary":"mo-s-garage"},"w":"clouds"}
 06:44 | Agnes bought Marge gas station sushi. Marge cried a little. | {"t":29980064.5,"at":"gary-s-hot-dogs","who":["agnes","marge"],"k":"small","fx":"heart","mv":{"ferris":"walnut-house","stan":"spruce-house","marge":"gary-s-hot-dogs"},"w":"clouds"}
+06:44 | Rocco applauded a goat for crossing the road. | {"t":29980064.75,"at":"the-park","who":["rocco"],"k":"small","mv":{"rocco":"the-park"},"w":"clouds"}
