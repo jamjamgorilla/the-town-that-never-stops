@@ -170,3 +170,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 15:42 | Doris took the long way to Mo's Garage and is proud of it. | {"t":29980602.0,"at":"mo-s-garage","who":["doris"],"k":"small","mv":{"gladys":"town-hall","mrs-crumb":"the-courthouse"},"w":"clear"}
 15:42 | Gladys took a picture of The Hospital. It's mostly thumb. | {"t":29980602.25,"at":"the-hospital","who":["gladys"],"k":"small","mv":{"walt":"the-courthouse","mrs-crumb":"the-fire-station","gladys":"the-hospital"},"w":"clear"}
 15:42 | Hank tried to impress Claude with whittling. Claude left halfway through. | {"t":29980602.5,"at":"the-hospital","who":["hank","claude"],"k":"small","mv":{"mo":"duck-pond","small-steve":"the-school","hank":"the-hospital","claude":"the-hospital"},"w":"clear"}
+15:42 | Lou had a picnic alone at Hank's Farm. A frog made it two. | {"t":29980602.75,"at":"hank-s-farm","who":["lou"],"k":"small","mv":{"lou":"hank-s-farm"},"w":"clear"}
