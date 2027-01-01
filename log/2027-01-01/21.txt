@@ -124,3 +124,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:30 | Hank got a phone call and just listened. For an hour. | {"t":29980650.5,"at":"duck-pond","who":["hank"],"k":"small","mv":{"james":"the-school","hank":"duck-pond"},"w":"clear"}
 16:30 | Linda left the parking meter at Mo's Garage, ran back, and hugged it. | {"t":29980650.75,"at":"mo-s-garage","who":["linda"],"k":"small","mv":{"gladys":"hank-s-farm","small-steve":"steve-s-bakery"},"w":"clear"}
 16:31 | Roxy said "you too" when nobody had said anything. | {"t":29980651.0,"at":"train-station","who":["roxy"],"k":"small","mv":{"delphine":"gary-s-hot-dogs","claude":"the-diner"},"w":"clear"}
+16:31 | Tobias borrowed ten bucks from Marge and said the word "tomorrow." | {"t":29980651.25,"at":"mo-s-garage","who":["tobias","marge"],"k":"small","mv":{"delphine":"the-hospital","walt":"the-park","marge":"mo-s-garage"},"w":"clear"}
