@@ -51,3 +51,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:12 | Chuck asked for spaghetti "but make it sad." Steve's Bakery knew exactly what that meant. | {"t":29979912.25,"at":"steve-s-bakery","who":["chuck"],"k":"small","mv":{"chuck":"steve-s-bakery"},"w":"clear"}
 04:12 | Penny woke up, checked the fridge, and went back to bed disappointed. | {"t":29979912.5,"who":["penny"],"k":"night","w":"clear"}
 04:12 | A door that isn't there closing came from under Town Hall. | {"t":29979912.75,"at":"town-hall","k":"night","w":"clear"}
+04:13 | The front window of The Observatory fogged up from the inside. | {"t":29979913.0,"at":"the-observatory","k":"night","w":"clear"}
