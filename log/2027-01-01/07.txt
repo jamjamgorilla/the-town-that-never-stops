@@ -165,3 +165,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:40 | Moira looked at Lorraine's Ice Cream for a while and felt damp. | {"t":29979820.75,"at":"lorraine-s-ice-cream","who":["moira"],"k":"small","w":"clear"}
 02:41 | Earl can't sleep and has sorted every sock by how hungry it looks. | {"t":29979821.0,"who":["earl"],"k":"night","w":"clear"}
 02:41 | Small Steve rolled over and is now fully off the bed. | {"t":29979821.25,"who":["small-steve"],"k":"night","w":"clear"}
+02:41 | Nurse Kim dreamed that the park bench is worth millions. | {"t":29979821.5,"who":["nurse-kim"],"k":"night","w":"clear"}
