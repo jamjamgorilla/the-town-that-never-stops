@@ -122,3 +122,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:30 | Roxy woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29979750.0,"who":["roxy"],"k":"night","w":"rain"}
 01:30 | Earl counted the windows on The Hospital and got a different number than last night. | {"t":29979750.25,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"rain"}
 01:30 | A frog got into the trash behind The Fire Station. It has a system. | {"t":29979750.5,"at":"the-fire-station","k":"night","w":"rain"}
+01:30 | A honk came from the roof of The School, then a pause, then an apology. | {"t":29979750.75,"at":"the-school","k":"night","w":"rain"}
