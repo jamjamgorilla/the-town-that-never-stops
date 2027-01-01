@@ -14,3 +14,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:03 | Gary is having a dream where a horse in a suit runs The Fire Station. | {"t":29979663.0,"who":["gary"],"k":"night","w":"rain"}
 00:03 | Two crows ran past The Fire Station. One of them had a sandwich. | {"t":29979663.25,"at":"the-fire-station","k":"night","w":"rain"}
 00:03 | Earl wrote something down, looked at Town Hall, and crossed it out. | {"t":29979663.5,"at":"town-hall","who":["earl"],"k":"night","mv":{"earl":"town-hall"},"w":"rain"}
+00:03 | Earl shook hands with a duck. It looked official. | {"t":29979663.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
