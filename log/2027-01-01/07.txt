@@ -68,3 +68,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:16 | Every light near The Diner went off for one second. Then they came back. | {"t":29979796.5,"at":"the-diner","k":"night","w":"clear"}
 02:16 | Claude can't sleep and has sorted every sock by how unstoppable it looks. | {"t":29979796.75,"who":["claude"],"k":"night","w":"clear"}
 02:17 | A leaf blew all the way from Hank's Farm to somewhere better. | {"t":29979797.0,"at":"hank-s-farm","k":"night","mv":{"earl":"the-fire-station"},"w":"clear"}
+02:17 | Theo started a slow clap for Bucky. It stayed slow. | {"t":29979797.25,"at":"suds-laundromat","who":["theo","bucky"],"k":"small","mv":{"theo":"suds-laundromat","bucky":"suds-laundromat"},"w":"clear"}
