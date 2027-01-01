@@ -8,3 +8,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:01 | Moira opened an umbrella indoors at Suds Laundromat. Everybody left. | {"t":29980621.5,"at":"suds-laundromat","who":["moira"],"k":"small","mv":{"officer-dan":"duck-pond","claude":"the-courthouse","moira":"suds-laundromat"},"w":"clear"}
 16:01 | Lou pushed a door that says pull. Then again. | {"t":29980621.75,"at":"the-courthouse","who":["lou"],"k":"small","mv":{"roxy":"the-bank","nurse-kim":"duck-pond"},"w":"clear"}
 16:02 | James found a map, followed it, and ended up at The Park again. | {"t":29980622.0,"at":"the-park","who":["james"],"k":"small","mv":{"officer-dan":"lorraine-s-ice-cream","lou":"the-school"},"w":"clear"}
+16:02 | Mrs. Crumb put way too much salt on nachos and ate it out of pride. | {"t":29980622.25,"at":"gary-s-hot-dogs","who":["mrs-crumb"],"k":"small","mv":{"small-steve":"train-station","james":"the-diner","mrs-crumb":"gary-s-hot-dogs"},"w":"clear"}
