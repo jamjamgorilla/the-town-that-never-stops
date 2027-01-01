@@ -178,3 +178,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","hazel-
 21:44 | Juniper got a phone call and just listened. For an hour. | {"t":29979524.0,"at":"the-hospital","who":["juniper"],"k":"small","mv":{"small-steve":"pine-house","doris":"willow-house","juniper":"the-hospital"},"w":"clear"}
 21:44 | Juniper challenged Small Steve to a walk-off. Neither of them knows what that is. | {"t":29979524.25,"at":"the-hospital","who":["juniper","small-steve"],"k":"small","mv":{"james":"hazel-house","earl":"spruce-house","small-steve":"the-hospital"},"w":"clear"}
 21:44 | Beatrix whistled the same four notes for half an hour. | {"t":29979524.5,"at":"mo-s-garage","who":["beatrix"],"k":"small","mv":{"marge":"maple-house","earl":"the-arcade","beatrix":"mo-s-garage"},"w":"clear"}
+21:44 | Harold wrote a strongly worded letter to a turtle. | {"t":29979524.75,"at":"the-arcade","who":["harold"],"k":"small","mv":{"beatrix":"hazel-house"},"w":"clear"}
