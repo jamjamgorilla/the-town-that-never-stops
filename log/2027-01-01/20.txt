@@ -234,3 +234,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 15:58 | Linda did a very slow lap around Train Station. | {"t":29980618.0,"at":"train-station","who":["linda"],"k":"small","mv":{"nurse-kim":"steve-s-bakery","penny":"hank-s-farm","linda":"train-station"},"w":"clear"}
 15:58 | Otis and Gladys started a club. The only rule is "the moon owes me money." | {"t":29980618.25,"at":"mo-s-garage","who":["otis","gladys"],"k":"small","fx":"heart","mv":{"mrs-crumb":"the-school","mo":"the-fire-station","gladys":"mo-s-garage"},"w":"clear"}
 15:58 | Beatrix told Moira "we need to talk", then forgot about what. | {"t":29980618.5,"at":"the-park","who":["beatrix","moira"],"k":"small","mv":{"officer-dan":"the-park","moira":"the-park"},"w":"clear"}
+15:58 | Lorraine wrote a strongly worded letter to a chicken. | {"t":29980618.75,"at":"hank-s-farm","who":["lorraine"],"k":"small","mv":{"delphine":"duck-pond","officer-dan":"hank-s-farm"},"w":"clear"}
