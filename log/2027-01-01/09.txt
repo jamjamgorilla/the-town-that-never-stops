@@ -198,3 +198,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:49 | A very small bell came from under The Arcade. | {"t":29979949.0,"at":"the-arcade","k":"night","w":"clear"}
 04:49 | Moira is eating a hot dog with no bun over the sink so it doesn't count. | {"t":29979949.25,"who":["moira"],"k":"night","w":"clear"}
 04:49 | Chuck dreamed The Fire Station was underwater and everybody was fine with it. | {"t":29979949.5,"who":["chuck"],"k":"night","w":"clear"}
+04:49 | Wendell whispered "a wet sock teaches twice" to the ceiling. The ceiling has heard it before. | {"t":29979949.75,"who":["wendell"],"k":"night","w":"clear"}
