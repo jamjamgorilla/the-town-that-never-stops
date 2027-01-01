@@ -143,3 +143,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:35 | Gary tried on glasses that aren't theirs and saw everything. | {"t":29979455.25,"at":"train-station","who":["gary"],"k":"small","mv":{"delphine":"walnut-house","priya":"pine-house"},"w":"clear"}
 20:35 | Mo moved a chair at The Arcade one inch. Much better. | {"t":29979455.5,"at":"the-arcade","who":["mo"],"k":"small","mv":{"harold":"spruce-house","small-steve":"steve-s-bakery"},"w":"clear"}
 20:35 | Gladys bought cereal with orange juice for a goose. It wanted the receipt. | {"t":29979455.75,"at":"the-observatory","who":["gladys"],"k":"small","mv":{"harold":"birch-house","dizzy":"gary-s-hot-dogs"},"w":"clear"}
+20:36 | Theo filled out a form at The Bank about losing a form. | {"t":29979456.0,"at":"the-bank","who":["theo"],"k":"small","mv":{"nurse-kim":"hank-s-farm","delphine":"spruce-house","theo":"the-bank"},"w":"clear"}
