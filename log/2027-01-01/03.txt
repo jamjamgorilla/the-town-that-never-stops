@@ -198,3 +198,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:49 | Coach Reggie found an anvil in a bush near The School and kept it. | {"t":29979589.0,"at":"the-school","who":["coach-reggie"],"k":"small","mv":{"coach-reggie":"the-school"},"w":"rain"}
 22:49 | Harold put a sign outside The Courthouse that just says "soon." | {"t":29979589.25,"at":"the-courthouse","who":["harold"],"k":"small","mv":{"roxy":"hazel-house","hank":"cedar-house","harold":"the-courthouse"},"w":"rain"}
 22:49 | Bucky spelled Fern's name wrong on purpose. | {"t":29979589.5,"at":"gary-s-hot-dogs","who":["bucky","fern"],"k":"small","mv":{"bucky":"gary-s-hot-dogs","fern":"gary-s-hot-dogs"},"w":"rain"}
+22:49 | Pickles looked at Lorraine's Ice Cream for a while and felt betrayed. | {"t":29979589.75,"at":"lorraine-s-ice-cream","who":["pickles"],"k":"small","mv":{"pickles":"lorraine-s-ice-cream"},"w":"rain"}
