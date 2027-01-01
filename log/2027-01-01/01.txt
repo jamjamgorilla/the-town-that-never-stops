@@ -7,3 +7,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:01 | Agnes found a map, followed it, and ended up at Duck Pond again. | {"t":29979421.25,"at":"duck-pond","who":["agnes"],"k":"small","mv":{"big-steve":"pine-house"},"w":"clear"}
 20:01 | Dizzy asked a frog for advice and seems happy with it. | {"t":29979421.5,"at":"steve-s-bakery","who":["dizzy"],"k":"small","mv":{"linda":"elm-house","juniper":"the-arcade","dizzy":"steve-s-bakery"},"w":"clear"}
 20:01 | Gladys described Rocco as "the pigeons train back." Rocco is thinking about it. | {"t":29979421.75,"at":"duck-pond","who":["rocco","gladys"],"k":"small","mv":{"mrs-crumb":"lorraine-s-ice-cream","penny":"elm-house","rocco":"duck-pond","gladys":"duck-pond"},"w":"clear"}
+20:02 | Mo fell in at Duck Pond and said it was on purpose. | {"t":29979422.0,"at":"duck-pond","who":["mo"],"k":"small","mv":{"theo":"birch-house","pickles":"the-arcade","mo":"duck-pond"},"w":"clear"}
