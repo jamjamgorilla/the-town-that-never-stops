@@ -231,3 +231,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:57 | Oscar keeps hearing a thud. It's the pipes. It's probably the pipes. | {"t":29979717.25,"who":["oscar"],"k":"night","w":"rain"}
 00:57 | The sign at Hank's Farm buzzed, said "PEN", and went dark. | {"t":29979717.5,"at":"hank-s-farm","k":"night","mv":{"earl":"willow-house"},"w":"rain"}
 00:57 | The phone at The Library rang eleven times. On the twelfth, it stopped itself. | {"t":29979717.75,"at":"the-library","k":"night","w":"rain"}
+00:58 | The wind moved a chair outside Town Hall. It looks better there. | {"t":29979718.0,"at":"town-hall","k":"night","w":"rain"}
