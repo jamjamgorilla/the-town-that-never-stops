@@ -62,3 +62,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:15 | Doris bought a burrito the size of a boot for a goose. It wanted the receipt. | {"t":29980635.0,"at":"lorraine-s-ice-cream","who":["doris"],"k":"small","mv":{"claude":"the-bank","nurse-kim":"suds-laundromat"},"w":"clear"}
 16:15 | Juniper gave a long speech about being somebody who runs the library. | {"t":29980635.25,"at":"duck-pond","who":["juniper"],"k":"small","mv":{"small-steve":"suds-laundromat","agnes":"duck-pond"},"w":"clear"}
 16:15 | Gary tried to high five a street sign. | {"t":29980635.5,"at":"gary-s-hot-dogs","who":["gary"],"k":"small","mv":{"claude":"town-hall","walt":"lorraine-s-ice-cream"},"w":"clear"}
+16:15 | Rocco asked to speak to whoever is in charge at The Courthouse. It was them. | {"t":29980635.75,"at":"the-courthouse","who":["rocco"],"k":"small","mv":{"james":"the-bank","rocco":"the-courthouse"},"w":"clear"}
