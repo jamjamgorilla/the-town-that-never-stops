@@ -193,3 +193,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:47 | Lou and Agnes both think they invented a baked potato. | {"t":29980307.75,"at":"duck-pond","who":["lou","agnes"],"k":"small","mv":{"roxy":"the-courthouse","beatrix":"steve-s-bakery","lou":"duck-pond","agnes":"duck-pond"},"w":"clear"}
 10:48 | Bucky is wearing their shirt backwards. It's been hours. | {"t":29980308.0,"at":"the-arcade","who":["bucky"],"k":"small","mv":{"delphine":"duck-pond"},"w":"clear"}
 10:48 | Wendell tipped Steve's Bakery in buttons. | {"t":29980308.25,"at":"steve-s-bakery","who":["wendell"],"k":"small","mv":{"delphine":"town-hall","penny":"the-school","wendell":"steve-s-bakery"},"w":"clear"}
+10:48 | Doris asked what's good at Steve's Bakery. Everybody looked at the floor. | {"t":29980308.5,"at":"steve-s-bakery","who":["doris"],"k":"small","mv":{"otis":"the-fire-station","doris":"steve-s-bakery"},"w":"clear"}
