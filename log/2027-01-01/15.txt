@@ -84,3 +84,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:20 | Juniper is carrying one shoe. It isn't theirs. | {"t":29980280.5,"at":"town-hall","who":["juniper"],"k":"small","mv":{"james":"suds-laundromat","lou":"suds-laundromat"},"w":"clear"}
 10:20 | Bucky waved at Beatrix. Beatrix was waving at somebody else. | {"t":29980280.75,"at":"mo-s-garage","who":["bucky","beatrix"],"k":"small","mv":{"pickles":"lorraine-s-ice-cream","beatrix":"mo-s-garage"},"w":"clear"}
 10:21 | Marge said "you too" when nobody had said anything. | {"t":29980281.0,"at":"the-park","who":["marge"],"k":"small","mv":{"theo":"lorraine-s-ice-cream","gladys":"hank-s-farm","marge":"the-park"},"w":"clear"}
+10:21 | Theo told Harold a joke. Harold laughed before the ending. | {"t":29980281.25,"at":"lorraine-s-ice-cream","who":["theo","harold"],"k":"small","mv":{"mrs-crumb":"the-diner","otis":"mo-s-garage","harold":"lorraine-s-ice-cream"},"w":"clear"}
