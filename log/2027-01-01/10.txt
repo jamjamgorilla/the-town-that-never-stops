@@ -169,3 +169,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:41 | Harold texted Lorraine "you up?" by mistake. Lorraine was up. | {"t":29980001.75,"who":["harold"],"k":"night","w":"clear"}
 05:42 | Beatrix can't sleep and has sorted every sock by how calm it looks. | {"t":29980002.0,"who":["beatrix"],"k":"night","mv":{"beatrix":"pine-house"},"w":"clear"}
 05:42 | Mrs. Crumb lost the blanket at some point tonight. The investigation is open. | {"t":29980002.25,"who":["mrs-crumb"],"k":"night","w":"clear"}
+05:42 | Harold rolled over and is now fully off the bed. | {"t":29980002.5,"who":["harold"],"k":"night","w":"clear"}
