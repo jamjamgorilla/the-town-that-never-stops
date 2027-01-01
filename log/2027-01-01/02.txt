@@ -24,3 +24,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","hazel-
 21:05 | Juniper traded the ladder for soup. Worth it. | {"t":29979485.5,"at":"the-diner","who":["juniper"],"k":"small","mv":{"ferris":"the-arcade","doris":"pine-house"},"w":"clear"}
 21:05 | Delphine is telling people that the pond is deeper than it looks. | {"t":29979485.75,"at":"train-station","who":["delphine"],"k":"small","mv":{"doris":"gary-s-hot-dogs","linda":"the-arcade","delphine":"train-station"},"w":"clear"}
 21:06 | Brenda asked The Observatory for a refund on a good time. | {"t":29979486.0,"at":"the-observatory","who":["brenda"],"k":"small","mv":{"james":"cedar-house","doris":"elm-house","brenda":"the-observatory"},"w":"clear"}
+21:06 | James made Bucky promise not to tell. Bucky told Town Hall. | {"t":29979486.25,"at":"town-hall","who":["james","bucky"],"k":"small","mv":{"james":"town-hall","juniper":"spruce-house","bucky":"town-hall"},"w":"clear"}
