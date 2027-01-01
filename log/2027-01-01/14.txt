@@ -200,3 +200,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:49 | Beatrix is wearing their shirt backwards. It's been hours. | {"t":29980249.5,"at":"the-school","who":["beatrix"],"k":"small","mv":{"theo":"gary-s-hot-dogs","hank":"mo-s-garage"},"w":"clear"}
 09:49 | Rocco tried to pay at Hank's Farm with a really good story. | {"t":29980249.75,"at":"hank-s-farm","who":["rocco"],"k":"small","mv":{"roxy":"gary-s-hot-dogs","stan":"gary-s-hot-dogs"},"w":"clear"}
 09:50 | Wendell told Mo that the bakery uses store-bought bread. Mo already knew. | {"t":29980250.0,"at":"the-courthouse","who":["wendell","mo"],"k":"small","mv":{"hank":"the-diner","walt":"duck-pond","mo":"the-courthouse"},"w":"clear"}
+09:50 | Gladys got into a staring contest with a turtle. The turtle won. | {"t":29980250.25,"at":"the-diner","who":["gladys"],"k":"small","mv":{"pickles":"the-bank","harold":"town-hall"},"w":"clear"}
