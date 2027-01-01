@@ -9,3 +9,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:01 | Roxy rolled over and is now fully off the bed. | {"t":29979841.75,"who":["roxy"],"k":"night","w":"clear"}
 03:02 | Lou is awake thinking about something they said in 2009. | {"t":29979842.0,"who":["lou"],"k":"night","w":"clear"}
 03:02 | The streetlight by Train Station went pink for a second, then acted normal. | {"t":29979842.25,"at":"train-station","k":"night","w":"clear"}
+03:02 | Stan talked in their sleep. It was mostly the word "soup." | {"t":29979842.5,"who":["stan"],"k":"night","w":"clear"}
