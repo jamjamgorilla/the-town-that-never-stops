@@ -208,3 +208,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:51 | Earl said "not yet" to Mo's Garage and left. | {"t":29979891.5,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"clear"}
 03:51 | Officer Dan dreamed they were unstoppable. Woke up damp. | {"t":29979891.75,"who":["officer-dan"],"k":"night","w":"clear"}
 03:52 | Bucky remembered Fern's birthday. It was in the spring. | {"t":29979892.0,"who":["bucky"],"k":"night","w":"clear"}
+03:52 | Earl ate one single grape on a bench and checked the time every ten seconds. | {"t":29979892.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
