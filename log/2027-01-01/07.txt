@@ -61,3 +61,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:14 | Earl tapped twice on the wall of The Bank. The wall tapped back once. | {"t":29979794.75,"at":"the-bank","who":["earl"],"k":"night","mv":{"earl":"the-bank"},"w":"clear"}
 02:15 | Nurse Kim is having a dream where their own elbow runs The Observatory. | {"t":29979795.0,"who":["nurse-kim"],"k":"night","w":"clear"}
 02:15 | All the birds on the roof of Hank's Farm moved over by one. | {"t":29979795.25,"at":"hank-s-farm","k":"night","w":"clear"}
+02:15 | Tobias and Doris are both awake and don't know it. | {"t":29979795.5,"who":["tobias"],"k":"night","w":"clear"}
