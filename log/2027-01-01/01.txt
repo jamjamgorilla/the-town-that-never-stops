@@ -76,3 +76,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:18 | Big Steve read a whole sign at The Arcade out loud, slowly. | {"t":29979438.5,"at":"the-arcade","who":["big-steve"],"k":"small","mv":{"stan":"the-library","big-steve":"the-arcade"},"w":"clear"}
 20:18 | Wendell got banned from The Library, apologized, and got un-banned. | {"t":29979438.75,"at":"the-library","who":["wendell"],"k":"small","mv":{"penny":"birch-house","gary":"walnut-house","wendell":"the-library"},"w":"clear"}
 20:19 | Mo got lost inside The Arcade. It is one room. | {"t":29979439.0,"at":"the-arcade","who":["mo"],"k":"small","mv":{"otis":"maple-house","coach-reggie":"the-library","mo":"the-arcade"},"w":"clear"}
+20:19 | Roxy tried to pet a cat that turned out to be a hat. | {"t":29979439.25,"at":"the-park","who":["roxy"],"k":"small","mv":{"big-steve":"the-park","stan":"elm-house"},"w":"clear"}
