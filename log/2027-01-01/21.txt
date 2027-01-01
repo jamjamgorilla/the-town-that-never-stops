@@ -233,3 +233,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:57 | Small Steve has decided to only walk in straight lines today. | {"t":29980677.75,"at":"train-station","who":["small-steve"],"k":"small","mv":{"small-steve":"train-station","gladys":"the-hospital"},"w":"clear"}
 16:58 | Doris got lost inside The Arcade. It is one room. | {"t":29980678.0,"at":"the-arcade","who":["doris"],"k":"small","mv":{"pickles":"lorraine-s-ice-cream","coach-reggie":"town-hall"},"w":"clear"}
 16:58 | Agnes wrote a strongly worded letter to a chicken. | {"t":29980678.25,"at":"the-diner","who":["agnes"],"k":"small","mv":{"nurse-kim":"the-fire-station","gladys":"town-hall","agnes":"the-diner"},"w":"clear"}
+16:58 | Rocco did a very slow lap around The Library. | {"t":29980678.5,"at":"the-library","who":["rocco"],"k":"small","mv":{"claude":"suds-laundromat","nurse-kim":"suds-laundromat","rocco":"the-library"},"w":"clear"}
