@@ -110,3 +110,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:27 | James got recognized as "the one who is the mayor" and signed a napkin. | {"t":29980047.0,"at":"gary-s-hot-dogs","who":["james"],"k":"small","mv":{"james":"gary-s-hot-dogs"},"w":"clouds"}
 06:27 | James lost a thumb war against themselves. | {"t":29980047.25,"at":"suds-laundromat","who":["james"],"k":"small","mv":{"earl":"pine-house","james":"suds-laundromat"},"w":"clouds"}
 06:27 | Hank is a farmer, but not today, apparently. | {"t":29980047.5,"at":"the-diner","who":["hank"],"k":"small","mv":{"small-steve":"maple-house","hank":"the-diner"},"w":"clouds"}
+06:27 | Big Steve is still talking about the time a statue of Gladys walked off. | {"t":29980047.75,"at":"train-station","who":["big-steve"],"k":"small","mv":{"wendell":"maple-house"},"w":"clouds"}
