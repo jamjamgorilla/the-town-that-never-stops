@@ -110,3 +110,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","lor
 11:27 | Roxy put way too much salt on spaghetti and ate it out of pride. | {"t":29980347.0,"at":"gary-s-hot-dogs","who":["roxy"],"k":"small","mv":{"pickles":"steve-s-bakery","otis":"town-hall","roxy":"gary-s-hot-dogs"},"w":"clear"}
 11:27 | Small Steve laughed at something from last week. | {"t":29980347.25,"at":"mo-s-garage","who":["small-steve"],"k":"small","mv":{"otis":"steve-s-bakery","nurse-kim":"mo-s-garage"},"w":"clear"}
 11:27 | Doris gave Bucky a compliment by accident. | {"t":29980347.5,"at":"duck-pond","who":["doris","bucky"],"k":"small","mv":{"lorraine":"mo-s-garage","gladys":"mo-s-garage"},"w":"clear"}
+11:27 | Gary and Marge raced to Steve's Bakery. A squirrel beat both. | {"t":29980347.75,"at":"steve-s-bakery","who":["gary","marge"],"k":"small","mv":{"mrs-crumb":"steve-s-bakery","beatrix":"suds-laundromat","gary":"steve-s-bakery","marge":"steve-s-bakery"},"w":"clear"}
