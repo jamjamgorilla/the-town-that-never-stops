@@ -98,3 +98,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:24 | Linda got stuck in a chair at Train Station and acted like it was on purpose. | {"t":29980224.0,"at":"train-station","who":["linda"],"k":"small","mv":{"wendell":"steve-s-bakery","walt":"hank-s-farm"},"w":"clouds"}
 09:24 | Ferris lost a thumb war against themselves. | {"t":29980224.25,"at":"the-school","who":["ferris"],"k":"small","mv":{"mrs-crumb":"steve-s-bakery","lou":"lorraine-s-ice-cream","ferris":"the-school"},"w":"clouds"}
 09:24 | James got recognized as "the one who is the mayor" and signed a napkin. | {"t":29980224.5,"at":"the-library","who":["james"],"k":"small","mv":{"otis":"lorraine-s-ice-cream","james":"the-library"},"w":"clouds"}
+09:24 | Bucky came to Gary's Hot Dogs dressed for a different event. | {"t":29980224.75,"at":"gary-s-hot-dogs","who":["bucky"],"k":"small","mv":{"otis":"the-bank","harold":"mo-s-garage"},"w":"clouds"}
