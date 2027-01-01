@@ -202,3 +202,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:50 | Penny thanked Agnes for something somebody else did. Agnes took it. | {"t":29980070.0,"at":"lorraine-s-ice-cream","who":["penny","agnes"],"k":"small","mv":{"penny":"lorraine-s-ice-cream","agnes":"lorraine-s-ice-cream"},"w":"clouds"}
 06:50 | Coach Reggie lost the anvil somewhere near Town Hall. | {"t":29980070.25,"at":"town-hall","who":["coach-reggie"],"k":"small","mv":{"officer-dan":"birch-house","coach-reggie":"town-hall"},"w":"clouds"}
 06:50 | Hank told Linda "we need to talk", then forgot about what. | {"t":29980070.5,"at":"suds-laundromat","who":["hank","linda"],"k":"small","mv":{"hank":"suds-laundromat","linda":"suds-laundromat"},"w":"clouds"}
+06:50 | Agnes asked Big Steve for help. Big Steve said "it's a long story." | {"t":29980070.75,"at":"gary-s-hot-dogs","who":["big-steve","agnes"],"k":"small","mv":{"linda":"cedar-house","agnes":"gary-s-hot-dogs"},"w":"clouds"}
