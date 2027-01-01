@@ -157,3 +157,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:38 | Mrs. Crumb remembered Linda's birthday. It was in the spring. | {"t":29979938.75,"who":["mrs-crumb"],"k":"night","w":"clear"}
 04:39 | A car drove up to The Diner slowly, changed its mind, and drove back. | {"t":29979939.0,"at":"the-diner","k":"night","w":"clear"}
 04:39 | Earl tapped twice on the wall of Town Hall. The wall tapped back once. | {"t":29979939.25,"at":"town-hall","who":["earl"],"k":"night","mv":{"earl":"town-hall"},"w":"clear"}
+04:39 | A paper bag did a full lap around The Hospital. | {"t":29979939.5,"at":"the-hospital","k":"night","w":"clear"}
