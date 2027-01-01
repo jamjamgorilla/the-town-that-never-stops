@@ -50,3 +50,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:12 | Earl ate chili on a bench and checked the time every ten seconds. | {"t":29979612.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 23:12 | Priya told Gladys "we need to talk", then forgot about what. | {"t":29979612.25,"at":"the-courthouse","who":["priya","gladys"],"k":"small","mv":{"priya":"the-courthouse"},"w":"rain"}
 23:12 | Chuck and Theo had the same dream and will never find out. | {"t":29979612.5,"who":["chuck"],"k":"night","w":"rain"}
+23:12 | Bucky is asleep with one eye open. The other one is the problem. | {"t":29979612.75,"who":["bucky"],"k":"night","mv":{"priya":"elm-house"},"w":"rain"}
