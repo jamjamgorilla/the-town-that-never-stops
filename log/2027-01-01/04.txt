@@ -208,3 +208,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:51 | It's so quiet at The Library that you can hear the signs. | {"t":29979651.5,"at":"the-library","k":"night","mv":{"earl":"the-fire-station"},"w":"rain"}
 23:51 | Laughing, then coughing came from the roof of Duck Pond, then a pause, then an apology. | {"t":29979651.75,"at":"duck-pond","k":"night","w":"rain"}
 23:52 | Priya is reading old messages from Small Steve and getting sleepy all over again. | {"t":29979652.0,"who":["priya"],"k":"night","w":"rain"}
+23:52 | A chicken looked at the moon for a long time. | {"t":29979652.25,"at":"elm-house","k":"night","w":"rain"}
