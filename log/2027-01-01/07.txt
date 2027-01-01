@@ -146,3 +146,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:36 | Lorraine heard a honk from the kitchen and blamed the kitchen. | {"t":29979816.0,"who":["lorraine"],"k":"night","w":"clear"}
 02:36 | Somebody whispering "no" came from the roof of Mo's Garage, then a pause, then an apology. | {"t":29979816.25,"at":"mo-s-garage","k":"night","w":"clear"}
 02:36 | Somebody left the door at Mo's Garage open. The turtle is inside. | {"t":29979816.5,"at":"mo-s-garage","k":"night","w":"clear"}
+02:36 | Rocco laughed out loud in their sleep. Small Steve would like to know why. | {"t":29979816.75,"who":["rocco"],"k":"night","w":"clear"}
