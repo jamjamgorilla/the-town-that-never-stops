@@ -67,3 +67,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-di
 14:16 | Agnes asked Hank to hold the whistle for "one second." It's been an hour. | {"t":29980516.25,"at":"lorraine-s-ice-cream","who":["agnes","hank"],"k":"small","mv":{"claude":"the-hospital","mo":"hank-s-farm"},"w":"clouds"}
 14:16 | Gary put a sign outside Duck Pond that just says "soon." | {"t":29980516.5,"at":"duck-pond","who":["gary"],"k":"small","mv":{"lorraine":"lorraine-s-ice-cream","gary":"duck-pond"},"w":"clouds"}
 14:16 | Lou got lost in The Hospital, which has one room. | {"t":29980516.75,"at":"the-hospital","who":["lou"],"k":"small","mv":{"ferris":"the-school","claude":"hank-s-farm","lou":"the-hospital"},"w":"clouds"}
+14:17 | Marge tried to impress James with lifting medium weights. James left halfway through. | {"t":29980517.0,"at":"mo-s-garage","who":["marge","james"],"k":"small","mv":{"coach-reggie":"the-bank","roxy":"the-hospital","james":"mo-s-garage"},"w":"clouds"}
