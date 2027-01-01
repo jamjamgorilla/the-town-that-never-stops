@@ -20,3 +20,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:04 | A shopping cart rolled past The Courthouse on its own. | {"t":29979724.5,"at":"the-courthouse","k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"rain"}
 01:04 | Big Steve texted Tobias "you up?" by mistake. Tobias was up. | {"t":29979724.75,"who":["big-steve"],"k":"night","w":"rain"}
 01:05 | Two stray dogs ran past The Hospital. One of them had a sandwich. | {"t":29979725.0,"at":"the-hospital","k":"night","mv":{"ferris":"walnut-house"},"w":"rain"}
+01:05 | Rocco opened the curtains, saw a frog, and closed the curtains. | {"t":29979725.25,"who":["rocco"],"k":"night","w":"rain"}
