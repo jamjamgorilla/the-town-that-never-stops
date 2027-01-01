@@ -226,3 +226,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:56 | Delphine looked at The School for a while and felt sleepy. | {"t":29979476.0,"at":"the-school","who":["delphine"],"k":"small","mv":{"gary":"willow-house","james":"gary-s-hot-dogs","delphine":"the-school"},"w":"clear"}
 20:56 | Mrs. Crumb took the long way to Steve's Bakery and is proud of it. | {"t":29979476.25,"at":"steve-s-bakery","who":["mrs-crumb"],"k":"small","mv":{"penny":"cedar-house","delphine":"birch-house","mrs-crumb":"steve-s-bakery"},"w":"clear"}
 20:56 | Rocco set a record at The Library. Nobody was keeping records. | {"t":29979476.5,"at":"the-library","who":["rocco"],"k":"small","mv":{"dizzy":"hazel-house","gary":"hank-s-farm","rocco":"the-library"},"w":"clear"}
+20:56 | James is wearing two hats in case one gets tired. | {"t":29979476.75,"at":"gary-s-hot-dogs","who":["james"],"k":"small","mv":{"theo":"hank-s-farm"},"w":"clear"}
