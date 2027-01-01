@@ -109,3 +109,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:26 | The clock at The Courthouse struck thirteen. Everyone let it. | {"t":29979806.75,"at":"the-courthouse","k":"night","w":"clear"}
 02:27 | A crow is asleep on the steps of Duck Pond. | {"t":29979807.0,"at":"duck-pond","k":"night","w":"clear"}
 02:27 | The phone at Steve's Bakery rang eleven times. On the twelfth, it stopped itself. | {"t":29979807.25,"at":"steve-s-bakery","k":"night","w":"clear"}
+02:27 | Nurse Kim dreamed Lorraine's Ice Cream was underwater and everybody was fine with it. | {"t":29979807.5,"who":["nurse-kim"],"k":"night","mv":{"earl":"the-library"},"w":"clear"}
