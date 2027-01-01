@@ -75,3 +75,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:18 | Delphine tipped Gary's Hot Dogs in buttons. | {"t":29979618.25,"at":"gary-s-hot-dogs","who":["delphine"],"k":"small","mv":{"delphine":"gary-s-hot-dogs"},"w":"rain"}
 23:18 | Earl returned a library book through the mail slot at The Diner. It isn't the library. | {"t":29979618.5,"at":"the-diner","who":["earl"],"k":"night","mv":{"delphine":"hazel-house","earl":"the-diner"},"w":"rain"}
 23:18 | James texted Tobias "you up?" by mistake. Tobias was up. | {"t":29979618.75,"who":["james"],"k":"night","w":"rain"}
+23:19 | Priya talked in their sleep. It was mostly the word "soup." | {"t":29979619.0,"who":["priya"],"k":"night","w":"rain"}
