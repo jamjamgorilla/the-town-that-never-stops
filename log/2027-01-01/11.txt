@@ -17,3 +17,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:03 | Hank found a map, followed it, and ended up at The Observatory again. | {"t":29980023.75,"at":"the-observatory","who":["hank"],"k":"small","mv":{"gladys":"cedar-house","hank":"the-observatory"},"w":"clear"}
 06:04 | Harold is teaching James yoga. James is already better at it. | {"t":29980024.0,"at":"train-station","who":["harold","james"],"k":"small","mv":{"james":"train-station"},"w":"clear"}
 06:04 | Lorraine keeps saying "long story short" and then telling all of it. | {"t":29980024.25,"at":"the-diner","who":["lorraine"],"k":"small","mv":{"lorraine":"the-diner"},"w":"clear"}
+06:04 | Gladys told a goose to act natural. | {"t":29980024.5,"at":"the-bank","who":["gladys"],"k":"small","mv":{"hank":"cedar-house","stan":"spruce-house","gladys":"the-bank"},"w":"clear"}
