@@ -195,3 +195,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:48 | James laughed at something from last week. | {"t":29979648.25,"at":"the-observatory","who":["james"],"k":"small","mv":{"james":"the-observatory"},"w":"rain"}
 23:48 | Earl swept the path to The Park and then walked on the grass. | {"t":29979648.5,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"rain"}
 23:48 | Harold held a tiny funeral for gas station sushi. | {"t":29979648.75,"at":"train-station","who":["harold"],"k":"small","w":"rain"}
+23:49 | Tobias dreamed about a second town. It had the same people but better parking. | {"t":29979649.0,"who":["tobias"],"k":"night","w":"rain"}
