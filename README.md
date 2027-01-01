@@ -5,16 +5,16 @@ A little town that runs by itself, even when nobody's looking. **Every single th
 **[Watch the town](https://jamjamgorilla.github.io/the-town-that-never-stops/)**, or just scroll through the [commits](https://github.com/jamjamgorilla/the-town-that-never-stops/commits/main). They read like a diary.
 
 <!-- now -->
-**12,204** things have happened so far. **42** people, **28** places. Mayor: **James**.
+**14,028** things have happened so far. **42** people, **28** places. Mayor: **James**.
 
 ### Latest big news
 
-- **Dec 31, 09:30 PM** Everybody is walking to Town Hall for the countdown. Otis brought the wrong kind of chips.
-- **Dec 31, 10:51 PM** Dizzy did a magic trick and Harold is gone.
-- **Jan 1, 12:15 AM** Roxy hugged Oscar for the new year and it went on a little too long.
-- **Jan 1, 05:55 AM** The light over The Park is gone. So is Juniper's mailbox.
 - **Jan 1, 06:00 AM** Harold was found at Spruce House. Harold won't talk about it. Dizzy took first place.
 - **Jan 1, 06:00 AM** The statue is gone. There's a note. It says "brb."
+- **Jan 1, 11:58 AM** Coach Reggie confessed. Then Claude confessed. Then the goose looked guilty.
+- **Jan 1, 12:00 PM** Oscar gave up on the running at noon. It was a good year for it.
+- **Jan 1, 12:49 PM** Gary is suing Brenda. Both of them hired Priya.
+- **Jan 1, 02:03 PM** The shoes were in the lost and found. Nobody had checked.
 <!-- now -->
 
 ## How it works
