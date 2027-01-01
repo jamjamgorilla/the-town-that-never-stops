@@ -191,3 +191,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","lor
 11:47 | Ferris started learning bonsai. It is not going well. | {"t":29980367.25,"at":"gary-s-hot-dogs","who":["ferris"],"k":"small","mv":{"lou":"duck-pond","pickles":"duck-pond","ferris":"gary-s-hot-dogs"},"w":"clear"}
 11:47 | Fern spent an hour at Suds Laundromat and bought one screw. | {"t":29980367.5,"at":"suds-laundromat","who":["fern"],"k":"small","mv":{"delphine":"train-station","james":"the-diner","fern":"suds-laundromat"},"w":"clear"}
 11:47 | Mrs. Crumb told Hank "we need to talk", then forgot about what. | {"t":29980367.75,"at":"duck-pond","who":["mrs-crumb","hank"],"k":"small","mv":{"lorraine":"the-hospital","small-steve":"suds-laundromat","hank":"duck-pond"},"w":"clear"}
+11:48 | Otis wrote a strongly worded letter to a goat. | {"t":29980368.0,"at":"suds-laundromat","who":["otis"],"k":"small","mv":{"mrs-crumb":"the-diner"},"w":"clear"}
