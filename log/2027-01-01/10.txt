@@ -93,3 +93,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:22 | A crow and Earl looked at each other for a while. Earl went first. | {"t":29979982.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 05:23 | Roxy fell asleep with the TV on. The TV is watching Roxy now. | {"t":29979983.0,"who":["roxy"],"k":"night","w":"clear"}
 05:23 | Priya is asleep with one eye open. The other one is the problem. | {"t":29979983.25,"who":["priya"],"k":"night","w":"clear"}
+05:23 | Earl walked past Steve's Bakery, nodded at nothing, and kept going. | {"t":29979983.5,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"clear"}
