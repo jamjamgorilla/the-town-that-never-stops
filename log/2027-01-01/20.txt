@@ -168,3 +168,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 15:41 | Theo asked to speak to whoever is in charge at Town Hall. It was them. | {"t":29980601.5,"at":"town-hall","who":["theo"],"k":"small","mv":{"ferris":"the-fire-station","officer-dan":"duck-pond","theo":"town-hall"},"w":"clear"}
 15:41 | Claude yelled "I'm fine" from very far away. | {"t":29980601.75,"at":"the-fire-station","who":["claude"],"k":"small","mv":{"pickles":"the-diner","small-steve":"the-park"},"w":"clear"}
 15:42 | Doris took the long way to Mo's Garage and is proud of it. | {"t":29980602.0,"at":"mo-s-garage","who":["doris"],"k":"small","mv":{"gladys":"town-hall","mrs-crumb":"the-courthouse"},"w":"clear"}
+15:42 | Gladys took a picture of The Hospital. It's mostly thumb. | {"t":29980602.25,"at":"the-hospital","who":["gladys"],"k":"small","mv":{"walt":"the-courthouse","mrs-crumb":"the-fire-station","gladys":"the-hospital"},"w":"clear"}
