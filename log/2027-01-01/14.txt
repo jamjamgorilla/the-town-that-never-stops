@@ -197,3 +197,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:48 | Oscar started learning tap dancing. It is not going well. | {"t":29980248.75,"at":"the-park","who":["oscar"],"k":"small","mv":{"small-steve":"hank-s-farm"},"w":"clear"}
 09:49 | Stan asked The Courthouse if it does birthdays. It does not matter what The Courthouse is. | {"t":29980249.0,"at":"the-courthouse","who":["stan"],"k":"small","mv":{"officer-dan":"the-school","gladys":"the-diner","stan":"the-courthouse"},"w":"clear"}
 09:49 | Gary and Lorraine carried a couch past Hank's Farm. Neither of them owns a couch. | {"t":29980249.25,"at":"hank-s-farm","who":["gary","lorraine"],"k":"small","mv":{"james":"the-fire-station","walt":"mo-s-garage","lorraine":"hank-s-farm"},"w":"clear"}
+09:49 | Beatrix is wearing their shirt backwards. It's been hours. | {"t":29980249.5,"at":"the-school","who":["beatrix"],"k":"small","mv":{"theo":"gary-s-hot-dogs","hank":"mo-s-garage"},"w":"clear"}
