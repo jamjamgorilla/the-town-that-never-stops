@@ -101,3 +101,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:24 | Bucky came to Gary's Hot Dogs dressed for a different event. | {"t":29980224.75,"at":"gary-s-hot-dogs","who":["bucky"],"k":"small","mv":{"otis":"the-bank","harold":"mo-s-garage"},"w":"clouds"}
 09:25 | Oscar gave directions to Town Hall. They were for a different town. | {"t":29980225.0,"at":"town-hall","who":["oscar"],"k":"small","mv":{"lou":"hank-s-farm","james":"gary-s-hot-dogs"},"w":"clouds"}
 09:25 | Harold caught a boot at Duck Pond. It fits. | {"t":29980225.25,"at":"duck-pond","who":["harold"],"k":"small","mv":{"roxy":"steve-s-bakery","harold":"duck-pond"},"w":"clouds"}
+09:25 | Coach Reggie asked Gary's Hot Dogs for a menu and read it like a novel. | {"t":29980225.5,"at":"gary-s-hot-dogs","who":["coach-reggie"],"k":"small","mv":{"harold":"steve-s-bakery","dizzy":"the-school","coach-reggie":"gary-s-hot-dogs"},"w":"clouds"}
