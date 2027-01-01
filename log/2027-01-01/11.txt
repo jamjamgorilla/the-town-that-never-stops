@@ -171,3 +171,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:42 | Fern told Marge a secret. Marge already told Fern that one. | {"t":29980062.25,"at":"lorraine-s-ice-cream","who":["fern","marge"],"k":"small","mv":{"lou":"willow-house","fern":"lorraine-s-ice-cream"},"w":"clouds"}
 06:42 | Hank did a very slow lap around Suds Laundromat. | {"t":29980062.5,"at":"suds-laundromat","who":["hank"],"k":"small","mv":{"gary":"birch-house","brenda":"hazel-house"},"w":"clouds"}
 06:42 | Mrs. Crumb has a new theory: the laundromat never closes because it can't. | {"t":29980062.75,"at":"train-station","who":["mrs-crumb"],"k":"small","mv":{"mrs-crumb":"train-station"},"w":"clouds"}
+06:43 | Mrs. Crumb whistled the same four notes for half an hour. | {"t":29980063.0,"at":"train-station","who":["mrs-crumb"],"k":"small","mv":{"hank":"cedar-house"},"w":"clouds"}
