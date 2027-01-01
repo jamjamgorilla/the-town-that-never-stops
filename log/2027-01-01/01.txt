@@ -23,3 +23,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:05 | Walt and Big Steve are having a contest to see who cares less. Both are losing. | {"t":29979425.25,"at":"the-observatory","who":["walt","big-steve"],"k":"small","mv":{"pickles":"the-park","walt":"the-observatory","big-steve":"the-observatory"},"w":"clear"}
 20:05 | Walt and Lou started a club. The only rule is "a wet sock teaches twice." | {"t":29979425.5,"at":"the-observatory","who":["walt","lou"],"k":"small","fx":"heart","mv":{"hank":"walnut-house","lou":"the-observatory"},"w":"clear"}
 20:05 | Fern ate a plain bagel and said it tasted like a Wednesday. | {"t":29979425.75,"at":"steve-s-bakery","who":["fern"],"k":"small","mv":{"harold":"gary-s-hot-dogs","marge":"walnut-house"},"w":"clear"}
+20:06 | Ferris did a very slow lap around The Diner. | {"t":29979426.0,"at":"the-diner","who":["ferris"],"k":"small","mv":{"coach-reggie":"the-arcade","priya":"the-observatory"},"w":"clear"}
