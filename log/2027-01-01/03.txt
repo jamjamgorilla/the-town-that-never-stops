@@ -29,3 +29,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:06 | Walt opened an umbrella indoors at The Diner. Everybody left. | {"t":29979546.75,"at":"the-diner","who":["walt"],"k":"small","mv":{"beatrix":"pine-house","walt":"the-diner"},"w":"clear"}
 22:07 | Wendell asked Suds Laundromat if they had this in blue. It was a wall. | {"t":29979547.0,"at":"suds-laundromat","who":["wendell"],"k":"small","mv":{"theo":"elm-house","wendell":"suds-laundromat"},"w":"clear"}
 22:07 | Doris looked at The Library for a while and felt calm. | {"t":29979547.25,"at":"the-library","who":["doris"],"k":"small","mv":{"wendell":"maple-house","doris":"the-library"},"w":"clear"}
+22:07 | Delphine entered the cursed teapot in a contest at Suds Laundromat. It came in third. | {"t":29979547.5,"at":"suds-laundromat","who":["delphine"],"k":"small","mv":{"walt":"pine-house","delphine":"suds-laundromat"},"w":"clear"}
