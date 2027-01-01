@@ -194,3 +194,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:48 | Priya found a dollar outside Mo's Garage and bragged about it. | {"t":29979468.0,"at":"mo-s-garage","who":["priya"],"k":"small","mv":{"hank":"hank-s-farm","penny":"elm-house"},"w":"clear"}
 20:48 | Nurse Kim ordered a pickle at Gary's Hot Dogs and sent it back for being "too loud." | {"t":29979468.25,"at":"gary-s-hot-dogs","who":["nurse-kim"],"k":"small","mv":{"lou":"cedar-house","walt":"birch-house","nurse-kim":"gary-s-hot-dogs"},"w":"clear"}
 20:48 | Beatrix tipped Steve's Bakery in buttons. | {"t":29979468.5,"at":"steve-s-bakery","who":["beatrix"],"k":"small","mv":{"james":"maple-house","roxy":"gary-s-hot-dogs"},"w":"clear"}
+20:48 | Harold dropped their keys, picked them up, and dropped them again. | {"t":29979468.75,"at":"gary-s-hot-dogs","who":["harold"],"k":"small","mv":{"beatrix":"willow-house","harold":"gary-s-hot-dogs"},"w":"clear"}
