@@ -203,3 +203,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:50 | Linda and Theo waved at each other from their windows and will never bring it up. | {"t":29979890.25,"who":["linda"],"k":"night","w":"clear"}
 03:50 | Moira dreamed about Harold. In the dream, Harold had their face. | {"t":29979890.5,"who":["moira"],"k":"night","w":"clear"}
 03:50 | Oscar turned the pillow over to the cold side. Best moment of the week. | {"t":29979890.75,"who":["oscar"],"k":"night","w":"clear"}
+03:51 | Earl paid a squirrel in cash. | {"t":29979891.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
