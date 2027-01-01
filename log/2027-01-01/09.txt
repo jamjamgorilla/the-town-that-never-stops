@@ -112,3 +112,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:27 | Claude woke up, said "Mo's Garage" very clearly, and has no memory of it. | {"t":29979927.5,"who":["claude"],"k":"night","w":"clear"}
 04:27 | Otis rolled over and is now fully off the bed. | {"t":29979927.75,"who":["otis"],"k":"night","w":"clear"}
 04:28 | Ferris found a bun with no hot dog in a coat pocket at a very bad time to find it. | {"t":29979928.0,"who":["ferris"],"k":"night","w":"clear"}
+04:28 | The phone at Lorraine's Ice Cream rang eleven times. On the twelfth, it stopped itself. | {"t":29979928.25,"at":"lorraine-s-ice-cream","k":"night","w":"clear"}
