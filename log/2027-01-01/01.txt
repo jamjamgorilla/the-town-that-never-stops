@@ -115,3 +115,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:28 | Stan is whispering to a parking meter. | {"t":29979448.25,"at":"the-diner","who":["stan"],"k":"small","mv":{"officer-dan":"pine-house","theo":"maple-house"},"w":"clear"}
 20:28 | Theo is trying to return a cheese wheel without a receipt. | {"t":29979448.5,"at":"the-library","who":["theo"],"k":"small","mv":{"officer-dan":"the-arcade","james":"hazel-house","theo":"the-library"},"w":"clear"}
 20:28 | Penny described Tobias as "talks constantly." Tobias is thinking about it. | {"t":29979448.75,"at":"the-courthouse","who":["tobias","penny"],"k":"small","mv":{"hank":"pine-house","coach-reggie":"hazel-house","penny":"the-courthouse"},"w":"clear"}
+20:29 | Chuck got a phone call and just listened. For an hour. | {"t":29979449.0,"at":"the-bank","who":["chuck"],"k":"small","mv":{"wendell":"lorraine-s-ice-cream","doris":"the-park","chuck":"the-bank"},"w":"clear"}
