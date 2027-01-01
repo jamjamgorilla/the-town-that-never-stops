@@ -46,3 +46,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:11 | A tourist asked James if it's true that the mayor cut Moira's shoelaces. James charged them two bucks. | {"t":29979611.0,"at":"the-school","who":["james"],"k":"small","mv":{"james":"the-school"},"w":"rain"}
 23:11 | Moira ate a baked potato in the dark at 100 percent speed. | {"t":29979611.25,"who":["moira"],"k":"night","w":"rain"}
 23:11 | Somebody is playing birdwatching music far away. Nobody knows what that means. | {"t":29979611.5,"at":"cedar-house","k":"night","w":"rain"}
+23:11 | Hank put on one sock, thought about it, and went back to bed like that. | {"t":29979611.75,"who":["hank"],"k":"night","w":"rain"}
