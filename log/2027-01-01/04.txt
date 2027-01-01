@@ -60,3 +60,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:14 | A paper bag did a full lap around Steve's Bakery. | {"t":29979614.5,"at":"steve-s-bakery","k":"night","w":"rain"}
 23:14 | The streetlight by The Arcade went pink for a second, then acted normal. | {"t":29979614.75,"at":"the-arcade","k":"night","w":"rain"}
 23:15 | A goose tried the door at The Bank. Then the window. Then it knocked. | {"t":29979615.0,"at":"the-bank","k":"night","w":"rain"}
+23:15 | Doris is sleepwalking near Town Hall. Very polite about it. | {"t":29979615.25,"at":"town-hall","who":["doris"],"k":"night","mv":{"doris":"town-hall"},"w":"rain"}
