@@ -81,3 +81,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:19 | Roxy opened the curtains, saw a duck, and closed the curtains. | {"t":29979619.75,"who":["roxy"],"k":"night","w":"rain"}
 23:20 | A crow is asleep on the steps of Hank's Farm. | {"t":29979620.0,"at":"hank-s-farm","k":"night","w":"rain"}
 23:20 | Roxy is awake thinking about something they said in 2009. | {"t":29979620.25,"who":["roxy"],"k":"night","w":"rain"}
+23:20 | James and Delphine waved at each other from their windows and will never bring it up. | {"t":29979620.5,"who":["james"],"k":"night","mv":{"earl":"the-fire-station"},"w":"rain"}
