@@ -45,3 +45,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:10 | Lorraine fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29980030.75,"at":"duck-pond","who":["lorraine"],"k":"small","mv":{"lorraine":"duck-pond"},"w":"clear"}
 06:11 | Fern gave Penny a nickname. Penny hates it. | {"t":29980031.0,"at":"the-observatory","who":["fern","penny"],"k":"small","mv":{"otis":"maple-house","fern":"the-observatory","penny":"the-observatory"},"w":"clear"}
 06:11 | Wendell asked a squirrel for advice and seems happy with it. | {"t":29980031.25,"at":"the-library","who":["wendell"],"k":"small","mv":{"penny":"spruce-house","wendell":"the-library"},"w":"clear"}
+06:11 | Mrs. Crumb read a whole sign at The Library out loud, slowly. | {"t":29980031.5,"at":"the-library","who":["mrs-crumb"],"k":"small","mv":{"beatrix":"pine-house","mrs-crumb":"the-library"},"w":"clear"}
