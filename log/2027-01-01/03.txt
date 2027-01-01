@@ -126,3 +126,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:31 | A tourist asked Gladys if it's true that a raccoon in a tie paid The Fire Station back. Gladys charged them two bucks. | {"t":29979571.0,"at":"the-arcade","who":["gladys"],"k":"small","mv":{"wendell":"maple-house"},"w":"rain"}
 22:31 | Otis took the long way to The Arcade and is proud of it. | {"t":29979571.25,"at":"the-arcade","who":["otis"],"k":"small","mv":{"otis":"the-arcade"},"w":"rain"}
 22:31 | Dizzy got a splinter from a handshake. | {"t":29979571.5,"at":"the-diner","who":["dizzy"],"k":"small","mv":{"lou":"willow-house","earl":"suds-laundromat"},"w":"rain"}
+22:31 | Theo gave a long speech about being somebody who paints things. | {"t":29979571.75,"at":"the-school","who":["theo"],"k":"small","mv":{"penny":"spruce-house","theo":"the-school"},"w":"rain"}
