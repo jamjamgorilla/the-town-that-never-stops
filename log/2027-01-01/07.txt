@@ -49,3 +49,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:11 | Earl wrote something down, looked at Steve's Bakery, and crossed it out. | {"t":29979791.75,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"theo":"elm-house","earl":"steve-s-bakery"},"w":"clear"}
 02:12 | Nurse Kim found a baked potato in a coat pocket at a very bad time to find it. | {"t":29979792.0,"who":["nurse-kim"],"k":"night","w":"clear"}
 02:12 | Oscar is asleep with one eye open. The other one is the problem. | {"t":29979792.25,"who":["oscar"],"k":"night","w":"clear"}
+02:12 | Earl set his watch to the clock at Duck Pond, then set the clock to his watch. | {"t":29979792.5,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"clear"}
