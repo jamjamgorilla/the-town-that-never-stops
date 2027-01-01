@@ -106,3 +106,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:26 | Juniper did a very slow lap around Duck Pond. | {"t":29980646.0,"at":"duck-pond","who":["juniper"],"k":"small","mv":{"claude":"steve-s-bakery","nurse-kim":"hank-s-farm"},"w":"clear"}
 16:26 | Doris parked across three spaces. Doris does not have a car. | {"t":29980646.25,"at":"steve-s-bakery","who":["doris"],"k":"small","mv":{"ferris":"the-school","gladys":"mo-s-garage","doris":"steve-s-bakery"},"w":"clear"}
 16:26 | Dizzy plays the trumpet, but not today, apparently. | {"t":29980646.5,"at":"the-school","who":["dizzy"],"k":"small","mv":{"mo":"the-park","dizzy":"the-school"},"w":"clear"}
+16:26 | Delphine put a sign outside Town Hall that just says "soon." | {"t":29980646.75,"at":"town-hall","who":["delphine"],"k":"small","mv":{"small-steve":"the-school","delphine":"town-hall"},"w":"clear"}
