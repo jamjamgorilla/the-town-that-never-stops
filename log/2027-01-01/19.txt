@@ -56,3 +56,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-di
 14:13 | Mrs. Crumb feels important and won't say why. | {"t":29980513.5,"at":"the-diner","who":["mrs-crumb"],"k":"small","mv":{"mrs-crumb":"the-diner","walt":"suds-laundromat"},"w":"clouds"}
 14:13 | Mo is on a third plate of something at The Diner. Nobody knows what it is. | {"t":29980513.75,"at":"the-diner","who":["mo"],"k":"small","mv":{"ferris":"the-school","agnes":"mo-s-garage"},"w":"clouds"}
 14:14 | Dizzy is grading everybody at The Library. Highest so far: C plus. | {"t":29980514.0,"at":"the-library","who":["dizzy"],"k":"small","mv":{"lorraine":"the-park"},"w":"clouds"}
+14:14 | Lou had a picnic alone at Hank's Farm. A squirrel made it two. | {"t":29980514.25,"at":"hank-s-farm","who":["lou"],"k":"small","mv":{"mrs-crumb":"town-hall","small-steve":"steve-s-bakery","lou":"hank-s-farm"},"w":"clouds"}
