@@ -97,3 +97,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:23 | Priya lost the birdcage with no bird somewhere near The Library. | {"t":29979743.75,"at":"the-library","who":["priya"],"k":"small","mv":{"priya":"the-library"},"w":"rain"}
 01:24 | Chuck found a cheese wheel in a coat pocket at a very bad time to find it. | {"t":29979744.0,"who":["chuck"],"k":"night","w":"rain"}
 01:24 | Penny dreamed Duck Pond was underwater and everybody was fine with it. | {"t":29979744.25,"who":["penny"],"k":"night","mv":{"earl":"the-hospital"},"w":"rain"}
+01:24 | Nurse Kim rolled over and is now fully off the bed. | {"t":29979744.5,"who":["nurse-kim"],"k":"night","w":"rain"}
