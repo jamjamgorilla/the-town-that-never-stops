@@ -223,3 +223,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:55 | Claude has been walking behind Earl for ten minutes and it's too late to say anything. | {"t":29979595.25,"at":"lorraine-s-ice-cream","who":["claude","earl"],"k":"small","mv":{"earl":"lorraine-s-ice-cream"},"w":"rain"}
 22:55 | Harold yelled "I'm fine" from very far away. | {"t":29979595.5,"at":"train-station","who":["harold"],"k":"small","mv":{"delphine":"hazel-house","hank":"cedar-house"},"w":"rain"}
 22:55 | Claude rang the little bell at The Hospital and ran. | {"t":29979595.75,"at":"the-hospital","who":["claude"],"k":"small","mv":{"penny":"spruce-house","claude":"the-hospital"},"w":"rain"}
+22:56 | Delphine fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29979596.0,"at":"duck-pond","who":["delphine"],"k":"small","mv":{"theo":"elm-house","delphine":"duck-pond"},"w":"rain"}
