@@ -212,3 +212,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:52 | James brought a garden gnome to The Library and won't explain. | {"t":29980072.5,"at":"the-library","who":["james"],"k":"small","w":"clouds"}
 06:52 | Otis and Moira argued about whether waffles counts as a meal. | {"t":29980072.75,"at":"the-park","who":["otis","moira"],"k":"small","mv":{"lorraine":"spruce-house","otis":"the-park","moira":"the-park"},"w":"clouds"}
 06:53 | James keeps saying "long story short" and then telling all of it. | {"t":29980073.0,"at":"the-library","who":["james"],"k":"small","mv":{"hank":"cedar-house"},"w":"clouds"}
+06:53 | Juniper asked what's good at The Diner. Everybody looked at the floor. | {"t":29980073.25,"at":"the-diner","who":["juniper"],"k":"small","mv":{"dizzy":"maple-house","juniper":"the-diner"},"w":"clouds"}
