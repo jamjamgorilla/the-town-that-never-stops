@@ -133,3 +133,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:32 | Officer Dan has been "about to go to bed" since nine. | {"t":29979812.75,"who":["officer-dan"],"k":"night","w":"clear"}
 02:33 | Lou dreamed about a corn dog. It dreamed back. | {"t":29979813.0,"who":["lou"],"k":"night","w":"clear"}
 02:33 | Theo and Claude had the same dream and will never find out. | {"t":29979813.25,"who":["theo"],"k":"night","w":"clear"}
+02:33 | Priya found a kazoo in a bush near The Park and kept it. | {"t":29979813.5,"at":"the-park","who":["priya"],"k":"small","mv":{"priya":"the-park"},"w":"clear"}
