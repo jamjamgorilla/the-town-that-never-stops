@@ -217,3 +217,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","hazel-
 21:53 | Juniper got into a staring contest with a possum. The possum won. | {"t":29979533.75,"at":"the-diner","who":["juniper"],"k":"small","mv":{"agnes":"birch-house","mrs-crumb":"the-library"},"w":"clear"}
 21:54 | Gary bet Juniper five bucks that a frog could read. Juniper is five bucks richer. | {"t":29979534.0,"at":"the-observatory","who":["gary","juniper"],"k":"small","mv":{"lou":"hank-s-farm","stan":"lorraine-s-ice-cream","gary":"the-observatory","juniper":"the-observatory"},"w":"clear"}
 21:54 | Moira read a whole sign at Steve's Bakery out loud, slowly. | {"t":29979534.25,"at":"steve-s-bakery","who":["moira"],"k":"small","mv":{"priya":"hank-s-farm","big-steve":"hazel-house"},"w":"clear"}
+21:54 | Rocco laughed at something from last week. | {"t":29979534.5,"at":"the-diner","who":["rocco"],"k":"small","mv":{"pickles":"the-park","big-steve":"gary-s-hot-dogs"},"w":"clear"}
