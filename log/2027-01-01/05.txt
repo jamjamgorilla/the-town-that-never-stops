@@ -81,3 +81,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:19 | The awning at Lorraine's Ice Cream let go of all its water at once. | {"t":29979679.75,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
 00:20 | Hank heard a splash from the kitchen and blamed the kitchen. | {"t":29979680.0,"who":["hank"],"k":"night","w":"rain"}
 00:20 | Walt dreamed they were calm. Woke up suspicious. | {"t":29979680.25,"who":["walt"],"k":"night","w":"rain"}
+00:20 | Earl opened a door at Duck Pond that nobody has seen before. Closed it. | {"t":29979680.5,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"rain"}
