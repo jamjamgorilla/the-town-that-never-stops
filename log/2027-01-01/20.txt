@@ -194,3 +194,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 15:48 | Linda lost the typewriter somewhere near Mo's Garage. | {"t":29980608.0,"at":"mo-s-garage","who":["linda"],"k":"small","mv":{"nurse-kim":"suds-laundromat","stan":"the-diner","linda":"mo-s-garage"},"w":"clear"}
 15:48 | Agnes asked Fern to describe The Hospital in one word. Fern used nine. | {"t":29980608.25,"at":"the-hospital","who":["agnes","fern"],"k":"small","mv":{"james":"mo-s-garage","penny":"the-diner","fern":"the-hospital"},"w":"clear"}
 15:48 | Big Steve raced a squirrel up a tree at Hank's Farm and is still up there. | {"t":29980608.5,"at":"hank-s-farm","who":["big-steve"],"k":"small","mv":{"mrs-crumb":"the-bank","big-steve":"hank-s-farm"},"w":"clear"}
+15:48 | Stan found a dollar outside The Diner and bragged about it. | {"t":29980608.75,"at":"the-diner","who":["stan"],"k":"small","mv":{"lou":"the-fire-station","ferris":"mo-s-garage"},"w":"clear"}
