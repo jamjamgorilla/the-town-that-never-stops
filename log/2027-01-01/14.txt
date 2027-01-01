@@ -12,3 +12,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:02 | Penny applauded a possum for crossing the road. | {"t":29980202.5,"at":"suds-laundromat","who":["penny"],"k":"small","mv":{"theo":"the-diner","nurse-kim":"steve-s-bakery","penny":"suds-laundromat"},"w":"clouds"}
 09:02 | Linda said "watch this" at Steve's Bakery. Nobody was watching. | {"t":29980202.75,"at":"steve-s-bakery","who":["linda"],"k":"small","mv":{"wendell":"the-school","hank":"the-courthouse"},"w":"clouds"}
 09:03 | Officer Dan found a dollar outside The Hospital and bragged about it. | {"t":29980203.0,"at":"the-hospital","who":["officer-dan"],"k":"small","mv":{"ferris":"gary-s-hot-dogs","lou":"town-hall","officer-dan":"the-hospital"},"w":"clouds"}
+09:03 | Gary fell in at Duck Pond and said it was on purpose. | {"t":29980203.25,"at":"duck-pond","who":["gary"],"k":"small","mv":{"mo":"the-bank","stan":"the-hospital","gary":"duck-pond"},"w":"clouds"}
