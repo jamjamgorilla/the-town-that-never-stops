@@ -119,3 +119,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:29 | Oscar took the long way to Suds Laundromat and is proud of it. | {"t":29979449.25,"at":"suds-laundromat","who":["oscar"],"k":"small","mv":{"claude":"hank-s-farm","james":"the-observatory"},"w":"clear"}
 20:29 | Rocco found a map, followed it, and ended up at The Courthouse again. | {"t":29979449.5,"at":"the-courthouse","who":["rocco"],"k":"small","mv":{"gary":"the-library","hank":"hank-s-farm","rocco":"the-courthouse"},"w":"clear"}
 20:29 | Big Steve is carrying one shoe. It isn't theirs. | {"t":29979449.75,"at":"the-diner","who":["big-steve"],"k":"small","mv":{"delphine":"hank-s-farm","lou":"cedar-house","big-steve":"the-diner"},"w":"clear"}
+20:30 | Bucky asked The Arcade for a refund on a good time. | {"t":29979450.0,"at":"the-arcade","who":["bucky"],"k":"small","mv":{"doris":"the-library","bucky":"the-arcade"},"w":"clear"}
