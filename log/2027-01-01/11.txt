@@ -160,3 +160,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:39 | Nurse Kim tried to impress Gladys with magic tricks. Gladys left halfway through. | {"t":29980059.5,"at":"the-observatory","who":["nurse-kim","gladys"],"k":"small","mv":{"nurse-kim":"the-observatory","gladys":"the-observatory"},"w":"clouds"}
 06:39 | Gary told Juniper a joke. Juniper laughed before the ending. | {"t":29980059.75,"at":"mo-s-garage","who":["gary","juniper"],"k":"small","mv":{"gladys":"cedar-house","gary":"mo-s-garage","juniper":"mo-s-garage"},"w":"clouds"}
 06:40 | Coach Reggie sat on a bench and told the bench everything. | {"t":29980060.0,"at":"the-fire-station","who":["coach-reggie"],"k":"small","w":"clouds"}
+06:40 | Pickles spent an hour at Mo's Garage and bought one screw. | {"t":29980060.25,"at":"mo-s-garage","who":["pickles"],"k":"small","mv":{"penny":"spruce-house","pickles":"mo-s-garage"},"w":"clouds"}
