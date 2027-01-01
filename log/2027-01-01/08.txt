@@ -181,3 +181,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:44 | Earl swept the path to The Observatory and then walked on the grass. | {"t":29979884.75,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"clear"}
 03:45 | James texted Beatrix "you up?" by mistake. Beatrix was up. | {"t":29979885.0,"who":["james"],"k":"night","w":"clear"}
 03:45 | Theo wrote down a dream. In the morning it'll just say "a whole onion." | {"t":29979885.25,"who":["theo"],"k":"night","w":"clear"}
+03:45 | Earl opened a door at Steve's Bakery that nobody has seen before. Closed it. | {"t":29979885.5,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"clear"}
