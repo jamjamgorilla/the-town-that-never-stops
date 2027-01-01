@@ -88,3 +88,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 15:21 | Penny tried to pet a chicken that turned out to be a hat. | {"t":29980581.5,"at":"train-station","who":["penny"],"k":"small","mv":{"agnes":"mo-s-garage","roxy":"hank-s-farm"},"w":"clouds"}
 15:21 | Penny asked The Library for a refund on a good time. | {"t":29980581.75,"at":"the-library","who":["penny"],"k":"small","mv":{"stan":"the-diner","lou":"the-school","penny":"the-library"},"w":"clouds"}
 15:22 | Harold taught Tobias a secret handshake. It takes four minutes. | {"t":29980582.0,"at":"the-diner","who":["harold","tobias"],"k":"small","fx":"heart","mv":{"lorraine":"town-hall","gladys":"lorraine-s-ice-cream","tobias":"the-diner"},"w":"clouds"}
+15:22 | Pickles opened an umbrella indoors at Lorraine's Ice Cream. Everybody left. | {"t":29980582.25,"at":"lorraine-s-ice-cream","who":["pickles"],"k":"small","mv":{"claude":"the-courthouse","agnes":"steve-s-bakery"},"w":"clouds"}
