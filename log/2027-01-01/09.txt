@@ -37,3 +37,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:08 | Gladys talked in their sleep. It was mostly the word "soup." | {"t":29979908.75,"who":["gladys"],"k":"night","w":"clear"}
 04:09 | A leaf blew all the way from The Hospital to somewhere better. | {"t":29979909.0,"at":"the-hospital","k":"night","w":"clear"}
 04:09 | A raccoon is asleep on the steps of Train Station. | {"t":29979909.25,"at":"train-station","k":"night","w":"clear"}
+04:09 | A car drove up to The Courthouse slowly, changed its mind, and drove back. | {"t":29979909.5,"at":"the-courthouse","k":"night","w":"clear"}
