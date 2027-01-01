@@ -84,3 +84,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:20 | Dizzy ate a burrito the size of a boot in the dark at 100 percent speed. | {"t":29979920.5,"who":["dizzy"],"k":"night","w":"clear"}
 04:20 | The wind moved a chair outside Suds Laundromat. It looks better there. | {"t":29979920.75,"at":"suds-laundromat","k":"night","mv":{"delphine":"hazel-house"},"w":"clear"}
 04:21 | Rocco fell in at Duck Pond and said it was on purpose. | {"t":29979921.0,"at":"duck-pond","who":["rocco"],"k":"small","mv":{"rocco":"duck-pond"},"w":"clear"}
+04:21 | Earl left leftover cake on the steps of The Park with a note that says "for later." | {"t":29979921.25,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"clear"}
