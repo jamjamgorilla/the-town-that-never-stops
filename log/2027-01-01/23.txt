@@ -229,3 +229,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:56 | Linda said "watch this" at The Courthouse. Nobody was watching. | {"t":29980796.75,"at":"the-courthouse","who":["linda"],"k":"small","mv":{"mrs-crumb":"the-diner","nurse-kim":"the-diner"},"w":"clear"}
 18:57 | Doris got into a staring contest with a crow. The crow won. | {"t":29980797.0,"at":"the-arcade","who":["doris"],"k":"small","mv":{"gladys":"steve-s-bakery"},"w":"clear"}
 18:57 | Doris is wearing their shirt backwards. It's been hours. | {"t":29980797.25,"at":"town-hall","who":["doris"],"k":"small","mv":{"roxy":"gary-s-hot-dogs","penny":"steve-s-bakery","doris":"town-hall"},"w":"clear"}
+18:57 | Bucky is burying something at The Park and humming. | {"t":29980797.5,"at":"the-park","who":["bucky"],"k":"small","mv":{"nurse-kim":"lorraine-s-ice-cream","lorraine":"lorraine-s-ice-cream","bucky":"the-park"},"w":"clear"}
