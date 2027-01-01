@@ -68,3 +68,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:16 | Lou whistled the same four notes for half an hour. | {"t":29979556.5,"at":"mo-s-garage","who":["lou"],"k":"small","mv":{"lou":"mo-s-garage"},"w":"clear"}
 22:16 | Claude put way too much salt on seven pancakes and ate it out of pride. | {"t":29979556.75,"at":"gary-s-hot-dogs","who":["claude"],"k":"small","mv":{"pickles":"willow-house","claude":"gary-s-hot-dogs"},"w":"clear"}
 22:17 | Priya held a tiny funeral for fried rice. | {"t":29979557.0,"at":"the-arcade","who":["priya"],"k":"small","mv":{"priya":"the-arcade"},"w":"clear"}
+22:17 | Officer Dan told a stray dog to act natural. | {"t":29979557.25,"at":"the-library","who":["officer-dan"],"k":"small","mv":{"officer-dan":"the-library"},"w":"clear"}
