@@ -202,3 +202,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:50 | A balloon came down behind Mo's Garage. It's from a party nobody remembers. | {"t":29979770.0,"at":"mo-s-garage","k":"night","w":"rain"}
 01:50 | A paper bag did a full lap around The Bank. | {"t":29979770.25,"at":"the-bank","k":"night","w":"rain"}
 01:50 | Every light near Steve's Bakery went off for one second. Then they came back. | {"t":29979770.5,"at":"steve-s-bakery","k":"night","w":"rain"}
+01:50 | All the birds on the roof of Gary's Hot Dogs moved over by one. | {"t":29979770.75,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
