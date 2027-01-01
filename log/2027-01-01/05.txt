@@ -236,3 +236,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:58 | Small Steve laughed out loud in their sleep. Big Steve would like to know why. | {"t":29979718.5,"who":["small-steve"],"k":"night","w":"rain"}
 00:58 | Penny is winning an argument with Nurse Kim in the shower. | {"t":29979718.75,"who":["penny"],"k":"night","w":"rain"}
 00:59 | Nurse Kim rolled over and is now fully off the bed. | {"t":29979719.0,"who":["nurse-kim"],"k":"night","w":"rain"}
+00:59 | Tobias just remembered they left a baked potato at Suds Laundromat. | {"t":29979719.25,"who":["tobias"],"k":"night","w":"rain"}
