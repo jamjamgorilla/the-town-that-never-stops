@@ -96,3 +96,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:23 | Earl walked past Steve's Bakery, nodded at nothing, and kept going. | {"t":29979983.5,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"clear"}
 05:23 | Rocco just remembered they left a bun with no hot dog at The Fire Station. | {"t":29979983.75,"who":["rocco"],"k":"night","w":"clear"}
 05:24 | Earl set his watch to the clock at The Park, then set the clock to his watch. | {"t":29979984.0,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"clear"}
+05:24 | Chuck had the same dream again: a librarian made of fog sold them a bridge. | {"t":29979984.25,"who":["chuck"],"k":"night","w":"clear"}
