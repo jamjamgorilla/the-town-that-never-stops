@@ -10,3 +10,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:02 | Quiet. Even the goats are asleep. | {"t":29979782.0,"at":"spruce-house","k":"night","w":"clear"}
 02:02 | Bucky dreamed about Gladys. In the dream, Gladys won an argument. | {"t":29979782.25,"who":["bucky"],"k":"night","w":"clear"}
 02:02 | Hank looked up "can a crow hold a grudge" and is reading page nine. | {"t":29979782.5,"who":["hank"],"k":"night","mv":{"earl":"the-arcade"},"w":"clear"}
+02:02 | The vending machine near The Hospital hummed a song. | {"t":29979782.75,"at":"the-hospital","k":"night","w":"clear"}
