@@ -193,3 +193,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:47 | Mrs. Crumb told Small Steve that the pigeons work for somebody. Small Steve already knew. | {"t":29980067.75,"at":"the-courthouse","who":["mrs-crumb","small-steve"],"k":"small","mv":{"mrs-crumb":"the-courthouse","small-steve":"the-courthouse"},"w":"clouds"}
 06:48 | Mo did a cartwheel at The Arcade. Most of one. | {"t":29980068.0,"at":"the-arcade","who":["mo"],"k":"small","mv":{"mo":"the-arcade"},"w":"clouds"}
 06:48 | Nurse Kim found a map, followed it, and ended up at Duck Pond again. | {"t":29980068.25,"at":"duck-pond","who":["nurse-kim"],"k":"small","mv":{"ferris":"walnut-house"},"w":"clouds"}
+06:48 | Lou fell in at Duck Pond and said it was on purpose. | {"t":29980068.5,"at":"duck-pond","who":["lou"],"k":"small","mv":{"lou":"duck-pond"},"w":"clouds"}
