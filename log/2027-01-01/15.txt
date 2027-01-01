@@ -176,3 +176,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:43 | Penny asked Suds Laundromat if they had this in blue. It was a wall. | {"t":29980303.5,"at":"suds-laundromat","who":["penny"],"k":"small","mv":{"penny":"suds-laundromat","harold":"lorraine-s-ice-cream"},"w":"clear"}
 10:43 | Beatrix borrowed a pen from The Hospital three years ago and brought it back today. | {"t":29980303.75,"at":"the-hospital","who":["beatrix"],"k":"small","mv":{"roxy":"duck-pond","theo":"the-school"},"w":"clear"}
 10:44 | Harold asked The Observatory for a refund on a good time. | {"t":29980304.0,"at":"the-observatory","who":["harold"],"k":"small","mv":{"ferris":"duck-pond","penny":"the-park","harold":"the-observatory"},"w":"clear"}
+10:44 | Nurse Kim started a slow clap for Otis. It stayed slow. | {"t":29980304.25,"at":"the-park","who":["nurse-kim","otis"],"k":"small","mv":{"nurse-kim":"the-park","ferris":"town-hall","otis":"the-park"},"w":"clear"}
