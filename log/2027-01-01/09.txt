@@ -66,3 +66,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:16 | Roxy heard marbles from the kitchen and blamed the kitchen. | {"t":29979916.0,"who":["roxy"],"k":"night","w":"clear"}
 04:16 | Moira turned the pillow over to the cold side. Best moment of the week. | {"t":29979916.25,"who":["moira"],"k":"night","w":"clear"}
 04:16 | The awning at Train Station let go of all its water at once. | {"t":29979916.5,"at":"train-station","k":"night","w":"clear"}
+04:16 | Walt sat up, said "every door is a maybe", and went back to sleep. | {"t":29979916.75,"who":["walt"],"k":"night","w":"clear"}
