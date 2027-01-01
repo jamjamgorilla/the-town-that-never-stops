@@ -212,3 +212,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:52 | A bus nobody has a schedule for stopped at The Library. No one got off. | {"t":29979832.5,"at":"the-library","k":"night","mv":{"earl":"birch-house"},"w":"clear"}
 02:52 | Claude practiced their signature on a napkin and then autographed Hank's Farm. | {"t":29979832.75,"at":"hank-s-farm","who":["claude"],"k":"small","w":"clear"}
 02:53 | The sign at The Fire Station buzzed, said "PEN", and went dark. | {"t":29979833.0,"at":"the-fire-station","k":"night","w":"clear"}
+02:53 | Theo heard a microwave finishing outside and decided it was none of their business. | {"t":29979833.25,"who":["theo"],"k":"night","w":"clear"}
