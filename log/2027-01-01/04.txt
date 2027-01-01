@@ -191,3 +191,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:47 | Fern read a whole sign at Steve's Bakery out loud, slowly. | {"t":29979647.25,"at":"steve-s-bakery","who":["fern"],"k":"small","w":"rain"}
 23:47 | Tobias is awake thinking about something they said in 2009. | {"t":29979647.5,"who":["tobias"],"k":"night","w":"rain"}
 23:47 | Earl tapped twice on the wall of The Fire Station. The wall tapped back once. | {"t":29979647.75,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"rain"}
+23:48 | The awning at Lorraine's Ice Cream let go of all its water at once. | {"t":29979648.0,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
