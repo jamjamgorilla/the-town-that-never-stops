@@ -90,3 +90,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:22 | Delphine asked The Observatory for a refund on a good time. | {"t":29980042.0,"at":"the-observatory","who":["delphine"],"k":"small","mv":{"pickles":"willow-house"},"w":"clear"}
 06:22 | Brenda got a splinter from a handshake. | {"t":29980042.25,"at":"duck-pond","who":["brenda"],"k":"small","mv":{"gary":"birch-house","brenda":"duck-pond"},"w":"clear"}
 06:22 | Lou is burying something at Hank's Farm and humming. | {"t":29980042.5,"at":"hank-s-farm","who":["lou"],"k":"small","mv":{"lou":"hank-s-farm"},"w":"clear"}
+06:22 | Wendell is walking a whole onion on a leash. Nobody has said anything yet. | {"t":29980042.75,"at":"hank-s-farm","who":["wendell"],"k":"small","mv":{"wendell":"hank-s-farm"},"w":"clear"}
