@@ -38,3 +38,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","duc
 12:09 | Hank tipped Steve's Bakery in buttons. | {"t":29980389.0,"at":"steve-s-bakery","who":["hank"],"k":"small","w":"clear"}
 12:09 | Priya is a lawyer, but not today, apparently. | {"t":29980389.25,"at":"the-library","who":["priya"],"k":"small","mv":{"walt":"gary-s-hot-dogs","roxy":"lorraine-s-ice-cream","pickles":"gary-s-hot-dogs","priya":"the-library"},"w":"clear"}
 12:09 | Big Steve walked into The Courthouse, forgot why, and left. | {"t":29980389.5,"at":"the-courthouse","who":["big-steve"],"k":"small","mv":{"theo":"lorraine-s-ice-cream","lou":"lorraine-s-ice-cream"},"w":"clear"}
+12:09 | Agnes asked to speak to whoever is in charge at The Fire Station. It was them. | {"t":29980389.75,"at":"the-fire-station","who":["agnes"],"k":"small","mv":{"harold":"steve-s-bakery","lorraine":"lorraine-s-ice-cream","agnes":"the-fire-station"},"w":"clear"}
