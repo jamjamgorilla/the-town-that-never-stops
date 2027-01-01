@@ -203,3 +203,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-di
 14:50 | Beatrix bowed after sitting down at The Park. | {"t":29980550.25,"at":"the-park","who":["beatrix"],"k":"small","mv":{"mrs-crumb":"gary-s-hot-dogs","pickles":"the-park"},"w":"clouds"}
 14:50 | Rocco practiced magic tricks at Town Hall until somebody asked them to stop. | {"t":29980550.5,"at":"town-hall","who":["rocco"],"k":"small","mv":{"agnes":"the-courthouse","claude":"the-fire-station"},"w":"clouds"}
 14:50 | Dizzy caught Rocco talking to a chicken about them. | {"t":29980550.75,"at":"town-hall","who":["rocco","dizzy"],"k":"small","mv":{"mo":"town-hall","dizzy":"town-hall"},"w":"clouds"}
+14:51 | Bucky and Otis are having a contest to see who cares less. Both are losing. | {"t":29980551.0,"at":"the-bank","who":["bucky","otis"],"k":"small","mv":{"wendell":"mo-s-garage","officer-dan":"lorraine-s-ice-cream","bucky":"the-bank","otis":"the-bank"},"w":"clouds"}
