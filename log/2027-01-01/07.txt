@@ -198,3 +198,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:49 | The moon came out over Town Hall for exactly one minute. | {"t":29979829.0,"at":"town-hall","k":"night","w":"clear"}
 02:49 | The clock at Train Station struck thirteen. Everyone let it. | {"t":29979829.25,"at":"train-station","k":"night","w":"clear"}
 02:49 | Two possums ran past Suds Laundromat. One of them had a sandwich. | {"t":29979829.5,"at":"suds-laundromat","k":"night","w":"clear"}
+02:49 | Mrs. Crumb is having a dream where the moon runs The Arcade. | {"t":29979829.75,"who":["mrs-crumb"],"k":"night","w":"clear"}
