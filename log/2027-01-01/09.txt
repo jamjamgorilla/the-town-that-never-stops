@@ -12,3 +12,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:02 | Earl waved up at the roof of The Observatory. Something waved back. | {"t":29979902.5,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"clear"}
 04:02 | Penny found ice cream in the rain in a coat pocket at a very bad time to find it. | {"t":29979902.75,"who":["penny"],"k":"night","w":"clear"}
 04:03 | Earl is at Train Station. Train Station is closed. | {"t":29979903.0,"at":"train-station","who":["earl"],"k":"night","mv":{"earl":"train-station"},"w":"clear"}
+04:03 | Small Steve asked The Bank for the wifi password and got a life story. | {"t":29979903.25,"at":"the-bank","who":["small-steve"],"k":"small","mv":{"small-steve":"the-bank"},"w":"clear"}
