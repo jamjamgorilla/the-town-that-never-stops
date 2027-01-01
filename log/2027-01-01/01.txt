@@ -213,3 +213,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:52 | Linda found a fog machine in a bush near Steve's Bakery and kept it. | {"t":29979472.75,"at":"steve-s-bakery","who":["linda"],"k":"small","mv":{"nurse-kim":"hank-s-farm","fern":"steve-s-bakery"},"w":"clear"}
 20:53 | Lorraine pushed a door that says pull. Then again. | {"t":29979473.0,"at":"gary-s-hot-dogs","who":["lorraine"],"k":"small","mv":{"marge":"spruce-house","ferris":"the-arcade"},"w":"clear"}
 20:53 | Penny had a picnic alone at Hank's Farm. A duck made it two. | {"t":29979473.25,"at":"hank-s-farm","who":["penny"],"k":"small","mv":{"officer-dan":"lorraine-s-ice-cream","penny":"hank-s-farm"},"w":"clear"}
+20:53 | Chuck works at Mo's Garage now, because they stood there too long. | {"t":29979473.5,"at":"mo-s-garage","who":["chuck"],"k":"small","mv":{"doris":"the-park","gary":"lorraine-s-ice-cream","chuck":"mo-s-garage"},"w":"clear"}
