@@ -234,3 +234,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:58 | The clock at Gary's Hot Dogs struck thirteen. Everyone let it. | {"t":29979778.0,"at":"gary-s-hot-dogs","k":"night","mv":{"earl":"walnut-house"},"w":"clear"}
 01:58 | Linda has been "about to go to bed" since nine. | {"t":29979778.25,"who":["linda"],"k":"night","w":"clear"}
 01:58 | Moira is practicing karate in the dark. The neighbors know. | {"t":29979778.5,"who":["moira"],"k":"night","w":"clear"}
+01:58 | Earl is at Town Hall. Town Hall is closed. | {"t":29979778.75,"at":"town-hall","who":["earl"],"k":"night","mv":{"earl":"town-hall"},"w":"clear"}
