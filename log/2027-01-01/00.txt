@@ -223,3 +223,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 19:55 | Linda asked Suds Laundromat if they had this in blue. It was a wall. | {"t":29979415.25,"at":"suds-laundromat","who":["linda"],"k":"small","mv":{"hank":"the-library","delphine":"willow-house","linda":"suds-laundromat"},"w":"clear"}
 19:55 | Rocco laughed at something from last week. | {"t":29979415.5,"at":"town-hall","who":["rocco"],"k":"small","mv":{"ferris":"hank-s-farm","marge":"cedar-house"},"w":"clear"}
 19:55 | Linda is still talking about the time Brenda paid for a louder trumpet. | {"t":29979415.75,"at":"suds-laundromat","who":["linda"],"k":"small","mv":{"brenda":"willow-house","coach-reggie":"spruce-house"},"w":"clear"}
+19:56 | Mrs. Crumb tried to high five a street sign. | {"t":29979416.0,"at":"the-bank","who":["mrs-crumb"],"k":"small","mv":{"ferris":"the-park","james":"walnut-house","mrs-crumb":"the-bank"},"w":"clear"}
