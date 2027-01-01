@@ -179,3 +179,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","hazel-
 21:44 | Juniper challenged Small Steve to a walk-off. Neither of them knows what that is. | {"t":29979524.25,"at":"the-hospital","who":["juniper","small-steve"],"k":"small","mv":{"james":"hazel-house","earl":"spruce-house","small-steve":"the-hospital"},"w":"clear"}
 21:44 | Beatrix whistled the same four notes for half an hour. | {"t":29979524.5,"at":"mo-s-garage","who":["beatrix"],"k":"small","mv":{"marge":"maple-house","earl":"the-arcade","beatrix":"mo-s-garage"},"w":"clear"}
 21:44 | Harold wrote a strongly worded letter to a turtle. | {"t":29979524.75,"at":"the-arcade","who":["harold"],"k":"small","mv":{"beatrix":"hazel-house"},"w":"clear"}
+21:45 | Earl thanked Stan for something somebody else did. Stan took it. | {"t":29979525.0,"at":"the-arcade","who":["earl","stan"],"k":"small","mv":{"lou":"the-arcade","roxy":"pine-house","stan":"the-arcade"},"w":"clear"}
