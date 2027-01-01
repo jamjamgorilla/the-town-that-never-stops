@@ -5,3 +5,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:00 | Officer Dan is looking for a suspect with two left feet. | {"t":29980020.75,"at":"cedar-house","k":"heist","mv":{"lorraine":"spruce-house"},"w":"clear"}
 06:01 | Tobias lost an argument with the vending machine. | {"t":29980021.0,"at":"the-bank","who":["tobias"],"k":"vending","mv":{"tobias":"the-bank"},"w":"clear"}
 06:01 | Moira put way too much salt on a corn dog and ate it out of pride. | {"t":29980021.25,"at":"steve-s-bakery","who":["moira"],"k":"small","mv":{"moira":"steve-s-bakery"},"w":"clear"}
+06:01 | Hank is a farmer, but not today, apparently. | {"t":29980021.5,"at":"steve-s-bakery","who":["hank"],"k":"small","mv":{"hank":"steve-s-bakery"},"w":"clear"}
