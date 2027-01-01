@@ -131,3 +131,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:32 | A tourist asked Marge if it's true that a statue of Gladys walked off. Marge charged them two bucks. | {"t":29980052.25,"at":"the-hospital","who":["marge"],"k":"small","mv":{"dizzy":"maple-house","james":"birch-house","marge":"the-hospital"},"w":"clouds"}
 06:32 | Lorraine drew Gladys as a frog. Gladys wants a copy. | {"t":29980052.5,"at":"gary-s-hot-dogs","who":["lorraine","gladys"],"k":"small","fx":"heart","mv":{"lorraine":"gary-s-hot-dogs","gladys":"gary-s-hot-dogs"},"w":"clouds"}
 06:32 | Lorraine found a dollar outside Gary's Hot Dogs and bragged about it. | {"t":29980052.75,"at":"gary-s-hot-dogs","who":["lorraine"],"k":"small","w":"clouds"}
+06:33 | Fern beat Marge at rock paper scissors, nine to nothing. | {"t":29980053.0,"at":"the-arcade","who":["fern","marge"],"k":"small","mv":{"wendell":"maple-house","marge":"the-arcade"},"w":"clouds"}
