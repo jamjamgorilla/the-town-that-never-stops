@@ -185,3 +185,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:45 | Beatrix had a nightmare about puppetry. There was a judge. | {"t":29979825.75,"who":["beatrix"],"k":"night","mv":{"earl":"the-courthouse"},"w":"clear"}
 02:46 | Priya dreamed they were proud. Woke up dizzy. | {"t":29979826.0,"who":["priya"],"k":"night","w":"clear"}
 02:46 | Beatrix dreamed about Theo. In the dream, Theo ate the roof. | {"t":29979826.25,"who":["beatrix"],"k":"night","w":"clear"}
+02:46 | A goat tried the door at The Park. Then the window. Then it knocked. | {"t":29979826.5,"at":"the-park","k":"night","w":"clear"}
