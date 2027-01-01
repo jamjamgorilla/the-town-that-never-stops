@@ -26,3 +26,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:06 | Chuck and Mo agreed on something, then checked if they were sick. | {"t":29979966.0,"at":"steve-s-bakery","who":["chuck","mo"],"k":"small","mv":{"mo":"steve-s-bakery"},"w":"clear"}
 05:06 | Earl returned a library book through the mail slot at The Park. It isn't the library. | {"t":29979966.25,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"clear"}
 05:06 | Earl said "not yet" to The Library and left. | {"t":29979966.5,"at":"the-library","who":["earl"],"k":"night","mv":{"earl":"the-library"},"w":"clear"}
+05:06 | Bucky tried sleeping on the other side of the bed. It's a different country over there. | {"t":29979966.75,"who":["bucky"],"k":"night","w":"clear"}
