@@ -17,3 +17,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:03 | Brenda is looking out the window at a seagull. The seagull is looking in. | {"t":29979843.75,"who":["brenda"],"k":"night","w":"clear"}
 03:04 | Bucky is reading old messages from Mo and getting betrayed all over again. | {"t":29979844.0,"who":["bucky"],"k":"night","w":"clear"}
 03:04 | A cat looked at the moon for a long time. | {"t":29979844.25,"at":"cedar-house","k":"night","w":"clear"}
+03:04 | Quiet. Even the frogs are asleep. | {"t":29979844.5,"at":"elm-house","k":"night","mv":{"earl":"steve-s-bakery"},"w":"clear"}
