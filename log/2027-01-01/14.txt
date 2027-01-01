@@ -88,3 +88,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:21 | Beatrix and Big Steve both think they invented soup. | {"t":29980221.5,"at":"town-hall","who":["beatrix","big-steve"],"k":"small","mv":{"mrs-crumb":"town-hall","roxy":"the-bank","beatrix":"town-hall","big-steve":"town-hall"},"w":"clouds"}
 09:21 | Theo sneezed so loud that The Hospital went quiet. | {"t":29980221.75,"at":"the-hospital","who":["theo"],"k":"small","mv":{"linda":"the-hospital","mo":"hank-s-farm","theo":"the-hospital"},"w":"clouds"}
 09:22 | Officer Dan told a chicken to act natural. | {"t":29980222.0,"at":"the-courthouse","who":["officer-dan"],"k":"small","mv":{"lou":"lorraine-s-ice-cream"},"w":"clouds"}
+09:22 | Gary looked at The Library for a while and felt damp. | {"t":29980222.25,"at":"the-library","who":["gary"],"k":"small","mv":{"beatrix":"the-diner","mrs-crumb":"gary-s-hot-dogs"},"w":"clouds"}
