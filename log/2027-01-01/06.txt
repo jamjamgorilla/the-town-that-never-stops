@@ -238,3 +238,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:59 | Linda and Lorraine waved at each other from their windows and will never bring it up. | {"t":29979779.0,"who":["linda"],"k":"night","w":"clear"}
 01:59 | A bus nobody has a schedule for stopped at Town Hall. No one got off. | {"t":29979779.25,"at":"town-hall","k":"night","mv":{"earl":"the-park"},"w":"clear"}
 01:59 | Moira sat up, said "the moon owes me money", and went back to sleep. | {"t":29979779.5,"who":["moira"],"k":"night","mv":{"lou":"willow-house"},"w":"clear"}
+01:59 | Otis is awake thinking about something they said in 2009. | {"t":29979779.75,"who":["otis"],"k":"night","w":"clear"}
