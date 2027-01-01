@@ -28,3 +28,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:06 | Moira got stuck in a chair at Mo's Garage and acted like it was on purpose. | {"t":29979426.5,"at":"mo-s-garage","who":["moira"],"k":"small","mv":{"delphine":"walnut-house","moira":"mo-s-garage"},"w":"clear"}
 20:06 | Gladys tripped over nothing and blamed Fern. | {"t":29979426.75,"at":"duck-pond","who":["gladys","fern"],"k":"small","mv":{"marge":"birch-house","linda":"hazel-house","fern":"duck-pond"},"w":"clear"}
 20:07 | Dizzy returned something to Suds Laundromat that was never from Suds Laundromat. | {"t":29979427.0,"at":"suds-laundromat","who":["dizzy"],"k":"small","mv":{"lou":"birch-house","coach-reggie":"the-diner","dizzy":"suds-laundromat"},"w":"clear"}
+20:07 | Penny is telling people that the bank is out of pens. | {"t":29979427.25,"at":"town-hall","who":["penny"],"k":"small","mv":{"mrs-crumb":"walnut-house","agnes":"birch-house","penny":"town-hall"},"w":"clear"}
