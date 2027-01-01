@@ -150,3 +150,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:37 | Chuck practiced chess at Duck Pond until somebody asked them to stop. | {"t":29980057.0,"at":"duck-pond","who":["chuck"],"k":"small","mv":{"otis":"maple-house","chuck":"duck-pond"},"w":"clouds"}
 06:37 | Priya asked for cereal with orange juice "but make it sad." Lorraine's Ice Cream knew exactly what that meant. | {"t":29980057.25,"at":"lorraine-s-ice-cream","who":["priya"],"k":"small","mv":{"delphine":"hazel-house","priya":"lorraine-s-ice-cream"},"w":"clouds"}
 06:37 | Delphine asked Duck Pond how it was doing. It rippled. | {"t":29980057.5,"at":"duck-pond","who":["delphine"],"k":"small","mv":{"delphine":"duck-pond"},"w":"clouds"}
+06:37 | Lou had a picnic alone at Hank's Farm. A cat made it two. | {"t":29980057.75,"at":"hank-s-farm","who":["lou"],"k":"small","mv":{"delphine":"hazel-house","lou":"hank-s-farm"},"w":"clouds"}
