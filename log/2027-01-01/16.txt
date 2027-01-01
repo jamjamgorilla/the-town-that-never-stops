@@ -161,3 +161,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","lor
 11:39 | Stan bought cold pizza for a duck. It wanted the receipt. | {"t":29980359.75,"at":"lorraine-s-ice-cream","who":["stan"],"k":"small","mv":{"lorraine":"gary-s-hot-dogs"},"w":"clear"}
 11:40 | Bucky asked Suds Laundromat if they had this in blue. It was a wall. | {"t":29980360.0,"at":"suds-laundromat","who":["bucky"],"k":"small","mv":{"delphine":"duck-pond","small-steve":"mo-s-garage","bucky":"suds-laundromat"},"w":"clear"}
 11:40 | Chuck keeps saying "long story short" and then telling all of it. | {"t":29980360.25,"at":"the-observatory","who":["chuck"],"k":"small","mv":{"mrs-crumb":"duck-pond","pickles":"the-school","chuck":"the-observatory"},"w":"clear"}
+11:40 | Ferris is still talking about the time Officer Dan kayaked through the soup. | {"t":29980360.5,"at":"duck-pond","who":["ferris"],"k":"small","mv":{"wendell":"the-fire-station"},"w":"clear"}
