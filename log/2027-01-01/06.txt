@@ -10,3 +10,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:02 | A cat sat outside The Hospital until the light went off, then left like its shift was over. | {"t":29979722.0,"at":"the-hospital","k":"night","w":"rain"}
 01:02 | Juniper asked Mo's Garage if they had this in blue. It was a wall. | {"t":29979722.25,"at":"mo-s-garage","who":["juniper"],"k":"small","mv":{"juniper":"mo-s-garage"},"w":"rain"}
 01:02 | Coach Reggie called Oscar about a hot dog with no bun. It couldn't wait. | {"t":29979722.5,"who":["coach-reggie"],"k":"night","w":"rain"}
+01:02 | Chuck woke up, said "Gary's Hot Dogs" very clearly, and has no memory of it. | {"t":29979722.75,"who":["chuck"],"k":"night","w":"rain"}
