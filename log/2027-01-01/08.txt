@@ -77,3 +77,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:18 | Priya looked up "can a seagull hold a grudge" and is reading page nine. | {"t":29979858.75,"who":["priya"],"k":"night","w":"clear"}
 03:19 | Hank and Stan had the same dream and will never find out. | {"t":29979859.0,"who":["hank"],"k":"night","w":"clear"}
 03:19 | Wendell wrote down a dream. In the morning it'll just say "a bun with no hot dog." | {"t":29979859.25,"who":["wendell"],"k":"night","mv":{"earl":"the-fire-station"},"w":"clear"}
+03:19 | A crow sat outside The Park until the light went off, then left like its shift was over. | {"t":29979859.5,"at":"the-park","k":"night","w":"clear"}
