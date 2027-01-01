@@ -211,3 +211,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","lor
 11:52 | Theo caught a boot at Duck Pond. It fits. | {"t":29980372.25,"at":"duck-pond","who":["theo"],"k":"small","mv":{"harold":"hank-s-farm","roxy":"the-fire-station","theo":"duck-pond"},"w":"clear"}
 11:52 | Claude did a very slow lap around The School. | {"t":29980372.5,"at":"the-school","who":["claude"],"k":"small","mv":{"pickles":"the-fire-station","harold":"the-school","claude":"the-school"},"w":"clear"}
 11:52 | Earl waved at Dizzy. Dizzy was waving at somebody else. | {"t":29980372.75,"at":"the-observatory","who":["earl","dizzy"],"k":"small","mv":{"officer-dan":"the-diner","small-steve":"suds-laundromat","earl":"the-observatory","dizzy":"the-observatory"},"w":"clear"}
+11:53 | Coach Reggie has a new theory: the library has a basement. | {"t":29980373.0,"at":"the-courthouse","who":["coach-reggie"],"k":"small","mv":{"roxy":"the-school","small-steve":"town-hall"},"w":"clear"}
