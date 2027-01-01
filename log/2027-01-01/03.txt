@@ -143,3 +143,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:35 | Chuck got lost in The Arcade, which has one room. | {"t":29979575.25,"at":"the-arcade","who":["chuck"],"k":"small","mv":{"theo":"elm-house","chuck":"the-arcade"},"w":"rain"}
 22:35 | Lorraine is still talking about the time the mayor won with 112 percent of the vote. | {"t":29979575.5,"at":"the-hospital","who":["lorraine"],"k":"small","w":"rain"}
 22:35 | Stan waved at a mannequin at Hank's Farm and waited for an answer. | {"t":29979575.75,"at":"hank-s-farm","who":["stan"],"k":"small","mv":{"stan":"hank-s-farm"},"w":"rain"}
+22:36 | Otis keeps saying "long story short" and then telling all of it. | {"t":29979576.0,"at":"the-arcade","who":["otis"],"k":"small","mv":{"stan":"spruce-house"},"w":"rain"}
