@@ -149,3 +149,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:36 | A paper bag did a full lap around Hank's Farm. | {"t":29979996.75,"at":"hank-s-farm","k":"night","w":"clear"}
 05:37 | Mrs. Crumb wrote down a dream. In the morning it'll just say "a pickle." | {"t":29979997.0,"who":["mrs-crumb"],"k":"night","w":"clear"}
 05:37 | Delphine sat up, said "the best time was 3:15", and went back to sleep. | {"t":29979997.25,"who":["delphine"],"k":"night","w":"clear"}
+05:37 | Two cats had a meeting outside Suds Laundromat. | {"t":29979997.5,"at":"suds-laundromat","k":"night","w":"clear"}
