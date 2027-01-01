@@ -216,3 +216,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","lor
 11:53 | Moira laughed at something from last week. | {"t":29980373.5,"at":"the-hospital","who":["moira"],"k":"small","mv":{"small-steve":"the-courthouse","lou":"the-diner"},"w":"clear"}
 11:53 | Nurse Kim put way too much salt on cereal with orange juice and ate it out of pride. | {"t":29980373.75,"at":"gary-s-hot-dogs","who":["nurse-kim"],"k":"small","mv":{"nurse-kim":"gary-s-hot-dogs"},"w":"clear"}
 11:54 | Marge is on a third plate of something at Steve's Bakery. Nobody knows what it is. | {"t":29980374.0,"at":"steve-s-bakery","who":["marge"],"k":"small","mv":{"theo":"train-station","harold":"the-bank"},"w":"clear"}
+11:54 | Beatrix proposed a toast at The Diner, to toast. | {"t":29980374.25,"at":"the-diner","who":["beatrix"],"k":"small","mv":{"mrs-crumb":"hank-s-farm","theo":"the-fire-station","beatrix":"the-diner"},"w":"clear"}
