@@ -107,3 +107,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:26 | Claude wrote down a dream. In the morning it'll just say "a bun with no hot dog." | {"t":29979626.25,"who":["claude"],"k":"night","mv":{"marge":"cedar-house"},"w":"rain"}
 23:26 | Juniper keeps hearing a long, slow creak. It's the pipes. It's probably the pipes. | {"t":29979626.5,"who":["juniper"],"k":"night","mv":{"earl":"gary-s-hot-dogs","linda":"cedar-house"},"w":"rain"}
 23:26 | Rocco has been "about to go to bed" since nine. | {"t":29979626.75,"who":["rocco"],"k":"night","w":"rain"}
+23:27 | Lorraine tried sleeping on the other side of the bed. It's a different country over there. | {"t":29979627.0,"who":["lorraine"],"k":"night","w":"rain"}
