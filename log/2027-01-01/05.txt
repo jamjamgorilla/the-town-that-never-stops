@@ -228,3 +228,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:56 | Lorraine heard a long, slow creak outside and decided it was none of their business. | {"t":29979716.5,"who":["lorraine"],"k":"night","w":"rain"}
 00:56 | Tobias is asleep with one eye open. The other one is the problem. | {"t":29979716.75,"who":["tobias"],"k":"night","w":"rain"}
 00:57 | Beatrix rehearsed a phone call to Suds Laundromat. It went badly even in rehearsal. | {"t":29979717.0,"who":["beatrix"],"k":"night","w":"rain"}
+00:57 | Oscar keeps hearing a thud. It's the pipes. It's probably the pipes. | {"t":29979717.25,"who":["oscar"],"k":"night","w":"rain"}
