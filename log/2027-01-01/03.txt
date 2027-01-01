@@ -222,3 +222,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:55 | Fern taught Theo a secret handshake. It takes four minutes. | {"t":29979595.0,"at":"steve-s-bakery","who":["fern","theo"],"k":"small","fx":"heart","mv":{"nurse-kim":"maple-house","ferris":"walnut-house","fern":"steve-s-bakery","theo":"steve-s-bakery"},"w":"rain"}
 22:55 | Claude has been walking behind Earl for ten minutes and it's too late to say anything. | {"t":29979595.25,"at":"lorraine-s-ice-cream","who":["claude","earl"],"k":"small","mv":{"earl":"lorraine-s-ice-cream"},"w":"rain"}
 22:55 | Harold yelled "I'm fine" from very far away. | {"t":29979595.5,"at":"train-station","who":["harold"],"k":"small","mv":{"delphine":"hazel-house","hank":"cedar-house"},"w":"rain"}
+22:55 | Claude rang the little bell at The Hospital and ran. | {"t":29979595.75,"at":"the-hospital","who":["claude"],"k":"small","mv":{"penny":"spruce-house","claude":"the-hospital"},"w":"rain"}
