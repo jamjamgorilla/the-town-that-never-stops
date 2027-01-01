@@ -189,3 +189,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:46 | A paper bag did a full lap around The Fire Station. | {"t":29979706.75,"at":"the-fire-station","k":"night","w":"rain"}
 00:47 | Somebody whispering "no" came from the roof of Town Hall, then a pause, then an apology. | {"t":29979707.0,"at":"town-hall","k":"night","w":"rain"}
 00:47 | Hank sat up, said "a chair is a bed for sitting", and went back to sleep. | {"t":29979707.25,"who":["hank"],"k":"night","w":"rain"}
+00:47 | Delphine whispered "bees have meetings" to the ceiling. The ceiling has heard it before. | {"t":29979707.5,"who":["delphine"],"k":"night","w":"rain"}
