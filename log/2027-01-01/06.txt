@@ -95,3 +95,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:23 | Fern tried sleeping on the other side of the bed. It's a different country over there. | {"t":29979743.25,"who":["fern"],"k":"night","w":"rain"}
 01:23 | The moon came out over The Arcade for exactly one minute. | {"t":29979743.5,"at":"the-arcade","k":"night","w":"rain"}
 01:23 | Priya lost the birdcage with no bird somewhere near The Library. | {"t":29979743.75,"at":"the-library","who":["priya"],"k":"small","mv":{"priya":"the-library"},"w":"rain"}
+01:24 | Chuck found a cheese wheel in a coat pocket at a very bad time to find it. | {"t":29979744.0,"who":["chuck"],"k":"night","w":"rain"}
