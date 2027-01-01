@@ -221,3 +221,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:54 | The light at Lorraine's Ice Cream flickered twice. Nobody was there to see it. | {"t":29979714.75,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
 00:55 | Linda set nine alarms and turned off all of them in advance. | {"t":29979715.0,"who":["linda"],"k":"night","w":"rain"}
 00:55 | Harold dreamed of winning the lottery and spending it all on chili. | {"t":29979715.25,"who":["harold"],"k":"night","w":"rain"}
+00:55 | Dizzy and Tobias had the same dream and will never find out. | {"t":29979715.5,"who":["dizzy"],"k":"night","mv":{"earl":"town-hall"},"w":"rain"}
