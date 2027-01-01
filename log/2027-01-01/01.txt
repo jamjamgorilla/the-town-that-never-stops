@@ -84,3 +84,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:20 | Priya held a tiny funeral for a bun with no hot dog. | {"t":29979440.5,"at":"suds-laundromat","who":["priya"],"k":"small","mv":{"beatrix":"elm-house","stan":"birch-house","priya":"suds-laundromat"},"w":"clear"}
 20:20 | Lorraine gave directions to Steve's Bakery. They were for a different town. | {"t":29979440.75,"at":"steve-s-bakery","who":["lorraine"],"k":"small","mv":{"harold":"gary-s-hot-dogs","juniper":"the-park","lorraine":"steve-s-bakery"},"w":"clear"}
 20:21 | Nurse Kim rang the little bell at The Hospital and ran. | {"t":29979441.0,"at":"the-hospital","who":["nurse-kim"],"k":"small","mv":{"nurse-kim":"the-hospital","doris":"steve-s-bakery"},"w":"clear"}
+20:21 | Marge has a new theory: the clock tower runs on soup. | {"t":29979441.25,"at":"the-diner","who":["marge"],"k":"small","mv":{"claude":"willow-house","penny":"walnut-house"},"w":"clear"}
