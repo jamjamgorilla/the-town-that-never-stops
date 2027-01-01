@@ -168,3 +168,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:41 | Tobias fell asleep at The Park and woke up with a crow on them. | {"t":29980061.5,"at":"the-park","who":["tobias"],"k":"small","mv":{"tobias":"the-park"},"w":"clouds"}
 06:41 | Brenda drew a picture of Doris. Doris asked why there's a tail. | {"t":29980061.75,"at":"the-bank","who":["brenda","doris"],"k":"small","mv":{"pickles":"willow-house","beatrix":"pine-house","brenda":"the-bank","doris":"the-bank"},"w":"clouds"}
 06:42 | Hank asked Gladys to describe Suds Laundromat in one word. Gladys used nine. | {"t":29980062.0,"at":"suds-laundromat","who":["hank","gladys"],"k":"small","mv":{"hank":"suds-laundromat","gladys":"suds-laundromat"},"w":"clouds"}
+06:42 | Fern told Marge a secret. Marge already told Fern that one. | {"t":29980062.25,"at":"lorraine-s-ice-cream","who":["fern","marge"],"k":"small","mv":{"lou":"willow-house","fern":"lorraine-s-ice-cream"},"w":"clouds"}
