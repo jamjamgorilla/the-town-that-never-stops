@@ -133,3 +133,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:32 | The cooler at The Observatory turned itself on and is very proud of it. | {"t":29979932.75,"at":"the-observatory","k":"night","w":"clear"}
 04:33 | Earl said "not yet" to The Library and left. | {"t":29979933.0,"at":"the-library","who":["earl"],"k":"night","mv":{"earl":"the-library"},"w":"clear"}
 04:33 | Gary woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29979933.25,"who":["gary"],"k":"night","w":"clear"}
+04:33 | Earl opened a door at Suds Laundromat that nobody has seen before. Closed it. | {"t":29979933.5,"at":"suds-laundromat","who":["earl"],"k":"night","mv":{"earl":"suds-laundromat"},"w":"clear"}
