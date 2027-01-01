@@ -81,3 +81,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:19 | Agnes is allergic to Steve's Bakery now, apparently. | {"t":29979559.75,"at":"steve-s-bakery","who":["agnes"],"k":"small","mv":{"gary":"birch-house","agnes":"steve-s-bakery"},"w":"clear"}
 22:20 | Linda sent a melted sundae to Oscar's table at Gary's Hot Dogs. With a note. The note says "eat it." | {"t":29979560.0,"at":"gary-s-hot-dogs","who":["linda","oscar"],"k":"small","mv":{"brenda":"hazel-house","hank":"cedar-house","linda":"gary-s-hot-dogs","oscar":"gary-s-hot-dogs"},"w":"clear"}
 22:20 | Earl did a very slow lap around The Observatory. | {"t":29979560.25,"at":"the-observatory","who":["earl"],"k":"small","mv":{"linda":"cedar-house"},"w":"clear"}
+22:20 | Mrs. Crumb tried to high five a street sign. | {"t":29979560.5,"at":"the-observatory","who":["mrs-crumb"],"k":"small","mv":{"mrs-crumb":"the-observatory"},"w":"clear"}
