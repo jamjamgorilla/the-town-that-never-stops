@@ -100,3 +100,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:24 | Nurse Kim and Bucky agreed to meet at The Diner and waited on opposite sides of it. | {"t":29979444.5,"at":"the-diner","who":["nurse-kim","bucky"],"k":"small","mv":{"james":"walnut-house","ferris":"the-library","bucky":"the-diner"},"w":"clear"}
 20:24 | Bucky and Doris raced to The Diner. A pigeon beat both. | {"t":29979444.75,"at":"the-diner","who":["bucky","doris"],"k":"small","mv":{"officer-dan":"willow-house","doris":"the-diner"},"w":"clear"}
 20:25 | Oscar laughed at something from last week. | {"t":29979445.0,"at":"suds-laundromat","who":["oscar"],"k":"small","mv":{"marge":"maple-house","stan":"the-arcade","oscar":"suds-laundromat"},"w":"clear"}
+20:25 | A turtle followed Bucky all the way to The Hospital. | {"t":29979445.25,"at":"the-hospital","who":["bucky"],"k":"small","mv":{"harold":"birch-house","claude":"walnut-house","bucky":"the-hospital"},"w":"clear"}
