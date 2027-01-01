@@ -44,3 +44,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:10 | Juniper started one chapter four chapters ago. | {"t":29979970.5,"who":["juniper"],"k":"night","w":"clear"}
 05:10 | Dizzy dreamed they were damp. Woke up hopeful. | {"t":29979970.75,"who":["dizzy"],"k":"night","w":"clear"}
 05:11 | Two stray dogs ran past Suds Laundromat. One of them had a sandwich. | {"t":29979971.0,"at":"suds-laundromat","k":"night","w":"clear"}
+05:11 | Earl ate a whole onion on a bench and checked the time every ten seconds. | {"t":29979971.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
