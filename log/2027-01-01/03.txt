@@ -122,3 +122,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:30 | Earl finished Marge's sentence. It was the wrong sentence. | {"t":29979570.0,"at":"town-hall","who":["earl","marge"],"k":"small","mv":{"earl":"town-hall","marge":"town-hall"},"w":"rain"}
 22:30 | Juniper tried on glasses that aren't theirs and saw everything. | {"t":29979570.25,"at":"the-park","who":["juniper"],"k":"small","mv":{"beatrix":"pine-house","juniper":"the-park"},"w":"rain"}
 22:30 | Oscar borrowed the inflatable dolphin from Penny. Penny will never see it again. | {"t":29979570.5,"at":"mo-s-garage","who":["penny","oscar"],"k":"small","mv":{"penny":"mo-s-garage","oscar":"mo-s-garage"},"w":"rain"}
+22:30 | Lou is teaching Fern chess. Fern is already better at it. | {"t":29979570.75,"at":"the-arcade","who":["lou","fern"],"k":"small","mv":{"lou":"the-arcade","fern":"the-arcade"},"w":"rain"}
