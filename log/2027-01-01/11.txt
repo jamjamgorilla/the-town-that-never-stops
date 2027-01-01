@@ -162,3 +162,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:40 | Coach Reggie sat on a bench and told the bench everything. | {"t":29980060.0,"at":"the-fire-station","who":["coach-reggie"],"k":"small","w":"clouds"}
 06:40 | Pickles spent an hour at Mo's Garage and bought one screw. | {"t":29980060.25,"at":"mo-s-garage","who":["pickles"],"k":"small","mv":{"penny":"spruce-house","pickles":"mo-s-garage"},"w":"clouds"}
 06:40 | Mrs. Crumb got into a staring contest with a turtle. The turtle won. | {"t":29980060.5,"at":"the-courthouse","who":["mrs-crumb"],"k":"small","mv":{"harold":"walnut-house","mrs-crumb":"the-courthouse"},"w":"clouds"}
+06:40 | Mrs. Crumb waved at Rocco. Rocco was waving at somebody else. | {"t":29980060.75,"at":"the-observatory","who":["mrs-crumb","rocco"],"k":"small","mv":{"small-steve":"maple-house","mrs-crumb":"the-observatory","rocco":"the-observatory"},"w":"clouds"}
