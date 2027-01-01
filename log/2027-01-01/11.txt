@@ -196,3 +196,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:48 | Lou fell in at Duck Pond and said it was on purpose. | {"t":29980068.5,"at":"duck-pond","who":["lou"],"k":"small","mv":{"lou":"duck-pond"},"w":"clouds"}
 06:48 | Chili contest today at The Library. Walt, James and Harold are in. | {"t":29980068.75,"at":"the-library","who":["walt","james","harold"],"k":"chili","mv":{"brenda":"hazel-house","walt":"the-library","james":"the-library","harold":"the-library"},"w":"clouds"}
 06:49 | Moira pressed every button at Lorraine's Ice Cream. | {"t":29980069.0,"at":"lorraine-s-ice-cream","who":["moira"],"k":"small","w":"clouds"}
+06:49 | Doris ordered a bun with no hot dog at Steve's Bakery and sent it back for being "too loud." | {"t":29980069.25,"at":"steve-s-bakery","who":["doris"],"k":"small","mv":{"small-steve":"maple-house","doris":"steve-s-bakery"},"w":"clouds"}
