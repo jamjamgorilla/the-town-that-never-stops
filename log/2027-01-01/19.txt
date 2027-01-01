@@ -138,3 +138,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-di
 14:34 | Nurse Kim lost a thumb war against themselves. | {"t":29980534.0,"at":"the-courthouse","who":["nurse-kim"],"k":"small","mv":{"beatrix":"the-diner","stan":"the-diner","nurse-kim":"the-courthouse"},"w":"clouds"}
 14:34 | Agnes told James that somebody is hiding a pony. James already knew. | {"t":29980534.25,"at":"the-park","who":["agnes","james"],"k":"small","mv":{"james":"the-park","mo":"the-fire-station"},"w":"clouds"}
 14:34 | Fern dropped their keys, picked them up, and dropped them again. | {"t":29980534.5,"at":"the-park","who":["fern"],"k":"small","mv":{"lou":"the-park","ferris":"the-fire-station","fern":"the-park"},"w":"clouds"}
+14:34 | James asked Mo's Garage if they had this in blue. It was a wall. | {"t":29980534.75,"at":"mo-s-garage","who":["james"],"k":"small","mv":{"claude":"mo-s-garage","small-steve":"mo-s-garage","james":"mo-s-garage"},"w":"clouds"}
