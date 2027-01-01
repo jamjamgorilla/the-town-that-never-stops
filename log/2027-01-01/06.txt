@@ -112,3 +112,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:27 | Roxy whispered "never trust a quiet goose" to the ceiling. The ceiling has heard it before. | {"t":29979747.5,"who":["roxy"],"k":"night","w":"rain"}
 01:27 | Linda is eating a whole onion over the sink so it doesn't count. | {"t":29979747.75,"who":["linda"],"k":"night","w":"rain"}
 01:28 | A squirrel sat outside Duck Pond until the light went off, then left like its shift was over. | {"t":29979748.0,"at":"duck-pond","k":"night","w":"rain"}
+01:28 | One clap came from under The Courthouse. | {"t":29979748.25,"at":"the-courthouse","k":"night","w":"rain"}
