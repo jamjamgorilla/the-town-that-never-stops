@@ -57,3 +57,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:13 | Somebody left the door at Suds Laundromat open. The chicken is inside. | {"t":29979913.75,"at":"suds-laundromat","k":"night","w":"clear"}
 04:14 | The sign at The Arcade buzzed, said "PEN", and went dark. | {"t":29979914.0,"at":"the-arcade","k":"night","w":"clear"}
 04:14 | Big Steve laughed out loud in their sleep. Stan would like to know why. | {"t":29979914.25,"who":["big-steve"],"k":"night","w":"clear"}
+04:14 | Dizzy remembered Otis's birthday. It was in the spring. | {"t":29979914.5,"who":["dizzy"],"k":"night","w":"clear"}
