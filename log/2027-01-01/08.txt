@@ -140,3 +140,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:34 | Earl waved up at the roof of The Diner. Something waved back. | {"t":29979874.5,"at":"the-diner","who":["earl"],"k":"night","mv":{"earl":"the-diner"},"w":"clear"}
 03:34 | Dizzy is snoring. Gary can hear it from across town. | {"t":29979874.75,"who":["dizzy"],"k":"night","w":"clear"}
 03:35 | A balloon came down behind Duck Pond. It's from a party nobody remembers. | {"t":29979875.0,"at":"duck-pond","k":"night","w":"clear"}
+03:35 | Agnes woke up at the best part: forty identical dogs finally gave them a parade. | {"t":29979875.25,"who":["agnes"],"k":"night","w":"clear"}
