@@ -237,3 +237,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:58 | Earl ate a melted sundae on a bench and checked the time every ten seconds. | {"t":29980018.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 05:59 | Earl waved up at the roof of The Observatory. Something waved back. | {"t":29980019.0,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"clear"}
 05:59 | Earl set his watch to the clock at The Arcade, then set the clock to his watch. | {"t":29980019.25,"at":"the-arcade","who":["earl"],"k":"night","mv":{"earl":"the-arcade"},"w":"clear"}
+05:59 | Penny has been "about to go to bed" since nine. | {"t":29980019.5,"who":["penny"],"k":"night","w":"clear"}
