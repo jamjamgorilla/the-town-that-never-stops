@@ -55,3 +55,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:13 | Marge started learning parkour. It is not going well. | {"t":29980633.25,"at":"gary-s-hot-dogs","who":["marge"],"k":"small","mv":{"coach-reggie":"the-park","james":"steve-s-bakery"},"w":"clear"}
 16:13 | Gladys and Small Steve both think they invented fried rice. | {"t":29980633.5,"at":"gary-s-hot-dogs","who":["gladys","small-steve"],"k":"small","mv":{"penny":"hank-s-farm","lou":"the-courthouse"},"w":"clear"}
 16:13 | Theo and Stan agreed on something, then checked if they were sick. | {"t":29980633.75,"at":"mo-s-garage","who":["theo","stan"],"k":"small","mv":{"walt":"duck-pond","delphine":"steve-s-bakery","stan":"mo-s-garage"},"w":"clear"}
+16:14 | Rocco found a dollar outside The Park and bragged about it. | {"t":29980634.0,"at":"the-park","who":["rocco"],"k":"small","mv":{"agnes":"steve-s-bakery","pickles":"mo-s-garage","rocco":"the-park"},"w":"clear"}
