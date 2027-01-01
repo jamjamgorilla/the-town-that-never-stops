@@ -205,3 +205,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:50 | Pickles dreamed about Bucky. In the dream, Bucky won an argument. | {"t":29980010.75,"who":["pickles"],"k":"night","w":"clear"}
 05:51 | Rocco had the same dream again: forty identical dogs wouldn't stop clapping. | {"t":29980011.0,"who":["rocco"],"k":"night","w":"clear"}
 05:51 | Nurse Kim opened the curtains, saw a pigeon, and closed the curtains. | {"t":29980011.25,"who":["nurse-kim"],"k":"night","w":"clear"}
+05:51 | Theo bought something online called "lifting medium weights for beginners." It's arriving in six weeks. | {"t":29980011.5,"who":["theo"],"k":"night","w":"clear"}
