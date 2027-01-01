@@ -216,3 +216,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 19:53 | Mo tried to pay at Town Hall with a really good story. | {"t":29979413.5,"at":"town-hall","who":["mo"],"k":"small","mv":{"marge":"the-observatory","brenda":"spruce-house","mo":"town-hall"},"w":"clear"}
 19:53 | Doris named the skateboard Gravy. | {"t":29979413.75,"at":"hank-s-farm","who":["doris"],"k":"small","mv":{"beatrix":"gary-s-hot-dogs","hank":"lorraine-s-ice-cream","doris":"hank-s-farm"},"w":"clear"}
 19:54 | Marge did a cartwheel at The Observatory. Most of one. | {"t":29979414.0,"at":"the-observatory","who":["marge"],"k":"small","mv":{"delphine":"hazel-house"},"w":"clear"}
+19:54 | A cat followed Oscar all the way to The Diner. | {"t":29979414.25,"at":"the-diner","who":["oscar"],"k":"small","mv":{"linda":"the-park","roxy":"the-observatory","oscar":"the-diner"},"w":"clear"}
