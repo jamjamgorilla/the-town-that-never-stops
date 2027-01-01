@@ -102,3 +102,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:25 | Coach Reggie challenged Small Steve to a walk-off. Neither of them knows what that is. | {"t":29980045.0,"at":"the-fire-station","who":["coach-reggie","small-steve"],"k":"small","mv":{"small-steve":"the-fire-station"},"w":"clear"}
 06:25 | Coach Reggie practiced their signature on a napkin and then autographed The Fire Station. | {"t":29980045.25,"at":"the-fire-station","who":["coach-reggie"],"k":"small","w":"clear"}
 06:25 | Bucky got stuck in a chair at The School and acted like it was on purpose. | {"t":29980045.5,"at":"the-school","who":["bucky"],"k":"small","w":"clear"}
+06:25 | Walt yelled "I'm fine" from very far away. | {"t":29980045.75,"at":"the-fire-station","who":["walt"],"k":"small","mv":{"walt":"the-fire-station"},"w":"clear"}
