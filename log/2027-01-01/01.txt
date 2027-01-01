@@ -111,3 +111,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:27 | Lorraine started learning tap dancing. It is not going well. | {"t":29979447.25,"at":"the-library","who":["lorraine"],"k":"small","mv":{"penny":"birch-house","hank":"hank-s-farm","lorraine":"the-library"},"w":"clear"}
 20:27 | Stan finished Gary's sentence. It was the wrong sentence. | {"t":29979447.5,"at":"the-diner","who":["stan","gary"],"k":"small","mv":{"gary":"the-diner"},"w":"clear"}
 20:27 | Ferris asked Walt to describe The Bank in one word. Walt used nine. | {"t":29979447.75,"at":"the-bank","who":["ferris","walt"],"k":"small","mv":{"officer-dan":"maple-house","fern":"the-library","ferris":"the-bank","walt":"the-bank"},"w":"clear"}
+20:28 | Brenda flew a kite at Hank's Farm. The kite had other plans. | {"t":29979448.0,"at":"hank-s-farm","who":["brenda"],"k":"small","mv":{"walt":"willow-house","brenda":"hank-s-farm"},"w":"clear"}
