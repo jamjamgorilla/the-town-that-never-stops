@@ -125,3 +125,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:30 | The awning at The Diner let go of all its water at once. | {"t":29979870.75,"at":"the-diner","k":"night","w":"clear"}
 03:31 | Linda taught Ferris a secret handshake. It takes four minutes. | {"t":29979871.0,"at":"town-hall","who":["linda","ferris"],"k":"small","fx":"heart","mv":{"linda":"town-hall","ferris":"town-hall"},"w":"clear"}
 03:31 | Rocco got up for water and stepped on something. The town heard about it. | {"t":29979871.25,"who":["rocco"],"k":"night","w":"clear"}
+03:31 | Quiet. Even the goats are asleep. | {"t":29979871.5,"at":"maple-house","k":"night","w":"clear"}
