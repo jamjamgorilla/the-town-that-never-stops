@@ -5,3 +5,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:00 | The mannequin in the window of The Library is facing the other way now. | {"t":29979720.75,"at":"the-library","k":"night","w":"rain"}
 01:01 | All the birds on the roof of Steve's Bakery moved over by one. | {"t":29979721.0,"at":"steve-s-bakery","k":"night","w":"rain"}
 01:01 | Chuck forgot an umbrella and is using nachos. | {"t":29979721.25,"at":"the-arcade","who":["chuck"],"k":"small","w":"rain"}
+01:01 | Two goats had a meeting outside Duck Pond. | {"t":29979721.5,"at":"duck-pond","k":"night","w":"rain"}
