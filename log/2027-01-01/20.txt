@@ -167,3 +167,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 15:41 | Penny skipped a rock at Duck Pond. It skipped back. | {"t":29980601.25,"at":"duck-pond","who":["penny"],"k":"small","mv":{"claude":"the-fire-station","walt":"the-diner","penny":"duck-pond"},"w":"clear"}
 15:41 | Theo asked to speak to whoever is in charge at Town Hall. It was them. | {"t":29980601.5,"at":"town-hall","who":["theo"],"k":"small","mv":{"ferris":"the-fire-station","officer-dan":"duck-pond","theo":"town-hall"},"w":"clear"}
 15:41 | Claude yelled "I'm fine" from very far away. | {"t":29980601.75,"at":"the-fire-station","who":["claude"],"k":"small","mv":{"pickles":"the-diner","small-steve":"the-park"},"w":"clear"}
+15:42 | Doris took the long way to Mo's Garage and is proud of it. | {"t":29980602.0,"at":"mo-s-garage","who":["doris"],"k":"small","mv":{"gladys":"town-hall","mrs-crumb":"the-courthouse"},"w":"clear"}
