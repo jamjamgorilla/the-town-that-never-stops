@@ -204,3 +204,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:50 | Hank told Linda "we need to talk", then forgot about what. | {"t":29980070.5,"at":"suds-laundromat","who":["hank","linda"],"k":"small","mv":{"hank":"suds-laundromat","linda":"suds-laundromat"},"w":"clouds"}
 06:50 | Agnes asked Big Steve for help. Big Steve said "it's a long story." | {"t":29980070.75,"at":"gary-s-hot-dogs","who":["big-steve","agnes"],"k":"small","mv":{"linda":"cedar-house","agnes":"gary-s-hot-dogs"},"w":"clouds"}
 06:51 | Lorraine moved a chair at Train Station one inch. Much better. | {"t":29980071.0,"at":"train-station","who":["lorraine"],"k":"small","mv":{"mo":"cedar-house","lorraine":"train-station"},"w":"clouds"}
+06:51 | Big Steve and Lou agreed on something, then checked if they were sick. | {"t":29980071.25,"at":"gary-s-hot-dogs","who":["big-steve","lou"],"k":"small","mv":{"earl":"pine-house","lou":"gary-s-hot-dogs"},"w":"clouds"}
