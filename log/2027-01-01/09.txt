@@ -196,3 +196,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:48 | Earl ate a corn dog on a bench and checked the time every ten seconds. | {"t":29979948.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 04:48 | Earl paid a goose in cash. | {"t":29979948.75,"at":"pine-house","who":["earl"],"k":"night","w":"clear"}
 04:49 | A very small bell came from under The Arcade. | {"t":29979949.0,"at":"the-arcade","k":"night","w":"clear"}
+04:49 | Moira is eating a hot dog with no bun over the sink so it doesn't count. | {"t":29979949.25,"who":["moira"],"k":"night","w":"clear"}
