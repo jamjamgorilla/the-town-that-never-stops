@@ -78,3 +78,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:19 | Agnes is reading old messages from Marge and getting unwell all over again. | {"t":29979919.0,"who":["agnes"],"k":"night","w":"clear"}
 04:19 | Small Steve checked if the door was locked. It was. It still is. Checking again. | {"t":29979919.25,"who":["small-steve"],"k":"night","w":"clear"}
 04:19 | Mrs. Crumb dreamed that Beatrix was a seagull. Nothing else was different. | {"t":29979919.5,"who":["mrs-crumb"],"k":"night","w":"clear"}
+04:19 | The light at Suds Laundromat flickered twice. Nobody was there to see it. | {"t":29979919.75,"at":"suds-laundromat","k":"night","w":"clear"}
