@@ -223,3 +223,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:55 | Ferris rehearsed a phone call to Suds Laundromat. It went badly even in rehearsal. | {"t":29979775.25,"who":["ferris"],"k":"night","mv":{"lou":"willow-house"},"w":"clear"}
 01:55 | A leaf blew all the way from Mo's Garage to somewhere better. | {"t":29979775.5,"at":"mo-s-garage","k":"night","w":"clear"}
 01:55 | Big Steve started one chapter four chapters ago. | {"t":29979775.75,"who":["big-steve"],"k":"night","w":"clear"}
+01:56 | Chuck dreamed The Park was underwater and everybody was fine with it. | {"t":29979776.0,"who":["chuck"],"k":"night","mv":{"earl":"the-fire-station"},"w":"clear"}
