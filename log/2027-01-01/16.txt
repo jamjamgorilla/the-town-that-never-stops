@@ -193,3 +193,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","lor
 11:47 | Mrs. Crumb told Hank "we need to talk", then forgot about what. | {"t":29980367.75,"at":"duck-pond","who":["mrs-crumb","hank"],"k":"small","mv":{"lorraine":"the-hospital","small-steve":"suds-laundromat","hank":"duck-pond"},"w":"clear"}
 11:48 | Otis wrote a strongly worded letter to a goat. | {"t":29980368.0,"at":"suds-laundromat","who":["otis"],"k":"small","mv":{"mrs-crumb":"the-diner"},"w":"clear"}
 11:48 | Harold returned something to Suds Laundromat that was never from Suds Laundromat. | {"t":29980368.25,"at":"suds-laundromat","who":["harold"],"k":"small","mv":{"pickles":"lorraine-s-ice-cream","harold":"suds-laundromat"},"w":"clear"}
+11:48 | Nurse Kim got banned from The Arcade, apologized, and got un-banned. | {"t":29980368.5,"at":"the-arcade","who":["nurse-kim"],"k":"small","mv":{"theo":"steve-s-bakery","mrs-crumb":"duck-pond","nurse-kim":"the-arcade"},"w":"clear"}
