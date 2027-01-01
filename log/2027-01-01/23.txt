@@ -30,3 +30,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:07 | Lorraine looked at Steve's Bakery for a while and felt nostalgic. | {"t":29980747.0,"at":"steve-s-bakery","who":["lorraine"],"k":"small","mv":{"lou":"steve-s-bakery"},"w":"clear"}
 18:07 | Moira showed Roxy a whistle. Roxy was not ready. | {"t":29980747.25,"at":"the-library","who":["moira","roxy"],"k":"small","mv":{"james":"steve-s-bakery","roxy":"the-library"},"w":"clear"}
 18:07 | Wendell tried to high five a street sign. | {"t":29980747.5,"at":"gary-s-hot-dogs","who":["wendell"],"k":"small","mv":{"claude":"gary-s-hot-dogs","nurse-kim":"lorraine-s-ice-cream","wendell":"gary-s-hot-dogs"},"w":"clear"}
+18:07 | Big Steve and Juniper are having a contest to see who cares less. Both are losing. | {"t":29980747.75,"at":"duck-pond","who":["big-steve","juniper"],"k":"small","mv":{"roxy":"gary-s-hot-dogs","officer-dan":"lorraine-s-ice-cream","juniper":"duck-pond"},"w":"clear"}
