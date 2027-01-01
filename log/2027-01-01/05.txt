@@ -123,3 +123,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:30 | Coach Reggie woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29979690.25,"who":["coach-reggie"],"k":"night","w":"rain"}
 00:30 | The sign at The Bank buzzed, said "PEN", and went dark. | {"t":29979690.5,"at":"the-bank","k":"night","w":"rain"}
 00:30 | Lou got up for water and stepped on something. The town heard about it. | {"t":29979690.75,"who":["lou"],"k":"night","w":"rain"}
+00:31 | Wendell rolled over and is now fully off the bed. | {"t":29979691.0,"who":["wendell"],"k":"night","mv":{"roxy":"hazel-house"},"w":"rain"}
