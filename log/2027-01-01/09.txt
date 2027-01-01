@@ -54,3 +54,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:13 | The front window of The Observatory fogged up from the inside. | {"t":29979913.0,"at":"the-observatory","k":"night","w":"clear"}
 04:13 | A shopping cart rolled past Town Hall on its own. | {"t":29979913.25,"at":"town-hall","k":"night","w":"clear"}
 04:13 | A squirrel tried the door at The Bank. Then the window. Then it knocked. | {"t":29979913.5,"at":"the-bank","k":"night","w":"clear"}
+04:13 | Somebody left the door at Suds Laundromat open. The chicken is inside. | {"t":29979913.75,"at":"suds-laundromat","k":"night","w":"clear"}
