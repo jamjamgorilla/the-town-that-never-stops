@@ -61,3 +61,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:14 | Harold asked The Observatory for a refund on a good time. | {"t":29980454.75,"at":"the-observatory","who":["harold"],"k":"small","mv":{"mrs-crumb":"the-diner","james":"the-diner","harold":"the-observatory"},"w":"clear"}
 13:15 | Mrs. Crumb is grading everybody at The Diner. Highest so far: C plus. | {"t":29980455.0,"at":"the-diner","who":["mrs-crumb"],"k":"small","mv":{"delphine":"lorraine-s-ice-cream"},"w":"clear"}
 13:15 | Roxy sold Mrs. Crumb a map of Mo's Garage. It's a drawing of a door. | {"t":29980455.25,"at":"mo-s-garage","who":["roxy","mrs-crumb"],"k":"small","mv":{"roxy":"mo-s-garage","mrs-crumb":"mo-s-garage"},"w":"clear"}
+13:15 | Oscar has decided to only walk in straight lines today. | {"t":29980455.5,"at":"the-fire-station","who":["oscar"],"k":"small","mv":{"beatrix":"gary-s-hot-dogs","james":"gary-s-hot-dogs"},"w":"clear"}
