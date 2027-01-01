@@ -100,3 +100,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:24 | Doris got into a staring contest with a stray dog. The stray dog won. | {"t":29980464.5,"at":"duck-pond","who":["doris"],"k":"small","mv":{"nurse-kim":"steve-s-bakery","walt":"steve-s-bakery"},"w":"clear"}
 13:24 | Big Steve fell asleep at The Park and woke up with a duck on them. | {"t":29980464.75,"at":"the-park","who":["big-steve"],"k":"small","mv":{"penny":"lorraine-s-ice-cream","ferris":"the-diner","big-steve":"the-park"},"w":"clear"}
 13:25 | Chuck and Agnes are having a contest to see who cares less. Both are losing. | {"t":29980465.0,"at":"steve-s-bakery","who":["chuck","agnes"],"k":"small","mv":{"beatrix":"steve-s-bakery","agnes":"steve-s-bakery"},"w":"clear"}
+13:25 | Fern named a crow Gravy. The crow did not agree to this. | {"t":29980465.25,"at":"duck-pond","who":["fern"],"k":"small","mv":{"james":"the-diner","stan":"the-diner"},"w":"clouds"}
