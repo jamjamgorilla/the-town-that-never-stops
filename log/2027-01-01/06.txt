@@ -171,3 +171,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:42 | Otis lost the blanket at some point tonight. The investigation is open. | {"t":29979762.25,"who":["otis"],"k":"night","w":"rain"}
 01:42 | Somebody left the door at The Library open. The cat is inside. | {"t":29979762.5,"at":"the-library","k":"night","w":"rain"}
 01:42 | Oscar set nine alarms and turned off all of them in advance. | {"t":29979762.75,"who":["oscar"],"k":"night","w":"rain"}
+01:43 | Bucky is winning an argument with Harold in the shower. | {"t":29979763.0,"who":["bucky"],"k":"night","w":"rain"}
