@@ -166,3 +166,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:41 | Officer Dan lost a race against a paper bag. | {"t":29980481.0,"at":"lorraine-s-ice-cream","who":["officer-dan"],"k":"small","mv":{"pickles":"steve-s-bakery","beatrix":"lorraine-s-ice-cream"},"w":"clouds"}
 13:41 | Walt and Small Steve agreed on something, then checked if they were sick. | {"t":29980481.25,"at":"steve-s-bakery","who":["walt","small-steve"],"k":"small","mv":{"wendell":"steve-s-bakery","walt":"steve-s-bakery","small-steve":"steve-s-bakery"},"w":"clouds"}
 13:41 | Theo named the haunted lamp Sir. | {"t":29980481.5,"at":"the-arcade","who":["theo"],"k":"small","mv":{"walt":"the-diner","theo":"the-arcade"},"w":"clouds"}
+13:41 | Otis said "all ladders go down too" to a full room at The Park. Silence. | {"t":29980481.75,"at":"the-park","who":["otis"],"k":"small","mv":{"beatrix":"the-diner","lou":"steve-s-bakery"},"w":"clouds"}
