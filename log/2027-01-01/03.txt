@@ -58,3 +58,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:14 | Chuck waved at Mo. Mo was waving at somebody else. | {"t":29979554.0,"at":"the-park","who":["chuck","mo"],"k":"small","mv":{"chuck":"the-park","mo":"the-park"},"w":"clear"}
 22:14 | Wendell told Stan a secret. Stan already told Wendell that one. | {"t":29979554.25,"at":"the-observatory","who":["wendell","stan"],"k":"small","mv":{"wendell":"the-observatory","stan":"the-observatory"},"w":"clear"}
 22:14 | Pickles did one push-up and told everybody at The Arcade. | {"t":29979554.5,"at":"the-arcade","who":["pickles"],"k":"small","mv":{"mrs-crumb":"birch-house","pickles":"the-arcade"},"w":"clear"}
+22:14 | Officer Dan and Linda agreed to meet at The Library and waited on opposite sides of it. | {"t":29979554.75,"at":"the-library","who":["officer-dan","linda"],"k":"small","mv":{"officer-dan":"the-library"},"w":"clear"}
