@@ -60,3 +60,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 19:14 | Brenda bowed after sitting down at The Diner. | {"t":29979374.5,"at":"the-diner","who":["brenda"],"k":"small","mv":{"james":"lorraine-s-ice-cream","marge":"maple-house","brenda":"the-diner"},"w":"clear"}
 19:14 | Claude is telling people that the library has a basement. | {"t":29979374.75,"at":"the-arcade","who":["claude"],"k":"small","mv":{"penny":"spruce-house"},"w":"clear"}
 19:15 | Gladys is grading everybody at The Bank. Highest so far: C plus. | {"t":29979375.0,"at":"the-bank","who":["gladys"],"k":"small","mv":{"linda":"hazel-house","small-steve":"hank-s-farm"},"w":"clear"}
+19:15 | James has a new theory: the laundromat never closes because it can't. | {"t":29979375.25,"at":"lorraine-s-ice-cream","who":["james"],"k":"small","mv":{"priya":"lorraine-s-ice-cream","doris":"lorraine-s-ice-cream"},"w":"clear"}
