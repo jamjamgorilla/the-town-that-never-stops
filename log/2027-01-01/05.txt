@@ -238,3 +238,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:59 | Nurse Kim rolled over and is now fully off the bed. | {"t":29979719.0,"who":["nurse-kim"],"k":"night","w":"rain"}
 00:59 | Tobias just remembered they left a baked potato at Suds Laundromat. | {"t":29979719.25,"who":["tobias"],"k":"night","w":"rain"}
 00:59 | Bucky bought something online called "falconry without the falcon for beginners." It's arriving in six weeks. | {"t":29979719.5,"who":["bucky"],"k":"night","w":"rain"}
+00:59 | Officer Dan said "you too" when nobody had said anything. | {"t":29979719.75,"at":"the-observatory","who":["officer-dan"],"k":"small","mv":{"officer-dan":"the-observatory"},"w":"rain"}
