@@ -66,3 +66,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:16 | Stan sat on a bench and told the bench everything. | {"t":29979736.0,"at":"train-station","who":["stan"],"k":"small","mv":{"stan":"train-station"},"w":"rain"}
 01:16 | Fern is snoring. Harold can hear it from across town. | {"t":29979736.25,"who":["fern"],"k":"night","w":"rain"}
 01:16 | Gladys is having a dream where a very tall baby runs Gary's Hot Dogs. | {"t":29979736.5,"who":["gladys"],"k":"night","mv":{"stan":"spruce-house"},"w":"rain"}
+01:16 | Wendell put on one sock, thought about it, and went back to bed like that. | {"t":29979736.75,"who":["wendell"],"k":"night","w":"rain"}
