@@ -17,3 +17,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:03 | Penny has been "about to go to bed" since nine. | {"t":29979603.75,"who":["penny"],"k":"night","mv":{"marge":"cedar-house"},"w":"rain"}
 23:04 | Somebody mopped the sidewalk in front of Gary's Hot Dogs and didn't leave a name. | {"t":29979604.0,"at":"gary-s-hot-dogs","k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"rain"}
 23:04 | The vending machine near Suds Laundromat hummed a song. | {"t":29979604.25,"at":"suds-laundromat","k":"night","w":"rain"}
+23:04 | Every light near The School went off for one second. Then they came back. | {"t":29979604.5,"at":"the-school","k":"night","w":"rain"}
