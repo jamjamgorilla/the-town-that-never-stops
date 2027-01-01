@@ -51,3 +51,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:12 | Gladys whistled the same four notes for half an hour. | {"t":29979432.25,"at":"the-arcade","who":["gladys"],"k":"small","mv":{"delphine":"the-diner","priya":"birch-house","gladys":"the-arcade"},"w":"clear"}
 20:12 | Oscar wrote a strong letter to a raccoon. | {"t":29979432.5,"at":"duck-pond","who":["oscar"],"k":"small","mv":{"claude":"maple-house"},"w":"clear"}
 20:12 | Gladys looked at The Arcade for a while and felt unstoppable. | {"t":29979432.75,"at":"the-arcade","who":["gladys"],"k":"small","mv":{"james":"walnut-house","roxy":"the-park"},"w":"clear"}
+20:13 | Coach Reggie said "rain is free" to a full room at Steve's Bakery. Silence. | {"t":29979433.0,"at":"steve-s-bakery","who":["coach-reggie"],"k":"small","mv":{"officer-dan":"spruce-house","mrs-crumb":"the-arcade"},"w":"clear"}
