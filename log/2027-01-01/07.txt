@@ -173,3 +173,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:42 | Quiet. Even the frogs are asleep. | {"t":29979822.75,"at":"walnut-house","k":"night","w":"clear"}
 02:43 | Wendell lost the blanket at some point tonight. The investigation is open. | {"t":29979823.0,"who":["wendell"],"k":"night","w":"clear"}
 02:43 | A balloon came down behind The Diner. It's from a party nobody remembers. | {"t":29979823.25,"at":"the-diner","k":"night","w":"clear"}
+02:43 | A shopping cart rolled past The Observatory on its own. | {"t":29979823.5,"at":"the-observatory","k":"night","w":"clear"}
