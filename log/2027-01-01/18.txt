@@ -11,3 +11,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:02 | Doris skipped a rock at Duck Pond. It skipped back. | {"t":29980442.25,"at":"duck-pond","who":["doris"],"k":"small","mv":{"doris":"duck-pond"},"w":"clear"}
 13:02 | Officer Dan bought a megaphone at Mo's Garage. There was no plan. | {"t":29980442.5,"at":"mo-s-garage","who":["officer-dan"],"k":"small","mv":{"officer-dan":"mo-s-garage"},"w":"clear"}
 13:02 | Coach Reggie told Bucky a joke. Bucky laughed before the ending. | {"t":29980442.75,"at":"the-arcade","who":["coach-reggie","bucky"],"k":"small","mv":{"roxy":"gary-s-hot-dogs","beatrix":"lorraine-s-ice-cream","bucky":"the-arcade"},"w":"clear"}
+13:03 | Rocco guessed Gladys's age and had to leave The Bank. | {"t":29980443.0,"at":"the-bank","who":["rocco","gladys"],"k":"small","mv":{"pickles":"steve-s-bakery","mrs-crumb":"the-diner","rocco":"the-bank","gladys":"the-bank"},"w":"clear"}
