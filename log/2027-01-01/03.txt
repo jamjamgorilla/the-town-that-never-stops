@@ -173,3 +173,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:42 | Juniper asked Chuck for help. Chuck said "it was already like that." | {"t":29979582.75,"at":"the-fire-station","who":["chuck","juniper"],"k":"small","mv":{"chuck":"the-fire-station","juniper":"the-fire-station"},"w":"rain"}
 22:43 | Hank sat on a bench and told the bench everything. | {"t":29979583.0,"at":"the-hospital","who":["hank"],"k":"small","mv":{"hank":"the-hospital","walt":"pine-house","earl":"the-arcade"},"w":"rain"}
 22:43 | Big Steve asked Suds Laundromat if they had this in blue. It was a wall. | {"t":29979583.25,"at":"suds-laundromat","who":["big-steve"],"k":"small","mv":{"gary":"birch-house","juniper":"willow-house","big-steve":"suds-laundromat"},"w":"rain"}
+22:43 | Oscar works at Mo's Garage now, because they stood there too long. | {"t":29979583.5,"at":"mo-s-garage","who":["oscar"],"k":"small","mv":{"earl":"birch-house"},"w":"rain"}
