@@ -6,3 +6,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 15:01 | Pickles lost a race against a paper bag. | {"t":29980561.0,"at":"mo-s-garage","who":["pickles"],"k":"small","mv":{"nurse-kim":"train-station","pickles":"mo-s-garage"},"w":"clouds"}
 15:01 | Doris put a sign outside The Bank that just says "soon." | {"t":29980561.25,"at":"the-bank","who":["doris"],"k":"small","mv":{"small-steve":"duck-pond","lou":"steve-s-bakery"},"w":"clouds"}
 15:01 | Agnes lost a thumb war against themselves. | {"t":29980561.5,"at":"the-fire-station","who":["agnes"],"k":"small","mv":{"beatrix":"mo-s-garage","lou":"gary-s-hot-dogs"},"w":"clouds"}
+15:01 | Harold found a dollar outside The Diner and bragged about it. | {"t":29980561.75,"at":"the-diner","who":["harold"],"k":"small","mv":{"stan":"mo-s-garage"},"w":"clouds"}
