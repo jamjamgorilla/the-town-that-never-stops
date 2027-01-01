@@ -51,3 +51,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:12 | Earl is standing very still next to Suds Laundromat. A chicken is copying him. | {"t":29979672.25,"at":"suds-laundromat","who":["earl"],"k":"night","mv":{"earl":"suds-laundromat"},"w":"rain"}
 00:12 | Lorraine is winning an argument with Chuck in the shower. | {"t":29979672.5,"who":["lorraine"],"k":"night","w":"rain"}
 00:12 | Earl paid a goose in cash. | {"t":29979672.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
+00:13 | Fern tried to high five a street sign. | {"t":29979673.0,"at":"train-station","who":["fern"],"k":"small","mv":{"fern":"train-station"},"w":"rain"}
