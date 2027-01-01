@@ -22,3 +22,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:05 | Stan told Gladys a joke. Gladys laughed before the ending. | {"t":29980025.0,"at":"hank-s-farm","who":["stan","gladys"],"k":"small","mv":{"otis":"maple-house","stan":"hank-s-farm","gladys":"hank-s-farm"},"w":"clear"}
 06:05 | Penny tried to haggle at Suds Laundromat and somehow paid more. | {"t":29980025.25,"at":"suds-laundromat","who":["penny"],"k":"small","mv":{"james":"birch-house","penny":"suds-laundromat"},"w":"clear"}
 06:05 | Theo had a picnic alone at The Park. A stray dog made it two. | {"t":29980025.5,"at":"the-park","who":["theo"],"k":"small","mv":{"theo":"the-park"},"w":"clear"}
+06:05 | Moira bought Bucky waffles. Bucky cried a little. | {"t":29980025.75,"at":"the-hospital","who":["moira","bucky"],"k":"small","fx":"heart","mv":{"bucky":"the-hospital"},"w":"clear"}
