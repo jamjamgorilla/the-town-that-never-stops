@@ -89,3 +89,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:21 | A pigeon is on the roof of Steve's Bakery. It got there somehow. | {"t":29979741.75,"at":"steve-s-bakery","k":"night","w":"rain"}
 01:22 | The wind moved a chair outside Duck Pond. It looks better there. | {"t":29979742.0,"at":"duck-pond","k":"night","w":"rain"}
 01:22 | Otis heard a door that isn't there closing outside and decided it was none of their business. | {"t":29979742.25,"who":["otis"],"k":"night","w":"rain"}
+01:22 | Fog rolled in around Town Hall, stayed a bit, and left without buying anything. | {"t":29979742.5,"at":"town-hall","k":"night","w":"rain"}
