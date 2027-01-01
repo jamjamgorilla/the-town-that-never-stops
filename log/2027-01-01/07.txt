@@ -225,3 +225,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:55 | Lorraine dreamed that Coach Reggie was a goose. Nothing else was different. | {"t":29979835.75,"who":["lorraine"],"k":"night","w":"clear"}
 02:56 | Doris had the same dream again: their third grade teacher sold them a bridge. | {"t":29979836.0,"who":["doris"],"k":"night","w":"clear"}
 02:56 | Two chickens had a meeting outside Train Station. | {"t":29979836.25,"at":"train-station","k":"night","w":"clear"}
+02:56 | A leaf blew all the way from The Courthouse to somewhere better. | {"t":29979836.5,"at":"the-courthouse","k":"night","w":"clear"}
