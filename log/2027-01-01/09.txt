@@ -149,3 +149,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:36 | A possum is asleep on the steps of The Diner. | {"t":29979936.75,"at":"the-diner","k":"night","w":"clear"}
 04:37 | A leaf blew all the way from Lorraine's Ice Cream to somewhere better. | {"t":29979937.0,"at":"lorraine-s-ice-cream","k":"night","w":"clear"}
 04:37 | Mrs. Crumb got stuck in a chair at The Fire Station and acted like it was on purpose. | {"t":29979937.25,"at":"the-fire-station","who":["mrs-crumb"],"k":"small","mv":{"earl":"willow-house","mrs-crumb":"the-fire-station"},"w":"clear"}
+04:37 | Small Steve is practicing pottery in the dark. The neighbors know. | {"t":29979937.5,"who":["small-steve"],"k":"night","mv":{"theo":"elm-house"},"w":"clear"}
