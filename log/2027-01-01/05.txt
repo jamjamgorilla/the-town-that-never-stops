@@ -95,3 +95,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:23 | Earl tapped twice on the wall of The Park. The wall tapped back once. | {"t":29979683.25,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"rain"}
 00:23 | All the birds on the roof of The Courthouse moved over by one. | {"t":29979683.5,"at":"the-courthouse","k":"night","w":"rain"}
 00:23 | Earl said "not yet" to The Diner and left. | {"t":29979683.75,"at":"the-diner","who":["earl"],"k":"night","mv":{"earl":"the-diner"},"w":"rain"}
+00:24 | Linda bought something online called "lifting medium weights for beginners." It's arriving in six weeks. | {"t":29979684.0,"who":["linda"],"k":"night","w":"rain"}
