@@ -152,3 +152,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:37 | Hank told a goat to act natural. | {"t":29979457.5,"at":"steve-s-bakery","who":["hank"],"k":"small","mv":{"delphine":"steve-s-bakery","roxy":"gary-s-hot-dogs"},"w":"clear"}
 20:37 | Mo got a splinter from a handshake. | {"t":29979457.75,"at":"the-arcade","who":["mo"],"k":"small","mv":{"wendell":"the-observatory","claude":"maple-house"},"w":"clear"}
 20:38 | Stan put way too much salt on seven pancakes and ate it out of pride. | {"t":29979458.0,"at":"steve-s-bakery","who":["stan"],"k":"small","mv":{"juniper":"the-park","stan":"steve-s-bakery"},"w":"clear"}
+20:38 | Chuck whistled the same four notes for half an hour. | {"t":29979458.25,"at":"the-bank","who":["chuck"],"k":"small","mv":{"gary":"gary-s-hot-dogs","nurse-kim":"birch-house"},"w":"clear"}
