@@ -201,3 +201,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:49 | Pickles tried to pay at Steve's Bakery with a really good story. | {"t":29980789.75,"at":"steve-s-bakery","who":["pickles"],"k":"small","mv":{"wendell":"the-diner","mrs-crumb":"the-diner"},"w":"clear"}
 18:50 | Dizzy made Rocco promise not to tell. Rocco told Gary's Hot Dogs. | {"t":29980790.0,"at":"gary-s-hot-dogs","who":["dizzy","rocco"],"k":"small","mv":{"rocco":"gary-s-hot-dogs"},"w":"clear"}
 18:50 | Linda is trying to return one single grape without a receipt. | {"t":29980790.25,"at":"the-courthouse","who":["linda"],"k":"small","mv":{"lorraine":"steve-s-bakery","roxy":"lorraine-s-ice-cream"},"w":"clear"}
+18:50 | Juniper and Delphine high fived and missed. They are both pretending it was planned. | {"t":29980790.5,"at":"the-park","who":["juniper","delphine"],"k":"small","mv":{"ferris":"steve-s-bakery","stan":"gary-s-hot-dogs","delphine":"the-park"},"w":"clear"}
