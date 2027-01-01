@@ -133,3 +133,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:32 | Fog rolled in around The Bank, stayed a bit, and left without buying anything. | {"t":29979632.75,"at":"the-bank","k":"night","w":"rain"}
 23:33 | Claude dreamed that James was a pigeon. Nothing else was different. | {"t":29979633.0,"who":["claude"],"k":"night","w":"rain"}
 23:33 | A leaf blew all the way from The Park to somewhere better. | {"t":29979633.25,"at":"the-park","k":"night","w":"rain"}
+23:33 | Juniper and Gladys are both awake and don't know it. | {"t":29979633.5,"who":["juniper"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"rain"}
