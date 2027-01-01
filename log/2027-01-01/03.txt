@@ -39,3 +39,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:09 | Gary waved at a mannequin at The Diner and waited for an answer. | {"t":29979549.25,"at":"the-diner","who":["gary"],"k":"small","mv":{"gary":"the-diner"},"w":"clear"}
 22:09 | Marge is still talking about the time Stan sued a fire and won. | {"t":29979549.5,"at":"the-courthouse","who":["marge"],"k":"small","mv":{"marge":"the-courthouse"},"w":"clear"}
 22:09 | Mo and Otis agreed on something, then checked if they were sick. | {"t":29979549.75,"at":"lorraine-s-ice-cream","who":["mo","otis"],"k":"small","mv":{"otis":"lorraine-s-ice-cream"},"w":"clear"}
+22:10 | Lorraine gave Chuck a nickname. Chuck hates it. | {"t":29979550.0,"at":"the-observatory","who":["lorraine","chuck"],"k":"small","mv":{"fern":"elm-house","chuck":"the-observatory"},"w":"clear"}
