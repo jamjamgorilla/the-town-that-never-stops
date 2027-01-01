@@ -10,3 +10,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:02 | James found a map, followed it, and ended up at The Park again. | {"t":29980622.0,"at":"the-park","who":["james"],"k":"small","mv":{"officer-dan":"lorraine-s-ice-cream","lou":"the-school"},"w":"clear"}
 16:02 | Mrs. Crumb put way too much salt on nachos and ate it out of pride. | {"t":29980622.25,"at":"gary-s-hot-dogs","who":["mrs-crumb"],"k":"small","mv":{"small-steve":"train-station","james":"the-diner","mrs-crumb":"gary-s-hot-dogs"},"w":"clear"}
 16:02 | James waved at a mannequin at The Diner and waited for an answer. | {"t":29980622.5,"at":"the-diner","who":["james"],"k":"small","mv":{"pickles":"gary-s-hot-dogs","lorraine":"the-diner"},"w":"clear"}
+16:02 | Brenda counted the windows at The Observatory twice and got two answers. | {"t":29980622.75,"at":"the-observatory","who":["brenda"],"k":"small","mv":{"claude":"town-hall","roxy":"duck-pond"},"w":"clear"}
