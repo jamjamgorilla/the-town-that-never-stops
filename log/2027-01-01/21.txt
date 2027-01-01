@@ -144,3 +144,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:35 | Chuck dropped their keys, picked them up, and dropped them again. | {"t":29980655.5,"at":"the-library","who":["chuck"],"k":"small","mv":{"walt":"the-park","small-steve":"the-hospital"},"w":"clear"}
 16:35 | Earl tried to haggle at Suds Laundromat and somehow paid more. | {"t":29980655.75,"at":"suds-laundromat","who":["earl"],"k":"small","mv":{"pickles":"the-park","gladys":"gary-s-hot-dogs","earl":"suds-laundromat"},"w":"clear"}
 16:36 | Doris told a cat to act natural. | {"t":29980656.0,"at":"steve-s-bakery","who":["doris"],"k":"small","mv":{"small-steve":"the-bank","roxy":"mo-s-garage"},"w":"clear"}
+16:36 | Coach Reggie took a picture of The Fire Station. It's mostly thumb. | {"t":29980656.25,"at":"the-fire-station","who":["coach-reggie"],"k":"small","mv":{"lorraine":"the-courthouse","mo":"the-diner","coach-reggie":"the-fire-station"},"w":"clear"}
