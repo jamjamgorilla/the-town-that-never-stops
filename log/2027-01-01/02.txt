@@ -108,3 +108,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","hazel-
 21:26 | Rocco fell in at Duck Pond and said it was on purpose. | {"t":29979506.5,"at":"duck-pond","who":["rocco"],"k":"small","mv":{"rocco":"duck-pond"},"w":"clear"}
 21:26 | Agnes asked The Park for the wifi password and got a life story. | {"t":29979506.75,"at":"the-park","who":["agnes"],"k":"small","mv":{"theo":"birch-house"},"w":"clear"}
 21:27 | Gary bowed after sitting down at The Observatory. | {"t":29979507.0,"at":"the-observatory","who":["gary"],"k":"small","mv":{"theo":"walnut-house","doris":"the-diner","gary":"the-observatory"},"w":"clear"}
+21:27 | Juniper came to Gary's Hot Dogs dressed for a different event. | {"t":29979507.25,"at":"gary-s-hot-dogs","who":["juniper"],"k":"small","mv":{"earl":"mo-s-garage","linda":"the-arcade"},"w":"clear"}
