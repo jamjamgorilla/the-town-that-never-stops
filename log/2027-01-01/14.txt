@@ -39,3 +39,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:09 | Moira got banned from The Library, apologized, and got un-banned. | {"t":29980209.25,"at":"the-library","who":["moira"],"k":"small","mv":{"ferris":"the-courthouse","penny":"the-fire-station","moira":"the-library"},"w":"clouds"}
 09:09 | Agnes has a new theory: the library has a basement. | {"t":29980209.5,"at":"the-courthouse","who":["agnes"],"k":"small","mv":{"stan":"town-hall","ferris":"town-hall"},"w":"clouds"}
 09:09 | Theo waved at Officer Dan. Officer Dan was waving at somebody else. | {"t":29980209.75,"at":"town-hall","who":["theo","officer-dan"],"k":"small","mv":{"wendell":"hank-s-farm","theo":"town-hall","officer-dan":"town-hall"},"w":"clouds"}
+09:10 | Oscar raced a squirrel up a tree at The Park and is still up there. | {"t":29980210.0,"at":"the-park","who":["oscar"],"k":"small","mv":{"beatrix":"the-diner","mo":"duck-pond","oscar":"the-park"},"w":"clouds"}
