@@ -105,3 +105,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:25 | Earl rehearsed a phone call to Gary's Hot Dogs. It went badly even in rehearsal. | {"t":29979745.75,"who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 01:26 | Coach Reggie fell asleep with the TV on. The TV is watching Coach Reggie now. | {"t":29979746.0,"who":["coach-reggie"],"k":"night","w":"rain"}
 01:26 | The light at The Fire Station flickered twice. Nobody was there to see it. | {"t":29979746.25,"at":"the-fire-station","k":"night","w":"rain"}
+01:26 | Lorraine is looking out the window at a chicken. The chicken is looking in. | {"t":29979746.5,"who":["lorraine"],"k":"night","mv":{"earl":"the-school"},"w":"rain"}
