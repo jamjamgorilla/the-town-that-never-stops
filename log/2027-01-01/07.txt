@@ -204,3 +204,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:50 | The mannequin in the window of Lorraine's Ice Cream is facing the other way now. | {"t":29979830.5,"at":"lorraine-s-ice-cream","k":"night","w":"clear"}
 02:50 | Pickles bought something online called "knitting for beginners." It's arriving in six weeks. | {"t":29979830.75,"who":["pickles"],"k":"night","w":"clear"}
 02:51 | Hank put on one sock, thought about it, and went back to bed like that. | {"t":29979831.0,"who":["hank"],"k":"night","w":"clear"}
+02:51 | Officer Dan dreamed The Diner was underwater and everybody was fine with it. | {"t":29979831.25,"who":["officer-dan"],"k":"night","mv":{"earl":"the-arcade"},"w":"clear"}
