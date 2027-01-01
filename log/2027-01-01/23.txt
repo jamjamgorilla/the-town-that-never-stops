@@ -95,3 +95,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:23 | Claude asked Roxy "do I look suspicious to you?" and Roxy said yes. | {"t":29980763.25,"at":"gary-s-hot-dogs","who":["claude","roxy"],"k":"small","mv":{"roxy":"gary-s-hot-dogs","gladys":"steve-s-bakery"},"w":"clear"}
 18:23 | Lou got a splinter from a handshake. | {"t":29980763.5,"at":"gary-s-hot-dogs","who":["lou"],"k":"small","mv":{"james":"gary-s-hot-dogs","wendell":"lorraine-s-ice-cream"},"w":"clear"}
 18:23 | Oscar asked Duck Pond how it was doing. It rippled. | {"t":29980763.75,"at":"duck-pond","who":["oscar"],"k":"small","mv":{"oscar":"duck-pond"},"w":"clear"}
+18:24 | Walt put a sign outside Steve's Bakery that just says "soon." | {"t":29980764.0,"at":"steve-s-bakery","who":["walt"],"k":"small","mv":{"coach-reggie":"steve-s-bakery","delphine":"gary-s-hot-dogs","walt":"steve-s-bakery"},"w":"clear"}
