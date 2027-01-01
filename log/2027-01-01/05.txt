@@ -222,3 +222,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:55 | Linda set nine alarms and turned off all of them in advance. | {"t":29979715.0,"who":["linda"],"k":"night","w":"rain"}
 00:55 | Harold dreamed of winning the lottery and spending it all on chili. | {"t":29979715.25,"who":["harold"],"k":"night","w":"rain"}
 00:55 | Dizzy and Tobias had the same dream and will never find out. | {"t":29979715.5,"who":["dizzy"],"k":"night","mv":{"earl":"town-hall"},"w":"rain"}
+00:55 | Earl wrote something down, looked at Duck Pond, and crossed it out. | {"t":29979715.75,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"rain"}
