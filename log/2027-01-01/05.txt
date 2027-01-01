@@ -80,3 +80,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:19 | Earl counted the windows on The Hospital and got a different number than last night. | {"t":29979679.5,"at":"the-hospital","who":["earl"],"k":"night","w":"rain"}
 00:19 | The awning at Lorraine's Ice Cream let go of all its water at once. | {"t":29979679.75,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
 00:20 | Hank heard a splash from the kitchen and blamed the kitchen. | {"t":29979680.0,"who":["hank"],"k":"night","w":"rain"}
+00:20 | Walt dreamed they were calm. Woke up suspicious. | {"t":29979680.25,"who":["walt"],"k":"night","w":"rain"}
