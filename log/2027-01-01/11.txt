@@ -48,3 +48,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:11 | Mrs. Crumb read a whole sign at The Library out loud, slowly. | {"t":29980031.5,"at":"the-library","who":["mrs-crumb"],"k":"small","mv":{"beatrix":"pine-house","mrs-crumb":"the-library"},"w":"clear"}
 06:11 | Gladys told Doris the story of how the mayor cut Moira's shoelaces. Doris was there. | {"t":29980031.75,"at":"lorraine-s-ice-cream","who":["gladys","doris"],"k":"small","mv":{"gladys":"lorraine-s-ice-cream","doris":"lorraine-s-ice-cream"},"w":"clear"}
 06:12 | Gladys found a sword from a gift shop in a bush near Mo's Garage and kept it. | {"t":29980032.0,"at":"mo-s-garage","who":["gladys"],"k":"small","mv":{"gladys":"mo-s-garage"},"w":"clear"}
+06:12 | Hank started a slow clap for Oscar. It stayed slow. | {"t":29980032.25,"at":"the-observatory","who":["hank","oscar"],"k":"small","mv":{"harold":"walnut-house"},"w":"clear"}
