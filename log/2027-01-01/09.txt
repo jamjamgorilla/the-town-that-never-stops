@@ -48,3 +48,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:11 | Somebody mopped the sidewalk in front of Train Station and didn't leave a name. | {"t":29979911.5,"at":"train-station","k":"night","w":"clear"}
 04:11 | Nurse Kim is awake thinking about something they said in 2009. | {"t":29979911.75,"who":["nurse-kim"],"k":"night","w":"clear"}
 04:12 | Somebody is playing tap dancing music far away. Nobody knows what that means. | {"t":29979912.0,"at":"cedar-house","k":"night","w":"clear"}
+04:12 | Chuck asked for spaghetti "but make it sad." Steve's Bakery knew exactly what that meant. | {"t":29979912.25,"at":"steve-s-bakery","who":["chuck"],"k":"small","mv":{"chuck":"steve-s-bakery"},"w":"clear"}
