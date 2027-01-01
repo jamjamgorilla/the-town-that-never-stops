@@ -209,3 +209,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:51 | Lou is sleepwalking near Gary's Hot Dogs. Very polite about it. | {"t":29979951.75,"at":"gary-s-hot-dogs","who":["lou"],"k":"night","mv":{"lou":"gary-s-hot-dogs"},"w":"clear"}
 04:52 | Theo dreamed of winning the lottery and spending it all on cereal with orange juice. | {"t":29979952.0,"who":["theo"],"k":"night","w":"clear"}
 04:52 | Moira had a nightmare about knitting. There was a judge. | {"t":29979952.25,"who":["moira"],"k":"night","mv":{"earl":"the-park"},"w":"clear"}
+04:52 | Fern dreamed that their own elbow won an argument. | {"t":29979952.5,"who":["fern"],"k":"night","w":"clear"}
