@@ -54,3 +54,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:13 | All the birds on the roof of The Arcade moved over by one. | {"t":29979853.0,"at":"the-arcade","k":"night","w":"clear"}
 03:13 | Moira dreamed that the gym teacher can't swim. | {"t":29979853.25,"who":["moira"],"k":"night","w":"clear"}
 03:13 | Otis fixed a wobbly table at Train Station with a burrito the size of a boot. | {"t":29979853.5,"at":"train-station","who":["otis"],"k":"small","mv":{"earl":"train-station"},"w":"clear"}
+03:13 | Rocco bought something online called "stand-up comedy for beginners." It's arriving in six weeks. | {"t":29979853.75,"who":["rocco"],"k":"night","w":"clear"}
