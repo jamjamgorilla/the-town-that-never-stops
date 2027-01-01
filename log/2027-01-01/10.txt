@@ -122,3 +122,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:30 | Delphine woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29979990.0,"who":["delphine"],"k":"night","w":"clear"}
 05:30 | Marge looked up "can a possum hold a grudge" and is reading page nine. | {"t":29979990.25,"who":["marge"],"k":"night","w":"clear"}
 05:30 | Doris pushed a door that says pull. Then again. | {"t":29979990.5,"at":"train-station","who":["doris"],"k":"small","mv":{"doris":"train-station"},"w":"clear"}
+05:30 | Earl is standing very still next to Steve's Bakery. A squirrel is copying him. | {"t":29979990.75,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"clear"}
