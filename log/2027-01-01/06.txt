@@ -82,3 +82,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:20 | James woke up at the best part: a librarian made of fog finally ate the roof. | {"t":29979740.0,"who":["james"],"k":"night","w":"rain"}
 01:20 | Delphine can't sleep and has sorted every sock by how nostalgic it looks. | {"t":29979740.25,"who":["delphine"],"k":"night","w":"rain"}
 01:20 | Marge dreamed that Oscar was a cat. Nothing else was different. | {"t":29979740.5,"who":["marge"],"k":"night","w":"rain"}
+01:20 | Earl set his watch to the clock at The Library, then set the clock to his watch. | {"t":29979740.75,"at":"the-library","who":["earl"],"k":"night","mv":{"nurse-kim":"maple-house","earl":"the-library"},"w":"rain"}
