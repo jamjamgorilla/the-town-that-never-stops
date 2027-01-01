@@ -76,3 +76,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:18 | Earl returned a library book through the mail slot at The Diner. It isn't the library. | {"t":29979618.5,"at":"the-diner","who":["earl"],"k":"night","mv":{"delphine":"hazel-house","earl":"the-diner"},"w":"rain"}
 23:18 | James texted Tobias "you up?" by mistake. Tobias was up. | {"t":29979618.75,"who":["james"],"k":"night","w":"rain"}
 23:19 | Priya talked in their sleep. It was mostly the word "soup." | {"t":29979619.0,"who":["priya"],"k":"night","w":"rain"}
+23:19 | Officer Dan called Fern about leftover cake. It couldn't wait. | {"t":29979619.25,"who":["officer-dan"],"k":"night","w":"rain"}
