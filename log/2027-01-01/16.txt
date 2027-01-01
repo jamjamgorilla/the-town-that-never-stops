@@ -2,3 +2,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","lor
 11:00 | Mo dropped their keys, picked them up, and dropped them again. | {"t":29980320.0,"at":"the-school","who":["mo"],"k":"small","mv":{"penny":"train-station"},"w":"clear"}
 11:00 | Stan practiced bagpipes at Mo's Garage until somebody asked them to stop. | {"t":29980320.25,"at":"mo-s-garage","who":["stan"],"k":"small","mv":{"lou":"the-hospital","stan":"mo-s-garage"},"w":"clear"}
 11:00 | Marge put way too much salt on a cheese wheel and ate it out of pride. | {"t":29980320.5,"at":"lorraine-s-ice-cream","who":["marge"],"k":"small","mv":{"penny":"the-school","roxy":"hank-s-farm","marge":"lorraine-s-ice-cream"},"w":"clear"}
+11:00 | Mo made a sandcastle at The School. There's no sand there. | {"t":29980320.75,"at":"the-school","who":["mo"],"k":"small","mv":{"nurse-kim":"mo-s-garage","penny":"gary-s-hot-dogs"},"w":"clear"}
