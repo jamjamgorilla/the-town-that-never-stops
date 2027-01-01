@@ -15,3 +15,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:03 | Ferris stood in the wrong line at The Bank for forty minutes. | {"t":29979723.25,"at":"the-bank","who":["ferris"],"k":"small","mv":{"juniper":"willow-house","ferris":"the-bank"},"w":"rain"}
 01:03 | Penny lost the blanket at some point tonight. The investigation is open. | {"t":29979723.5,"who":["penny"],"k":"night","w":"rain"}
 01:03 | Earl is at The Library. The Library is closed. | {"t":29979723.75,"at":"the-library","who":["earl"],"k":"night","mv":{"earl":"the-library"},"w":"rain"}
+01:04 | Every light near Mo's Garage went off for one second. Then they came back. | {"t":29979724.0,"at":"mo-s-garage","k":"night","w":"rain"}
