@@ -179,3 +179,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:44 | Gladys looked at The Diner for a while and felt hopeful. | {"t":29980484.25,"at":"the-diner","who":["gladys"],"k":"small","mv":{"roxy":"the-diner"},"w":"clouds"}
 13:44 | Stan tried to high five a street sign. | {"t":29980484.5,"at":"gary-s-hot-dogs","who":["stan"],"k":"small","mv":{"mo":"gary-s-hot-dogs","mrs-crumb":"steve-s-bakery","stan":"gary-s-hot-dogs"},"w":"clouds"}
 13:44 | Lorraine got recognized as "the one who drives the ice cream truck" and signed a napkin. | {"t":29980484.75,"at":"suds-laundromat","who":["lorraine"],"k":"small","mv":{"walt":"lorraine-s-ice-cream","james":"steve-s-bakery","lorraine":"suds-laundromat"},"w":"clouds"}
+13:45 | Moira asked a goose for advice and seems happy with it. | {"t":29980485.0,"at":"duck-pond","who":["moira"],"k":"small","mv":{"officer-dan":"gary-s-hot-dogs","james":"gary-s-hot-dogs"},"w":"clouds"}
