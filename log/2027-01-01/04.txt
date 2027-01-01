@@ -221,3 +221,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:54 | Claude remembered Beatrix's birthday. It was in the spring. | {"t":29979654.75,"who":["claude"],"k":"night","w":"rain"}
 23:55 | Penny told Coach Reggie the story of how the mayor did an impression of a road. Coach Reggie was there. | {"t":29979655.0,"at":"hank-s-farm","who":["penny","coach-reggie"],"k":"small","mv":{"penny":"hank-s-farm","coach-reggie":"hank-s-farm"},"w":"rain"}
 23:55 | Nurse Kim and Pickles waved at each other from their windows and will never bring it up. | {"t":29979655.25,"who":["nurse-kim"],"k":"night","w":"rain"}
+23:55 | The mannequin in the window of Gary's Hot Dogs is facing the other way now. | {"t":29979655.5,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
