@@ -53,3 +53,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:12 | Mo and Agnes split cereal with orange juice and it got awkward. | {"t":29980452.75,"at":"the-diner","who":["mo","agnes"],"k":"small","mv":{"lorraine":"lorraine-s-ice-cream","gladys":"gary-s-hot-dogs","agnes":"the-diner"},"w":"clear"}
 13:13 | Fern pressed every button at Duck Pond. | {"t":29980453.0,"at":"duck-pond","who":["fern"],"k":"small","mv":{"james":"gary-s-hot-dogs"},"w":"clear"}
 13:13 | Chuck bought Wendell a hot dog with no bun. Wendell cried a little. | {"t":29980453.25,"at":"steve-s-bakery","who":["chuck","wendell"],"k":"small","fx":"heart","mv":{"officer-dan":"gary-s-hot-dogs","mrs-crumb":"lorraine-s-ice-cream"},"w":"clear"}
+13:13 | Bucky brought a rubber chicken to Steve's Bakery and won't explain. | {"t":29980453.5,"at":"steve-s-bakery","who":["bucky"],"k":"small","mv":{"pickles":"lorraine-s-ice-cream","bucky":"steve-s-bakery"},"w":"clear"}
