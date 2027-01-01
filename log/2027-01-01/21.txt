@@ -87,3 +87,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:21 | Stan is grading everybody at The Courthouse. Highest so far: C plus. | {"t":29980641.25,"at":"the-courthouse","who":["stan"],"k":"small","mv":{"walt":"the-school","delphine":"mo-s-garage"},"w":"clear"}
 16:21 | Juniper drew a picture of Stan. Stan asked why there's a tail. | {"t":29980641.5,"at":"duck-pond","who":["juniper","stan"],"k":"small","mv":{"ferris":"the-school","stan":"duck-pond"},"w":"clear"}
 16:21 | Harold spelled Ferris's name wrong on purpose. | {"t":29980641.75,"at":"the-diner","who":["harold","ferris"],"k":"small","mv":{"coach-reggie":"the-park","penny":"mo-s-garage","ferris":"the-diner"},"w":"clear"}
+16:22 | Marge did a cartwheel at Mo's Garage. Most of one. | {"t":29980642.0,"at":"mo-s-garage","who":["marge"],"k":"small","mv":{"pickles":"duck-pond","penny":"gary-s-hot-dogs","marge":"mo-s-garage"},"w":"clear"}
