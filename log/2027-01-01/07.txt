@@ -216,3 +216,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:53 | Pickles called Roxy about spaghetti. It couldn't wait. | {"t":29979833.5,"who":["pickles"],"k":"night","mv":{"earl":"walnut-house"},"w":"clear"}
 02:53 | The stars came out over The Hospital. One of them left early. | {"t":29979833.75,"at":"the-hospital","k":"night","w":"clear"}
 02:54 | Fern ate a plain bagel in the dark at 100 percent speed. | {"t":29979834.0,"who":["fern"],"k":"night","w":"clear"}
+02:54 | James dreamed about a second town. It had the same people but better parking. | {"t":29979834.25,"who":["james"],"k":"night","w":"clear"}
