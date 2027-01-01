@@ -92,3 +92,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","hazel-
 21:22 | Roxy and Officer Dan agreed to meet at The Park and waited on opposite sides of it. | {"t":29979502.5,"at":"the-park","who":["roxy","officer-dan"],"k":"small","mv":{"small-steve":"the-arcade","beatrix":"the-arcade","roxy":"the-park","officer-dan":"the-park"},"w":"clear"}
 21:22 | Roxy did a cartwheel at The Park. Most of one. | {"t":29979502.75,"at":"the-park","who":["roxy"],"k":"small","mv":{"wendell":"willow-house","mrs-crumb":"cedar-house"},"w":"clear"}
 21:23 | Nurse Kim is trying to return a bun with no hot dog without a receipt. | {"t":29979503.0,"at":"suds-laundromat","who":["nurse-kim"],"k":"small","mv":{"pickles":"the-observatory"},"w":"clear"}
+21:23 | Marge did a very slow lap around Hank's Farm. | {"t":29979503.25,"at":"hank-s-farm","who":["marge"],"k":"small","mv":{"agnes":"steve-s-bakery","walt":"birch-house","marge":"hank-s-farm"},"w":"clear"}
