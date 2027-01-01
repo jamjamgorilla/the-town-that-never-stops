@@ -30,3 +30,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:07 | Theo is wearing two hats in case one gets tired. | {"t":29980267.0,"at":"hank-s-farm","who":["theo"],"k":"small","mv":{"officer-dan":"the-hospital","beatrix":"the-fire-station"},"w":"clear"}
 10:07 | Officer Dan looked at Hank's Farm for a while and felt nostalgic. | {"t":29980267.25,"at":"hank-s-farm","who":["officer-dan"],"k":"small","mv":{"nurse-kim":"gary-s-hot-dogs","mrs-crumb":"the-hospital","officer-dan":"hank-s-farm"},"w":"clear"}
 10:07 | Ferris finished Theo's sentence. It was the wrong sentence. | {"t":29980267.5,"at":"hank-s-farm","who":["ferris","theo"],"k":"small","mv":{"mo":"steve-s-bakery","nurse-kim":"the-diner"},"w":"clear"}
+10:07 | Ferris moved a chair at Hank's Farm one inch. Much better. | {"t":29980267.75,"at":"hank-s-farm","who":["ferris"],"k":"small","mv":{"walt":"the-diner","ferris":"hank-s-farm"},"w":"clear"}
