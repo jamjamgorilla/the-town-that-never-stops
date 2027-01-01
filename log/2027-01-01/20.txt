@@ -103,3 +103,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 15:25 | Agnes told Harold the story of how Ferris brought a door to dinner. Harold was there. | {"t":29980585.25,"at":"the-park","who":["agnes","harold"],"k":"small","mv":{"lorraine":"the-hospital","coach-reggie":"the-diner","harold":"the-park"},"w":"clouds"}
 15:25 | Agnes feels confused and won't say why. | {"t":29980585.5,"at":"the-bank","who":["agnes"],"k":"small","mv":{"mo":"the-school","agnes":"the-bank"},"w":"clouds"}
 15:25 | Harold reviews benches, but not today, apparently. | {"t":29980585.75,"at":"the-park","who":["harold"],"k":"small","mv":{"claude":"lorraine-s-ice-cream","delphine":"the-courthouse"},"w":"clouds"}
+15:26 | Officer Dan told a stranger "a wet sock teaches twice" and walked off. | {"t":29980586.0,"at":"the-school","who":["officer-dan"],"k":"small","mv":{"mrs-crumb":"suds-laundromat","coach-reggie":"the-school"},"w":"clouds"}
