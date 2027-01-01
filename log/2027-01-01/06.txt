@@ -227,3 +227,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:56 | A duck walked down the middle of the road like it owns The School. | {"t":29979776.25,"at":"the-school","k":"night","mv":{"earl":"cedar-house"},"w":"clear"}
 01:56 | Dizzy texted Wendell "you up?" by mistake. Wendell was up. | {"t":29979776.5,"who":["dizzy"],"k":"night","w":"clear"}
 01:56 | Somebody is playing magic tricks music far away. Nobody knows what that means. | {"t":29979776.75,"at":"birch-house","k":"night","mv":{"delphine":"hazel-house"},"w":"clear"}
+01:57 | Hank showed Otis an inflatable dolphin. Otis was not ready. | {"t":29979777.0,"at":"the-library","who":["hank","otis"],"k":"small","mv":{"hank":"the-library","otis":"the-library"},"w":"clear"}
