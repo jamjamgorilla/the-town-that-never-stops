@@ -151,3 +151,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:37 | Mrs. Crumb got stuck in a chair at The Fire Station and acted like it was on purpose. | {"t":29979937.25,"at":"the-fire-station","who":["mrs-crumb"],"k":"small","mv":{"earl":"willow-house","mrs-crumb":"the-fire-station"},"w":"clear"}
 04:37 | Small Steve is practicing pottery in the dark. The neighbors know. | {"t":29979937.5,"who":["small-steve"],"k":"night","mv":{"theo":"elm-house"},"w":"clear"}
 04:37 | Officer Dan rehearsed a phone call to Hank's Farm. It went badly even in rehearsal. | {"t":29979937.75,"who":["officer-dan"],"k":"night","mv":{"mrs-crumb":"birch-house"},"w":"clear"}
+04:38 | A bus nobody has a schedule for stopped at The School. No one got off. | {"t":29979938.0,"at":"the-school","k":"night","mv":{"earl":"pine-house"},"w":"clear"}
