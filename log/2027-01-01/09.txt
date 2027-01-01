@@ -93,3 +93,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:22 | Nurse Kim fell asleep with the TV on. The TV is watching Nurse Kim now. | {"t":29979922.75,"who":["nurse-kim"],"k":"night","w":"clear"}
 04:23 | Officer Dan is winning an argument with Lorraine in the shower. | {"t":29979923.0,"who":["officer-dan"],"k":"night","w":"clear"}
 04:23 | All the birds on the roof of Town Hall moved over by one. | {"t":29979923.25,"at":"town-hall","k":"night","w":"clear"}
+04:23 | A cat got into the trash behind The Observatory. It has a system. | {"t":29979923.5,"at":"the-observatory","k":"night","w":"clear"}
