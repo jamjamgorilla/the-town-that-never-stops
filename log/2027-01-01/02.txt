@@ -57,3 +57,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","hazel-
 21:13 | Dizzy applauded a crow for crossing the road. | {"t":29979493.75,"at":"the-park","who":["dizzy"],"k":"small","mv":{"big-steve":"birch-house","hank":"cedar-house"},"w":"clear"}
 21:14 | Lorraine lost a race against a paper bag. | {"t":29979494.0,"at":"gary-s-hot-dogs","who":["lorraine"],"k":"small","mv":{"claude":"lorraine-s-ice-cream","fern":"cedar-house"},"w":"clear"}
 21:14 | Coach Reggie found a dollar outside The Observatory and bragged about it. | {"t":29979494.25,"at":"the-observatory","who":["coach-reggie"],"k":"small","mv":{"earl":"mo-s-garage","pickles":"birch-house"},"w":"clear"}
+21:14 | Mo beat Stan at rock paper scissors, nine to nothing. | {"t":29979494.5,"at":"the-diner","who":["mo","stan"],"k":"small","mv":{"ferris":"the-observatory","lou":"pine-house"},"w":"clear"}
