@@ -206,3 +206,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:51 | The sign at Hank's Farm buzzed, said "PEN", and went dark. | {"t":29979651.0,"at":"hank-s-farm","k":"night","mv":{"earl":"cedar-house"},"w":"rain"}
 23:51 | Marge dreamed that a librarian made of fog had their face. | {"t":29979651.25,"who":["marge"],"k":"night","mv":{"marge":"cedar-house"},"w":"rain"}
 23:51 | It's so quiet at The Library that you can hear the signs. | {"t":29979651.5,"at":"the-library","k":"night","mv":{"earl":"the-fire-station"},"w":"rain"}
+23:51 | Laughing, then coughing came from the roof of Duck Pond, then a pause, then an apology. | {"t":29979651.75,"at":"duck-pond","k":"night","w":"rain"}
