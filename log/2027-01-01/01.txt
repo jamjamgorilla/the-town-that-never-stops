@@ -65,3 +65,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:15 | Beatrix gave Delphine a nickname. Delphine hates it. | {"t":29979435.75,"at":"the-school","who":["beatrix","delphine"],"k":"small","mv":{"claude":"pine-house","beatrix":"the-school","delphine":"the-school"},"w":"clear"}
 20:16 | James spent an hour at Suds Laundromat and bought one screw. | {"t":29979436.0,"at":"suds-laundromat","who":["james"],"k":"small","mv":{"big-steve":"pine-house","coach-reggie":"the-library","james":"suds-laundromat"},"w":"clear"}
 20:16 | Agnes lost a thumb war against themselves. | {"t":29979436.25,"at":"lorraine-s-ice-cream","who":["agnes"],"k":"small","mv":{"fern":"pine-house","james":"steve-s-bakery","agnes":"lorraine-s-ice-cream"},"w":"clear"}
+20:16 | Agnes lost a race against a paper bag. | {"t":29979436.5,"at":"the-library","who":["agnes"],"k":"small","mv":{"lou":"the-library","agnes":"the-library"},"w":"clear"}
