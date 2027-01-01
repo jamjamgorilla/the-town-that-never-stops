@@ -90,3 +90,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:22 | Lorraine walked into The Hospital, forgot why, and left. | {"t":29979562.0,"at":"the-hospital","who":["lorraine"],"k":"small","mv":{"coach-reggie":"birch-house","mrs-crumb":"birch-house","lorraine":"the-hospital"},"w":"rain"}
 22:22 | Linda tried to pet a seagull that turned out to be a hat. | {"t":29979562.25,"at":"the-school","who":["linda"],"k":"small","mv":{"linda":"the-school"},"w":"rain"}
 22:22 | Stan is walking backwards so the day lasts longer. | {"t":29979562.5,"at":"suds-laundromat","who":["stan"],"k":"small","mv":{"stan":"suds-laundromat"},"w":"rain"}
+22:22 | Ferris asked The Library for a refund on a good time. | {"t":29979562.75,"at":"the-library","who":["ferris"],"k":"small","mv":{"roxy":"hazel-house","stan":"spruce-house","ferris":"the-library"},"w":"rain"}
