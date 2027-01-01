@@ -25,3 +25,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:05 | Tobias asked for a mystery sandwich "but make it sad." Gary's Hot Dogs knew exactly what that meant. | {"t":29980265.75,"at":"gary-s-hot-dogs","who":["tobias"],"k":"small","mv":{"lorraine":"town-hall","pickles":"the-hospital","tobias":"gary-s-hot-dogs"},"w":"clear"}
 10:06 | Marge caught a boot at Duck Pond. It fits. | {"t":29980266.0,"at":"duck-pond","who":["marge"],"k":"small","mv":{"gladys":"suds-laundromat","harold":"train-station","marge":"duck-pond"},"w":"clear"}
 10:06 | Mo asked The Arcade for a refund on a good time. | {"t":29980266.25,"at":"the-arcade","who":["mo"],"k":"small","mv":{"otis":"mo-s-garage","delphine":"gary-s-hot-dogs","mo":"the-arcade"},"w":"clear"}
+10:06 | Bucky lost a race against a paper bag. | {"t":29980266.5,"at":"mo-s-garage","who":["bucky"],"k":"small","mv":{"wendell":"the-bank","roxy":"the-school","bucky":"mo-s-garage"},"w":"clear"}
