@@ -64,3 +64,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:15 | A paper bag did a full lap around Town Hall. | {"t":29979735.5,"at":"town-hall","k":"night","w":"rain"}
 01:15 | Nurse Kim drew Dizzy as a stray dog. Dizzy wants a copy. | {"t":29979735.75,"at":"gary-s-hot-dogs","who":["nurse-kim","dizzy"],"k":"small","fx":"heart","mv":{"nurse-kim":"gary-s-hot-dogs","dizzy":"gary-s-hot-dogs"},"w":"rain"}
 01:16 | Stan sat on a bench and told the bench everything. | {"t":29979736.0,"at":"train-station","who":["stan"],"k":"small","mv":{"stan":"train-station"},"w":"rain"}
+01:16 | Fern is snoring. Harold can hear it from across town. | {"t":29979736.25,"who":["fern"],"k":"night","w":"rain"}
