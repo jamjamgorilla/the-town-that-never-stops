@@ -203,3 +203,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:50 | Wendell saved Harold a seat at The Park. | {"t":29979470.25,"at":"the-park","who":["wendell","harold"],"k":"small","mv":{"lou":"birch-house","priya":"maple-house","wendell":"the-park","harold":"the-park"},"w":"clear"}
 20:50 | Theo named a pigeon Princess. The pigeon did not agree to this. | {"t":29979470.5,"at":"the-park","who":["theo"],"k":"small","mv":{"small-steve":"gary-s-hot-dogs","theo":"the-park"},"w":"clear"}
 20:50 | Fern fixed a wobbly table at The Hospital with spaghetti. | {"t":29979470.75,"at":"the-hospital","who":["fern"],"k":"small","mv":{"big-steve":"elm-house","stan":"elm-house","fern":"the-hospital"},"w":"clear"}
+20:51 | Ferris read a whole sign at Lorraine's Ice Cream out loud, slowly. | {"t":29979471.0,"at":"lorraine-s-ice-cream","who":["ferris"],"k":"small","mv":{"walt":"hazel-house"},"w":"clear"}
