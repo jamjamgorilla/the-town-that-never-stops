@@ -191,3 +191,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:47 | Lou pressed every button at The Park. | {"t":29980307.25,"at":"the-park","who":["lou"],"k":"small","mv":{"otis":"town-hall","nurse-kim":"the-bank"},"w":"clear"}
 10:47 | Brenda drew a picture of Oscar. Oscar asked why there's a tail. | {"t":29980307.5,"at":"mo-s-garage","who":["brenda","oscar"],"k":"small","mv":{"ferris":"town-hall","small-steve":"duck-pond","oscar":"mo-s-garage"},"w":"clear"}
 10:47 | Lou and Agnes both think they invented a baked potato. | {"t":29980307.75,"at":"duck-pond","who":["lou","agnes"],"k":"small","mv":{"roxy":"the-courthouse","beatrix":"steve-s-bakery","lou":"duck-pond","agnes":"duck-pond"},"w":"clear"}
+10:48 | Bucky is wearing their shirt backwards. It's been hours. | {"t":29980308.0,"at":"the-arcade","who":["bucky"],"k":"small","mv":{"delphine":"duck-pond"},"w":"clear"}
