@@ -23,3 +23,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:05 | Earl counted the windows on The Fire Station and got a different number than last night. | {"t":29979905.25,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"small-steve":"maple-house","earl":"the-fire-station"},"w":"clear"}
 04:05 | Linda woke up, said "Train Station" very clearly, and has no memory of it. | {"t":29979905.5,"who":["linda"],"k":"night","w":"clear"}
 04:05 | Lorraine got recognized as "the one who drives the ice cream truck" and signed a napkin. | {"t":29979905.75,"at":"duck-pond","who":["lorraine"],"k":"small","mv":{"lorraine":"duck-pond"},"w":"clear"}
+04:06 | Fog rolled in around The Bank, stayed a bit, and left without buying anything. | {"t":29979906.0,"at":"the-bank","k":"night","w":"clear"}
