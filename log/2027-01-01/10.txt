@@ -193,3 +193,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:47 | Earl paid a seagull in cash. | {"t":29980007.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 05:48 | A shopping cart rolled past The Observatory on its own. | {"t":29980008.0,"at":"the-observatory","k":"night","w":"clear"}
 05:48 | Earl said "not yet" to The Diner and left. | {"t":29980008.25,"at":"the-diner","who":["earl"],"k":"night","mv":{"earl":"the-diner"},"w":"clear"}
+05:48 | A balloon came down behind The Hospital. It's from a party nobody remembers. | {"t":29980008.5,"at":"the-hospital","k":"night","w":"clear"}
