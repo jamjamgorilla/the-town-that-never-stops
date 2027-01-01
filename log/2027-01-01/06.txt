@@ -178,3 +178,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:44 | Wendell is asleep with one eye open. The other one is the problem. | {"t":29979764.0,"who":["wendell"],"k":"night","w":"rain"}
 01:44 | Earl swept the path to The Arcade and then walked on the grass. | {"t":29979764.25,"at":"the-arcade","who":["earl"],"k":"night","mv":{"earl":"the-arcade"},"w":"rain"}
 01:44 | Delphine heard marbles outside and decided it was none of their business. | {"t":29979764.5,"who":["delphine"],"k":"night","w":"rain"}
+01:44 | Fog rolled in around Lorraine's Ice Cream, stayed a bit, and left without buying anything. | {"t":29979764.75,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
