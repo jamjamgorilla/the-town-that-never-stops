@@ -188,3 +188,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:46 | Doris had a picnic alone at Hank's Farm. A cat made it two. | {"t":29980246.5,"at":"hank-s-farm","who":["doris"],"k":"small","mv":{"linda":"steve-s-bakery","beatrix":"the-school","doris":"hank-s-farm"},"w":"clouds"}
 09:46 | Tobias polished the canoe again. It's the third time today. | {"t":29980246.75,"at":"the-observatory","who":["tobias"],"k":"small","mv":{"small-steve":"gary-s-hot-dogs","james":"the-courthouse"},"w":"clouds"}
 09:47 | Chuck said "watch this" at The School. Nobody was watching. | {"t":29980247.0,"at":"the-school","who":["chuck"],"k":"small","mv":{"otis":"suds-laundromat","chuck":"the-school"},"w":"clouds"}
+09:47 | Moira challenged Doris to a walk-off. Neither of them knows what that is. | {"t":29980247.25,"at":"the-library","who":["moira","doris"],"k":"small","mv":{"gladys":"duck-pond","mo":"the-courthouse","doris":"the-library"},"w":"clouds"}
