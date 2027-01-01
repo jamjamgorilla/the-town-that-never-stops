@@ -31,3 +31,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:07 | Somebody mopped the sidewalk in front of Hank's Farm and didn't leave a name. | {"t":29979667.25,"at":"hank-s-farm","k":"night","w":"rain"}
 00:07 | The moon came out over The Hospital for exactly one minute. | {"t":29979667.5,"at":"the-hospital","k":"night","w":"rain"}
 00:07 | Earl is carrying a ladder away from Hank's Farm. They arrived without one. | {"t":29979667.75,"at":"hank-s-farm","who":["earl"],"k":"night","mv":{"earl":"hank-s-farm"},"w":"rain"}
+00:08 | Coach Reggie texted Officer Dan "you up?" by mistake. Officer Dan was up. | {"t":29979668.0,"who":["coach-reggie"],"k":"night","w":"rain"}
