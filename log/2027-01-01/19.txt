@@ -72,3 +72,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-di
 14:17 | Fern ate leftover cake standing up. | {"t":29980517.5,"at":"lorraine-s-ice-cream","who":["fern"],"k":"small","mv":{"coach-reggie":"suds-laundromat","nurse-kim":"the-school","fern":"lorraine-s-ice-cream"},"w":"clouds"}
 14:17 | Big Steve got lost inside The Library. It is one room. | {"t":29980517.75,"at":"the-library","who":["big-steve"],"k":"small","mv":{"penny":"the-fire-station","james":"suds-laundromat","big-steve":"the-library"},"w":"clouds"}
 14:18 | Earl flew a kite at The Park. The kite had other plans. | {"t":29980518.0,"at":"the-park","who":["earl"],"k":"small","mv":{"lorraine":"the-school","officer-dan":"town-hall","earl":"the-park"},"w":"clouds"}
+14:18 | Rocco looked at The Bank for a while and felt sleepy. | {"t":29980518.25,"at":"the-bank","who":["rocco"],"k":"small","mv":{"mo":"the-hospital","rocco":"the-bank"},"w":"clouds"}
