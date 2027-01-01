@@ -237,3 +237,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:58 | Hank fell asleep with the TV on. The TV is watching Hank now. | {"t":29979838.75,"who":["hank"],"k":"night","w":"clear"}
 02:59 | Otis is sleepwalking near Train Station. Very polite about it. | {"t":29979839.0,"at":"train-station","who":["otis"],"k":"night","mv":{"otis":"train-station"},"w":"clear"}
 02:59 | A car drove up to The Hospital slowly, changed its mind, and drove back. | {"t":29979839.25,"at":"the-hospital","k":"night","w":"clear"}
+02:59 | Marge got up for water and stepped on something. The town heard about it. | {"t":29979839.5,"who":["marge"],"k":"night","w":"clear"}
