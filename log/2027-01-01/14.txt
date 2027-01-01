@@ -224,3 +224,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:55 | Stan held a tiny funeral for gas station sushi. | {"t":29980255.5,"at":"the-courthouse","who":["stan"],"k":"small","mv":{"dizzy":"the-diner","otis":"the-school"},"w":"clear"}
 09:55 | Moira told a stranger "a chair is a bed for sitting" and walked off. | {"t":29980255.75,"at":"hank-s-farm","who":["moira"],"k":"small","mv":{"wendell":"duck-pond","linda":"train-station","moira":"hank-s-farm"},"w":"clear"}
 09:56 | Harold borrowed the fake moustache from Fern. Fern will never see it again. | {"t":29980256.0,"at":"the-library","who":["fern","harold"],"k":"small","mv":{"beatrix":"the-park","dizzy":"town-hall","fern":"the-library","harold":"the-library"},"w":"clear"}
+09:56 | Beatrix asked a frog for advice and seems happy with it. | {"t":29980256.25,"at":"the-park","who":["beatrix"],"k":"small","mv":{"james":"steve-s-bakery","otis":"steve-s-bakery"},"w":"clear"}
