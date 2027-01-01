@@ -231,3 +231,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:57 | Coach Reggie gave directions to Town Hall. They were for a different town. | {"t":29980257.25,"at":"town-hall","who":["coach-reggie"],"k":"small","mv":{"officer-dan":"town-hall","theo":"the-fire-station","coach-reggie":"town-hall"},"w":"clear"}
 09:57 | Roxy told Lorraine "we need to talk", then forgot about what. | {"t":29980257.5,"at":"the-observatory","who":["roxy","lorraine"],"k":"small","mv":{"lorraine":"the-observatory","mrs-crumb":"the-bank"},"w":"clear"}
 09:57 | Big Steve told a raccoon to act natural. | {"t":29980257.75,"at":"the-courthouse","who":["big-steve"],"k":"small","mv":{"wendell":"the-hospital","penny":"the-courthouse"},"w":"clear"}
+09:58 | Moira laughed at something from last week. | {"t":29980258.0,"at":"hank-s-farm","who":["moira"],"k":"small","mv":{"nurse-kim":"gary-s-hot-dogs","walt":"hank-s-farm"},"w":"clear"}
