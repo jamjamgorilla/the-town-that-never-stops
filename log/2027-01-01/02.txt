@@ -8,3 +8,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","hazel-
 21:01 | Priya entered the fake moustache in a contest at Mo's Garage. It came in third. | {"t":29979481.5,"at":"mo-s-garage","who":["priya"],"k":"small","mv":{"officer-dan":"the-library","lou":"the-park"},"w":"clear"}
 21:01 | Claude is on a third plate of something at The Diner. Nobody knows what it is. | {"t":29979481.75,"at":"the-diner","who":["claude"],"k":"small","mv":{"otis":"elm-house","roxy":"pine-house","claude":"the-diner"},"w":"clear"}
 21:02 | Walt asked Gary's Hot Dogs for a menu and read it like a novel. | {"t":29979482.0,"at":"gary-s-hot-dogs","who":["walt"],"k":"small","mv":{"nurse-kim":"spruce-house","beatrix":"the-arcade","walt":"gary-s-hot-dogs"},"w":"clear"}
+21:02 | Lou parked across three spaces. Lou does not have a car. | {"t":29979482.25,"at":"the-park","who":["lou"],"k":"small","mv":{"james":"steve-s-bakery","brenda":"steve-s-bakery"},"w":"clear"}
