@@ -34,3 +34,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:08 | The clock at Suds Laundromat struck thirteen. Everyone let it. | {"t":29979968.0,"at":"suds-laundromat","k":"night","mv":{"earl":"cedar-house"},"w":"clear"}
 05:08 | Delphine set nine alarms and turned off all of them in advance. | {"t":29979968.25,"who":["delphine"],"k":"night","mv":{"nurse-kim":"maple-house"},"w":"clear"}
 05:08 | Dizzy can't sleep and has sorted every sock by how dizzy it looks. | {"t":29979968.5,"who":["dizzy"],"k":"night","w":"clear"}
+05:08 | Gary got up for water and stepped on something. The town heard about it. | {"t":29979968.75,"who":["gary"],"k":"night","w":"clear"}
