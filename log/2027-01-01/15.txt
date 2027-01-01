@@ -155,3 +155,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:38 | Coach Reggie and Lorraine did the thing where you both step the same way. Six times. | {"t":29980298.25,"at":"the-library","who":["coach-reggie","lorraine"],"k":"small","mv":{"mo":"the-bank","lorraine":"the-library"},"w":"clear"}
 10:38 | Mo got banned from The Library, apologized, and got un-banned. | {"t":29980298.5,"at":"the-library","who":["mo"],"k":"small","mv":{"nurse-kim":"steve-s-bakery","wendell":"the-school","mo":"the-library"},"w":"clear"}
 10:38 | Harold is still talking about the time a goose ran The Arcade. | {"t":29980298.75,"at":"the-hospital","who":["harold"],"k":"small","mv":{"wendell":"the-bank","delphine":"the-diner"},"w":"clear"}
+10:39 | Lorraine found an accordion in a bush near The Library and kept it. | {"t":29980299.0,"at":"the-library","who":["lorraine"],"k":"small","mv":{"delphine":"the-bank","roxy":"the-bank"},"w":"clear"}
