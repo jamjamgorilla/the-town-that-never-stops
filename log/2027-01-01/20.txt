@@ -175,3 +175,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 15:43 | Doris got a splinter from a handshake. | {"t":29980603.25,"at":"suds-laundromat","who":["doris"],"k":"small","mv":{"small-steve":"the-courthouse","beatrix":"the-school","doris":"suds-laundromat"},"w":"clear"}
 15:43 | Delphine read a whole sign at The Observatory out loud, slowly. | {"t":29980603.5,"at":"the-observatory","who":["delphine"],"k":"small","mv":{"agnes":"steve-s-bakery","james":"train-station","delphine":"the-observatory"},"w":"clear"}
 15:43 | Earl is wearing two hats in case one gets tired. | {"t":29980603.75,"at":"lorraine-s-ice-cream","who":["earl"],"k":"small","mv":{"delphine":"lorraine-s-ice-cream"},"w":"clear"}
+15:44 | Earl has a new theory: the gym teacher can't swim. | {"t":29980604.0,"at":"lorraine-s-ice-cream","who":["earl"],"k":"small","mv":{"mo":"town-hall","mrs-crumb":"lorraine-s-ice-cream"},"w":"clear"}
