@@ -78,3 +78,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 15:19 | Linda fixed a wobbly table at Steve's Bakery with a pickle. | {"t":29980579.0,"at":"steve-s-bakery","who":["linda"],"k":"small","mv":{"agnes":"lorraine-s-ice-cream"},"w":"clouds"}
 15:19 | Roxy set a record at The Arcade. Nobody was keeping records. | {"t":29980579.25,"at":"the-arcade","who":["roxy"],"k":"small","mv":{"lorraine":"gary-s-hot-dogs","penny":"train-station","roxy":"the-arcade"},"w":"clouds"}
 15:19 | Wendell asked what's good at The Diner. Everybody looked at the floor. | {"t":29980579.5,"at":"the-diner","who":["wendell"],"k":"small","mv":{"lou":"town-hall","stan":"mo-s-garage","wendell":"the-diner"},"w":"clouds"}
+15:19 | Hank whistled the same four notes for half an hour. | {"t":29980579.75,"at":"the-hospital","who":["hank"],"k":"small","mv":{"ferris":"steve-s-bakery","small-steve":"the-courthouse"},"w":"clouds"}
