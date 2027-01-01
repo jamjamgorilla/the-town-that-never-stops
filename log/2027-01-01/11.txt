@@ -93,3 +93,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:22 | Wendell is walking a whole onion on a leash. Nobody has said anything yet. | {"t":29980042.75,"at":"hank-s-farm","who":["wendell"],"k":"small","mv":{"wendell":"hank-s-farm"},"w":"clear"}
 06:23 | Coach Reggie named the anvil Biscuit. | {"t":29980043.0,"at":"the-fire-station","who":["coach-reggie"],"k":"small","mv":{"nurse-kim":"maple-house"},"w":"clear"}
 06:23 | Gladys skipped a rock at Duck Pond. It skipped back. | {"t":29980043.25,"at":"duck-pond","who":["gladys"],"k":"small","mv":{"james":"birch-house","mrs-crumb":"birch-house","gladys":"duck-pond"},"w":"clear"}
+06:23 | Officer Dan gave the pool noodle to Mrs. Crumb. Mrs. Crumb said "oh" for a long time. | {"t":29980043.5,"at":"the-fire-station","who":["officer-dan","mrs-crumb"],"k":"small","fx":"heart","mv":{"harold":"walnut-house","officer-dan":"the-fire-station","mrs-crumb":"the-fire-station"},"w":"clear"}
