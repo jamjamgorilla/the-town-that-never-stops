@@ -34,3 +34,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:08 | Coach Reggie texted Officer Dan "you up?" by mistake. Officer Dan was up. | {"t":29979668.0,"who":["coach-reggie"],"k":"night","w":"rain"}
 00:08 | Otis ate a pickle in the dark at 100 percent speed. | {"t":29979668.25,"who":["otis"],"k":"night","w":"rain"}
 00:08 | Somebody is playing competitive napping music far away. Nobody knows what that means. | {"t":29979668.5,"at":"maple-house","k":"night","w":"rain"}
+00:08 | Earl walked past Mo's Garage, nodded at nothing, and kept going. | {"t":29979668.75,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"rain"}
