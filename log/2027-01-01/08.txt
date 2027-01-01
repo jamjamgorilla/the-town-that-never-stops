@@ -158,3 +158,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:39 | The cooler at The Fire Station turned itself on and is very proud of it. | {"t":29979879.0,"at":"the-fire-station","k":"night","w":"clear"}
 03:39 | The mannequin in the window of The Diner is facing the other way now. | {"t":29979879.25,"at":"the-diner","k":"night","w":"clear"}
 03:39 | Agnes tried counting sheep and got a cat. | {"t":29979879.5,"who":["agnes"],"k":"night","w":"clear"}
+03:39 | Delphine set nine alarms and turned off all of them in advance. | {"t":29979879.75,"who":["delphine"],"k":"night","w":"clear"}
