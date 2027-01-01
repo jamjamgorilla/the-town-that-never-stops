@@ -34,3 +34,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:08 | A honk came from under The Observatory. | {"t":29979608.0,"at":"the-observatory","k":"night","w":"rain"}
 23:08 | Rocco rolled over and is now fully off the bed. | {"t":29979608.25,"who":["rocco"],"k":"night","w":"rain"}
 23:08 | Coach Reggie is lying completely still and being damp about it. | {"t":29979608.5,"who":["coach-reggie"],"k":"night","w":"rain"}
+23:08 | Gary tried counting sheep and got a turtle. | {"t":29979608.75,"who":["gary"],"k":"night","w":"rain"}
