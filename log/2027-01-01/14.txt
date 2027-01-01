@@ -49,3 +49,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:11 | Hank yelled "I'm fine" from very far away. | {"t":29980211.75,"at":"the-fire-station","who":["hank"],"k":"small","mv":{"mo":"the-fire-station","roxy":"the-school"},"w":"clouds"}
 09:12 | Mo did a very slow lap around The Fire Station. | {"t":29980212.0,"at":"the-fire-station","who":["mo"],"k":"small","mv":{"nurse-kim":"gary-s-hot-dogs","dizzy":"the-school"},"w":"clouds"}
 09:12 | Bucky tried to impress Theo with knitting. Theo left halfway through. | {"t":29980212.25,"at":"gary-s-hot-dogs","who":["bucky","theo"],"k":"small","mv":{"beatrix":"gary-s-hot-dogs","mo":"town-hall","theo":"gary-s-hot-dogs"},"w":"clouds"}
+09:12 | Coach Reggie parked across three spaces. Coach Reggie does not have a car. | {"t":29980212.5,"at":"the-hospital","who":["coach-reggie"],"k":"small","mv":{"nurse-kim":"the-diner","mo":"mo-s-garage"},"w":"clouds"}
