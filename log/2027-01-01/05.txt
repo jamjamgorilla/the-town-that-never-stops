@@ -211,3 +211,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:52 | The streetlight by Suds Laundromat went pink for a second, then acted normal. | {"t":29979712.25,"at":"suds-laundromat","k":"night","w":"rain"}
 00:52 | Brenda heard a very small bell from the kitchen and blamed the kitchen. | {"t":29979712.5,"who":["brenda"],"k":"night","w":"rain"}
 00:52 | Distant accordion music came from under The Library. | {"t":29979712.75,"at":"the-library","k":"night","w":"rain"}
+00:53 | Big Steve woke up at the best part: the moon finally was driving the bus. | {"t":29979713.0,"who":["big-steve"],"k":"night","w":"rain"}
