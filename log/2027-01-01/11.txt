@@ -155,3 +155,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:38 | Officer Dan did one push-up and told everybody at Hank's Farm. | {"t":29980058.25,"at":"hank-s-farm","who":["officer-dan"],"k":"small","mv":{"officer-dan":"hank-s-farm"},"w":"clouds"}
 06:38 | Coach Reggie entered the anvil in a contest at The Fire Station. It came in third. | {"t":29980058.5,"at":"the-fire-station","who":["coach-reggie"],"k":"small","mv":{"lorraine":"spruce-house"},"w":"clouds"}
 06:38 | Penny flew a kite at The Park. The kite had other plans. | {"t":29980058.75,"at":"the-park","who":["penny"],"k":"small","mv":{"penny":"the-park"},"w":"clouds"}
+06:39 | Stan and Harold carried a couch past Gary's Hot Dogs. Neither of them owns a couch. | {"t":29980059.0,"at":"gary-s-hot-dogs","who":["stan","harold"],"k":"small","mv":{"stan":"gary-s-hot-dogs","harold":"gary-s-hot-dogs"},"w":"clouds"}
