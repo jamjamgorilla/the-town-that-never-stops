@@ -195,3 +195,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:48 | Theo woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29979888.25,"who":["theo"],"k":"night","w":"clear"}
 03:48 | Earl wrote something down, looked at The Hospital, and crossed it out. | {"t":29979888.5,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"clear"}
 03:48 | A turtle tried the door at The Observatory. Then the window. Then it knocked. | {"t":29979888.75,"at":"the-observatory","k":"night","w":"clear"}
+03:49 | Two ducks ran past Hank's Farm. One of them had a sandwich. | {"t":29979889.0,"at":"hank-s-farm","k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"clear"}
