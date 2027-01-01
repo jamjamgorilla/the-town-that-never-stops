@@ -53,3 +53,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:12 | Chuck started one chapter four chapters ago. | {"t":29979852.75,"who":["chuck"],"k":"night","w":"clear"}
 03:13 | All the birds on the roof of The Arcade moved over by one. | {"t":29979853.0,"at":"the-arcade","k":"night","w":"clear"}
 03:13 | Moira dreamed that the gym teacher can't swim. | {"t":29979853.25,"who":["moira"],"k":"night","w":"clear"}
+03:13 | Otis fixed a wobbly table at Train Station with a burrito the size of a boot. | {"t":29979853.5,"at":"train-station","who":["otis"],"k":"small","mv":{"earl":"train-station"},"w":"clear"}
