@@ -153,3 +153,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:37 | Somebody is playing falconry without the falcon music far away. Nobody knows what that means. | {"t":29979997.75,"at":"pine-house","k":"night","w":"clear"}
 05:38 | Earl counted the windows on Town Hall and got a different number than last night. | {"t":29979998.0,"at":"town-hall","who":["earl"],"k":"night","mv":{"earl":"town-hall"},"w":"clear"}
 05:38 | Linda started one chapter four chapters ago. | {"t":29979998.25,"who":["linda"],"k":"night","w":"clear"}
+05:38 | A leaf blew all the way from The Bank to somewhere better. | {"t":29979998.5,"at":"the-bank","k":"night","w":"clear"}
