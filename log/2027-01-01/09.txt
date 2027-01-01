@@ -115,3 +115,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:28 | The phone at Lorraine's Ice Cream rang eleven times. On the twelfth, it stopped itself. | {"t":29979928.25,"at":"lorraine-s-ice-cream","k":"night","w":"clear"}
 04:28 | Somebody left a chair facing the wall outside The Bank. | {"t":29979928.5,"at":"the-bank","k":"night","w":"clear"}
 04:28 | Small Steve is walking soup on a leash. Nobody has said anything yet. | {"t":29979928.75,"at":"lorraine-s-ice-cream","who":["small-steve"],"k":"small","mv":{"small-steve":"lorraine-s-ice-cream"},"w":"clear"}
+04:29 | Fog rolled in around The School, stayed a bit, and left without buying anything. | {"t":29979929.0,"at":"the-school","k":"night","w":"clear"}
