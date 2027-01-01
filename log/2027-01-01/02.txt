@@ -129,3 +129,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","hazel-
 21:31 | Doris asked Steve's Bakery for a menu and read it like a novel. | {"t":29979511.75,"at":"steve-s-bakery","who":["doris"],"k":"small","mv":{"coach-reggie":"spruce-house","roxy":"cedar-house","doris":"steve-s-bakery"},"w":"clear"}
 21:32 | A raccoon followed Big Steve all the way to The Observatory. | {"t":29979512.0,"at":"the-observatory","who":["big-steve"],"k":"small","mv":{"earl":"lorraine-s-ice-cream","agnes":"the-observatory","big-steve":"the-observatory"},"w":"clear"}
 21:32 | Pickles tried to high five a street sign. | {"t":29979512.25,"at":"hank-s-farm","who":["pickles"],"k":"small","mv":{"linda":"elm-house","delphine":"cedar-house","pickles":"hank-s-farm"},"w":"clear"}
+21:32 | Rocco filled out a form at The Bank about losing a form. | {"t":29979512.5,"at":"the-bank","who":["rocco"],"k":"small","mv":{"claude":"the-park","rocco":"the-bank"},"w":"clear"}
