@@ -54,3 +54,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:13 | The vending machine near Gary's Hot Dogs hummed a song. | {"t":29979973.0,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
 05:13 | Hank woke up, checked the fridge, and went back to bed disappointed. | {"t":29979973.25,"who":["hank"],"k":"night","w":"clear"}
 05:13 | A paper bag did a full lap around The Hospital. | {"t":29979973.5,"at":"the-hospital","k":"night","w":"clear"}
+05:13 | All the birds on the roof of The Library moved over by one. | {"t":29979973.75,"at":"the-library","k":"night","w":"clear"}
