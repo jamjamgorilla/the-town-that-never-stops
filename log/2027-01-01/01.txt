@@ -183,3 +183,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:45 | Theo practiced their signature on a napkin and then autographed The Arcade. | {"t":29979465.25,"at":"the-arcade","who":["theo"],"k":"small","mv":{"james":"birch-house","walt":"lorraine-s-ice-cream"},"w":"clear"}
 20:45 | Otis sat on a bench and told the bench everything. | {"t":29979465.5,"at":"the-library","who":["otis"],"k":"small","mv":{"wendell":"maple-house","penny":"walnut-house"},"w":"clear"}
 20:45 | Penny sneezed so loud that The Courthouse went quiet. | {"t":29979465.75,"at":"the-courthouse","who":["penny"],"k":"small","mv":{"officer-dan":"birch-house","pickles":"hank-s-farm","penny":"the-courthouse"},"w":"clear"}
+20:46 | Lou caught Roxy talking to a possum about them. | {"t":29979466.0,"at":"town-hall","who":["roxy","lou"],"k":"small","mv":{"priya":"elm-house","hank":"birch-house","lou":"town-hall"},"w":"clear"}
