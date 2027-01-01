@@ -71,3 +71,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:17 | Dizzy is still talking about the time somebody stole every left shoe at Cedar House. | {"t":29980757.25,"at":"mo-s-garage","who":["dizzy"],"k":"small","mv":{"agnes":"the-diner","roxy":"lorraine-s-ice-cream"},"w":"clear"}
 18:17 | Mrs. Crumb pushed a door that says pull. Then again. | {"t":29980757.5,"at":"the-diner","who":["mrs-crumb"],"k":"small","mv":{"coach-reggie":"lorraine-s-ice-cream"},"w":"clear"}
 18:17 | Lorraine tried to pet a chicken that turned out to be a hat. | {"t":29980757.75,"at":"the-park","who":["lorraine"],"k":"small","w":"clear"}
+18:18 | Hank practiced their signature on a napkin and then autographed The Observatory. | {"t":29980758.0,"at":"the-observatory","who":["hank"],"k":"small","mv":{"lorraine":"steve-s-bakery","hank":"the-observatory"},"w":"clear"}
