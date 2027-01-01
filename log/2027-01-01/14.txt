@@ -154,3 +154,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:38 | Marge stared into The Diner's window, then realized people were inside. | {"t":29980238.0,"at":"the-diner","who":["marge"],"k":"small","mv":{"nurse-kim":"the-park","hank":"the-school"},"w":"clouds"}
 09:38 | Stan gave a long speech about being somebody who is a retired lifeguard. | {"t":29980238.25,"at":"the-fire-station","who":["stan"],"k":"small","mv":{"wendell":"the-fire-station"},"w":"clouds"}
 09:38 | Brenda asked to speak to whoever is in charge at The Hospital. It was them. | {"t":29980238.5,"at":"the-hospital","who":["brenda"],"k":"small","mv":{"nurse-kim":"gary-s-hot-dogs","harold":"mo-s-garage","brenda":"the-hospital"},"w":"clouds"}
+09:38 | Tobias is allergic to The Observatory now, apparently. | {"t":29980238.75,"at":"the-observatory","who":["tobias"],"k":"small","mv":{"ferris":"the-bank","hank":"lorraine-s-ice-cream","tobias":"the-observatory"},"w":"clouds"}
