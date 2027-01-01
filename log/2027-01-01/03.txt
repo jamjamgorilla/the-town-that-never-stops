@@ -135,3 +135,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:33 | Walt drew James as a goose. James wants a copy. | {"t":29979573.25,"at":"duck-pond","who":["walt","james"],"k":"small","fx":"heart","mv":{"walt":"duck-pond","james":"duck-pond"},"w":"rain"}
 22:33 | Gladys got into a staring contest with a squirrel. The squirrel won. | {"t":29979573.5,"at":"the-arcade","who":["gladys"],"k":"small","mv":{"earl":"the-library","james":"birch-house"},"w":"rain"}
 22:33 | Marge asked The Courthouse for the wifi password and got a life story. | {"t":29979573.75,"at":"the-courthouse","who":["marge"],"k":"small","mv":{"marge":"the-courthouse"},"w":"rain"}
+22:34 | Mrs. Crumb said "never trust a quiet goose" to a full room at The Courthouse. Silence. | {"t":29979574.0,"at":"the-courthouse","who":["mrs-crumb"],"k":"small","mv":{"earl":"cedar-house","mrs-crumb":"the-courthouse"},"w":"rain"}
