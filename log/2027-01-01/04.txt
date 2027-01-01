@@ -204,3 +204,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:50 | Priya just remembered they left ice cream in the rain at The Fire Station. | {"t":29979650.5,"who":["priya"],"k":"night","w":"rain"}
 23:50 | Bucky is winning an argument with Oscar in the shower. | {"t":29979650.75,"who":["bucky"],"k":"night","w":"rain"}
 23:51 | The sign at Hank's Farm buzzed, said "PEN", and went dark. | {"t":29979651.0,"at":"hank-s-farm","k":"night","mv":{"earl":"cedar-house"},"w":"rain"}
+23:51 | Marge dreamed that a librarian made of fog had their face. | {"t":29979651.25,"who":["marge"],"k":"night","mv":{"marge":"cedar-house"},"w":"rain"}
