@@ -93,3 +93,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:22 | Ferris asked The Library for a refund on a good time. | {"t":29979562.75,"at":"the-library","who":["ferris"],"k":"small","mv":{"roxy":"hazel-house","stan":"spruce-house","ferris":"the-library"},"w":"rain"}
 22:23 | Officer Dan jumped in a puddle. The puddle was deeper than expected. | {"t":29979563.0,"at":"the-diner","who":["officer-dan"],"k":"small","w":"rain"}
 22:23 | Tobias has been walking behind Priya for ten minutes and it's too late to say anything. | {"t":29979563.25,"at":"town-hall","who":["tobias","priya"],"k":"small","mv":{"officer-dan":"birch-house","tobias":"town-hall","priya":"town-hall"},"w":"rain"}
+22:23 | Linda started a slow clap for Fern. It stayed slow. | {"t":29979563.5,"at":"the-courthouse","who":["linda","fern"],"k":"small","mv":{"agnes":"walnut-house","james":"birch-house","linda":"the-courthouse","fern":"the-courthouse"},"w":"rain"}
