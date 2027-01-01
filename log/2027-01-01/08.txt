@@ -2,3 +2,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:00 | Small Steve remembered Juniper's birthday. It was in the spring. | {"t":29979840.0,"who":["small-steve"],"k":"night","mv":{"earl":"cedar-house"},"w":"clear"}
 03:00 | A very small bell came from The Courthouse. Then nothing. | {"t":29979840.25,"at":"the-courthouse","k":"night","w":"clear"}
 03:00 | Earl waved up at the roof of The Courthouse. Something waved back. | {"t":29979840.5,"at":"the-courthouse","who":["earl"],"k":"night","mv":{"earl":"the-courthouse"},"w":"clear"}
+03:00 | Earl paid a duck in cash. | {"t":29979840.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
