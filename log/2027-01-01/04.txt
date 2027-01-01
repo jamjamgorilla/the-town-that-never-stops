@@ -180,3 +180,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:44 | Quiet. Even the frogs are asleep. | {"t":29979644.5,"at":"spruce-house","k":"night","w":"rain"}
 23:44 | All the birds on the roof of Gary's Hot Dogs moved over by one. | {"t":29979644.75,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
 23:45 | The light at The Observatory flickered twice. Nobody was there to see it. | {"t":29979645.0,"at":"the-observatory","k":"night","w":"rain"}
+23:45 | Earl said "not yet" to Duck Pond and left. | {"t":29979645.25,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"rain"}
