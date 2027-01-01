@@ -60,3 +60,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:14 | Marge has been "about to go to bed" since nine. | {"t":29979974.5,"who":["marge"],"k":"night","w":"clear"}
 05:14 | Earl paid a duck in cash. | {"t":29979974.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 05:15 | Earl counted the windows on The Bank and got a different number than last night. | {"t":29979975.0,"at":"the-bank","who":["earl"],"k":"night","mv":{"earl":"the-bank"},"w":"clear"}
+05:15 | Earl turned the pillow over to the cold side. Best moment of the week. | {"t":29979975.25,"who":["earl"],"k":"night","w":"clear"}
