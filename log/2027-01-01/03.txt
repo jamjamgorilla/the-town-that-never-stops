@@ -186,3 +186,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:46 | Nurse Kim ate a pickle standing up. | {"t":29979586.0,"at":"train-station","who":["nurse-kim"],"k":"small","mv":{"nurse-kim":"train-station"},"w":"rain"}
 22:46 | Otis lost a thumb war against themselves. | {"t":29979586.25,"at":"train-station","who":["otis"],"k":"small","w":"rain"}
 22:46 | Doris fixed a wobbly table at Train Station with ice cream in the rain. | {"t":29979586.5,"at":"train-station","who":["doris"],"k":"small","mv":{"doris":"train-station"},"w":"rain"}
+22:46 | Claude took a picture of Lorraine's Ice Cream. It's mostly thumb. | {"t":29979586.75,"at":"lorraine-s-ice-cream","who":["claude"],"k":"small","mv":{"earl":"maple-house","claude":"lorraine-s-ice-cream"},"w":"rain"}
