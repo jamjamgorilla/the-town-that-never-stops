@@ -23,3 +23,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:05 | Small Steve lost the blanket at some point tonight. The investigation is open. | {"t":29979965.25,"who":["small-steve"],"k":"night","w":"clear"}
 05:05 | A tourist asked Nurse Kim if it's true that the town ran out of lemons. Nurse Kim charged them two bucks. | {"t":29979965.5,"at":"the-fire-station","who":["nurse-kim"],"k":"small","w":"clear"}
 05:05 | Mo and Bucky waved at each other from their windows and will never bring it up. | {"t":29979965.75,"who":["mo"],"k":"night","w":"clear"}
+05:06 | Chuck and Mo agreed on something, then checked if they were sick. | {"t":29979966.0,"at":"steve-s-bakery","who":["chuck","mo"],"k":"small","mv":{"mo":"steve-s-bakery"},"w":"clear"}
