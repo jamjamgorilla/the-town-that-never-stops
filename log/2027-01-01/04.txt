@@ -11,3 +11,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:02 | The stars came out over The Hospital. One of them left early. | {"t":29979602.25,"at":"the-hospital","k":"night","mv":{"earl":"willow-house"},"w":"rain"}
 23:02 | Brenda rehearsed a phone call to Hank's Farm. It went badly even in rehearsal. | {"t":29979602.5,"who":["brenda"],"k":"night","w":"rain"}
 23:02 | Mo heard a splash from the kitchen and blamed the kitchen. | {"t":29979602.75,"who":["mo"],"k":"night","w":"rain"}
+23:03 | The mannequin in the window of The Diner is facing the other way now. | {"t":29979603.0,"at":"the-diner","k":"night","w":"rain"}
