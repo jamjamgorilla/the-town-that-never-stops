@@ -84,3 +84,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:20 | Marge dreamed that Oscar was a cat. Nothing else was different. | {"t":29979740.5,"who":["marge"],"k":"night","w":"rain"}
 01:20 | Earl set his watch to the clock at The Library, then set the clock to his watch. | {"t":29979740.75,"at":"the-library","who":["earl"],"k":"night","mv":{"nurse-kim":"maple-house","earl":"the-library"},"w":"rain"}
 01:21 | Rocco has been "about to go to bed" since nine. | {"t":29979741.0,"who":["rocco"],"k":"night","w":"rain"}
+01:21 | Oscar dreamed that the pigeons work for somebody. | {"t":29979741.25,"who":["oscar"],"k":"night","mv":{"earl":"hank-s-farm"},"w":"rain"}
