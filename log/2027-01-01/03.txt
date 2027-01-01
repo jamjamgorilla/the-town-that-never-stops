@@ -177,3 +177,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:43 | Hank tried to impress Tobias with lifting medium weights. Tobias left halfway through. | {"t":29979583.75,"at":"suds-laundromat","who":["hank","tobias"],"k":"small","mv":{"hank":"suds-laundromat","tobias":"suds-laundromat"},"w":"rain"}
 22:44 | Wendell told a seagull to act natural. | {"t":29979584.0,"at":"lorraine-s-ice-cream","who":["wendell"],"k":"small","mv":{"wendell":"lorraine-s-ice-cream"},"w":"rain"}
 22:44 | Doris got stuck in a chair at Town Hall and acted like it was on purpose. | {"t":29979584.25,"at":"town-hall","who":["doris"],"k":"small","mv":{"hank":"cedar-house","doris":"town-hall"},"w":"rain"}
+22:44 | Pickles asked Roxy to describe The Observatory in one word. Roxy used nine. | {"t":29979584.5,"at":"the-observatory","who":["pickles","roxy"],"k":"small","mv":{"wendell":"maple-house","roxy":"the-observatory"},"w":"rain"}
