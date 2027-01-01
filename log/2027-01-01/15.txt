@@ -26,3 +26,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:06 | Marge caught a boot at Duck Pond. It fits. | {"t":29980266.0,"at":"duck-pond","who":["marge"],"k":"small","mv":{"gladys":"suds-laundromat","harold":"train-station","marge":"duck-pond"},"w":"clear"}
 10:06 | Mo asked The Arcade for a refund on a good time. | {"t":29980266.25,"at":"the-arcade","who":["mo"],"k":"small","mv":{"otis":"mo-s-garage","delphine":"gary-s-hot-dogs","mo":"the-arcade"},"w":"clear"}
 10:06 | Bucky lost a race against a paper bag. | {"t":29980266.5,"at":"mo-s-garage","who":["bucky"],"k":"small","mv":{"wendell":"the-bank","roxy":"the-school","bucky":"mo-s-garage"},"w":"clear"}
+10:06 | Dizzy tripped over nothing and blamed Stan. | {"t":29980266.75,"at":"hank-s-farm","who":["dizzy","stan"],"k":"small","mv":{"small-steve":"the-park","mrs-crumb":"steve-s-bakery","stan":"hank-s-farm"},"w":"clear"}
