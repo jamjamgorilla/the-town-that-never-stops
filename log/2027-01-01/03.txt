@@ -43,3 +43,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:10 | James beat Mo at rock paper scissors, nine to nothing. | {"t":29979550.25,"at":"the-arcade","who":["james","mo"],"k":"small","mv":{"nurse-kim":"maple-house","marge":"cedar-house","james":"the-arcade","mo":"the-arcade"},"w":"clear"}
 22:10 | Big Steve and Roxy raced to Suds Laundromat. A raccoon beat both. | {"t":29979550.5,"at":"suds-laundromat","who":["big-steve","roxy"],"k":"small","mv":{"walt":"pine-house","agnes":"walnut-house","big-steve":"suds-laundromat","roxy":"suds-laundromat"},"w":"clear"}
 22:10 | Pickles and Beatrix carried a couch past Hank's Farm. Neither of them owns a couch. | {"t":29979550.75,"at":"hank-s-farm","who":["pickles","beatrix"],"k":"small","mv":{"pickles":"hank-s-farm"},"w":"clear"}
+22:11 | Wendell wrote a strongly worded letter to a crow. | {"t":29979551.0,"at":"mo-s-garage","who":["wendell"],"k":"small","mv":{"wendell":"mo-s-garage"},"w":"clear"}
