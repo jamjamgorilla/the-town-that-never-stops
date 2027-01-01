@@ -101,3 +101,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:24 | Penny turned the pillow over to the cold side. Best moment of the week. | {"t":29979864.75,"who":["penny"],"k":"night","w":"clear"}
 03:25 | A pigeon tried the door at Suds Laundromat. Then the window. Then it knocked. | {"t":29979865.0,"at":"suds-laundromat","k":"night","mv":{"earl":"the-park"},"w":"clear"}
 03:25 | Earl paid a possum in cash. | {"t":29979865.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
+03:25 | James had a nightmare about whittling. There was a judge. | {"t":29979865.5,"who":["james"],"k":"night","mv":{"earl":"the-arcade"},"w":"clear"}
