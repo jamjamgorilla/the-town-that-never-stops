@@ -6,3 +6,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:01 | Tobias woke up, checked the fridge, and went back to bed disappointed. | {"t":29979661.0,"who":["tobias"],"k":"night","w":"rain"}
 00:01 | Fog rolled in around The Diner, stayed a bit, and left without buying anything. | {"t":29979661.25,"at":"the-diner","k":"night","w":"rain"}
 00:01 | Rocco got lost inside The Library. It is one room. | {"t":29979661.5,"at":"the-library","who":["rocco"],"k":"small","mv":{"rocco":"the-library"},"w":"rain"}
+00:01 | A turtle walked down the middle of the road like it owns The Park. | {"t":29979661.75,"at":"the-park","k":"night","w":"rain"}
