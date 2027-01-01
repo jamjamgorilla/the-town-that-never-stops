@@ -28,3 +28,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:06 | The wind moved a chair outside Train Station. It looks better there. | {"t":29979846.5,"at":"train-station","k":"night","w":"clear"}
 03:06 | Tobias dreamed they were hopeful. Woke up electric. | {"t":29979846.75,"who":["tobias"],"k":"night","w":"clear"}
 03:07 | Priya set nine alarms and turned off all of them in advance. | {"t":29979847.0,"who":["priya"],"k":"night","w":"clear"}
+03:07 | Otis is snoring. Wendell can hear it from across town. | {"t":29979847.25,"who":["otis"],"k":"night","w":"clear"}
