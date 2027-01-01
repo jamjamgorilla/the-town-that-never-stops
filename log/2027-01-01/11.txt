@@ -97,3 +97,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:23 | Delphine tripped over nothing and blamed Rocco. | {"t":29980043.75,"at":"train-station","who":["delphine","rocco"],"k":"small","mv":{"mrs-crumb":"birch-house","officer-dan":"birch-house","delphine":"train-station","rocco":"train-station"},"w":"clear"}
 06:24 | Fern borrowed ten bucks from Earl and said the word "tomorrow." | {"t":29980044.0,"at":"the-bank","who":["fern","earl"],"k":"small","mv":{"earl":"the-bank"},"w":"clear"}
 06:24 | Agnes got lost in Suds Laundromat, which has one room. | {"t":29980044.25,"at":"suds-laundromat","who":["agnes"],"k":"small","w":"clear"}
+06:24 | Small Steve looked at Hank's Farm for a while and felt nostalgic. | {"t":29980044.5,"at":"hank-s-farm","who":["small-steve"],"k":"small","mv":{"small-steve":"hank-s-farm"},"w":"clear"}
