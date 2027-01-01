@@ -103,3 +103,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","hazel-
 21:25 | Rocco told Walt a secret. Walt already told Rocco that one. | {"t":29979505.25,"at":"the-park","who":["rocco","walt"],"k":"small","mv":{"nurse-kim":"willow-house","hank":"pine-house","walt":"the-park"},"w":"clear"}
 21:25 | Fern bought Bucky seven pancakes. Bucky cried a little. | {"t":29979505.5,"at":"lorraine-s-ice-cream","who":["fern","bucky"],"k":"small","fx":"heart","mv":{"agnes":"the-arcade","nurse-kim":"hank-s-farm","bucky":"lorraine-s-ice-cream"},"w":"clear"}
 21:25 | Lou fixed a wobbly table at Steve's Bakery with waffles. | {"t":29979505.75,"at":"steve-s-bakery","who":["lou"],"k":"small","mv":{"officer-dan":"willow-house","agnes":"the-park"},"w":"clear"}
+21:26 | Theo keeps saying "long story short" and then telling all of it. | {"t":29979506.0,"at":"duck-pond","who":["theo"],"k":"small","mv":{"earl":"the-school","gary":"maple-house","theo":"duck-pond"},"w":"clear"}
