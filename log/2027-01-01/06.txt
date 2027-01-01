@@ -229,3 +229,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:56 | Somebody is playing magic tricks music far away. Nobody knows what that means. | {"t":29979776.75,"at":"birch-house","k":"night","mv":{"delphine":"hazel-house"},"w":"clear"}
 01:57 | Hank showed Otis an inflatable dolphin. Otis was not ready. | {"t":29979777.0,"at":"the-library","who":["hank","otis"],"k":"small","mv":{"hank":"the-library","otis":"the-library"},"w":"clear"}
 01:57 | The moon came out over Town Hall for exactly one minute. | {"t":29979777.25,"at":"town-hall","k":"night","w":"clear"}
+01:57 | Theo talked in their sleep. It was mostly the word "soup." | {"t":29979777.5,"who":["theo"],"k":"night","mv":{"james":"birch-house"},"w":"clear"}
