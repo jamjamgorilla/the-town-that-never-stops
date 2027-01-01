@@ -80,3 +80,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:19 | Dizzy is wearing their shirt backwards. It's been hours. | {"t":29980279.5,"at":"train-station","who":["dizzy"],"k":"small","mv":{"wendell":"steve-s-bakery","james":"the-park"},"w":"clear"}
 10:19 | Moira is grading everybody at The Diner. Highest so far: C plus. | {"t":29980279.75,"at":"the-diner","who":["moira"],"k":"small","mv":{"mrs-crumb":"mo-s-garage","penny":"suds-laundromat"},"w":"clear"}
 10:20 | Doris drew a picture of Hank. Hank asked why there's a tail. | {"t":29980280.0,"at":"the-school","who":["doris","hank"],"k":"small","mv":{"officer-dan":"steve-s-bakery","doris":"the-school","hank":"the-school"},"w":"clear"}
+10:20 | Theo is telling people that the bank is out of pens. | {"t":29980280.25,"at":"hank-s-farm","who":["theo"],"k":"small","mv":{"penny":"train-station","stan":"steve-s-bakery"},"w":"clear"}
