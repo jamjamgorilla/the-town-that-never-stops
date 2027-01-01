@@ -8,3 +8,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:01 | Beatrix is grading everybody at Duck Pond. Highest so far: C plus. | {"t":29980201.5,"at":"duck-pond","who":["beatrix"],"k":"small","mv":{"mo":"mo-s-garage","dizzy":"the-fire-station"},"w":"clouds"}
 09:01 | Juniper held a tiny funeral for a hot dog with no bun. | {"t":29980201.75,"at":"lorraine-s-ice-cream","who":["juniper"],"k":"small","mv":{"mo":"town-hall"},"w":"clouds"}
 09:02 | Beatrix practiced puppetry at Duck Pond until somebody asked them to stop. | {"t":29980202.0,"at":"duck-pond","who":["beatrix"],"k":"small","mv":{"small-steve":"mo-s-garage","theo":"mo-s-garage"},"w":"clouds"}
+09:02 | Big Steve bet Roxy five bucks that a squirrel could read. Roxy is five bucks richer. | {"t":29980202.25,"at":"suds-laundromat","who":["big-steve","roxy"],"k":"small","mv":{"mrs-crumb":"the-hospital","lorraine":"mo-s-garage","roxy":"suds-laundromat"},"w":"clouds"}
