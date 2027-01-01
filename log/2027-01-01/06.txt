@@ -47,3 +47,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:11 | Earl ate toast on a bench and checked the time every ten seconds. | {"t":29979731.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 01:11 | Somebody is playing birdwatching music far away. Nobody knows what that means. | {"t":29979731.5,"at":"walnut-house","k":"night","w":"rain"}
 01:11 | Rocco had the same dream again: a polite shark wouldn't stop clapping. | {"t":29979731.75,"who":["rocco"],"k":"night","w":"rain"}
+01:12 | Doris is practicing stand-up comedy in the dark. The neighbors know. | {"t":29979732.0,"who":["doris"],"k":"night","w":"rain"}
