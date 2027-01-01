@@ -202,3 +202,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:50 | Earl shook hands with a pigeon. It looked official. | {"t":29979710.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 00:50 | A car drove up to Duck Pond slowly, changed its mind, and drove back. | {"t":29979710.25,"at":"duck-pond","k":"night","w":"rain"}
 00:50 | Stan named a duck Mister Wet. The duck did not agree to this. | {"t":29979710.5,"at":"the-park","who":["stan"],"k":"small","mv":{"stan":"the-park"},"w":"rain"}
+00:50 | Delphine is having a dream where the inventor of stairs runs Town Hall. | {"t":29979710.75,"who":["delphine"],"k":"night","w":"rain"}
