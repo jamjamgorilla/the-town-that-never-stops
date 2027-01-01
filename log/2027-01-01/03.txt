@@ -128,3 +128,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:31 | Dizzy got a splinter from a handshake. | {"t":29979571.5,"at":"the-diner","who":["dizzy"],"k":"small","mv":{"lou":"willow-house","earl":"suds-laundromat"},"w":"rain"}
 22:31 | Theo gave a long speech about being somebody who paints things. | {"t":29979571.75,"at":"the-school","who":["theo"],"k":"small","mv":{"penny":"spruce-house","theo":"the-school"},"w":"rain"}
 22:32 | Chuck applauded a goat for crossing the road. | {"t":29979572.0,"at":"the-observatory","who":["chuck"],"k":"small","w":"rain"}
+22:32 | Coach Reggie got lost inside The Observatory. It is one room. | {"t":29979572.25,"at":"the-observatory","who":["coach-reggie"],"k":"small","mv":{"coach-reggie":"the-observatory"},"w":"rain"}
