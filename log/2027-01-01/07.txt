@@ -207,3 +207,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:51 | Officer Dan dreamed The Diner was underwater and everybody was fine with it. | {"t":29979831.25,"who":["officer-dan"],"k":"night","mv":{"earl":"the-arcade"},"w":"clear"}
 02:51 | Moira woke up, checked the fridge, and went back to bed disappointed. | {"t":29979831.5,"who":["moira"],"k":"night","w":"clear"}
 02:51 | Earl is at The Fire Station. The Fire Station is closed. | {"t":29979831.75,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"clear"}
+02:52 | A crow is asleep on the steps of Mo's Garage. | {"t":29979832.0,"at":"mo-s-garage","k":"night","w":"clear"}
