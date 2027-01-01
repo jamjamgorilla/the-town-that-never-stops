@@ -33,3 +33,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:07 | Beatrix gave directions to The School. They were for a different town. | {"t":29980027.75,"at":"the-school","who":["beatrix"],"k":"small","mv":{"beatrix":"the-school"},"w":"clear"}
 06:08 | Harold is grading everybody at Train Station. Highest so far: C plus. | {"t":29980028.0,"at":"train-station","who":["harold"],"k":"small","w":"clear"}
 06:08 | Marge and Beatrix split a cheese wheel and it got awkward. | {"t":29980028.25,"at":"the-school","who":["marge","beatrix"],"k":"small","w":"clear"}
+06:08 | Fern wrote a strong letter to a turtle. | {"t":29980028.5,"at":"the-arcade","who":["fern"],"k":"small","mv":{"lou":"willow-house","fern":"the-arcade"},"w":"clear"}
