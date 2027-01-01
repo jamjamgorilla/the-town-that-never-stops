@@ -163,3 +163,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:40 | Earl waved up at the roof of The Observatory. Something waved back. | {"t":29979700.25,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"rain"}
 00:40 | Earl walked past Mo's Garage, nodded at nothing, and kept going. | {"t":29979700.5,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"rain"}
 00:40 | Linda opened the curtains, saw a goat, and closed the curtains. | {"t":29979700.75,"who":["linda"],"k":"night","w":"rain"}
+00:41 | Hank had a nightmare about bagpipes. There was a judge. | {"t":29979701.0,"who":["hank"],"k":"night","w":"rain"}
