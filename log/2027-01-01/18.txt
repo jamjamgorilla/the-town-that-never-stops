@@ -94,3 +94,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:23 | Pickles asked Mo's Garage if they had this in blue. It was a wall. | {"t":29980463.0,"at":"mo-s-garage","who":["pickles"],"k":"small","mv":{"beatrix":"steve-s-bakery","lou":"gary-s-hot-dogs","pickles":"mo-s-garage"},"w":"clear"}
 13:23 | Coach Reggie and Ferris argued about whether seven pancakes counts as a meal. | {"t":29980463.25,"at":"the-arcade","who":["coach-reggie","ferris"],"k":"small","mv":{"mrs-crumb":"lorraine-s-ice-cream","ferris":"the-arcade"},"w":"clear"}
 13:23 | Moira caught a boot at Duck Pond. It fits. | {"t":29980463.5,"at":"duck-pond","who":["moira"],"k":"small","mv":{"penny":"steve-s-bakery","officer-dan":"the-diner","moira":"duck-pond"},"w":"clear"}
+13:23 | Fern saved Gary a seat at Duck Pond. | {"t":29980463.75,"at":"duck-pond","who":["fern","gary"],"k":"small","mv":{"beatrix":"lorraine-s-ice-cream","gary":"duck-pond"},"w":"clear"}
