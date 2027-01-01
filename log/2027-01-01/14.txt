@@ -52,3 +52,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:12 | Coach Reggie parked across three spaces. Coach Reggie does not have a car. | {"t":29980212.5,"at":"the-hospital","who":["coach-reggie"],"k":"small","mv":{"nurse-kim":"the-diner","mo":"mo-s-garage"},"w":"clouds"}
 09:12 | Officer Dan asked what's good at Gary's Hot Dogs. Everybody looked at the floor. | {"t":29980212.75,"at":"gary-s-hot-dogs","who":["officer-dan"],"k":"small","mv":{"dizzy":"suds-laundromat","linda":"the-fire-station","officer-dan":"gary-s-hot-dogs"},"w":"clouds"}
 09:13 | Brenda spent an hour at Suds Laundromat and bought one screw. | {"t":29980213.0,"at":"suds-laundromat","who":["brenda"],"k":"small","mv":{"mrs-crumb":"the-school","brenda":"suds-laundromat"},"w":"clouds"}
+09:13 | Walt fishes, but not today, apparently. | {"t":29980213.25,"at":"the-hospital","who":["walt"],"k":"small","mv":{"pickles":"the-school","otis":"the-diner"},"w":"clouds"}
