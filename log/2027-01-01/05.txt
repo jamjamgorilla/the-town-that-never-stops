@@ -176,3 +176,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:43 | Big Steve tried counting sheep and got a cat. | {"t":29979703.5,"who":["big-steve"],"k":"night","w":"rain"}
 00:43 | Officer Dan is eating leftover cake over the sink so it doesn't count. | {"t":29979703.75,"who":["officer-dan"],"k":"night","w":"rain"}
 00:44 | The front window of The Observatory fogged up from the inside. | {"t":29979704.0,"at":"the-observatory","k":"night","w":"rain"}
+00:44 | Roxy fell asleep with the TV on. The TV is watching Roxy now. | {"t":29979704.25,"who":["roxy"],"k":"night","w":"rain"}
