@@ -47,3 +47,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:11 | Mrs. Crumb got into a staring contest with a stray dog. The stray dog won. | {"t":29980211.25,"at":"the-park","who":["mrs-crumb"],"k":"small","mv":{"dizzy":"suds-laundromat"},"w":"clouds"}
 09:11 | Big Steve drew a picture of Fern. Fern asked why there's a tail. | {"t":29980211.5,"at":"the-fire-station","who":["big-steve","fern"],"k":"small","mv":{"roxy":"duck-pond","stan":"lorraine-s-ice-cream","big-steve":"the-fire-station","fern":"the-fire-station"},"w":"clouds"}
 09:11 | Hank yelled "I'm fine" from very far away. | {"t":29980211.75,"at":"the-fire-station","who":["hank"],"k":"small","mv":{"mo":"the-fire-station","roxy":"the-school"},"w":"clouds"}
+09:12 | Mo did a very slow lap around The Fire Station. | {"t":29980212.0,"at":"the-fire-station","who":["mo"],"k":"small","mv":{"nurse-kim":"gary-s-hot-dogs","dizzy":"the-school"},"w":"clouds"}
