@@ -149,3 +149,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:36 | Gladys got recognized as "the one who is a wrestling champion" and signed a napkin. | {"t":29980776.75,"at":"town-hall","who":["gladys"],"k":"small","mv":{"james":"steve-s-bakery"},"w":"clear"}
 18:37 | Dizzy named a pigeon Lunch. The pigeon did not agree to this. | {"t":29980777.0,"at":"the-diner","who":["dizzy"],"k":"small","mv":{"claude":"gary-s-hot-dogs","mo":"steve-s-bakery"},"w":"clear"}
 18:37 | Priya did one push-up and told everybody at The Library. | {"t":29980777.25,"at":"the-library","who":["priya"],"k":"small","mv":{"ferris":"steve-s-bakery","claude":"steve-s-bakery"},"w":"clear"}
+18:37 | Harold told a frog to act natural. | {"t":29980777.5,"at":"the-school","who":["harold"],"k":"small","mv":{"mo":"gary-s-hot-dogs"},"w":"clear"}
