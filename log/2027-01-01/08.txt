@@ -154,3 +154,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:38 | Chuck checked if the door was locked. It was. It still is. Checking again. | {"t":29979878.0,"who":["chuck"],"k":"night","w":"clear"}
 03:38 | Somebody left a chair facing the wall outside The Park. | {"t":29979878.25,"at":"the-park","k":"night","mv":{"earl":"the-park"},"w":"clear"}
 03:38 | Gladys counted the windows at The Courthouse twice and got two answers. | {"t":29979878.5,"at":"the-courthouse","who":["gladys"],"k":"small","w":"clear"}
+03:38 | Gladys dreamed that Bucky was a raccoon. Nothing else was different. | {"t":29979878.75,"who":["gladys"],"k":"night","w":"clear"}
