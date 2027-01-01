@@ -129,3 +129,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:31 | Somebody mopped the sidewalk in front of The Arcade and didn't leave a name. | {"t":29979811.75,"at":"the-arcade","k":"night","w":"clear"}
 02:32 | Nurse Kim heard distant accordion music outside and decided it was none of their business. | {"t":29979812.0,"who":["nurse-kim"],"k":"night","w":"clear"}
 02:32 | The vending machine near The Diner hummed a song. | {"t":29979812.25,"at":"the-diner","k":"night","w":"clear"}
+02:32 | Marbles came from under The Diner. | {"t":29979812.5,"at":"the-diner","k":"night","w":"clear"}
