@@ -127,3 +127,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","lor
 11:31 | Roxy tried to haggle at Mo's Garage and somehow paid more. | {"t":29980351.25,"at":"mo-s-garage","who":["roxy"],"k":"small","mv":{"lorraine":"suds-laundromat","ferris":"duck-pond","roxy":"mo-s-garage"},"w":"clear"}
 11:31 | Gary fell asleep at The Park and woke up with a goose on them. | {"t":29980351.5,"at":"the-park","who":["gary"],"k":"small","mv":{"mrs-crumb":"the-hospital","mo":"the-diner","gary":"the-park"},"w":"clear"}
 11:31 | Bucky named the rubber chicken Debra. | {"t":29980351.75,"at":"the-courthouse","who":["bucky"],"k":"small","mv":{"walt":"town-hall","pickles":"the-school","bucky":"the-courthouse"},"w":"clear"}
+11:32 | Wendell saved Otis a seat at Steve's Bakery. | {"t":29980352.0,"at":"steve-s-bakery","who":["wendell","otis"],"k":"small","mv":{"walt":"steve-s-bakery","pickles":"the-fire-station","otis":"steve-s-bakery"},"w":"clear"}
