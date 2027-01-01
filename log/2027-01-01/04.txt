@@ -185,3 +185,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:45 | Earl waved up at the roof of Suds Laundromat. Something waved back. | {"t":29979645.75,"at":"suds-laundromat","who":["earl"],"k":"night","mv":{"earl":"suds-laundromat"},"w":"rain"}
 23:46 | Somebody left the door at Mo's Garage open. The stray dog is inside. | {"t":29979646.0,"at":"mo-s-garage","k":"night","w":"rain"}
 23:46 | Nurse Kim looked up "can a goat hold a grudge" and is reading page nine. | {"t":29979646.25,"who":["nurse-kim"],"k":"night","w":"rain"}
+23:46 | A squirrel and Earl looked at each other for a while. Earl went first. | {"t":29979646.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
