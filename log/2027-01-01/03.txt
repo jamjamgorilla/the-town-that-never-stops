@@ -47,3 +47,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:11 | Chuck got a phone call and just listened. For an hour. | {"t":29979551.25,"at":"the-observatory","who":["chuck"],"k":"small","mv":{"earl":"lorraine-s-ice-cream"},"w":"clear"}
 22:11 | Chuck is telling people that the town was built on a different town. | {"t":29979551.5,"at":"the-observatory","who":["chuck"],"k":"small","mv":{"earl":"hank-s-farm","pickles":"willow-house"},"w":"clear"}
 22:11 | Oscar got banned from The Arcade, apologized, and got un-banned. | {"t":29979551.75,"at":"the-arcade","who":["oscar"],"k":"small","mv":{"wendell":"maple-house","oscar":"the-arcade"},"w":"clear"}
+22:12 | Linda feels electric and won't say why. | {"t":29979552.0,"at":"the-library","who":["linda"],"k":"small","mv":{"linda":"the-library"},"w":"clear"}
