@@ -94,3 +94,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:23 | Officer Dan woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29979623.0,"who":["officer-dan"],"k":"night","w":"rain"}
 23:23 | Chuck has a new theory: the mayor is two kids in a coat. | {"t":29979623.25,"at":"the-bank","who":["chuck"],"k":"small","w":"rain"}
 23:23 | The awning at Steve's Bakery let go of all its water at once. | {"t":29979623.5,"at":"steve-s-bakery","k":"night","w":"rain"}
+23:23 | Marge is teaching Agnes stand-up comedy. Agnes is already better at it. | {"t":29979623.75,"at":"lorraine-s-ice-cream","who":["marge","agnes"],"k":"small","mv":{"marge":"lorraine-s-ice-cream","agnes":"lorraine-s-ice-cream"},"w":"rain"}
