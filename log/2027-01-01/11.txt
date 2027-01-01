@@ -73,3 +73,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:17 | Officer Dan bowed after sitting down at Train Station. | {"t":29980037.75,"at":"train-station","who":["officer-dan"],"k":"small","mv":{"officer-dan":"train-station"},"w":"clear"}
 06:18 | James is wearing two hats in case one gets tired. | {"t":29980038.0,"at":"train-station","who":["james"],"k":"small","w":"clear"}
 06:18 | Ferris is telling people that there are only 11 real trees. | {"t":29980038.25,"at":"suds-laundromat","who":["ferris"],"k":"small","mv":{"ferris":"suds-laundromat"},"w":"clear"}
+06:18 | A goat followed Nurse Kim all the way to Steve's Bakery. | {"t":29980038.5,"at":"steve-s-bakery","who":["nurse-kim"],"k":"small","mv":{"pickles":"willow-house","nurse-kim":"steve-s-bakery"},"w":"clear"}
