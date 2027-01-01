@@ -179,3 +179,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:44 | Roxy texted Lorraine "you up?" by mistake. Lorraine was up. | {"t":29979824.25,"who":["roxy"],"k":"night","w":"clear"}
 02:44 | Earl shook hands with a duck. It looked official. | {"t":29979824.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 02:44 | A paper bag did a full lap around Suds Laundromat. | {"t":29979824.75,"at":"suds-laundromat","k":"night","w":"clear"}
+02:45 | Walt borrowed ten bucks from Beatrix and said the word "tomorrow." | {"t":29979825.0,"at":"gary-s-hot-dogs","who":["walt","beatrix"],"k":"small","mv":{"walt":"gary-s-hot-dogs","beatrix":"gary-s-hot-dogs"},"w":"clear"}
