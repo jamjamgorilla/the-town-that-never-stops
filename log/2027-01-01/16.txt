@@ -145,3 +145,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","lor
 11:35 | Walt tried to pay at The Diner with a really good story. | {"t":29980355.75,"at":"the-diner","who":["walt"],"k":"small","mv":{"delphine":"duck-pond","wendell":"the-fire-station"},"w":"clear"}
 11:36 | Tobias borrowed a pen from Train Station three years ago and brought it back today. | {"t":29980356.0,"at":"train-station","who":["tobias"],"k":"small","mv":{"wendell":"duck-pond","officer-dan":"the-courthouse","tobias":"train-station"},"w":"clear"}
 11:36 | Oscar waved at a mannequin at Mo's Garage and waited for an answer. | {"t":29980356.25,"at":"mo-s-garage","who":["oscar"],"k":"small","mv":{"james":"the-park","pickles":"steve-s-bakery","oscar":"mo-s-garage"},"w":"clear"}
+11:36 | Wendell is grading everybody at Duck Pond. Highest so far: C plus. | {"t":29980356.5,"at":"duck-pond","who":["wendell"],"k":"small","mv":{"mo":"suds-laundromat","mrs-crumb":"duck-pond"},"w":"clear"}
