@@ -190,3 +190,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:47 | Rocco is reading old messages from Hank and getting betrayed all over again. | {"t":29979767.0,"who":["rocco"],"k":"night","w":"rain"}
 01:47 | Walt bought something online called "parkour for beginners." It's arriving in six weeks. | {"t":29979767.25,"who":["walt"],"k":"night","w":"rain"}
 01:47 | Gladys found gas station sushi in a coat pocket at a very bad time to find it. | {"t":29979767.5,"who":["gladys"],"k":"night","w":"rain"}
+01:47 | Coach Reggie gave Lou a nickname. Lou hates it. | {"t":29979767.75,"at":"hank-s-farm","who":["coach-reggie","lou"],"k":"small","mv":{"lou":"hank-s-farm"},"w":"rain"}
