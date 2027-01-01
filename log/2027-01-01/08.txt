@@ -123,3 +123,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:30 | Stan keeps hearing distant accordion music. It's the pipes. It's probably the pipes. | {"t":29979870.25,"who":["stan"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 03:30 | Somebody whispering "no" came from Train Station. Then nothing. | {"t":29979870.5,"at":"train-station","k":"night","w":"clear"}
 03:30 | The awning at The Diner let go of all its water at once. | {"t":29979870.75,"at":"the-diner","k":"night","w":"clear"}
+03:31 | Linda taught Ferris a secret handshake. It takes four minutes. | {"t":29979871.0,"at":"town-hall","who":["linda","ferris"],"k":"small","fx":"heart","mv":{"linda":"town-hall","ferris":"town-hall"},"w":"clear"}
