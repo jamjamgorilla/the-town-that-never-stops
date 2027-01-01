@@ -8,3 +8,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:01 | Two goats had a meeting outside Duck Pond. | {"t":29979721.5,"at":"duck-pond","k":"night","w":"rain"}
 01:01 | Harold dreamed The Park was underwater and everybody was fine with it. | {"t":29979721.75,"who":["harold"],"k":"night","w":"rain"}
 01:02 | A cat sat outside The Hospital until the light went off, then left like its shift was over. | {"t":29979722.0,"at":"the-hospital","k":"night","w":"rain"}
+01:02 | Juniper asked Mo's Garage if they had this in blue. It was a wall. | {"t":29979722.25,"at":"mo-s-garage","who":["juniper"],"k":"small","mv":{"juniper":"mo-s-garage"},"w":"rain"}
