@@ -148,3 +148,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:36 | Big Steve is practicing pottery in the dark. The neighbors know. | {"t":29979756.5,"who":["big-steve"],"k":"night","mv":{"earl":"the-bank"},"w":"rain"}
 01:36 | Earl heard distant accordion music from the kitchen and blamed the kitchen. | {"t":29979756.75,"who":["earl"],"k":"night","mv":{"priya":"elm-house"},"w":"rain"}
 01:37 | James remembered Small Steve's birthday. It was in the spring. | {"t":29979757.0,"who":["james"],"k":"night","w":"rain"}
+01:37 | Earl opened a door at Suds Laundromat that nobody has seen before. Closed it. | {"t":29979757.25,"at":"suds-laundromat","who":["earl"],"k":"night","mv":{"earl":"suds-laundromat"},"w":"rain"}
