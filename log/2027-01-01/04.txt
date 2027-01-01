@@ -193,3 +193,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:47 | Earl tapped twice on the wall of The Fire Station. The wall tapped back once. | {"t":29979647.75,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"rain"}
 23:48 | The awning at Lorraine's Ice Cream let go of all its water at once. | {"t":29979648.0,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
 23:48 | James laughed at something from last week. | {"t":29979648.25,"at":"the-observatory","who":["james"],"k":"small","mv":{"james":"the-observatory"},"w":"rain"}
+23:48 | Earl swept the path to The Park and then walked on the grass. | {"t":29979648.5,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"rain"}
