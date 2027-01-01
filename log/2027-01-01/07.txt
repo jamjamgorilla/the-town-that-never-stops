@@ -73,3 +73,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:17 | Nurse Kim started one chapter four chapters ago. | {"t":29979797.75,"who":["nurse-kim"],"k":"night","w":"clear"}
 02:18 | A shopping cart rolled past The Park on its own. | {"t":29979798.0,"at":"the-park","k":"night","w":"clear"}
 02:18 | Earl counted the windows on Mo's Garage and got a different number than last night. | {"t":29979798.25,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"clear"}
+02:18 | Small Steve rolled over and is now fully off the bed. | {"t":29979798.5,"who":["small-steve"],"k":"night","w":"clear"}
