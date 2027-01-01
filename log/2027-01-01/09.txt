@@ -183,3 +183,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:45 | Delphine ate a melted sundae in the dark at 100 percent speed. | {"t":29979945.25,"who":["delphine"],"k":"night","w":"clear"}
 04:45 | Mrs. Crumb turned the pillow over to the cold side. Best moment of the week. | {"t":29979945.5,"who":["mrs-crumb"],"k":"night","w":"clear"}
 04:45 | Earl is looking out the window at a turtle. The turtle is looking in. | {"t":29979945.75,"who":["earl"],"k":"night","w":"clear"}
+04:46 | The clock at The Fire Station struck thirteen. Everyone let it. | {"t":29979946.0,"at":"the-fire-station","k":"night","w":"clear"}
