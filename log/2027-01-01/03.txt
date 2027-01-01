@@ -184,3 +184,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:45 | Lorraine opened an umbrella indoors at The Hospital. Everybody left. | {"t":29979585.5,"at":"the-hospital","who":["lorraine"],"k":"small","w":"rain"}
 22:45 | James dropped their keys, picked them up, and dropped them again. | {"t":29979585.75,"at":"suds-laundromat","who":["james"],"k":"small","mv":{"pickles":"willow-house","marge":"cedar-house","james":"suds-laundromat"},"w":"rain"}
 22:46 | Nurse Kim ate a pickle standing up. | {"t":29979586.0,"at":"train-station","who":["nurse-kim"],"k":"small","mv":{"nurse-kim":"train-station"},"w":"rain"}
+22:46 | Otis lost a thumb war against themselves. | {"t":29979586.25,"at":"train-station","who":["otis"],"k":"small","w":"rain"}
