@@ -220,3 +220,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","hazel-
 21:54 | Rocco laughed at something from last week. | {"t":29979534.5,"at":"the-diner","who":["rocco"],"k":"small","mv":{"pickles":"the-park","big-steve":"gary-s-hot-dogs"},"w":"clear"}
 21:54 | Officer Dan gave Roxy a compliment by accident. | {"t":29979534.75,"at":"the-diner","who":["officer-dan","roxy"],"k":"small","mv":{"ferris":"the-library","nurse-kim":"the-arcade","roxy":"the-diner"},"w":"clear"}
 21:55 | Fern walked into The Library, forgot why, and left. | {"t":29979535.0,"at":"the-library","who":["fern"],"k":"small","mv":{"priya":"lorraine-s-ice-cream","brenda":"the-park"},"w":"clear"}
+21:55 | Dizzy and Harold started a club. The only rule is "all ladders go down too." | {"t":29979535.25,"at":"train-station","who":["dizzy","harold"],"k":"small","fx":"heart","mv":{"big-steve":"the-library","earl":"lorraine-s-ice-cream","harold":"train-station"},"w":"clear"}
