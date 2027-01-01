@@ -158,3 +158,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:39 | Earl dropped their keys, picked them up, and dropped them again. | {"t":29979759.0,"at":"lorraine-s-ice-cream","who":["earl"],"k":"small","mv":{"earl":"lorraine-s-ice-cream"},"w":"rain"}
 01:39 | Claude put on one sock, thought about it, and went back to bed like that. | {"t":29979759.25,"who":["claude"],"k":"night","mv":{"earl":"the-school"},"w":"rain"}
 01:39 | Wendell dreamed about Harold. In the dream, Harold sold them a bridge. | {"t":29979759.5,"who":["wendell"],"k":"night","w":"rain"}
+01:39 | A goose is asleep on the steps of The Library. | {"t":29979759.75,"at":"the-library","k":"night","w":"rain"}
