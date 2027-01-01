@@ -149,3 +149,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:36 | Walt guessed Marge's age and had to leave The Diner. | {"t":29980236.75,"at":"the-diner","who":["walt","marge"],"k":"small","mv":{"walt":"the-diner","marge":"the-diner"},"w":"clouds"}
 09:37 | Otis got a phone call and just listened. For an hour. | {"t":29980237.0,"at":"duck-pond","who":["otis"],"k":"small","mv":{"stan":"the-school","otis":"duck-pond"},"w":"clouds"}
 09:37 | Lou asked The Observatory for a refund on a good time. | {"t":29980237.25,"at":"the-observatory","who":["lou"],"k":"small","mv":{"small-steve":"suds-laundromat","stan":"the-fire-station","lou":"the-observatory"},"w":"clouds"}
+09:37 | Big Steve described Penny as "is always one short." Penny is thinking about it. | {"t":29980237.5,"at":"duck-pond","who":["penny","big-steve"],"k":"small","mv":{"harold":"the-fire-station","hank":"the-park","big-steve":"duck-pond"},"w":"clouds"}
