@@ -221,3 +221,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:54 | Bucky asked what's good at Steve's Bakery. Everybody looked at the floor. | {"t":29980674.75,"at":"steve-s-bakery","who":["bucky"],"k":"small","mv":{"mrs-crumb":"the-hospital","ferris":"the-fire-station","bucky":"steve-s-bakery"},"w":"clear"}
 16:55 | Moira got a splinter from a handshake. | {"t":29980675.0,"at":"the-bank","who":["moira"],"k":"small","mv":{"wendell":"gary-s-hot-dogs","small-steve":"train-station"},"w":"clear"}
 16:55 | Chuck is still talking about the time one bench was two countries. | {"t":29980675.25,"at":"the-diner","who":["chuck"],"k":"small","mv":{"mrs-crumb":"the-park","small-steve":"suds-laundromat"},"w":"clear"}
+16:55 | Walt took the long way to The School and is proud of it. | {"t":29980675.5,"at":"the-school","who":["walt"],"k":"small","mv":{"delphine":"train-station","lorraine":"town-hall"},"w":"clear"}
