@@ -101,3 +101,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:24 | Tobias said "the moon owes me money" to a full room at Steve's Bakery. Silence. | {"t":29979924.75,"at":"steve-s-bakery","who":["tobias"],"k":"small","w":"clear"}
 04:25 | Earl is carrying a ladder away from The Arcade. They arrived without one. | {"t":29979925.0,"at":"the-arcade","who":["earl"],"k":"night","mv":{"earl":"the-arcade"},"w":"clear"}
 04:25 | Earl shook hands with a duck. It looked official. | {"t":29979925.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
+04:25 | Walt tried sleeping on the other side of the bed. It's a different country over there. | {"t":29979925.5,"who":["walt"],"k":"night","w":"clear"}
