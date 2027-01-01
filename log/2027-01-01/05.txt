@@ -116,3 +116,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:28 | Moira and Tobias had the same dream and will never find out. | {"t":29979688.5,"who":["moira"],"k":"night","w":"rain"}
 00:28 | Roxy is reading old messages from Fern and getting betrayed all over again. | {"t":29979688.75,"who":["roxy"],"k":"night","w":"rain"}
 00:29 | Fern set nine alarms and turned off all of them in advance. | {"t":29979689.0,"who":["fern"],"k":"night","w":"rain"}
+00:29 | Oscar wrote down a dream. In the morning it'll just say "a mystery sandwich." | {"t":29979689.25,"who":["oscar"],"k":"night","w":"rain"}
