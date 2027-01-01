@@ -185,3 +185,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:45 | Harold woke up, said "The Fire Station" very clearly, and has no memory of it. | {"t":29979765.75,"who":["harold"],"k":"night","w":"rain"}
 01:46 | A squirrel and Earl looked at each other for a while. Earl went first. | {"t":29979766.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 01:46 | A raccoon is on the roof of The School. It got there somehow. | {"t":29979766.25,"at":"the-school","k":"night","w":"rain"}
+01:46 | Coach Reggie dreamed that the laundromat never closes because it can't. | {"t":29979766.5,"who":["coach-reggie"],"k":"night","w":"rain"}
