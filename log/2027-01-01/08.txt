@@ -66,3 +66,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:16 | Somebody left a chair facing the wall outside The Hospital. | {"t":29979856.0,"at":"the-hospital","k":"night","w":"clear"}
 03:16 | Small Steve spelled Ferris's name wrong on purpose. | {"t":29979856.25,"at":"the-observatory","who":["small-steve","ferris"],"k":"small","mv":{"small-steve":"the-observatory","ferris":"the-observatory"},"w":"clear"}
 03:16 | A door that isn't there closing came from under The Fire Station. | {"t":29979856.5,"at":"the-fire-station","k":"night","w":"clear"}
+03:16 | Moira dreamed about Priya. In the dream, Priya was driving the bus. | {"t":29979856.75,"who":["moira"],"k":"night","w":"clear"}
