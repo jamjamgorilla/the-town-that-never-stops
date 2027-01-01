@@ -126,3 +126,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:31 | Wendell rolled over and is now fully off the bed. | {"t":29979691.0,"who":["wendell"],"k":"night","mv":{"roxy":"hazel-house"},"w":"rain"}
 00:31 | Theo tried sleeping on the other side of the bed. It's a different country over there. | {"t":29979691.25,"who":["theo"],"k":"night","w":"rain"}
 00:31 | Somebody mopped the sidewalk in front of Train Station and didn't leave a name. | {"t":29979691.5,"at":"train-station","k":"night","w":"rain"}
+00:31 | Fog rolled in around Train Station, stayed a bit, and left without buying anything. | {"t":29979691.75,"at":"train-station","k":"night","w":"rain"}
