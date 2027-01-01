@@ -8,3 +8,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:01 | Stan keeps hearing a very small bell. It's the pipes. It's probably the pipes. | {"t":29979601.5,"who":["stan"],"k":"night","w":"rain"}
 23:01 | The awning at The Courthouse let go of all its water at once. | {"t":29979601.75,"at":"the-courthouse","k":"night","w":"rain"}
 23:02 | Two frogs ran past Hank's Farm. One of them had a sandwich. | {"t":29979602.0,"at":"hank-s-farm","k":"night","mv":{"earl":"the-park"},"w":"rain"}
+23:02 | The stars came out over The Hospital. One of them left early. | {"t":29979602.25,"at":"the-hospital","k":"night","mv":{"earl":"willow-house"},"w":"rain"}
