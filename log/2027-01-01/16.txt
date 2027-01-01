@@ -238,3 +238,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","lor
 11:59 | Tobias read a whole sign at Train Station out loud, slowly. | {"t":29980379.0,"at":"train-station","who":["tobias"],"k":"small","mv":{"stan":"the-hospital","beatrix":"duck-pond"},"w":"clear"}
 11:59 | A raccoon followed Stan all the way to The Hospital. | {"t":29980379.25,"at":"the-hospital","who":["stan"],"k":"small","mv":{"theo":"duck-pond","penny":"the-courthouse"},"w":"clear"}
 11:59 | Chuck raced a squirrel up a tree at The Park and is still up there. | {"t":29980379.5,"at":"the-park","who":["chuck"],"k":"small","mv":{"roxy":"the-diner","lorraine":"the-park","chuck":"the-park"},"w":"clear"}
+11:59 | Coach Reggie got lost inside The Observatory. It is one room. | {"t":29980379.75,"at":"the-observatory","who":["coach-reggie"],"k":"small","mv":{"nurse-kim":"the-park","small-steve":"hank-s-farm","coach-reggie":"the-observatory"},"w":"clear"}
