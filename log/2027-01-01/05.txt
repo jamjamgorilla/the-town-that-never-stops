@@ -215,3 +215,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:53 | Somebody mopped the sidewalk in front of The School and didn't leave a name. | {"t":29979713.25,"at":"the-school","k":"night","w":"rain"}
 00:53 | Claude checked if the door was locked. It was. It still is. Checking again. | {"t":29979713.5,"who":["claude"],"k":"night","w":"rain"}
 00:53 | Claude put on one sock, thought about it, and went back to bed like that. | {"t":29979713.75,"who":["claude"],"k":"night","w":"rain"}
+00:54 | Marge entered the unicycle in a contest at The School. It came in third. | {"t":29979714.0,"at":"the-school","who":["marge"],"k":"small","mv":{"marge":"the-school"},"w":"rain"}
