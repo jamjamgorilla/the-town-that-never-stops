@@ -144,3 +144,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:35 | The phone at The Observatory rang eleven times. On the twelfth, it stopped itself. | {"t":29979635.5,"at":"the-observatory","k":"night","w":"rain"}
 23:35 | Dizzy had a nightmare about beatboxing. There was a judge. | {"t":29979635.75,"who":["dizzy"],"k":"night","w":"rain"}
 23:36 | A paper bag did a full lap around Duck Pond. | {"t":29979636.0,"at":"duck-pond","k":"night","w":"rain"}
+23:36 | The moon came out over Gary's Hot Dogs for exactly one minute. | {"t":29979636.25,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
