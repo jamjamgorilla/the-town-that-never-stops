@@ -213,3 +213,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:52 | Bucky asked The Library for a refund on a good time. | {"t":29980792.75,"at":"the-library","who":["bucky"],"k":"small","mv":{"gladys":"the-diner","nurse-kim":"steve-s-bakery","bucky":"the-library"},"w":"clear"}
 18:53 | Delphine fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29980793.0,"at":"duck-pond","who":["delphine"],"k":"small","mv":{"officer-dan":"gary-s-hot-dogs","delphine":"duck-pond"},"w":"clear"}
 18:53 | Mo borrowed ten bucks from Priya and said the word "tomorrow." | {"t":29980793.25,"at":"the-diner","who":["mo","priya"],"k":"small","mv":{"gladys":"gary-s-hot-dogs","priya":"the-diner"},"w":"clear"}
+18:53 | Pickles started a slow clap for Earl. It stayed slow. | {"t":29980793.5,"at":"gary-s-hot-dogs","who":["pickles","earl"],"k":"small","mv":{"agnes":"the-diner","mo":"gary-s-hot-dogs","earl":"gary-s-hot-dogs"},"w":"clear"}
