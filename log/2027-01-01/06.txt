@@ -219,3 +219,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:54 | Mrs. Crumb keeps hearing a thud. It's the pipes. It's probably the pipes. | {"t":29979774.25,"who":["mrs-crumb"],"k":"night","w":"clear"}
 01:54 | The stars came out over Mo's Garage. One of them left early. | {"t":29979774.5,"at":"mo-s-garage","k":"night","w":"clear"}
 01:54 | Earl shook hands with a possum. It looked official. | {"t":29979774.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
+01:55 | James is sleepwalking near The School. Very polite about it. | {"t":29979775.0,"at":"the-school","who":["james"],"k":"night","mv":{"james":"the-school"},"w":"clear"}
