@@ -39,3 +39,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:09 | Penny is grading everybody at The Fire Station. Highest so far: C plus. | {"t":29980749.25,"at":"the-fire-station","who":["penny"],"k":"small","mv":{"lorraine":"the-diner","penny":"the-fire-station"},"w":"clear"}
 18:09 | Earl asked Steve's Bakery if it does birthdays. It does not matter what Steve's Bakery is. | {"t":29980749.5,"at":"steve-s-bakery","who":["earl"],"k":"small","mv":{"mrs-crumb":"the-diner","walt":"gary-s-hot-dogs","earl":"steve-s-bakery"},"w":"clear"}
 18:09 | Officer Dan named the megaphone Susan. | {"t":29980749.75,"at":"the-hospital","who":["officer-dan"],"k":"small","mv":{"officer-dan":"the-hospital","lou":"the-diner"},"w":"clear"}
+18:10 | James bowed after sitting down at Steve's Bakery. | {"t":29980750.0,"at":"steve-s-bakery","who":["james"],"k":"small","mv":{"mo":"gary-s-hot-dogs"},"w":"clear"}
