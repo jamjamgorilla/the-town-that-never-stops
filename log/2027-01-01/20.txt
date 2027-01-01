@@ -56,3 +56,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 15:13 | Mo sat on a bench and told the bench everything. | {"t":29980573.5,"at":"lorraine-s-ice-cream","who":["mo"],"k":"small","mv":{"small-steve":"duck-pond"},"w":"clouds"}
 15:13 | Ferris practiced their signature on a napkin and then autographed The Diner. | {"t":29980573.75,"at":"the-diner","who":["ferris"],"k":"small","mv":{"gladys":"the-fire-station"},"w":"clouds"}
 15:14 | Marge and Roxy agreed to meet at The Observatory and waited on opposite sides of it. | {"t":29980574.0,"at":"the-observatory","who":["marge","roxy"],"k":"small","mv":{"walt":"mo-s-garage","mrs-crumb":"train-station","roxy":"the-observatory"},"w":"clouds"}
+15:14 | Stan took the long way to The Arcade and is proud of it. | {"t":29980574.25,"at":"the-arcade","who":["stan"],"k":"small","mv":{"nurse-kim":"train-station"},"w":"clouds"}
