@@ -106,3 +106,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:26 | Nurse Kim applauded a chicken for crossing the road. | {"t":29979806.0,"at":"the-hospital","who":["nurse-kim"],"k":"small","mv":{"wendell":"maple-house","nurse-kim":"the-hospital"},"w":"clear"}
 02:26 | Stan put on one sock, thought about it, and went back to bed like that. | {"t":29979806.25,"who":["stan"],"k":"night","w":"clear"}
 02:26 | Pickles had the same dream again: forty identical dogs taught them to fly, badly. | {"t":29979806.5,"who":["pickles"],"k":"night","w":"clear"}
+02:26 | The clock at The Courthouse struck thirteen. Everyone let it. | {"t":29979806.75,"at":"the-courthouse","k":"night","w":"clear"}
