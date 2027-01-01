@@ -56,3 +56,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:13 | Marge raced a squirrel up a tree at Hank's Farm and is still up there. | {"t":29980033.5,"at":"hank-s-farm","who":["marge"],"k":"small","mv":{"gladys":"cedar-house","marge":"hank-s-farm"},"w":"clear"}
 06:13 | Juniper is on a third plate of something at Lorraine's Ice Cream. Nobody knows what it is. | {"t":29980033.75,"at":"lorraine-s-ice-cream","who":["juniper"],"k":"small","mv":{"juniper":"lorraine-s-ice-cream"},"w":"clear"}
 06:14 | Rocco tried to impress Small Steve with whittling. Small Steve left halfway through. | {"t":29980034.0,"at":"gary-s-hot-dogs","who":["rocco","small-steve"],"k":"small","mv":{"small-steve":"gary-s-hot-dogs"},"w":"clear"}
+06:14 | Pickles set a record at The Observatory. Nobody was keeping records. | {"t":29980034.25,"at":"the-observatory","who":["pickles"],"k":"small","mv":{"mo":"cedar-house","pickles":"the-observatory"},"w":"clear"}
