@@ -62,3 +62,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:15 | Brenda did a very slow lap around Hank's Farm. | {"t":29980035.0,"at":"hank-s-farm","who":["brenda"],"k":"small","mv":{"brenda":"hank-s-farm"},"w":"clear"}
 06:15 | Marge fixed a wobbly table at The Arcade with fried rice. | {"t":29980035.25,"at":"the-arcade","who":["marge"],"k":"small","mv":{"lorraine":"spruce-house","marge":"the-arcade"},"w":"clear"}
 06:15 | Lorraine and Brenda sat at The Bank and said nothing. It was nice. | {"t":29980035.5,"at":"the-bank","who":["lorraine","brenda"],"k":"small","fx":"heart","mv":{"james":"birch-house","lorraine":"the-bank","brenda":"the-bank"},"w":"clear"}
+06:15 | Fern bought a burrito the size of a boot for a raccoon. It wanted the receipt. | {"t":29980035.75,"at":"the-diner","who":["fern"],"k":"small","mv":{"fern":"the-diner"},"w":"clear"}
