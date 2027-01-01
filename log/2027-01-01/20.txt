@@ -164,3 +164,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 15:40 | Wendell asked Duck Pond how it was doing. It rippled. | {"t":29980600.5,"at":"duck-pond","who":["wendell"],"k":"small","mv":{"walt":"the-school","lou":"steve-s-bakery","wendell":"duck-pond"},"w":"clear"}
 15:40 | Claude showed Hank a bowling ball. Hank was not ready. | {"t":29980600.75,"at":"train-station","who":["claude","hank"],"k":"small","mv":{"walt":"train-station","lorraine":"gary-s-hot-dogs","hank":"train-station"},"w":"clear"}
 15:41 | Coach Reggie described Hank as "names every vegetable." Hank is thinking about it. | {"t":29980601.0,"at":"train-station","who":["hank","coach-reggie"],"k":"small","mv":{"agnes":"the-hospital"},"w":"clear"}
+15:41 | Penny skipped a rock at Duck Pond. It skipped back. | {"t":29980601.25,"at":"duck-pond","who":["penny"],"k":"small","mv":{"claude":"the-fire-station","walt":"the-diner","penny":"duck-pond"},"w":"clear"}
