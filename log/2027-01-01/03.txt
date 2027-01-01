@@ -26,3 +26,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:06 | Fern got lost inside The Arcade. It is one room. | {"t":29979546.0,"at":"the-arcade","who":["fern"],"k":"small","mv":{"earl":"walnut-house","lou":"willow-house","fern":"the-arcade"},"w":"clear"}
 22:06 | Lou tried to pay at The Diner with a really good story. | {"t":29979546.25,"at":"the-diner","who":["lou"],"k":"small","mv":{"lou":"the-diner"},"w":"clear"}
 22:06 | Beatrix gave a long speech about being somebody who is a scientist. | {"t":29979546.5,"at":"lorraine-s-ice-cream","who":["beatrix"],"k":"small","mv":{"earl":"the-hospital","lou":"willow-house","beatrix":"lorraine-s-ice-cream"},"w":"clear"}
+22:06 | Walt opened an umbrella indoors at The Diner. Everybody left. | {"t":29979546.75,"at":"the-diner","who":["walt"],"k":"small","mv":{"beatrix":"pine-house","walt":"the-diner"},"w":"clear"}
