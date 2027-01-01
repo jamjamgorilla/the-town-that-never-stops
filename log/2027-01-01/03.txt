@@ -165,3 +165,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:40 | Harold told Penny a secret. Penny already told Harold that one. | {"t":29979580.75,"at":"the-hospital","who":["harold","penny"],"k":"small","mv":{"small-steve":"maple-house","harold":"the-hospital","penny":"the-hospital"},"w":"rain"}
 22:41 | Stan started learning knitting. It is not going well. | {"t":29979581.0,"at":"the-park","who":["stan"],"k":"small","mv":{"stan":"the-park"},"w":"rain"}
 22:41 | Somebody stole every left shoe at Cedar House. | {"t":29979581.25,"at":"cedar-house","k":"heist","w":"rain"}
+22:41 | Stan raced a squirrel up a tree at The Park and is still up there. | {"t":29979581.5,"at":"the-park","who":["stan"],"k":"small","mv":{"stan":"the-park","penny":"spruce-house"},"w":"rain"}
