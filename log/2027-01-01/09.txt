@@ -217,3 +217,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:53 | Otis is asleep with one eye open. The other one is the problem. | {"t":29979953.75,"who":["otis"],"k":"night","w":"clear"}
 04:54 | Earl is carrying a ladder away from The Arcade. They arrived without one. | {"t":29979954.0,"at":"the-arcade","who":["earl"],"k":"night","w":"clear"}
 04:54 | Hank is winning an argument with Wendell in the shower. | {"t":29979954.25,"who":["hank"],"k":"night","w":"clear"}
+04:54 | Stan guessed Gladys's age and had to leave The Bank. | {"t":29979954.5,"at":"the-bank","who":["stan","gladys"],"k":"small","mv":{"stan":"the-bank","gladys":"the-bank"},"w":"clear"}
