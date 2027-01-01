@@ -83,3 +83,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:20 | Marge is winning an argument with James in the shower. | {"t":29979860.25,"who":["marge"],"k":"night","w":"clear"}
 03:20 | The sign at Gary's Hot Dogs buzzed, said "PEN", and went dark. | {"t":29979860.5,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
 03:20 | Gladys is wearing two hats in case one gets tired. | {"t":29979860.75,"at":"the-courthouse","who":["gladys"],"k":"small","w":"clear"}
+03:21 | Small Steve put on one sock, thought about it, and went back to bed like that. | {"t":29979861.0,"who":["small-steve"],"k":"night","mv":{"ferris":"walnut-house"},"w":"clear"}
