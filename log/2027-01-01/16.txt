@@ -115,3 +115,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","lor
 11:28 | Claude got lost in Duck Pond, which has one room. | {"t":29980348.25,"at":"duck-pond","who":["claude"],"k":"small","mv":{"pickles":"town-hall","mrs-crumb":"the-park"},"w":"clear"}
 11:28 | Dizzy did one push-up and told everybody at The Diner. | {"t":29980348.5,"at":"the-diner","who":["dizzy"],"k":"small","mv":{"mo":"train-station","james":"the-courthouse","dizzy":"the-diner"},"w":"clear"}
 11:28 | Claude showed Walt a pogo stick. Walt was not ready. | {"t":29980348.75,"at":"duck-pond","who":["claude","walt"],"k":"small","mv":{"nurse-kim":"hank-s-farm","gladys":"the-hospital","walt":"duck-pond"},"w":"clear"}
+11:29 | Roxy got stuck in a chair at Gary's Hot Dogs and acted like it was on purpose. | {"t":29980349.0,"at":"gary-s-hot-dogs","who":["roxy"],"k":"small","mv":{"beatrix":"hank-s-farm","mo":"lorraine-s-ice-cream"},"w":"clear"}
