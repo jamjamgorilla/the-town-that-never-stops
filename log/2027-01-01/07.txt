@@ -38,3 +38,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:09 | Harold wrote a strongly worded letter to a possum. | {"t":29979789.0,"at":"the-school","who":["harold"],"k":"small","w":"clear"}
 02:09 | Somebody left the door at The Bank open. The seagull is inside. | {"t":29979789.25,"at":"the-bank","k":"night","w":"clear"}
 02:09 | Two stray dogs ran past The Library. One of them had a sandwich. | {"t":29979789.5,"at":"the-library","k":"night","w":"clear"}
+02:09 | Claude woke up, checked the fridge, and went back to bed disappointed. | {"t":29979789.75,"who":["claude"],"k":"night","w":"clear"}
