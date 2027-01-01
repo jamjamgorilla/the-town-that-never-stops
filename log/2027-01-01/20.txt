@@ -70,3 +70,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 15:17 | Hank tripped over nothing and blamed Lou. | {"t":29980577.0,"at":"the-hospital","who":["hank","lou"],"k":"small","mv":{"small-steve":"the-school","mo":"the-park","lou":"the-hospital"},"w":"clouds"}
 15:17 | Hank drew Mo as a squirrel. Mo wants a copy. | {"t":29980577.25,"at":"the-hospital","who":["hank","mo"],"k":"small","fx":"heart","mv":{"ferris":"suds-laundromat","claude":"the-fire-station","mo":"the-hospital"},"w":"clouds"}
 15:17 | Nurse Kim tried to high five a street sign. | {"t":29980577.5,"at":"steve-s-bakery","who":["nurse-kim"],"k":"small","mv":{"lou":"the-school","mrs-crumb":"the-courthouse"},"w":"clouds"}
+15:17 | Otis asked Penny "do I look electric to you?" and Penny said yes. | {"t":29980577.75,"at":"the-bank","who":["otis","penny"],"k":"small","mv":{"stan":"the-courthouse","officer-dan":"the-fire-station","penny":"the-bank"},"w":"clouds"}
