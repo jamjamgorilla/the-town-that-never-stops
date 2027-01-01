@@ -58,3 +58,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","lor
 11:14 | A chicken followed Brenda all the way to Duck Pond. | {"t":29980334.0,"at":"duck-pond","who":["brenda"],"k":"small","mv":{"delphine":"the-hospital","lou":"the-courthouse"},"w":"clear"}
 11:14 | Roxy and Gary carried a couch past Duck Pond. Neither of them owns a couch. | {"t":29980334.25,"at":"duck-pond","who":["roxy","gary"],"k":"small","mv":{"lorraine":"town-hall","gladys":"gary-s-hot-dogs","roxy":"duck-pond","gary":"duck-pond"},"w":"clear"}
 11:14 | Coach Reggie caught Mrs. Crumb talking to a seagull about them. | {"t":29980334.5,"at":"the-courthouse","who":["mrs-crumb","coach-reggie"],"k":"small","mv":{"nurse-kim":"the-school","penny":"mo-s-garage","coach-reggie":"the-courthouse"},"w":"clear"}
+11:14 | Fern looked at The Park for a while and felt electric. | {"t":29980334.75,"at":"the-park","who":["fern"],"k":"small","mv":{"harold":"the-diner"},"w":"clear"}
