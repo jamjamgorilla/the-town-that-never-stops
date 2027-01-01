@@ -221,3 +221,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:54 | Stan told Doris a secret. Doris already told Stan that one. | {"t":29979834.75,"at":"mo-s-garage","who":["stan","doris"],"k":"small","mv":{"stan":"mo-s-garage","doris":"mo-s-garage"},"w":"clear"}
 02:55 | Earl opened a door at Gary's Hot Dogs that nobody has seen before. Closed it. | {"t":29979835.0,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"clear"}
 02:55 | Harold found one single grape in a coat pocket at a very bad time to find it. | {"t":29979835.25,"who":["harold"],"k":"night","w":"clear"}
+02:55 | Earl is carrying a ladder away from The Hospital. They arrived without one. | {"t":29979835.5,"at":"the-hospital","who":["earl"],"k":"night","mv":{"stan":"spruce-house","earl":"the-hospital"},"w":"clear"}
