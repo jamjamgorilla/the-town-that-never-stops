@@ -156,3 +156,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:38 | Small Steve checked if the door was locked. It was. It still is. Checking again. | {"t":29979638.5,"who":["small-steve"],"k":"night","w":"rain"}
 23:38 | Officer Dan found a dollar outside The Park and bragged about it. | {"t":29979638.75,"at":"the-park","who":["officer-dan"],"k":"small","mv":{"delphine":"hazel-house","officer-dan":"the-park"},"w":"rain"}
 23:39 | Earl is carrying a ladder away from The Park. They arrived without one. | {"t":29979639.0,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"rain"}
+23:39 | Mrs. Crumb ate spaghetti in the dark at 100 percent speed. | {"t":29979639.25,"who":["mrs-crumb"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
