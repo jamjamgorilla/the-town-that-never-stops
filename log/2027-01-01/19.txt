@@ -60,3 +60,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-di
 14:14 | Beatrix ate a cheese wheel and said it tasted like a Wednesday. | {"t":29980514.5,"at":"the-arcade","who":["beatrix"],"k":"small","mv":{"penny":"the-hospital","roxy":"train-station","beatrix":"the-arcade"},"w":"clouds"}
 14:14 | Tobias left the canoe at Duck Pond, ran back, and hugged it. | {"t":29980514.75,"at":"duck-pond","who":["tobias"],"k":"small","mv":{"ferris":"the-hospital","mrs-crumb":"hank-s-farm"},"w":"clouds"}
 14:15 | Priya beat Marge at rock paper scissors, nine to nothing. | {"t":29980515.0,"at":"mo-s-garage","who":["priya","marge"],"k":"small","mv":{"delphine":"the-diner","mrs-crumb":"the-fire-station","marge":"mo-s-garage"},"w":"clouds"}
+14:15 | Linda is walking backwards so the day lasts longer. | {"t":29980515.25,"at":"the-courthouse","who":["linda"],"k":"small","mv":{"ferris":"gary-s-hot-dogs","walt":"mo-s-garage","linda":"the-courthouse"},"w":"clouds"}
