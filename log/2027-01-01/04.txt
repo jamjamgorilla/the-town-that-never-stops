@@ -115,3 +115,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:28 | Delphine set nine alarms and turned off all of them in advance. | {"t":29979628.25,"who":["delphine"],"k":"night","w":"rain"}
 23:28 | Brenda dreamed about Stan. In the dream, Stan wouldn't stop clapping. | {"t":29979628.5,"who":["brenda"],"k":"night","w":"rain"}
 23:28 | Small Steve rehearsed a phone call to The Courthouse. It went badly even in rehearsal. | {"t":29979628.75,"who":["small-steve"],"k":"night","w":"rain"}
+23:29 | Every light near Gary's Hot Dogs went off for one second. Then they came back. | {"t":29979629.0,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
