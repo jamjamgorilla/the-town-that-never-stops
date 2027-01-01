@@ -32,3 +32,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:07 | Big Steve is awake thinking about something they said in 2009. | {"t":29979967.5,"who":["big-steve"],"k":"night","w":"clear"}
 05:07 | Coach Reggie found a note that says "you can't un-toast bread." It's in their own handwriting. | {"t":29979967.75,"at":"the-fire-station","who":["coach-reggie"],"k":"small","mv":{"coach-reggie":"the-fire-station"},"w":"clear"}
 05:08 | The clock at Suds Laundromat struck thirteen. Everyone let it. | {"t":29979968.0,"at":"suds-laundromat","k":"night","mv":{"earl":"cedar-house"},"w":"clear"}
+05:08 | Delphine set nine alarms and turned off all of them in advance. | {"t":29979968.25,"who":["delphine"],"k":"night","mv":{"nurse-kim":"maple-house"},"w":"clear"}
