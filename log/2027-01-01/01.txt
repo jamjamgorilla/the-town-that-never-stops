@@ -122,3 +122,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:30 | Bucky asked The Arcade for a refund on a good time. | {"t":29979450.0,"at":"the-arcade","who":["bucky"],"k":"small","mv":{"doris":"the-library","bucky":"the-arcade"},"w":"clear"}
 20:30 | Oscar started a slow clap for Gary. It stayed slow. | {"t":29979450.25,"at":"suds-laundromat","who":["oscar","gary"],"k":"small","mv":{"linda":"the-park","agnes":"spruce-house","gary":"suds-laundromat"},"w":"clear"}
 20:30 | Linda said "watch this" at Mo's Garage. Nobody was watching. | {"t":29979450.5,"at":"mo-s-garage","who":["linda"],"k":"small","mv":{"dizzy":"spruce-house","marge":"birch-house","linda":"mo-s-garage"},"w":"clear"}
+20:30 | Doris proposed a toast at Gary's Hot Dogs, to toast. | {"t":29979450.75,"at":"gary-s-hot-dogs","who":["doris"],"k":"small","mv":{"walt":"birch-house","otis":"hank-s-farm","doris":"gary-s-hot-dogs"},"w":"clear"}
