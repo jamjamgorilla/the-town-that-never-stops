@@ -137,3 +137,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:33 | Two stray dogs had a meeting outside Town Hall. | {"t":29979693.75,"at":"town-hall","k":"night","w":"rain"}
 00:34 | Beatrix ate a burrito the size of a boot in the dark at 100 percent speed. | {"t":29979694.0,"who":["beatrix"],"k":"night","w":"rain"}
 00:34 | The stars came out over The Observatory. One of them left early. | {"t":29979694.25,"at":"the-observatory","k":"night","w":"rain"}
+00:34 | Earl swept the path to The Observatory and then walked on the grass. | {"t":29979694.5,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"rain"}
