@@ -113,3 +113,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:27 | Rocco wrote a strongly worded letter to a possum. | {"t":29980467.75,"at":"mo-s-garage","who":["rocco"],"k":"small","mv":{"ferris":"steve-s-bakery","rocco":"mo-s-garage"},"w":"clouds"}
 13:28 | Nurse Kim is allergic to Lorraine's Ice Cream now, apparently. | {"t":29980468.0,"at":"lorraine-s-ice-cream","who":["nurse-kim"],"k":"small","mv":{"pickles":"gary-s-hot-dogs","ferris":"lorraine-s-ice-cream"},"w":"clouds"}
 13:28 | Lou told Doris a joke. Doris laughed before the ending. | {"t":29980468.25,"at":"lorraine-s-ice-cream","who":["lou","doris"],"k":"small","mv":{"penny":"lorraine-s-ice-cream","gladys":"lorraine-s-ice-cream","doris":"lorraine-s-ice-cream"},"w":"clouds"}
+13:28 | Lorraine skipped a rock at Duck Pond. It skipped back. | {"t":29980468.5,"at":"duck-pond","who":["lorraine"],"k":"small","mv":{"stan":"gary-s-hot-dogs","lorraine":"duck-pond"},"w":"clouds"}
