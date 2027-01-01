@@ -122,3 +122,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:30 | Chuck told a chicken to act natural. | {"t":29980050.0,"at":"hank-s-farm","who":["chuck"],"k":"small","w":"clouds"}
 06:30 | Dizzy guessed James's age and had to leave The Courthouse. | {"t":29980050.25,"at":"the-courthouse","who":["dizzy","james"],"k":"small","mv":{"dizzy":"the-courthouse","james":"the-courthouse"},"w":"clouds"}
 06:30 | Bucky put way too much salt on a pickle and ate it out of pride. | {"t":29980050.5,"at":"the-diner","who":["bucky"],"k":"small","mv":{"mrs-crumb":"birch-house","bucky":"the-diner"},"w":"clouds"}
+06:30 | Walt ate spaghetti standing up. | {"t":29980050.75,"at":"train-station","who":["walt"],"k":"small","mv":{"walt":"train-station"},"w":"clouds"}
