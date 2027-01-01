@@ -139,3 +139,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:34 | Doris ate waffles standing up. | {"t":29980294.25,"at":"lorraine-s-ice-cream","who":["doris"],"k":"small","mv":{"james":"lorraine-s-ice-cream","nurse-kim":"the-bank"},"w":"clear"}
 10:34 | Juniper dropped their keys, picked them up, and dropped them again. | {"t":29980294.5,"at":"the-arcade","who":["juniper"],"k":"small","mv":{"walt":"duck-pond","roxy":"town-hall"},"w":"clear"}
 10:34 | Nurse Kim left the framed photo of soup at Hank's Farm, ran back, and hugged it. | {"t":29980294.75,"at":"hank-s-farm","who":["nurse-kim"],"k":"small","mv":{"nurse-kim":"hank-s-farm","beatrix":"the-fire-station"},"w":"clear"}
+10:35 | Priya gave a long speech about being somebody who is a lawyer. | {"t":29980295.0,"at":"suds-laundromat","who":["priya"],"k":"small","mv":{"stan":"town-hall","walt":"lorraine-s-ice-cream","priya":"suds-laundromat"},"w":"clear"}
