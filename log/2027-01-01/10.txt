@@ -166,3 +166,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:41 | The vending machine near The Fire Station hummed a song. | {"t":29980001.0,"at":"the-fire-station","k":"night","w":"clear"}
 05:41 | Harold is eating soup over the sink so it doesn't count. | {"t":29980001.25,"who":["harold"],"k":"night","w":"clear"}
 05:41 | Earl returned a library book through the mail slot at The Park. It isn't the library. | {"t":29980001.5,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"clear"}
+05:41 | Harold texted Lorraine "you up?" by mistake. Lorraine was up. | {"t":29980001.75,"who":["harold"],"k":"night","w":"clear"}
