@@ -42,3 +42,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:10 | Dizzy caught Harold talking to a duck about them. | {"t":29980270.0,"at":"suds-laundromat","who":["harold","dizzy"],"k":"small","mv":{"penny":"gary-s-hot-dogs","mo":"duck-pond","harold":"suds-laundromat","dizzy":"suds-laundromat"},"w":"clear"}
 10:10 | Gary bought soup for a goat. It wanted the receipt. | {"t":29980270.25,"at":"hank-s-farm","who":["gary"],"k":"small","mv":{"nurse-kim":"the-school"},"w":"clear"}
 10:10 | Bucky returned something to Mo's Garage that was never from Mo's Garage. | {"t":29980270.5,"at":"mo-s-garage","who":["bucky"],"k":"small","mv":{"walt":"the-park","small-steve":"mo-s-garage","bucky":"mo-s-garage"},"w":"clear"}
+10:10 | Penny has decided to only walk in straight lines today. | {"t":29980270.75,"at":"the-fire-station","who":["penny"],"k":"small","mv":{"small-steve":"gary-s-hot-dogs","mo":"train-station","penny":"the-fire-station"},"w":"clear"}
