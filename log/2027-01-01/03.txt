@@ -65,3 +65,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:15 | Earl made a sandcastle at The Fire Station. There's no sand there. | {"t":29979555.75,"at":"the-fire-station","who":["earl"],"k":"small","mv":{"stan":"spruce-house","marge":"cedar-house","earl":"the-fire-station"},"w":"clear"}
 22:16 | Stan practiced bonsai at The Arcade until somebody asked them to stop. | {"t":29979556.0,"at":"the-arcade","who":["stan"],"k":"small","mv":{"stan":"the-arcade"},"w":"clear"}
 22:16 | Moira asked what's good at Steve's Bakery. Everybody looked at the floor. | {"t":29979556.25,"at":"steve-s-bakery","who":["moira"],"k":"small","w":"clear"}
+22:16 | Lou whistled the same four notes for half an hour. | {"t":29979556.5,"at":"mo-s-garage","who":["lou"],"k":"small","mv":{"lou":"mo-s-garage"},"w":"clear"}
