@@ -19,3 +19,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:04 | Gladys is looking out the window at a possum. The possum is looking in. | {"t":29979904.25,"who":["gladys"],"k":"night","w":"clear"}
 04:04 | Marge dreamed about cereal with orange juice. It dreamed back. | {"t":29979904.5,"who":["marge"],"k":"night","w":"clear"}
 04:04 | The moon came out over The School for exactly one minute. | {"t":29979904.75,"at":"the-school","k":"night","w":"clear"}
+04:05 | The cooler at Gary's Hot Dogs turned itself on and is very proud of it. | {"t":29979905.0,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
