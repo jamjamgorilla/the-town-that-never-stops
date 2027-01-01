@@ -10,3 +10,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:02 | Otis is asleep with one eye open. The other one is the problem. | {"t":29979902.0,"who":["otis"],"k":"night","w":"clear"}
 04:02 | Laughing, then coughing came from Lorraine's Ice Cream. Then nothing. | {"t":29979902.25,"at":"lorraine-s-ice-cream","k":"night","w":"clear"}
 04:02 | Earl waved up at the roof of The Observatory. Something waved back. | {"t":29979902.5,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"clear"}
+04:02 | Penny found ice cream in the rain in a coat pocket at a very bad time to find it. | {"t":29979902.75,"who":["penny"],"k":"night","w":"clear"}
