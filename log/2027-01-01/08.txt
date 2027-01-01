@@ -232,3 +232,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:57 | Rocco opened the curtains, saw a seagull, and closed the curtains. | {"t":29979897.5,"who":["rocco"],"k":"night","w":"clear"}
 03:57 | Beatrix is winning an argument with Moira in the shower. | {"t":29979897.75,"who":["beatrix"],"k":"night","w":"clear"}
 03:58 | Earl is carrying a ladder away from The Fire Station. They arrived without one. | {"t":29979898.0,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"clear"}
+03:58 | Quiet. Even the chickens are asleep. | {"t":29979898.25,"at":"willow-house","k":"night","w":"clear"}
