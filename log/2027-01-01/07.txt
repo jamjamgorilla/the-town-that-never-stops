@@ -62,3 +62,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:15 | Nurse Kim is having a dream where their own elbow runs The Observatory. | {"t":29979795.0,"who":["nurse-kim"],"k":"night","w":"clear"}
 02:15 | All the birds on the roof of Hank's Farm moved over by one. | {"t":29979795.25,"at":"hank-s-farm","k":"night","w":"clear"}
 02:15 | Tobias and Doris are both awake and don't know it. | {"t":29979795.5,"who":["tobias"],"k":"night","w":"clear"}
+02:15 | A duck sat outside Town Hall until the light went off, then left like its shift was over. | {"t":29979795.75,"at":"town-hall","k":"night","w":"clear"}
