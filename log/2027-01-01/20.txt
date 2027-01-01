@@ -63,3 +63,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 15:15 | Roxy tried to pay at Train Station with a really good story. | {"t":29980575.25,"at":"train-station","who":["roxy"],"k":"small","mv":{"lou":"the-fire-station","agnes":"gary-s-hot-dogs"},"w":"clouds"}
 15:15 | Ferris pushed a door that says pull. Then again. | {"t":29980575.5,"at":"gary-s-hot-dogs","who":["ferris"],"k":"small","mv":{"coach-reggie":"gary-s-hot-dogs","wendell":"the-park","ferris":"gary-s-hot-dogs"},"w":"clouds"}
 15:15 | Juniper tried on glasses that aren't theirs and saw everything. | {"t":29980575.75,"at":"the-park","who":["juniper"],"k":"small","mv":{"walt":"the-park","nurse-kim":"steve-s-bakery"},"w":"clouds"}
+15:16 | A tourist asked Fern if it's true that the town ran out of lemons. Fern charged them two bucks. | {"t":29980576.0,"at":"the-arcade","who":["fern"],"k":"small","mv":{"officer-dan":"lorraine-s-ice-cream","claude":"the-hospital"},"w":"clouds"}
