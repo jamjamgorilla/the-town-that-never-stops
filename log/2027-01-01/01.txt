@@ -229,3 +229,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:56 | James is wearing two hats in case one gets tired. | {"t":29979476.75,"at":"gary-s-hot-dogs","who":["james"],"k":"small","mv":{"theo":"hank-s-farm"},"w":"clear"}
 20:57 | Chuck fell asleep at Hank's Farm and woke up with a turtle on them. | {"t":29979477.0,"at":"hank-s-farm","who":["chuck"],"k":"small","mv":{"fern":"spruce-house","brenda":"hank-s-farm","chuck":"hank-s-farm"},"w":"clear"}
 20:57 | Small Steve skipped a rock at Duck Pond. It skipped back. | {"t":29979477.25,"at":"duck-pond","who":["small-steve"],"k":"small","mv":{"theo":"elm-house","dizzy":"the-park","small-steve":"duck-pond"},"w":"clear"}
+20:57 | James and Theo high fived and missed. They are both pretending it was planned. | {"t":29979477.5,"at":"gary-s-hot-dogs","who":["james","theo"],"k":"small","mv":{"stan":"maple-house","otis":"lorraine-s-ice-cream","theo":"gary-s-hot-dogs"},"w":"clear"}
