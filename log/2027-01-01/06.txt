@@ -110,3 +110,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:27 | Fern held the door at Train Station for eleven people and is now stuck there. | {"t":29979747.0,"at":"train-station","who":["fern"],"k":"small","w":"rain"}
 01:27 | Theo is sleepwalking near Lorraine's Ice Cream. Very polite about it. | {"t":29979747.25,"at":"lorraine-s-ice-cream","who":["theo"],"k":"night","mv":{"theo":"lorraine-s-ice-cream"},"w":"rain"}
 01:27 | Roxy whispered "never trust a quiet goose" to the ceiling. The ceiling has heard it before. | {"t":29979747.5,"who":["roxy"],"k":"night","w":"rain"}
+01:27 | Linda is eating a whole onion over the sink so it doesn't count. | {"t":29979747.75,"who":["linda"],"k":"night","w":"rain"}
