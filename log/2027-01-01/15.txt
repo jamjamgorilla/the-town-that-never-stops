@@ -35,3 +35,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:08 | Officer Dan and Bucky are having a contest to see who cares less. Both are losing. | {"t":29980268.25,"at":"hank-s-farm","who":["officer-dan","bucky"],"k":"small","mv":{"james":"the-diner","mo":"gary-s-hot-dogs","bucky":"hank-s-farm"},"w":"clear"}
 10:08 | Harold wrote a strong letter to a possum. | {"t":29980268.5,"at":"the-bank","who":["harold"],"k":"small","mv":{"penny":"mo-s-garage","harold":"the-bank"},"w":"clear"}
 10:08 | Juniper gave a long speech about being somebody who runs the library. | {"t":29980268.75,"at":"the-fire-station","who":["juniper"],"k":"small","mv":{"wendell":"town-hall","lou":"hank-s-farm","juniper":"the-fire-station"},"w":"clear"}
+10:09 | Fern pushed a door that says pull. Then again. | {"t":29980269.0,"at":"the-library","who":["fern"],"k":"small","mv":{"harold":"duck-pond","officer-dan":"suds-laundromat"},"w":"clear"}
