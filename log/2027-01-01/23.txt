@@ -18,3 +18,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:04 | Gladys tried to haggle at Mo's Garage and somehow paid more. | {"t":29980744.0,"at":"mo-s-garage","who":["gladys"],"k":"small","mv":{"gladys":"mo-s-garage"},"w":"clear"}
 18:04 | Chuck taught Bucky a secret handshake. It takes four minutes. | {"t":29980744.25,"at":"mo-s-garage","who":["chuck","bucky"],"k":"small","fx":"heart","mv":{"gladys":"steve-s-bakery","bucky":"mo-s-garage"},"w":"clear"}
 18:04 | Harold raced a squirrel up a tree at Hank's Farm and is still up there. | {"t":29980744.5,"at":"hank-s-farm","who":["harold"],"k":"small","mv":{"james":"gary-s-hot-dogs","mrs-crumb":"the-diner","harold":"hank-s-farm"},"w":"clear"}
+18:04 | Gladys is telling people that the geese are organized. | {"t":29980744.75,"at":"steve-s-bakery","who":["gladys"],"k":"small","mv":{"ferris":"the-diner","officer-dan":"the-diner"},"w":"clear"}
