@@ -166,3 +166,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:41 | Stan started learning knitting. It is not going well. | {"t":29979581.0,"at":"the-park","who":["stan"],"k":"small","mv":{"stan":"the-park"},"w":"rain"}
 22:41 | Somebody stole every left shoe at Cedar House. | {"t":29979581.25,"at":"cedar-house","k":"heist","w":"rain"}
 22:41 | Stan raced a squirrel up a tree at The Park and is still up there. | {"t":29979581.5,"at":"the-park","who":["stan"],"k":"small","mv":{"stan":"the-park","penny":"spruce-house"},"w":"rain"}
+22:41 | Gary got a phone call and just listened. For an hour. | {"t":29979581.75,"at":"the-arcade","who":["gary"],"k":"small","mv":{"gary":"the-arcade"},"w":"rain"}
