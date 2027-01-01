@@ -11,3 +11,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","hazel-
 21:02 | Lou parked across three spaces. Lou does not have a car. | {"t":29979482.25,"at":"the-park","who":["lou"],"k":"small","mv":{"james":"steve-s-bakery","brenda":"steve-s-bakery"},"w":"clear"}
 21:02 | A cat followed Coach Reggie all the way to Train Station. | {"t":29979482.5,"at":"train-station","who":["coach-reggie"],"k":"small","mv":{"delphine":"steve-s-bakery","stan":"the-observatory"},"w":"clear"}
 21:02 | James gave directions to The Arcade. They were for a different town. | {"t":29979482.75,"at":"the-arcade","who":["james"],"k":"small","mv":{"lou":"pine-house","gary":"birch-house","james":"the-arcade"},"w":"clear"}
+21:03 | Beatrix walked into The Observatory, forgot why, and left. | {"t":29979483.0,"at":"the-observatory","who":["beatrix"],"k":"small","mv":{"marge":"gary-s-hot-dogs","pickles":"hazel-house","beatrix":"the-observatory"},"w":"clear"}
