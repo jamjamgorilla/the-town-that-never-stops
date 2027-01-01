@@ -8,3 +8,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:01 | Every light near The Arcade went off for one second. Then they came back. | {"t":29979841.5,"at":"the-arcade","k":"night","w":"clear"}
 03:01 | Roxy rolled over and is now fully off the bed. | {"t":29979841.75,"who":["roxy"],"k":"night","w":"clear"}
 03:02 | Lou is awake thinking about something they said in 2009. | {"t":29979842.0,"who":["lou"],"k":"night","w":"clear"}
+03:02 | The streetlight by Train Station went pink for a second, then acted normal. | {"t":29979842.25,"at":"train-station","k":"night","w":"clear"}
