@@ -141,3 +141,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:34 | Claude dreamed about Hank. In the dream, Hank asked for directions. | {"t":29979934.75,"who":["claude"],"k":"night","w":"clear"}
 04:35 | A seagull walked down the middle of the road like it owns The Bank. | {"t":29979935.0,"at":"the-bank","k":"night","w":"clear"}
 04:35 | Earl woke up at the best part: a polite shark finally wouldn't stop clapping. | {"t":29979935.25,"who":["earl"],"k":"night","w":"clear"}
+04:35 | Earl is at Mo's Garage. Mo's Garage is closed. | {"t":29979935.5,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"clear"}
