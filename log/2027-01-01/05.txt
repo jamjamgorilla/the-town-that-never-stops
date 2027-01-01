@@ -68,3 +68,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:16 | A long, slow creak came from the roof of The Observatory, then a pause, then an apology. | {"t":29979676.5,"at":"the-observatory","k":"night","w":"rain"}
 00:16 | Ferris told Pickles that the pond is deeper than it looks. Pickles already knew. | {"t":29979676.75,"at":"the-park","who":["ferris","pickles"],"k":"small","mv":{"ferris":"the-park","pickles":"the-park"},"w":"rain"}
 00:17 | A duck looked at the moon for a long time. | {"t":29979677.0,"at":"spruce-house","k":"night","w":"rain"}
+00:17 | Chuck lost the blanket at some point tonight. The investigation is open. | {"t":29979677.25,"who":["chuck"],"k":"night","w":"rain"}
