@@ -150,3 +150,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:37 | Moira is telling people that the clock tower runs on soup. | {"t":29980657.0,"at":"the-diner","who":["moira"],"k":"small","mv":{"penny":"gary-s-hot-dogs","delphine":"mo-s-garage","moira":"the-diner"},"w":"clear"}
 16:37 | Juniper caught a boot at Duck Pond. It fits. | {"t":29980657.25,"at":"duck-pond","who":["juniper"],"k":"small","mv":{"small-steve":"the-fire-station","ferris":"hank-s-farm"},"w":"clear"}
 16:37 | Juniper opened an umbrella indoors at Duck Pond. Everybody left. | {"t":29980657.5,"at":"duck-pond","who":["juniper"],"k":"small","mv":{"mrs-crumb":"the-courthouse","wendell":"steve-s-bakery"},"w":"clear"}
+16:37 | Big Steve caught Theo talking to a goat about them. | {"t":29980657.75,"at":"the-school","who":["theo","big-steve"],"k":"small","mv":{"lorraine":"steve-s-bakery","beatrix":"train-station","theo":"the-school","big-steve":"the-school"},"w":"clear"}
