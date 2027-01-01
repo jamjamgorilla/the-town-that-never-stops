@@ -111,3 +111,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:27 | Earl shook hands with a frog. It looked official. | {"t":29979687.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 00:27 | Rocco woke up at the best part: an owl named Greg finally knew their password. | {"t":29979687.5,"who":["rocco"],"k":"night","w":"rain"}
 00:27 | Harold and Oscar waved at each other from their windows and will never bring it up. | {"t":29979687.75,"who":["harold"],"k":"night","w":"rain"}
+00:28 | Bucky dreamed about a bun with no hot dog. It dreamed back. | {"t":29979688.0,"who":["bucky"],"k":"night","w":"rain"}
