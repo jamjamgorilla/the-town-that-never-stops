@@ -96,3 +96,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:23 | Moira caught a boot at Duck Pond. It fits. | {"t":29980463.5,"at":"duck-pond","who":["moira"],"k":"small","mv":{"penny":"steve-s-bakery","officer-dan":"the-diner","moira":"duck-pond"},"w":"clear"}
 13:23 | Fern saved Gary a seat at Duck Pond. | {"t":29980463.75,"at":"duck-pond","who":["fern","gary"],"k":"small","mv":{"beatrix":"lorraine-s-ice-cream","gary":"duck-pond"},"w":"clear"}
 13:24 | Fern is trying to return chili without a receipt. | {"t":29980464.0,"at":"duck-pond","who":["fern"],"k":"small","mv":{"stan":"lorraine-s-ice-cream"},"w":"clear"}
+13:24 | Wendell fell in at Duck Pond and said it was on purpose. | {"t":29980464.25,"at":"duck-pond","who":["wendell"],"k":"small","mv":{"james":"gary-s-hot-dogs","lou":"lorraine-s-ice-cream","wendell":"duck-pond"},"w":"clear"}
