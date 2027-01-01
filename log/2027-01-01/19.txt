@@ -102,3 +102,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-di
 14:25 | Gary told Brenda "we need to talk", then forgot about what. | {"t":29980525.0,"at":"gary-s-hot-dogs","who":["gary","brenda"],"k":"small","mv":{"officer-dan":"mo-s-garage","delphine":"the-fire-station"},"w":"clouds"}
 14:25 | Priya asked for fried rice "but make it sad." Steve's Bakery knew exactly what that meant. | {"t":29980525.25,"at":"steve-s-bakery","who":["priya"],"k":"small","mv":{"penny":"hank-s-farm","officer-dan":"hank-s-farm","priya":"steve-s-bakery"},"w":"clouds"}
 14:25 | Coach Reggie said "you too" when nobody had said anything. | {"t":29980525.5,"at":"lorraine-s-ice-cream","who":["coach-reggie"],"k":"small","mv":{"penny":"the-bank"},"w":"clouds"}
+14:25 | Dizzy is trying to return a burrito the size of a boot without a receipt. | {"t":29980525.75,"at":"the-library","who":["dizzy"],"k":"small","mv":{"ferris":"mo-s-garage","delphine":"the-school"},"w":"clouds"}
