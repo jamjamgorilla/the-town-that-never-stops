@@ -47,3 +47,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:11 | Earl ate a whole onion on a bench and checked the time every ten seconds. | {"t":29979971.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 05:11 | A microwave finishing came from under Mo's Garage. | {"t":29979971.5,"at":"mo-s-garage","k":"night","w":"clear"}
 05:11 | Juniper whispered "if it squeaks, it's working" to the ceiling. The ceiling has heard it before. | {"t":29979971.75,"who":["juniper"],"k":"night","w":"clear"}
+05:12 | Hank sent waffles to Fern's table at Lorraine's Ice Cream. With a note. The note says "eat it." | {"t":29979972.0,"at":"lorraine-s-ice-cream","who":["hank","fern"],"k":"small","mv":{"hank":"lorraine-s-ice-cream","fern":"lorraine-s-ice-cream"},"w":"clear"}
