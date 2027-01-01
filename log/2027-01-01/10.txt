@@ -137,3 +137,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:33 | Claude laughed at something from last week. | {"t":29979993.75,"at":"the-observatory","who":["claude"],"k":"small","mv":{"earl":"cedar-house"},"w":"clear"}
 05:34 | A bus nobody has a schedule for stopped at The Hospital. No one got off. | {"t":29979994.0,"at":"the-hospital","k":"night","w":"clear"}
 05:34 | Earl is at The Park. The Park is closed. | {"t":29979994.25,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"clear"}
+05:34 | Doris dreamed they were brave. Woke up sleepy. | {"t":29979994.5,"who":["doris"],"k":"night","w":"clear"}
