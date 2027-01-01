@@ -85,3 +85,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:20 | A cat is on the roof of The Diner. It got there somehow. | {"t":29979980.75,"at":"the-diner","k":"night","w":"clear"}
 05:21 | Rocco called Stan about cold pizza. It couldn't wait. | {"t":29979981.0,"who":["rocco"],"k":"night","w":"clear"}
 05:21 | Earl is carrying a ladder away from Steve's Bakery. They arrived without one. | {"t":29979981.25,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"clear"}
+05:21 | The front window of Gary's Hot Dogs fogged up from the inside. | {"t":29979981.5,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
