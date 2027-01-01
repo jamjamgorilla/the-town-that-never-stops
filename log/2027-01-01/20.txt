@@ -138,3 +138,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 15:34 | Stan made a sandcastle at Mo's Garage. There's no sand there. | {"t":29980594.0,"at":"mo-s-garage","who":["stan"],"k":"small","mv":{"officer-dan":"the-park","nurse-kim":"town-hall"},"w":"clear"}
 15:34 | Beatrix lost a thumb war against themselves. | {"t":29980594.25,"at":"the-bank","who":["beatrix"],"k":"small","mv":{"small-steve":"hank-s-farm","wendell":"duck-pond"},"w":"clear"}
 15:34 | Mo counted the windows at Suds Laundromat twice and got two answers. | {"t":29980594.5,"at":"suds-laundromat","who":["mo"],"k":"small","mv":{"lorraine":"train-station","coach-reggie":"gary-s-hot-dogs"},"w":"clear"}
+15:34 | Officer Dan bought a metal detector at The Observatory. There was no plan. | {"t":29980594.75,"at":"the-observatory","who":["officer-dan"],"k":"small","mv":{"pickles":"gary-s-hot-dogs","mo":"train-station","officer-dan":"the-observatory"},"w":"clear"}
