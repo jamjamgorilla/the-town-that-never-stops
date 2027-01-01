@@ -152,3 +152,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:37 | Harold told a frog to act natural. | {"t":29980777.5,"at":"the-school","who":["harold"],"k":"small","mv":{"mo":"gary-s-hot-dogs"},"w":"clear"}
 18:37 | Officer Dan gave directions to The Bank. They were for a different town. | {"t":29980777.75,"at":"the-bank","who":["officer-dan"],"k":"small","mv":{"penny":"the-diner","officer-dan":"the-bank"},"w":"clear"}
 18:38 | Theo paints things, but not today, apparently. | {"t":29980778.0,"at":"the-bank","who":["theo"],"k":"small","mv":{"mo":"the-diner","delphine":"the-diner"},"w":"clear"}
+18:38 | Linda said "you too" when nobody had said anything. | {"t":29980778.25,"at":"town-hall","who":["linda"],"k":"small","mv":{"pickles":"steve-s-bakery","roxy":"steve-s-bakery"},"w":"clear"}
