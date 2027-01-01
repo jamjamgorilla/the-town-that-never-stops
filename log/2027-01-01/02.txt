@@ -55,3 +55,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","hazel-
 21:13 | Gary put a sign outside The Library that just says "soon." | {"t":29979493.25,"at":"the-library","who":["gary"],"k":"small","mv":{"pickles":"hazel-house","agnes":"hank-s-farm"},"w":"clear"}
 21:13 | Brenda bet Marge five bucks that a stray dog could read. Marge is five bucks richer. | {"t":29979493.5,"at":"mo-s-garage","who":["brenda","marge"],"k":"small","mv":{"james":"spruce-house","small-steve":"pine-house","brenda":"mo-s-garage","marge":"mo-s-garage"},"w":"clear"}
 21:13 | Dizzy applauded a crow for crossing the road. | {"t":29979493.75,"at":"the-park","who":["dizzy"],"k":"small","mv":{"big-steve":"birch-house","hank":"cedar-house"},"w":"clear"}
+21:14 | Lorraine lost a race against a paper bag. | {"t":29979494.0,"at":"gary-s-hot-dogs","who":["lorraine"],"k":"small","mv":{"claude":"lorraine-s-ice-cream","fern":"cedar-house"},"w":"clear"}
