@@ -202,3 +202,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-di
 14:50 | Small Steve taught Pickles a secret handshake. It takes four minutes. | {"t":29980550.0,"at":"the-hospital","who":["small-steve","pickles"],"k":"small","fx":"heart","mv":{"roxy":"the-courthouse","agnes":"the-diner","small-steve":"the-hospital","pickles":"the-hospital"},"w":"clouds"}
 14:50 | Beatrix bowed after sitting down at The Park. | {"t":29980550.25,"at":"the-park","who":["beatrix"],"k":"small","mv":{"mrs-crumb":"gary-s-hot-dogs","pickles":"the-park"},"w":"clouds"}
 14:50 | Rocco practiced magic tricks at Town Hall until somebody asked them to stop. | {"t":29980550.5,"at":"town-hall","who":["rocco"],"k":"small","mv":{"agnes":"the-courthouse","claude":"the-fire-station"},"w":"clouds"}
+14:50 | Dizzy caught Rocco talking to a chicken about them. | {"t":29980550.75,"at":"town-hall","who":["rocco","dizzy"],"k":"small","mv":{"mo":"town-hall","dizzy":"town-hall"},"w":"clouds"}
