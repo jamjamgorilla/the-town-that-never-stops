@@ -109,3 +109,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:26 | Tobias stood in the wrong line at The Bank for forty minutes. | {"t":29979446.75,"at":"the-bank","who":["tobias"],"k":"small","mv":{"stan":"the-diner","hank":"pine-house","tobias":"the-bank"},"w":"clear"}
 20:27 | Tobias borrowed a pen from The Courthouse three years ago and brought it back today. | {"t":29979447.0,"at":"the-courthouse","who":["tobias"],"k":"small","mv":{"delphine":"spruce-house","roxy":"hank-s-farm","tobias":"the-courthouse"},"w":"clear"}
 20:27 | Lorraine started learning tap dancing. It is not going well. | {"t":29979447.25,"at":"the-library","who":["lorraine"],"k":"small","mv":{"penny":"birch-house","hank":"hank-s-farm","lorraine":"the-library"},"w":"clear"}
+20:27 | Stan finished Gary's sentence. It was the wrong sentence. | {"t":29979447.5,"at":"the-diner","who":["stan","gary"],"k":"small","mv":{"gary":"the-diner"},"w":"clear"}
