@@ -175,3 +175,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:43 | A goose walked down the middle of the road like it owns The Hospital. | {"t":29979883.25,"at":"the-hospital","k":"night","w":"clear"}
 03:43 | Nurse Kim put on one sock, thought about it, and went back to bed like that. | {"t":29979883.5,"who":["nurse-kim"],"k":"night","mv":{"mrs-crumb":"birch-house"},"w":"clear"}
 03:43 | Fern started one chapter four chapters ago. | {"t":29979883.75,"who":["fern"],"k":"night","w":"clear"}
+03:44 | Rocco looked up "can a possum hold a grudge" and is reading page nine. | {"t":29979884.0,"who":["rocco"],"k":"night","w":"clear"}
