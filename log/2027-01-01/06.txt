@@ -80,3 +80,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:19 | Earl left a pickle on the steps of The School with a note that says "for later." | {"t":29979739.5,"at":"the-school","who":["earl"],"k":"night","mv":{"earl":"the-school"},"w":"rain"}
 01:19 | Brenda lost a race against a paper bag. | {"t":29979739.75,"at":"steve-s-bakery","who":["brenda"],"k":"small","mv":{"roxy":"hazel-house","brenda":"steve-s-bakery"},"w":"rain"}
 01:20 | James woke up at the best part: a librarian made of fog finally ate the roof. | {"t":29979740.0,"who":["james"],"k":"night","w":"rain"}
+01:20 | Delphine can't sleep and has sorted every sock by how nostalgic it looks. | {"t":29979740.25,"who":["delphine"],"k":"night","w":"rain"}
