@@ -163,3 +163,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:40 | Coach Reggie fell asleep at The Park and woke up with a cat on them. | {"t":29979580.25,"at":"the-park","who":["coach-reggie"],"k":"small","mv":{"coach-reggie":"the-park"},"w":"rain"}
 22:40 | Small Steve asked to speak to whoever is in charge at The Courthouse. It was them. | {"t":29979580.5,"at":"the-courthouse","who":["small-steve"],"k":"small","mv":{"ferris":"walnut-house","mrs-crumb":"birch-house","earl":"hazel-house","small-steve":"the-courthouse"},"w":"rain"}
 22:40 | Harold told Penny a secret. Penny already told Harold that one. | {"t":29979580.75,"at":"the-hospital","who":["harold","penny"],"k":"small","mv":{"small-steve":"maple-house","harold":"the-hospital","penny":"the-hospital"},"w":"rain"}
+22:41 | Stan started learning knitting. It is not going well. | {"t":29979581.0,"at":"the-park","who":["stan"],"k":"small","mv":{"stan":"the-park"},"w":"rain"}
