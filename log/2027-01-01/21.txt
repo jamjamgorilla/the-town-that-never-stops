@@ -237,3 +237,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:58 | Ferris and Gladys split a bun with no hot dog and it got awkward. | {"t":29980678.75,"at":"hank-s-farm","who":["ferris","gladys"],"k":"small","mv":{"ferris":"hank-s-farm","officer-dan":"duck-pond","gladys":"hank-s-farm"},"w":"clear"}
 16:59 | James sat on a bench and told the bench everything. | {"t":29980679.0,"at":"duck-pond","who":["james"],"k":"small","mv":{"agnes":"lorraine-s-ice-cream","coach-reggie":"suds-laundromat","james":"duck-pond"},"w":"clear"}
 16:59 | Priya is walking backwards so the day lasts longer. | {"t":29980679.25,"at":"the-bank","who":["priya"],"k":"small","mv":{"agnes":"the-diner","small-steve":"town-hall","priya":"the-bank"},"w":"clear"}
+16:59 | Linda traded the parking meter for cereal with orange juice. Worth it. | {"t":29980679.5,"at":"the-school","who":["linda"],"k":"small","mv":{"wendell":"town-hall","stan":"the-bank"},"w":"clear"}
