@@ -45,3 +45,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 19:10 | Oscar told a chicken to act natural. | {"t":29979370.75,"at":"lorraine-s-ice-cream","who":["oscar"],"k":"small","mv":{"theo":"maple-house","ferris":"pine-house"},"w":"clear"}
 19:11 | The band is called The Second Tuesdays. | {"t":29979371.0,"at":"mo-s-garage","k":"band","mv":{"penny":"lorraine-s-ice-cream","big-steve":"willow-house"},"w":"clear"}
 19:11 | Gary asked Hank's Farm for the wifi password and got a life story. | {"t":29979371.25,"at":"hank-s-farm","who":["gary"],"k":"small","mv":{"mrs-crumb":"walnut-house","hank":"cedar-house"},"w":"clear"}
+19:11 | Penny is on a third plate of something at The Diner. Nobody knows what it is. | {"t":29979371.5,"at":"the-diner","who":["penny"],"k":"small","mv":{"ferris":"hank-s-farm","brenda":"birch-house","penny":"the-diner"},"w":"clear"}
