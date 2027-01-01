@@ -213,3 +213,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:52 | Earl counted the windows on The Arcade and got a different number than last night. | {"t":29979952.75,"at":"the-arcade","who":["earl"],"k":"night","mv":{"earl":"the-arcade"},"w":"clear"}
 04:53 | Quiet. Even the pigeons are asleep. | {"t":29979953.0,"at":"birch-house","k":"night","w":"clear"}
 04:53 | A goat sat outside Town Hall until the light went off, then left like its shift was over. | {"t":29979953.25,"at":"town-hall","k":"night","w":"clear"}
+04:53 | James heard somebody whispering "no" from the kitchen and blamed the kitchen. | {"t":29979953.5,"who":["james"],"k":"night","w":"clear"}
