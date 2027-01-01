@@ -210,3 +210,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:52 | James keeps saying "long story short" and then telling all of it. | {"t":29980252.0,"at":"lorraine-s-ice-cream","who":["james"],"k":"small","mv":{"james":"lorraine-s-ice-cream","gladys":"steve-s-bakery"},"w":"clear"}
 09:52 | Beatrix did a very slow lap around The Hospital. | {"t":29980252.25,"at":"the-hospital","who":["beatrix"],"k":"small","mv":{"ferris":"the-park","linda":"the-hospital","beatrix":"the-hospital"},"w":"clear"}
 09:52 | Priya gave Doris a nickname. Doris hates it. | {"t":29980252.5,"at":"mo-s-garage","who":["priya","doris"],"k":"small","mv":{"wendell":"the-fire-station","penny":"the-fire-station","doris":"mo-s-garage"},"w":"clear"}
+09:52 | Marge brought a unicycle to The Diner and won't explain. | {"t":29980252.75,"at":"the-diner","who":["marge"],"k":"small","mv":{"lou":"the-bank","gladys":"train-station"},"w":"clear"}
