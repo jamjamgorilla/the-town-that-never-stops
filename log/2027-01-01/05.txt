@@ -129,3 +129,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:31 | Fog rolled in around Train Station, stayed a bit, and left without buying anything. | {"t":29979691.75,"at":"train-station","k":"night","w":"rain"}
 00:32 | Earl is at The Observatory. The Observatory is closed. | {"t":29979692.0,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"rain"}
 00:32 | A leaf blew all the way from The Hospital to somewhere better. | {"t":29979692.25,"at":"the-hospital","k":"night","w":"rain"}
+00:32 | Earl is carrying a ladder away from Suds Laundromat. They arrived without one. | {"t":29979692.5,"at":"suds-laundromat","who":["earl"],"k":"night","mv":{"earl":"suds-laundromat"},"w":"rain"}
