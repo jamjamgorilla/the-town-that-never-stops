@@ -17,3 +17,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:03 | Earl is at The Library. The Library is closed. | {"t":29979723.75,"at":"the-library","who":["earl"],"k":"night","mv":{"earl":"the-library"},"w":"rain"}
 01:04 | Every light near Mo's Garage went off for one second. Then they came back. | {"t":29979724.0,"at":"mo-s-garage","k":"night","w":"rain"}
 01:04 | Doris is sleepwalking near Duck Pond. Very polite about it. | {"t":29979724.25,"at":"duck-pond","who":["doris"],"k":"night","mv":{"doris":"duck-pond"},"w":"rain"}
+01:04 | A shopping cart rolled past The Courthouse on its own. | {"t":29979724.5,"at":"the-courthouse","k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"rain"}
