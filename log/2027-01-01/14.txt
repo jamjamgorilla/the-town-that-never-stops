@@ -178,3 +178,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:44 | The soup is gone. Delphine says "it's for science." | {"t":29980244.0,"at":"the-diner","who":["delphine"],"k":"soup","mv":{"james":"train-station","wendell":"train-station","delphine":"the-diner"},"w":"clouds"}
 09:44 | Otis tried to pet a seagull that turned out to be a hat. | {"t":29980244.25,"at":"the-bank","who":["otis"],"k":"small","mv":{"nurse-kim":"mo-s-garage","theo":"lorraine-s-ice-cream"},"w":"clouds"}
 09:44 | Stan fixed a wobbly table at The Bank with seven pancakes. | {"t":29980244.5,"at":"the-bank","who":["stan"],"k":"small","mv":{"gladys":"hank-s-farm","mo":"town-hall"},"w":"clouds"}
+09:44 | Nurse Kim fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29980244.75,"at":"duck-pond","who":["nurse-kim"],"k":"small","mv":{"mrs-crumb":"the-school","otis":"the-hospital","nurse-kim":"duck-pond"},"w":"clouds"}
