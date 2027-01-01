@@ -3,3 +3,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:00 | Rocco borrowed a pen from The Courthouse three years ago and brought it back today. | {"t":29980440.25,"at":"the-courthouse","who":["rocco"],"k":"small","mv":{"delphine":"the-diner","rocco":"the-courthouse"},"w":"clear"}
 13:00 | Doris asked Coach Reggie for help. Coach Reggie said "I'm on a diet." | {"t":29980440.5,"at":"the-arcade","who":["coach-reggie","doris"],"k":"small","mv":{"small-steve":"lorraine-s-ice-cream","doris":"the-arcade"},"w":"clear"}
 13:00 | Mo asked Gary's Hot Dogs for the wifi password and got a life story. | {"t":29980440.75,"at":"gary-s-hot-dogs","who":["mo"],"k":"small","mv":{"delphine":"gary-s-hot-dogs","gladys":"steve-s-bakery","mo":"gary-s-hot-dogs"},"w":"clear"}
+13:01 | Roxy tried to pay at Steve's Bakery with a really good story. | {"t":29980441.0,"at":"steve-s-bakery","who":["roxy"],"k":"small","w":"clear"}
