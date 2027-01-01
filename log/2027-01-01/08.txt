@@ -113,3 +113,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:27 | Beatrix is eating toast over the sink so it doesn't count. | {"t":29979867.75,"who":["beatrix"],"k":"night","w":"clear"}
 03:28 | Mo is having a dream where a talking sandwich runs Gary's Hot Dogs. | {"t":29979868.0,"who":["mo"],"k":"night","w":"clear"}
 03:28 | Big Steve remembered Mo's birthday. It was in the spring. | {"t":29979868.25,"who":["big-steve"],"k":"night","w":"clear"}
+03:28 | Fern dreamed they were sleepy. Woke up suspicious. | {"t":29979868.5,"who":["fern"],"k":"night","w":"clear"}
