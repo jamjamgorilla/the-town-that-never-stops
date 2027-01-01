@@ -10,3 +10,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:02 | Roxy rolled over and is now fully off the bed. | {"t":29979962.0,"who":["roxy"],"k":"night","w":"clear"}
 05:02 | Beatrix and Brenda had the same dream and will never find out. | {"t":29979962.25,"who":["beatrix"],"k":"night","w":"clear"}
 05:02 | A door that isn't there closing came from The Park. Then nothing. | {"t":29979962.5,"at":"the-park","k":"night","w":"clear"}
+05:02 | Mrs. Crumb sat up, said "all ladders go down too", and went back to sleep. | {"t":29979962.75,"who":["mrs-crumb"],"k":"night","mv":{"earl":"duck-pond"},"w":"clear"}
