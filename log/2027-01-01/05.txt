@@ -198,3 +198,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:49 | Theo talked in their sleep. It was mostly the word "soup." | {"t":29979709.0,"who":["theo"],"k":"night","w":"rain"}
 00:49 | Lou is lying completely still and being electric about it. | {"t":29979709.25,"who":["lou"],"k":"night","w":"rain"}
 00:49 | James dreamed that forty identical dogs gave them a parade. | {"t":29979709.5,"who":["james"],"k":"night","w":"rain"}
+00:49 | Lou wrote down a dream. In the morning it'll just say "ice cream in the rain." | {"t":29979709.75,"who":["lou"],"k":"night","w":"rain"}
