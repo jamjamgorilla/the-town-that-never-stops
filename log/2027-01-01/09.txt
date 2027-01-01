@@ -31,3 +31,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:07 | Hank and Officer Dan are both awake and don't know it. | {"t":29979907.25,"who":["hank"],"k":"night","w":"clear"}
 04:07 | Linda tried counting sheep and got a duck. | {"t":29979907.5,"who":["linda"],"k":"night","w":"clear"}
 04:07 | Agnes lost the blanket at some point tonight. The investigation is open. | {"t":29979907.75,"who":["agnes"],"k":"night","w":"clear"}
+04:08 | Otis and Penny are having a contest to see who cares less. Both are losing. | {"t":29979908.0,"at":"the-observatory","who":["otis","penny"],"k":"small","mv":{"otis":"the-observatory","penny":"the-observatory"},"w":"clear"}
