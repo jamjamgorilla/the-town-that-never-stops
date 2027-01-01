@@ -200,3 +200,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:49 | Two possums ran past Suds Laundromat. One of them had a sandwich. | {"t":29979829.5,"at":"suds-laundromat","k":"night","w":"clear"}
 02:49 | Mrs. Crumb is having a dream where the moon runs The Arcade. | {"t":29979829.75,"who":["mrs-crumb"],"k":"night","w":"clear"}
 02:50 | Somebody is playing birdwatching music far away. Nobody knows what that means. | {"t":29979830.0,"at":"hazel-house","k":"night","w":"clear"}
+02:50 | Earl and Wendell are both awake and don't know it. | {"t":29979830.25,"who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"clear"}
