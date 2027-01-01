@@ -41,3 +41,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:09 | Linda dreamed that an owl named Greg knew their password. | {"t":29979849.75,"who":["linda"],"k":"night","w":"clear"}
 03:10 | James can't sleep and has sorted every sock by how unwell it looks. | {"t":29979850.0,"who":["james"],"k":"night","w":"clear"}
 03:10 | Fern tried counting sheep and got a chicken. | {"t":29979850.25,"who":["fern"],"k":"night","w":"clear"}
+03:10 | Bucky checked if the door was locked. It was. It still is. Checking again. | {"t":29979850.5,"who":["bucky"],"k":"night","w":"clear"}
