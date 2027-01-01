@@ -175,3 +175,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:43 | Coach Reggie waved at Claude. Claude was waving at somebody else. | {"t":29980243.25,"at":"hank-s-farm","who":["coach-reggie","claude"],"k":"small","mv":{"dizzy":"gary-s-hot-dogs","ferris":"town-hall","claude":"hank-s-farm"},"w":"clouds"}
 09:43 | Hank found a note that says "every door is a maybe." It's in their own handwriting. | {"t":29980243.5,"at":"town-hall","who":["hank"],"k":"small","mv":{"mo":"the-courthouse","hank":"town-hall"},"w":"clouds"}
 09:43 | Tobias did a cartwheel at The Observatory. Most of one. | {"t":29980243.75,"at":"the-observatory","who":["tobias"],"k":"small","mv":{"stan":"the-bank","otis":"the-bank"},"w":"clouds"}
+09:44 | The soup is gone. Delphine says "it's for science." | {"t":29980244.0,"at":"the-diner","who":["delphine"],"k":"soup","mv":{"james":"train-station","wendell":"train-station","delphine":"the-diner"},"w":"clouds"}
