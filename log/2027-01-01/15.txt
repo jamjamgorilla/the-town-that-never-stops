@@ -126,3 +126,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:31 | Hank is whispering to a parking meter. | {"t":29980291.0,"at":"the-school","who":["hank"],"k":"small","mv":{"penny":"gary-s-hot-dogs","mrs-crumb":"the-bank"},"w":"clear"}
 10:31 | Roxy spent an hour at Mo's Garage and bought one screw. | {"t":29980291.25,"at":"mo-s-garage","who":["roxy"],"k":"small","mv":{"beatrix":"hank-s-farm","penny":"town-hall","roxy":"mo-s-garage"},"w":"clear"}
 10:31 | Moira caught a boot at Duck Pond. It fits. | {"t":29980291.5,"at":"duck-pond","who":["moira"],"k":"small","mv":{"mrs-crumb":"gary-s-hot-dogs","pickles":"the-park","moira":"duck-pond"},"w":"clear"}
+10:31 | James yelled "I'm fine" from very far away. | {"t":29980291.75,"at":"the-fire-station","who":["james"],"k":"small","mv":{"roxy":"lorraine-s-ice-cream","nurse-kim":"the-hospital","james":"the-fire-station"},"w":"clear"}
