@@ -236,3 +236,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:58 | Hank is lying completely still and being confused about it. | {"t":29979898.5,"who":["hank"],"k":"night","w":"clear"}
 03:58 | It's so quiet at The Park that you can hear the signs. | {"t":29979898.75,"at":"the-park","k":"night","w":"clear"}
 03:59 | Earl left a corn dog on the steps of The School with a note that says "for later." | {"t":29979899.0,"at":"the-school","who":["earl"],"k":"night","mv":{"earl":"the-school"},"w":"clear"}
+03:59 | A stray dog got into the trash behind Duck Pond. It has a system. | {"t":29979899.25,"at":"duck-pond","k":"night","w":"clear"}
