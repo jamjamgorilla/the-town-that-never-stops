@@ -133,3 +133,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:32 | Fern set nine alarms and turned off all of them in advance. | {"t":29979992.75,"who":["fern"],"k":"night","w":"clear"}
 05:33 | Gary dreamed of winning the lottery and spending it all on a burrito the size of a boot. | {"t":29979993.0,"who":["gary"],"k":"night","w":"clear"}
 05:33 | Nurse Kim said "watch this" at Hank's Farm. Nobody was watching. | {"t":29979993.25,"at":"hank-s-farm","who":["nurse-kim"],"k":"small","mv":{"nurse-kim":"hank-s-farm"},"w":"clear"}
+05:33 | Linda found a baked potato in a coat pocket at a very bad time to find it. | {"t":29979993.5,"who":["linda"],"k":"night","w":"clear"}
