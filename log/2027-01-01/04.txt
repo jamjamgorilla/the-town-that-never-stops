@@ -25,3 +25,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:05 | Ferris set nine alarms and turned off all of them in advance. | {"t":29979605.75,"who":["ferris"],"k":"night","w":"rain"}
 23:06 | Small Steve is looking out the window at a duck. The duck is looking in. | {"t":29979606.0,"who":["small-steve"],"k":"night","w":"rain"}
 23:06 | Chuck yelled at the rain. It rained harder. | {"t":29979606.25,"at":"the-bank","who":["chuck"],"k":"small","mv":{"chuck":"the-bank"},"w":"rain"}
+23:06 | Earl counted the windows on The Arcade and got a different number than last night. | {"t":29979606.5,"at":"the-arcade","who":["earl"],"k":"night","mv":{"earl":"the-arcade"},"w":"rain"}
