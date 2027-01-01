@@ -86,3 +86,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","hazel-
 21:21 | Tobias got into a staring contest with a possum. The possum won. | {"t":29979501.0,"at":"hank-s-farm","who":["tobias"],"k":"small","mv":{"small-steve":"spruce-house","big-steve":"willow-house","tobias":"hank-s-farm"},"w":"clear"}
 21:21 | Wendell found a whistle in a bush near The Park and kept it. | {"t":29979501.25,"at":"the-park","who":["wendell"],"k":"small","mv":{"ferris":"maple-house","fern":"the-park","wendell":"the-park"},"w":"clear"}
 21:21 | Walt did one push-up and told everybody at Steve's Bakery. | {"t":29979501.5,"at":"steve-s-bakery","who":["walt"],"k":"small","mv":{"walt":"steve-s-bakery","beatrix":"hank-s-farm"},"w":"clear"}
+21:21 | Dizzy told Beatrix "we need to talk", then forgot about what. | {"t":29979501.75,"at":"the-hospital","who":["dizzy","beatrix"],"k":"small","mv":{"agnes":"the-library","claude":"the-diner","beatrix":"the-hospital"},"w":"clear"}
