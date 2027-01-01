@@ -54,3 +54,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","hazel-
 21:13 | Theo moved a chair at Steve's Bakery one inch. Much better. | {"t":29979493.0,"at":"steve-s-bakery","who":["theo"],"k":"small","mv":{"fern":"spruce-house","doris":"the-diner","theo":"steve-s-bakery"},"w":"clear"}
 21:13 | Gary put a sign outside The Library that just says "soon." | {"t":29979493.25,"at":"the-library","who":["gary"],"k":"small","mv":{"pickles":"hazel-house","agnes":"hank-s-farm"},"w":"clear"}
 21:13 | Brenda bet Marge five bucks that a stray dog could read. Marge is five bucks richer. | {"t":29979493.5,"at":"mo-s-garage","who":["brenda","marge"],"k":"small","mv":{"james":"spruce-house","small-steve":"pine-house","brenda":"mo-s-garage","marge":"mo-s-garage"},"w":"clear"}
+21:13 | Dizzy applauded a crow for crossing the road. | {"t":29979493.75,"at":"the-park","who":["dizzy"],"k":"small","mv":{"big-steve":"birch-house","hank":"cedar-house"},"w":"clear"}
