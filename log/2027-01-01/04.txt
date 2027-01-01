@@ -183,3 +183,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:45 | Earl said "not yet" to Duck Pond and left. | {"t":29979645.25,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"rain"}
 23:45 | Mrs. Crumb called Dizzy about a hot dog with no bun. It couldn't wait. | {"t":29979645.5,"who":["mrs-crumb"],"k":"night","mv":{"earl":"hazel-house"},"w":"rain"}
 23:45 | Earl waved up at the roof of Suds Laundromat. Something waved back. | {"t":29979645.75,"at":"suds-laundromat","who":["earl"],"k":"night","mv":{"earl":"suds-laundromat"},"w":"rain"}
+23:46 | Somebody left the door at Mo's Garage open. The stray dog is inside. | {"t":29979646.0,"at":"mo-s-garage","k":"night","w":"rain"}
