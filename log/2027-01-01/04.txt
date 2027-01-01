@@ -63,3 +63,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:15 | Doris is sleepwalking near Town Hall. Very polite about it. | {"t":29979615.25,"at":"town-hall","who":["doris"],"k":"night","mv":{"doris":"town-hall"},"w":"rain"}
 23:15 | Big Steve laughed out loud in their sleep. Oscar would like to know why. | {"t":29979615.5,"who":["big-steve"],"k":"night","w":"rain"}
 23:15 | Bucky dreamed The Library was underwater and everybody was fine with it. | {"t":29979615.75,"who":["bucky"],"k":"night","mv":{"earl":"walnut-house"},"w":"rain"}
+23:16 | The wind moved a chair outside Lorraine's Ice Cream. It looks better there. | {"t":29979616.0,"at":"lorraine-s-ice-cream","k":"night","mv":{"earl":"willow-house"},"w":"rain"}
