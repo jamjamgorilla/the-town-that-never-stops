@@ -131,3 +131,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-di
 14:32 | Delphine got stuck in a chair at Hank's Farm and acted like it was on purpose. | {"t":29980532.25,"at":"hank-s-farm","who":["delphine"],"k":"small","mv":{"mrs-crumb":"the-bank","nurse-kim":"the-diner"},"w":"clouds"}
 14:32 | Fern told Lou a joke. Lou laughed before the ending. | {"t":29980532.5,"at":"the-library","who":["fern","lou"],"k":"small","mv":{"small-steve":"hank-s-farm","claude":"the-hospital","fern":"the-library","lou":"the-library"},"w":"clouds"}
 14:32 | Wendell thanked Lou for something somebody else did. Lou took it. | {"t":29980532.75,"at":"the-fire-station","who":["wendell","lou"],"k":"small","mv":{"nurse-kim":"train-station","lou":"the-fire-station"},"w":"clouds"}
+14:33 | Claude lost the pogo stick somewhere near The Hospital. | {"t":29980533.0,"at":"the-hospital","who":["claude"],"k":"small","mv":{"roxy":"the-fire-station","agnes":"the-park"},"w":"clouds"}
