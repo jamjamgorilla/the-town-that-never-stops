@@ -21,3 +21,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","hazel-
 21:04 | Stan asked Roxy to describe Duck Pond in one word. Roxy used nine. | {"t":29979484.75,"at":"duck-pond","who":["stan","roxy"],"k":"small","mv":{"stan":"duck-pond","priya":"gary-s-hot-dogs","roxy":"duck-pond"},"w":"clear"}
 21:05 | Linda named the fog machine Professor. | {"t":29979485.0,"at":"hank-s-farm","who":["linda"],"k":"small","mv":{"stan":"lorraine-s-ice-cream"},"w":"clear"}
 21:05 | Earl said "watch this" at The School. Nobody was watching. | {"t":29979485.25,"at":"the-school","who":["earl"],"k":"small","mv":{"coach-reggie":"birch-house","marge":"hank-s-farm","earl":"the-school"},"w":"clear"}
+21:05 | Juniper traded the ladder for soup. Worth it. | {"t":29979485.5,"at":"the-diner","who":["juniper"],"k":"small","mv":{"ferris":"the-arcade","doris":"pine-house"},"w":"clear"}
