@@ -33,3 +33,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:07 | Juniper is burying something at The Park and humming. | {"t":29980447.75,"at":"the-park","who":["juniper"],"k":"small","mv":{"penny":"lorraine-s-ice-cream","lorraine":"gary-s-hot-dogs","juniper":"the-park"},"w":"clear"}
 13:08 | Big Steve looked at Mo's Garage for a while and felt unstoppable. | {"t":29980448.0,"at":"mo-s-garage","who":["big-steve"],"k":"small","mv":{"ferris":"lorraine-s-ice-cream","officer-dan":"steve-s-bakery"},"w":"clear"}
 13:08 | Gladys is carrying one shoe. It isn't theirs. | {"t":29980448.25,"at":"gary-s-hot-dogs","who":["gladys"],"k":"small","mv":{"lou":"the-diner","walt":"steve-s-bakery"},"w":"clear"}
+13:08 | Gary tried to high five a street sign. | {"t":29980448.5,"at":"the-school","who":["gary"],"k":"small","mv":{"mrs-crumb":"the-diner","roxy":"gary-s-hot-dogs"},"w":"clear"}
