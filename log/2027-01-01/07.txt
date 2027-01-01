@@ -18,3 +18,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:04 | Harold ate a burrito the size of a boot and said it tasted like a Wednesday. | {"t":29979784.0,"at":"the-school","who":["harold"],"k":"small","w":"clear"}
 02:04 | Linda dreamed about leftover cake. It dreamed back. | {"t":29979784.25,"who":["linda"],"k":"night","w":"clear"}
 02:04 | The front window of Duck Pond fogged up from the inside. | {"t":29979784.5,"at":"duck-pond","k":"night","w":"clear"}
+02:04 | Officer Dan dreamed that Priya was a squirrel. Nothing else was different. | {"t":29979784.75,"who":["officer-dan"],"k":"night","w":"clear"}
