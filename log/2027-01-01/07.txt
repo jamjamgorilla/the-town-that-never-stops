@@ -30,3 +30,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:07 | The streetlight by Hank's Farm went pink for a second, then acted normal. | {"t":29979787.0,"at":"hank-s-farm","k":"night","w":"clear"}
 02:07 | Agnes got into a staring contest with a turtle. The turtle won. | {"t":29979787.25,"at":"suds-laundromat","who":["agnes"],"k":"small","mv":{"agnes":"suds-laundromat"},"w":"clear"}
 02:07 | Delphine checked if the door was locked. It was. It still is. Checking again. | {"t":29979787.5,"who":["delphine"],"k":"night","w":"clear"}
+02:07 | Claude is snoring. Doris can hear it from across town. | {"t":29979787.75,"who":["claude"],"k":"night","mv":{"earl":"duck-pond"},"w":"clear"}
