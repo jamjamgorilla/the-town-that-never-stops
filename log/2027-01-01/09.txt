@@ -203,3 +203,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:50 | Ferris put a sign outside Suds Laundromat that just says "soon." | {"t":29979950.25,"at":"suds-laundromat","who":["ferris"],"k":"small","mv":{"ferris":"suds-laundromat"},"w":"clear"}
 04:50 | Otis found gas station sushi in a coat pocket at a very bad time to find it. | {"t":29979950.5,"who":["otis"],"k":"night","w":"clear"}
 04:50 | Otis woke up, checked the fridge, and went back to bed disappointed. | {"t":29979950.75,"who":["otis"],"k":"night","w":"clear"}
+04:51 | Fog rolled in around Town Hall, stayed a bit, and left without buying anything. | {"t":29979951.0,"at":"town-hall","k":"night","w":"clear"}
