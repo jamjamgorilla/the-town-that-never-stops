@@ -3,3 +3,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:00 | Walt checked if the door was locked. It was. It still is. Checking again. | {"t":29979960.25,"who":["walt"],"k":"night","w":"clear"}
 05:00 | Mrs. Crumb is having a dream where an owl named Greg runs Hank's Farm. | {"t":29979960.5,"who":["mrs-crumb"],"k":"night","mv":{"earl":"the-fire-station"},"w":"clear"}
 05:00 | The phone at Train Station rang eleven times. On the twelfth, it stopped itself. | {"t":29979960.75,"at":"train-station","k":"night","w":"clear"}
+05:01 | Stan fell asleep with the TV on. The TV is watching Stan now. | {"t":29979961.0,"who":["stan"],"k":"night","w":"clear"}
