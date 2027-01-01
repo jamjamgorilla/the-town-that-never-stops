@@ -17,3 +17,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:03 | Mrs. Crumb got banned from The Observatory, apologized, and got un-banned. | {"t":29980263.75,"at":"the-observatory","who":["mrs-crumb"],"k":"small","mv":{"gladys":"hank-s-farm","james":"duck-pond","mrs-crumb":"the-observatory"},"w":"clear"}
 10:04 | Nurse Kim found a dollar outside The Diner and bragged about it. | {"t":29980264.0,"at":"the-diner","who":["nurse-kim"],"k":"small","mv":{"wendell":"the-school","lorraine":"the-diner"},"w":"clear"}
 10:04 | Moira asked The Diner for a menu and read it like a novel. | {"t":29980264.25,"at":"the-diner","who":["moira"],"k":"small","mv":{"lorraine":"the-school","stan":"the-hospital","moira":"the-diner"},"w":"clear"}
+10:04 | Hank is walking backwards so the day lasts longer. | {"t":29980264.5,"at":"the-fire-station","who":["hank"],"k":"small","mv":{"nurse-kim":"the-bank","roxy":"steve-s-bakery","hank":"the-fire-station"},"w":"clear"}
