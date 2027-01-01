@@ -28,3 +28,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:06 | Earl said "not yet" to The Library and left. | {"t":29979966.5,"at":"the-library","who":["earl"],"k":"night","mv":{"earl":"the-library"},"w":"clear"}
 05:06 | Bucky tried sleeping on the other side of the bed. It's a different country over there. | {"t":29979966.75,"who":["bucky"],"k":"night","w":"clear"}
 05:07 | Agnes rehearsed a phone call to The Fire Station. It went badly even in rehearsal. | {"t":29979967.0,"who":["agnes"],"k":"night","mv":{"linda":"cedar-house"},"w":"clear"}
+05:07 | Tobias dreamed that the mayor is two kids in a coat. | {"t":29979967.25,"who":["tobias"],"k":"night","w":"clear"}
