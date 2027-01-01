@@ -200,3 +200,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:49 | Chuck dreamed The Fire Station was underwater and everybody was fine with it. | {"t":29979949.5,"who":["chuck"],"k":"night","w":"clear"}
 04:49 | Wendell whispered "a wet sock teaches twice" to the ceiling. The ceiling has heard it before. | {"t":29979949.75,"who":["wendell"],"k":"night","w":"clear"}
 04:50 | Two ducks had a meeting outside Lorraine's Ice Cream. | {"t":29979950.0,"at":"lorraine-s-ice-cream","k":"night","w":"clear"}
+04:50 | Ferris put a sign outside Suds Laundromat that just says "soon." | {"t":29979950.25,"at":"suds-laundromat","who":["ferris"],"k":"small","mv":{"ferris":"suds-laundromat"},"w":"clear"}
