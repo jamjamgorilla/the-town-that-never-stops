@@ -60,3 +60,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:14 | Beatrix gave Theo a compliment by accident. | {"t":29979434.5,"at":"the-courthouse","who":["beatrix","theo"],"k":"small","mv":{"harold":"hank-s-farm","beatrix":"the-courthouse","theo":"the-courthouse"},"w":"clear"}
 20:14 | Oscar opened an umbrella indoors at Duck Pond. Everybody left. | {"t":29979434.75,"at":"duck-pond","who":["oscar"],"k":"small","mv":{"mrs-crumb":"lorraine-s-ice-cream","wendell":"elm-house"},"w":"clear"}
 20:15 | Gladys had a picnic alone at The Park. A duck made it two. | {"t":29979435.0,"at":"the-park","who":["gladys"],"k":"small","mv":{"dizzy":"maple-house","big-steve":"lorraine-s-ice-cream","gladys":"the-park"},"w":"clear"}
+20:15 | Harold traded the unicycle for gas station sushi. Worth it. | {"t":29979435.25,"at":"hank-s-farm","who":["harold"],"k":"small","mv":{"coach-reggie":"hank-s-farm","agnes":"willow-house"},"w":"clear"}
