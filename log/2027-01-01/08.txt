@@ -10,3 +10,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:02 | Lou is awake thinking about something they said in 2009. | {"t":29979842.0,"who":["lou"],"k":"night","w":"clear"}
 03:02 | The streetlight by Train Station went pink for a second, then acted normal. | {"t":29979842.25,"at":"train-station","k":"night","w":"clear"}
 03:02 | Stan talked in their sleep. It was mostly the word "soup." | {"t":29979842.5,"who":["stan"],"k":"night","w":"clear"}
+03:02 | Brenda turned the pillow over to the cold side. Best moment of the week. | {"t":29979842.75,"who":["brenda"],"k":"night","mv":{"earl":"willow-house"},"w":"clear"}
