@@ -187,3 +187,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-di
 14:46 | Brenda has a new theory: the park bench is worth millions. | {"t":29980546.25,"at":"gary-s-hot-dogs","who":["brenda"],"k":"small","mv":{"claude":"the-diner","penny":"duck-pond"},"w":"clouds"}
 14:46 | Fern sent spaghetti to Earl's table at The Diner. With a note. The note says "eat it." | {"t":29980546.5,"at":"the-diner","who":["fern","earl"],"k":"small","mv":{"agnes":"town-hall","delphine":"the-hospital","fern":"the-diner","earl":"the-diner"},"w":"clouds"}
 14:46 | Dizzy tried to high five a street sign. | {"t":29980546.75,"at":"the-observatory","who":["dizzy"],"k":"small","mv":{"delphine":"the-courthouse","lou":"steve-s-bakery"},"w":"clouds"}
+14:47 | Juniper walked into The Courthouse, forgot why, and left. | {"t":29980547.0,"at":"the-courthouse","who":["juniper"],"k":"small","mv":{"lorraine":"mo-s-garage","agnes":"the-park"},"w":"clouds"}
