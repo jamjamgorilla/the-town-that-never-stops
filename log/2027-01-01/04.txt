@@ -127,3 +127,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:31 | Beatrix is having a dream where an owl named Greg runs Gary's Hot Dogs. | {"t":29979631.25,"who":["beatrix"],"k":"night","w":"rain"}
 23:31 | The mannequin in the window of Mo's Garage is facing the other way now. | {"t":29979631.5,"at":"mo-s-garage","k":"night","mv":{"earl":"hank-s-farm"},"w":"rain"}
 23:31 | Juniper rolled over and is now fully off the bed. | {"t":29979631.75,"who":["juniper"],"k":"night","w":"rain"}
+23:32 | A car drove up to The Bank slowly, changed its mind, and drove back. | {"t":29979632.0,"at":"the-bank","k":"night","mv":{"earl":"birch-house"},"w":"rain"}
