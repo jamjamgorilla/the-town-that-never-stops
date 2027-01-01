@@ -220,3 +220,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-di
 14:54 | Theo found a note that says "bees have meetings." It's in their own handwriting. | {"t":29980554.5,"at":"the-park","who":["theo"],"k":"small","mv":{"roxy":"the-courthouse","penny":"hank-s-farm"},"w":"clouds"}
 14:54 | Roxy is wearing their shirt backwards. It's been hours. | {"t":29980554.75,"at":"the-park","who":["roxy"],"k":"small","mv":{"walt":"gary-s-hot-dogs","penny":"duck-pond","roxy":"the-park"},"w":"clouds"}
 14:55 | Harold tried to pet a crow that turned out to be a hat. | {"t":29980555.0,"at":"the-arcade","who":["harold"],"k":"small","mv":{"claude":"the-diner","beatrix":"gary-s-hot-dogs","harold":"the-arcade"},"w":"clouds"}
+14:55 | Lorraine took a picture of The Park. It's mostly thumb. | {"t":29980555.25,"at":"the-park","who":["lorraine"],"k":"small","mv":{"roxy":"steve-s-bakery","claude":"duck-pond"},"w":"clouds"}
