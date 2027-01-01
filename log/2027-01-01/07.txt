@@ -83,3 +83,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:20 | James works at Mo's Garage now, because they stood there too long. | {"t":29979800.25,"at":"mo-s-garage","who":["james"],"k":"small","mv":{"earl":"mo-s-garage","james":"mo-s-garage"},"w":"clear"}
 02:20 | Somebody is playing lifting medium weights music far away. Nobody knows what that means. | {"t":29979800.5,"at":"willow-house","k":"night","w":"clear"}
 02:20 | Wendell raced a squirrel up a tree at The Park and is still up there. | {"t":29979800.75,"at":"the-park","who":["wendell"],"k":"small","mv":{"wendell":"the-park"},"w":"clear"}
+02:21 | Earl is carrying a ladder away from The Library. They arrived without one. | {"t":29979801.0,"at":"the-library","who":["earl"],"k":"night","mv":{"wendell":"maple-house","earl":"the-library"},"w":"clear"}
