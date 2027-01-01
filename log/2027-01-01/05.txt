@@ -21,3 +21,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:04 | Priya wrote a strong letter to a frog. | {"t":29979664.75,"at":"suds-laundromat","who":["priya"],"k":"small","mv":{"priya":"suds-laundromat"},"w":"rain"}
 00:05 | Earl ate egg salad on a bench and checked the time every ten seconds. | {"t":29979665.0,"at":"pine-house","who":["earl"],"k":"night","w":"rain"}
 00:05 | Marge is snoring. Oscar can hear it from across town. | {"t":29979665.25,"who":["marge"],"k":"night","mv":{"priya":"elm-house"},"w":"rain"}
+00:05 | The streetlight by Mo's Garage went pink for a second, then acted normal. | {"t":29979665.5,"at":"mo-s-garage","k":"night","w":"rain"}
