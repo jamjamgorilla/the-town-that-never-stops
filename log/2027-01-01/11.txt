@@ -176,3 +176,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:43 | Otis asked The Diner for a menu and read it like a novel. | {"t":29980063.5,"at":"the-diner","who":["otis"],"k":"small","mv":{"nurse-kim":"maple-house","otis":"the-diner"},"w":"clouds"}
 06:43 | Ferris walked into The Fire Station, forgot why, and left. | {"t":29980063.75,"at":"the-fire-station","who":["ferris"],"k":"small","mv":{"ferris":"the-fire-station"},"w":"clouds"}
 06:44 | Otis tried to pet a possum that turned out to be a hat. | {"t":29980064.0,"at":"duck-pond","who":["otis"],"k":"small","mv":{"otis":"duck-pond"},"w":"clouds"}
+06:44 | Gary tried to haggle at Mo's Garage and somehow paid more. | {"t":29980064.25,"at":"mo-s-garage","who":["gary"],"k":"small","mv":{"theo":"elm-house","gary":"mo-s-garage"},"w":"clouds"}
