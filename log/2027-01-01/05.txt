@@ -219,3 +219,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:54 | Juniper dreamed about soup. It dreamed back. | {"t":29979714.25,"who":["juniper"],"k":"night","mv":{"earl":"hazel-house"},"w":"rain"}
 00:54 | Chuck dreamed about Otis. In the dream, Otis had their face. | {"t":29979714.5,"who":["chuck"],"k":"night","mv":{"marge":"cedar-house"},"w":"rain"}
 00:54 | The light at Lorraine's Ice Cream flickered twice. Nobody was there to see it. | {"t":29979714.75,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
+00:55 | Linda set nine alarms and turned off all of them in advance. | {"t":29979715.0,"who":["linda"],"k":"night","w":"rain"}
