@@ -82,3 +82,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:20 | Doris drew a picture of Hank. Hank asked why there's a tail. | {"t":29980280.0,"at":"the-school","who":["doris","hank"],"k":"small","mv":{"officer-dan":"steve-s-bakery","doris":"the-school","hank":"the-school"},"w":"clear"}
 10:20 | Theo is telling people that the bank is out of pens. | {"t":29980280.25,"at":"hank-s-farm","who":["theo"],"k":"small","mv":{"penny":"train-station","stan":"steve-s-bakery"},"w":"clear"}
 10:20 | Juniper is carrying one shoe. It isn't theirs. | {"t":29980280.5,"at":"town-hall","who":["juniper"],"k":"small","mv":{"james":"suds-laundromat","lou":"suds-laundromat"},"w":"clear"}
+10:20 | Bucky waved at Beatrix. Beatrix was waving at somebody else. | {"t":29980280.75,"at":"mo-s-garage","who":["bucky","beatrix"],"k":"small","mv":{"pickles":"lorraine-s-ice-cream","beatrix":"mo-s-garage"},"w":"clear"}
