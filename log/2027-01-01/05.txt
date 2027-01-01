@@ -136,3 +136,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:33 | A squirrel is asleep on the steps of Steve's Bakery. | {"t":29979693.5,"at":"steve-s-bakery","k":"night","w":"rain"}
 00:33 | Two stray dogs had a meeting outside Town Hall. | {"t":29979693.75,"at":"town-hall","k":"night","w":"rain"}
 00:34 | Beatrix ate a burrito the size of a boot in the dark at 100 percent speed. | {"t":29979694.0,"who":["beatrix"],"k":"night","w":"rain"}
+00:34 | The stars came out over The Observatory. One of them left early. | {"t":29979694.25,"at":"the-observatory","k":"night","w":"rain"}
