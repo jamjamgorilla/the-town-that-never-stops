@@ -73,3 +73,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:17 | Earl paid a chicken in cash. | {"t":29979617.75,"at":"pine-house","who":["earl"],"k":"night","w":"rain"}
 23:18 | Earl left a mystery sandwich on the steps of Mo's Garage with a note that says "for later." | {"t":29979618.0,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"rain"}
 23:18 | Delphine tipped Gary's Hot Dogs in buttons. | {"t":29979618.25,"at":"gary-s-hot-dogs","who":["delphine"],"k":"small","mv":{"delphine":"gary-s-hot-dogs"},"w":"rain"}
+23:18 | Earl returned a library book through the mail slot at The Diner. It isn't the library. | {"t":29979618.5,"at":"the-diner","who":["earl"],"k":"night","mv":{"delphine":"hazel-house","earl":"the-diner"},"w":"rain"}
