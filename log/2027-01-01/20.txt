@@ -134,3 +134,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 15:33 | Theo did a cartwheel at The Park. Most of one. | {"t":29980593.0,"at":"the-park","who":["theo"],"k":"small","mv":{"delphine":"lorraine-s-ice-cream","mrs-crumb":"steve-s-bakery"},"w":"clear"}
 15:33 | Delphine told Lou "we need to talk", then forgot about what. | {"t":29980593.25,"at":"lorraine-s-ice-cream","who":["delphine","lou"],"k":"small","mv":{"james":"duck-pond","stan":"mo-s-garage","lou":"lorraine-s-ice-cream"},"w":"clear"}
 15:33 | Marge asked Suds Laundromat if they had this in blue. It was a wall. | {"t":29980593.5,"at":"suds-laundromat","who":["marge"],"k":"small","mv":{"james":"the-hospital","delphine":"town-hall"},"w":"clear"}
+15:33 | A duck followed Linda all the way to Gary's Hot Dogs. | {"t":29980593.75,"at":"gary-s-hot-dogs","who":["linda"],"k":"small","mv":{"ferris":"the-bank","nurse-kim":"the-courthouse","linda":"gary-s-hot-dogs"},"w":"clear"}
