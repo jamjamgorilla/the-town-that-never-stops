@@ -185,3 +185,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:45 | A leaf blew all the way from The Diner to somewhere better. | {"t":29979885.75,"at":"the-diner","k":"night","w":"clear"}
 03:46 | A long, slow creak came from under Mo's Garage. | {"t":29979886.0,"at":"mo-s-garage","k":"night","w":"clear"}
 03:46 | Rocco and Walt are both awake and don't know it. | {"t":29979886.25,"who":["rocco"],"k":"night","w":"clear"}
+03:46 | A bus nobody has a schedule for stopped at Suds Laundromat. No one got off. | {"t":29979886.5,"at":"suds-laundromat","k":"night","w":"clear"}
