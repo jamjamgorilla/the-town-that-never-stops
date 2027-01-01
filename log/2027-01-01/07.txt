@@ -156,3 +156,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:38 | A car drove up to The Bank slowly, changed its mind, and drove back. | {"t":29979818.5,"at":"the-bank","k":"night","w":"clear"}
 02:38 | Marge woke up, said "Duck Pond" very clearly, and has no memory of it. | {"t":29979818.75,"who":["marge"],"k":"night","w":"clear"}
 02:39 | Mrs. Crumb and Oscar waved at each other from their windows and will never bring it up. | {"t":29979819.0,"who":["mrs-crumb"],"k":"night","w":"clear"}
+02:39 | The light at The Diner flickered twice. Nobody was there to see it. | {"t":29979819.25,"at":"the-diner","k":"night","w":"clear"}
