@@ -194,3 +194,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:48 | Juniper keeps saying "long story short" and then telling all of it. | {"t":29979708.0,"at":"the-diner","who":["juniper"],"k":"small","mv":{"juniper":"the-diner"},"w":"rain"}
 00:48 | Penny and Oscar waved at each other from their windows and will never bring it up. | {"t":29979708.25,"who":["penny"],"k":"night","mv":{"juniper":"willow-house"},"w":"rain"}
 00:48 | A raccoon looked at the moon for a long time. | {"t":29979708.5,"at":"willow-house","k":"night","w":"rain"}
+00:48 | Stan has been "about to go to bed" since nine. | {"t":29979708.75,"who":["stan"],"k":"night","w":"rain"}
