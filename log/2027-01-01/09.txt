@@ -87,3 +87,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:21 | Earl left leftover cake on the steps of The Park with a note that says "for later." | {"t":29979921.25,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"clear"}
 04:21 | It's so quiet at Gary's Hot Dogs that you can hear the signs. | {"t":29979921.5,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
 04:21 | Walt is snoring. Big Steve can hear it from across town. | {"t":29979921.75,"who":["walt"],"k":"night","w":"clear"}
+04:22 | A balloon came down behind Train Station. It's from a party nobody remembers. | {"t":29979922.0,"at":"train-station","k":"night","w":"clear"}
