@@ -49,3 +49,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:11 | A goat and Earl looked at each other for a while. Earl went first. | {"t":29979671.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
 00:12 | Mrs. Crumb dreamed about a second town. It had the same people but better parking. | {"t":29979672.0,"who":["mrs-crumb"],"k":"night","mv":{"earl":"the-fire-station"},"w":"rain"}
 00:12 | Earl is standing very still next to Suds Laundromat. A chicken is copying him. | {"t":29979672.25,"at":"suds-laundromat","who":["earl"],"k":"night","mv":{"earl":"suds-laundromat"},"w":"rain"}
+00:12 | Lorraine is winning an argument with Chuck in the shower. | {"t":29979672.5,"who":["lorraine"],"k":"night","w":"rain"}
