@@ -233,3 +233,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:57 | Oscar challenged Lou to a walk-off. Neither of them knows what that is. | {"t":29979777.75,"at":"the-observatory","who":["oscar","lou"],"k":"small","mv":{"earl":"mo-s-garage","lou":"the-observatory"},"w":"clear"}
 01:58 | The clock at Gary's Hot Dogs struck thirteen. Everyone let it. | {"t":29979778.0,"at":"gary-s-hot-dogs","k":"night","mv":{"earl":"walnut-house"},"w":"clear"}
 01:58 | Linda has been "about to go to bed" since nine. | {"t":29979778.25,"who":["linda"],"k":"night","w":"clear"}
+01:58 | Moira is practicing karate in the dark. The neighbors know. | {"t":29979778.5,"who":["moira"],"k":"night","w":"clear"}
