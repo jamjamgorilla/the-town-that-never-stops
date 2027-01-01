@@ -8,3 +8,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:01 | Linda has a new theory: the pond is deeper than it looks. | {"t":29980441.5,"at":"hank-s-farm","who":["linda"],"k":"small","mv":{"penny":"the-diner","delphine":"the-diner"},"w":"clear"}
 13:01 | Agnes whistled the same four notes for half an hour. | {"t":29980441.75,"at":"duck-pond","who":["agnes"],"k":"small","mv":{"delphine":"lorraine-s-ice-cream","walt":"gary-s-hot-dogs"},"w":"clear"}
 13:02 | Linda got stuck in a chair at Hank's Farm and acted like it was on purpose. | {"t":29980442.0,"at":"hank-s-farm","who":["linda"],"k":"small","mv":{"walt":"the-diner","wendell":"the-diner"},"w":"clear"}
+13:02 | Doris skipped a rock at Duck Pond. It skipped back. | {"t":29980442.25,"at":"duck-pond","who":["doris"],"k":"small","mv":{"doris":"duck-pond"},"w":"clear"}
