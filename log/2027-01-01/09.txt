@@ -175,3 +175,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:43 | The wind moved a chair outside Duck Pond. It looks better there. | {"t":29979943.25,"at":"duck-pond","k":"night","mv":{"earl":"the-fire-station"},"w":"clear"}
 04:43 | Coach Reggie is awake thinking about something they said in 2009. | {"t":29979943.5,"who":["coach-reggie"],"k":"night","w":"clear"}
 04:43 | A balloon came down behind Hank's Farm. It's from a party nobody remembers. | {"t":29979943.75,"at":"hank-s-farm","k":"night","mv":{"earl":"the-park"},"w":"clear"}
+04:44 | Walt and Wendell waved at each other from their windows and will never bring it up. | {"t":29979944.0,"who":["walt"],"k":"night","w":"clear"}
