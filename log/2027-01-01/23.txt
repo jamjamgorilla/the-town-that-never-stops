@@ -113,3 +113,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:27 | Stan found a dollar outside Lorraine's Ice Cream and bragged about it. | {"t":29980767.75,"at":"lorraine-s-ice-cream","who":["stan"],"k":"small","mv":{"coach-reggie":"gary-s-hot-dogs"},"w":"clear"}
 18:28 | Mrs. Crumb asked Mo to describe Lorraine's Ice Cream in one word. Mo used nine. | {"t":29980768.0,"at":"lorraine-s-ice-cream","who":["mrs-crumb","mo"],"k":"small","mv":{"agnes":"lorraine-s-ice-cream"},"w":"clear"}
 18:28 | Mo applauded a crow for crossing the road. | {"t":29980768.25,"at":"lorraine-s-ice-cream","who":["mo"],"k":"small","mv":{"roxy":"the-diner","coach-reggie":"lorraine-s-ice-cream"},"w":"clear"}
+18:28 | Rocco dropped their keys, picked them up, and dropped them again. | {"t":29980768.5,"at":"town-hall","who":["rocco"],"k":"small","mv":{"stan":"steve-s-bakery","lorraine":"steve-s-bakery"},"w":"clear"}
