@@ -187,3 +187,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:46 | Rocco and Walt are both awake and don't know it. | {"t":29979886.25,"who":["rocco"],"k":"night","w":"clear"}
 03:46 | A bus nobody has a schedule for stopped at Suds Laundromat. No one got off. | {"t":29979886.5,"at":"suds-laundromat","k":"night","w":"clear"}
 03:46 | Two frogs had a meeting outside The Library. | {"t":29979886.75,"at":"the-library","k":"night","w":"clear"}
+03:47 | Tobias had a nightmare about yoga. There was a judge. | {"t":29979887.0,"who":["tobias"],"k":"night","w":"clear"}
