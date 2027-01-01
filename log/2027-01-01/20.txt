@@ -128,3 +128,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 15:31 | Chuck is walking waffles on a leash. Nobody has said anything yet. | {"t":29980591.5,"at":"steve-s-bakery","who":["chuck"],"k":"small","mv":{"mo":"suds-laundromat","small-steve":"the-hospital"},"w":"clear"}
 15:31 | Mrs. Crumb got a phone call and just listened. For an hour. | {"t":29980591.75,"at":"the-park","who":["mrs-crumb"],"k":"small","mv":{"pickles":"duck-pond","beatrix":"the-bank","mrs-crumb":"the-park"},"w":"clear"}
 15:32 | Marge practiced chess at Suds Laundromat until somebody asked them to stop. | {"t":29980592.0,"at":"suds-laundromat","who":["marge"],"k":"small","mv":{"penny":"the-school","gladys":"town-hall","marge":"suds-laundromat"},"w":"clear"}
+15:32 | Ferris found a map, followed it, and ended up at The Park again. | {"t":29980592.25,"at":"the-park","who":["ferris"],"k":"small","mv":{"mrs-crumb":"hank-s-farm","wendell":"train-station"},"w":"clear"}
