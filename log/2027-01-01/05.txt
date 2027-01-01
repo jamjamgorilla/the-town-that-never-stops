@@ -144,3 +144,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:35 | Quiet. Even the ducks are asleep. | {"t":29979695.5,"at":"elm-house","k":"night","w":"rain"}
 00:35 | Fern woke up, checked the fridge, and went back to bed disappointed. | {"t":29979695.75,"who":["fern"],"k":"night","w":"rain"}
 00:36 | Tobias woke up, said "Lorraine's Ice Cream" very clearly, and has no memory of it. | {"t":29979696.0,"who":["tobias"],"k":"night","w":"rain"}
+00:36 | Doris keeps hearing laughing, then coughing. It's the pipes. It's probably the pipes. | {"t":29979696.25,"who":["doris"],"k":"night","w":"rain"}
