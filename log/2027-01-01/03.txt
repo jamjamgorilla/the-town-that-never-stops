@@ -214,3 +214,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:53 | Lou and Nurse Kim are having a contest to see who cares less. Both are losing. | {"t":29979593.0,"at":"the-school","who":["lou","nurse-kim"],"k":"small","mv":{"lou":"the-school","nurse-kim":"the-school"},"w":"rain"}
 22:53 | Marge asked The Bank if it does birthdays. It does not matter what The Bank is. | {"t":29979593.25,"at":"the-bank","who":["marge"],"k":"small","mv":{"marge":"the-bank"},"w":"rain"}
 22:53 | Gary skipped a rock at Duck Pond. It skipped back. | {"t":29979593.5,"at":"duck-pond","who":["gary"],"k":"small","mv":{"theo":"elm-house","gary":"duck-pond"},"w":"rain"}
+22:53 | Agnes asked Oscar "do I look nostalgic to you?" and Oscar said yes. | {"t":29979593.75,"at":"the-fire-station","who":["agnes","oscar"],"k":"small","mv":{"walt":"pine-house","marge":"cedar-house","agnes":"the-fire-station","oscar":"the-fire-station"},"w":"rain"}
