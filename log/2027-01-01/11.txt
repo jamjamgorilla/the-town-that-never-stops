@@ -147,3 +147,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:36 | Moira caught Otis talking to a stray dog about them. | {"t":29980056.25,"at":"lorraine-s-ice-cream","who":["otis","moira"],"k":"small","mv":{"officer-dan":"birch-house","otis":"lorraine-s-ice-cream","moira":"lorraine-s-ice-cream"},"w":"clouds"}
 06:36 | Brenda is trying to return a baked potato without a receipt. | {"t":29980056.5,"at":"gary-s-hot-dogs","who":["brenda"],"k":"small","mv":{"brenda":"gary-s-hot-dogs"},"w":"clouds"}
 06:36 | Lorraine spelled Pickles's name wrong on purpose. | {"t":29980056.75,"at":"the-bank","who":["lorraine","pickles"],"k":"small","mv":{"lorraine":"the-bank","pickles":"the-bank"},"w":"clouds"}
+06:37 | Chuck practiced chess at Duck Pond until somebody asked them to stop. | {"t":29980057.0,"at":"duck-pond","who":["chuck"],"k":"small","mv":{"otis":"maple-house","chuck":"duck-pond"},"w":"clouds"}
