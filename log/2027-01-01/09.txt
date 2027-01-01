@@ -91,3 +91,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:22 | The clock at Hank's Farm struck thirteen. Everyone let it. | {"t":29979922.25,"at":"hank-s-farm","k":"night","w":"clear"}
 04:22 | Quiet. Even the possums are asleep. | {"t":29979922.5,"at":"pine-house","k":"night","w":"clear"}
 04:22 | Nurse Kim fell asleep with the TV on. The TV is watching Nurse Kim now. | {"t":29979922.75,"who":["nurse-kim"],"k":"night","w":"clear"}
+04:23 | Officer Dan is winning an argument with Lorraine in the shower. | {"t":29979923.0,"who":["officer-dan"],"k":"night","w":"clear"}
