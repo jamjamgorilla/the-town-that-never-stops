@@ -140,3 +140,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:34 | A bus nobody has a schedule for stopped at Steve's Bakery. No one got off. | {"t":29979634.5,"at":"steve-s-bakery","k":"night","w":"rain"}
 23:34 | Lou put on one sock, thought about it, and went back to bed like that. | {"t":29979634.75,"who":["lou"],"k":"night","w":"rain"}
 23:35 | Earl opened a door at Lorraine's Ice Cream that nobody has seen before. Closed it. | {"t":29979635.0,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"rain"}
+23:35 | Coach Reggie finished Agnes's sentence. It was the wrong sentence. | {"t":29979635.25,"at":"the-school","who":["coach-reggie","agnes"],"k":"small","mv":{"agnes":"the-school"},"w":"rain"}
