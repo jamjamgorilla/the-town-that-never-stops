@@ -142,3 +142,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:35 | Coach Reggie is lying completely still and being nostalgic about it. | {"t":29979815.0,"who":["coach-reggie"],"k":"night","mv":{"priya":"elm-house"},"w":"clear"}
 02:35 | Chuck rehearsed a phone call to Town Hall. It went badly even in rehearsal. | {"t":29979815.25,"who":["chuck"],"k":"night","w":"clear"}
 02:35 | Lou is reading old messages from Mo and getting calm all over again. | {"t":29979815.5,"who":["lou"],"k":"night","w":"clear"}
+02:35 | Beatrix remembered Hank's birthday. It was in the spring. | {"t":29979815.75,"who":["beatrix"],"k":"night","w":"clear"}
