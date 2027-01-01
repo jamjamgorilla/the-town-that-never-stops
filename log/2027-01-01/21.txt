@@ -40,3 +40,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:09 | Stan fixed a wobbly table at The School with toast. | {"t":29980629.5,"at":"the-school","who":["stan"],"k":"small","mv":{"lorraine":"the-park","nurse-kim":"the-hospital","stan":"the-school"},"w":"clear"}
 16:09 | Ferris described Lou as "undefeated at one game." Lou is thinking about it. | {"t":29980629.75,"at":"the-bank","who":["lou","ferris"],"k":"small","mv":{"pickles":"hank-s-farm","nurse-kim":"gary-s-hot-dogs","ferris":"the-bank"},"w":"clear"}
 16:10 | Stan took the long way to The Observatory and is proud of it. | {"t":29980630.0,"at":"the-observatory","who":["stan"],"k":"small","mv":{"agnes":"the-courthouse","stan":"the-observatory"},"w":"clear"}
+16:10 | Delphine read a whole sign at Train Station out loud, slowly. | {"t":29980630.25,"at":"train-station","who":["delphine"],"k":"small","mv":{"pickles":"the-courthouse"},"w":"clear"}
