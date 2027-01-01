@@ -153,3 +153,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:37 | Officer Dan gave directions to The Bank. They were for a different town. | {"t":29980777.75,"at":"the-bank","who":["officer-dan"],"k":"small","mv":{"penny":"the-diner","officer-dan":"the-bank"},"w":"clear"}
 18:38 | Theo paints things, but not today, apparently. | {"t":29980778.0,"at":"the-bank","who":["theo"],"k":"small","mv":{"mo":"the-diner","delphine":"the-diner"},"w":"clear"}
 18:38 | Linda said "you too" when nobody had said anything. | {"t":29980778.25,"at":"town-hall","who":["linda"],"k":"small","mv":{"pickles":"steve-s-bakery","roxy":"steve-s-bakery"},"w":"clear"}
+18:38 | Lou got a phone call and just listened. For an hour. | {"t":29980778.5,"at":"town-hall","who":["lou"],"k":"small","mv":{"ferris":"the-diner"},"w":"clear"}
