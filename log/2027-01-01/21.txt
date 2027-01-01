@@ -172,3 +172,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:42 | Penny named a crow Tiny. The crow did not agree to this. | {"t":29980662.5,"at":"gary-s-hot-dogs","who":["penny"],"k":"small","mv":{"beatrix":"the-school"},"w":"clear"}
 16:42 | Beatrix practiced tap dancing at The Courthouse until somebody asked them to stop. | {"t":29980662.75,"at":"the-courthouse","who":["beatrix"],"k":"small","mv":{"walt":"the-courthouse","pickles":"train-station","beatrix":"the-courthouse"},"w":"clear"}
 16:43 | Rocco asked The Library if it does birthdays. It does not matter what The Library is. | {"t":29980663.0,"at":"the-library","who":["rocco"],"k":"small","mv":{"small-steve":"train-station","james":"the-fire-station"},"w":"clear"}
+16:43 | Marge is wearing two hats in case one gets tired. | {"t":29980663.25,"at":"mo-s-garage","who":["marge"],"k":"small","mv":{"james":"suds-laundromat"},"w":"clear"}
