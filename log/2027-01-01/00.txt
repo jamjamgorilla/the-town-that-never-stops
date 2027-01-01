@@ -217,3 +217,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 19:53 | Doris named the skateboard Gravy. | {"t":29979413.75,"at":"hank-s-farm","who":["doris"],"k":"small","mv":{"beatrix":"gary-s-hot-dogs","hank":"lorraine-s-ice-cream","doris":"hank-s-farm"},"w":"clear"}
 19:54 | Marge did a cartwheel at The Observatory. Most of one. | {"t":29979414.0,"at":"the-observatory","who":["marge"],"k":"small","mv":{"delphine":"hazel-house"},"w":"clear"}
 19:54 | A cat followed Oscar all the way to The Diner. | {"t":29979414.25,"at":"the-diner","who":["oscar"],"k":"small","mv":{"linda":"the-park","roxy":"the-observatory","oscar":"the-diner"},"w":"clear"}
+19:54 | Ferris brought a cursed teapot to The Park and won't explain. | {"t":29979414.5,"at":"the-park","who":["ferris"],"k":"small","mv":{"hank":"hank-s-farm","beatrix":"birch-house","ferris":"the-park"},"w":"clear"}
