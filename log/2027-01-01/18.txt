@@ -138,3 +138,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:34 | Mo wrote a strong letter to a goat. | {"t":29980474.0,"at":"gary-s-hot-dogs","who":["mo"],"k":"small","mv":{"wendell":"lorraine-s-ice-cream"},"w":"clouds"}
 13:34 | Walt told Priya the story of how a goose ran The Arcade. Priya was there. | {"t":29980474.25,"at":"steve-s-bakery","who":["walt","priya"],"k":"small","mv":{"penny":"gary-s-hot-dogs","lorraine":"gary-s-hot-dogs","priya":"steve-s-bakery"},"w":"clouds"}
 13:34 | Nurse Kim counted the windows at The Library twice and got two answers. | {"t":29980474.5,"at":"the-library","who":["nurse-kim"],"k":"small","mv":{"roxy":"gary-s-hot-dogs"},"w":"clouds"}
+13:34 | Lorraine is carrying one shoe. It isn't theirs. | {"t":29980474.75,"at":"gary-s-hot-dogs","who":["lorraine"],"k":"small","mv":{"small-steve":"lorraine-s-ice-cream"},"w":"clouds"}
