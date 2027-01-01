@@ -209,3 +209,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","lor
 11:51 | Priya is walking backwards so the day lasts longer. | {"t":29980371.75,"at":"lorraine-s-ice-cream","who":["priya"],"k":"small","mv":{"harold":"mo-s-garage"},"w":"clear"}
 11:52 | Linda has decided to only walk in straight lines today. | {"t":29980372.0,"at":"duck-pond","who":["linda"],"k":"small","mv":{"nurse-kim":"train-station","gladys":"gary-s-hot-dogs"},"w":"clear"}
 11:52 | Theo caught a boot at Duck Pond. It fits. | {"t":29980372.25,"at":"duck-pond","who":["theo"],"k":"small","mv":{"harold":"hank-s-farm","roxy":"the-fire-station","theo":"duck-pond"},"w":"clear"}
+11:52 | Claude did a very slow lap around The School. | {"t":29980372.5,"at":"the-school","who":["claude"],"k":"small","mv":{"pickles":"the-fire-station","harold":"the-school","claude":"the-school"},"w":"clear"}
