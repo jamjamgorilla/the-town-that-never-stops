@@ -205,3 +205,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:50 | Harold told a turtle to act natural. | {"t":29980310.75,"at":"steve-s-bakery","who":["harold"],"k":"small","mv":{"walt":"hank-s-farm","james":"town-hall","harold":"steve-s-bakery"},"w":"clear"}
 10:51 | Pickles skipped a rock at Duck Pond. It skipped back. | {"t":29980311.0,"at":"duck-pond","who":["pickles"],"k":"small","mv":{"lorraine":"mo-s-garage","nurse-kim":"lorraine-s-ice-cream","pickles":"duck-pond"},"w":"clear"}
 10:51 | Oscar gave Moira a nickname. Moira hates it. | {"t":29980311.25,"at":"mo-s-garage","who":["oscar","moira"],"k":"small","mv":{"theo":"the-hospital","lorraine":"train-station","moira":"mo-s-garage"},"w":"clear"}
+10:51 | Brenda got a splinter from a handshake. | {"t":29980311.5,"at":"the-library","who":["brenda"],"k":"small","mv":{"lou":"the-hospital","gladys":"the-courthouse","brenda":"the-library"},"w":"clear"}
