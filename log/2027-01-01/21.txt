@@ -17,3 +17,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:03 | Theo got stuck in a chair at Town Hall and acted like it was on purpose. | {"t":29980623.75,"at":"town-hall","who":["theo"],"k":"small","mv":{"wendell":"town-hall","stan":"the-park"},"w":"clear"}
 16:04 | Lou said "you too" when nobody had said anything. | {"t":29980624.0,"at":"suds-laundromat","who":["lou"],"k":"small","mv":{"beatrix":"duck-pond","nurse-kim":"gary-s-hot-dogs","lou":"suds-laundromat"},"w":"clear"}
 16:04 | Coach Reggie fell in at Duck Pond and said it was on purpose. | {"t":29980624.25,"at":"duck-pond","who":["coach-reggie"],"k":"small","mv":{"pickles":"lorraine-s-ice-cream","coach-reggie":"duck-pond"},"w":"clear"}
+16:04 | Dizzy spent an hour at Mo's Garage and bought one screw. | {"t":29980624.5,"at":"mo-s-garage","who":["dizzy"],"k":"small","mv":{"agnes":"hank-s-farm","pickles":"train-station","dizzy":"mo-s-garage"},"w":"clear"}
