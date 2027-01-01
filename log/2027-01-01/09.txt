@@ -225,3 +225,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:55 | Claude talked in their sleep. It was mostly the word "soup." | {"t":29979955.75,"who":["claude"],"k":"night","w":"clear"}
 04:56 | Mrs. Crumb heard laughing, then coughing outside and decided it was none of their business. | {"t":29979956.0,"who":["mrs-crumb"],"k":"night","w":"clear"}
 04:56 | Earl walked past Mo's Garage, nodded at nothing, and kept going. | {"t":29979956.25,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"clear"}
+04:56 | Marge dreamed about Gladys. In the dream, Gladys owed them nine dollars. | {"t":29979956.5,"who":["marge"],"k":"night","mv":{"stan":"spruce-house","gary":"birch-house"},"w":"clear"}
