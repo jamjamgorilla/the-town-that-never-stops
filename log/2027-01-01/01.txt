@@ -218,3 +218,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:54 | Rocco told Penny a secret. Penny already told Rocco that one. | {"t":29979474.0,"at":"the-park","who":["rocco","penny"],"k":"small","mv":{"mrs-crumb":"the-observatory","doris":"hazel-house","penny":"the-park"},"w":"clear"}
 20:54 | Otis asked Steve's Bakery for the wifi password and got a life story. | {"t":29979474.25,"at":"steve-s-bakery","who":["otis"],"k":"small","mv":{"wendell":"pine-house","pickles":"hank-s-farm"},"w":"clear"}
 20:54 | Gladys has been walking behind Claude for ten minutes and it's too late to say anything. | {"t":29979474.5,"at":"steve-s-bakery","who":["gladys","claude"],"k":"small","mv":{"fern":"the-observatory","dizzy":"the-arcade"},"w":"clear"}
+20:54 | Nurse Kim has a new theory: the pigeons work for somebody. | {"t":29979474.75,"at":"the-arcade","who":["nurse-kim"],"k":"small","mv":{"earl":"pine-house","big-steve":"the-diner"},"w":"clear"}
