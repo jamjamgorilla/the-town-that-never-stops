@@ -48,3 +48,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:11 | Fern is teaching Mo birdwatching. Mo is already better at it. | {"t":29979431.5,"at":"duck-pond","who":["fern","mo"],"k":"small","mv":{"otis":"the-diner","priya":"cedar-house"},"w":"clear"}
 20:11 | Coach Reggie got into a staring contest with a seagull. The seagull won. | {"t":29979431.75,"at":"steve-s-bakery","who":["coach-reggie"],"k":"small","mv":{"beatrix":"hazel-house","gary":"lorraine-s-ice-cream"},"w":"clear"}
 20:12 | Tobias tipped Gary's Hot Dogs in buttons. | {"t":29979432.0,"at":"gary-s-hot-dogs","who":["tobias"],"k":"small","mv":{"tobias":"gary-s-hot-dogs"},"w":"clear"}
+20:12 | Gladys whistled the same four notes for half an hour. | {"t":29979432.25,"at":"the-arcade","who":["gladys"],"k":"small","mv":{"delphine":"the-diner","priya":"birch-house","gladys":"the-arcade"},"w":"clear"}
