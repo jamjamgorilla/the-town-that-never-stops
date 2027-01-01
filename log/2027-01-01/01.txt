@@ -136,3 +136,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:33 | Officer Dan waved at a mannequin at The Arcade and waited for an answer. | {"t":29979453.5,"at":"the-arcade","who":["officer-dan"],"k":"small","mv":{"hank":"gary-s-hot-dogs","big-steve":"pine-house"},"w":"clear"}
 20:33 | Small Steve returned something to Suds Laundromat that was never from Suds Laundromat. | {"t":29979453.75,"at":"suds-laundromat","who":["small-steve"],"k":"small","mv":{"stan":"the-library","roxy":"birch-house","small-steve":"suds-laundromat"},"w":"clear"}
 20:34 | Wendell got recognized as "the one who collects fog" and signed a napkin. | {"t":29979454.0,"at":"train-station","who":["wendell"],"k":"small","mv":{"hank":"steve-s-bakery","agnes":"willow-house"},"w":"clear"}
+20:34 | Priya lost the skateboard somewhere near The Park. | {"t":29979454.25,"at":"the-park","who":["priya"],"k":"small","mv":{"penny":"spruce-house","roxy":"elm-house"},"w":"clear"}
