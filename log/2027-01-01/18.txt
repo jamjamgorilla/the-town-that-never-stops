@@ -128,3 +128,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:31 | A squirrel followed Coach Reggie all the way to The Park. | {"t":29980471.5,"at":"the-park","who":["coach-reggie"],"k":"small","mv":{"stan":"gary-s-hot-dogs","coach-reggie":"the-park"},"w":"clouds"}
 13:31 | Doris dropped their keys, picked them up, and dropped them again. | {"t":29980471.75,"at":"lorraine-s-ice-cream","who":["doris"],"k":"small","mv":{"lorraine":"gary-s-hot-dogs"},"w":"clouds"}
 13:32 | Wendell set a record at The Arcade. Nobody was keeping records. | {"t":29980472.0,"at":"the-arcade","who":["wendell"],"k":"small","mv":{"lou":"the-diner","ferris":"gary-s-hot-dogs","wendell":"the-arcade"},"w":"clouds"}
+13:32 | Hank told Wendell "we need to talk", then forgot about what. | {"t":29980472.25,"at":"the-courthouse","who":["hank","wendell"],"k":"small","mv":{"nurse-kim":"the-diner","mrs-crumb":"gary-s-hot-dogs","wendell":"the-courthouse"},"w":"clouds"}
