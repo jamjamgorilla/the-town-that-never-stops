@@ -21,3 +21,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:04 | Officer Dan dreamed that Priya was a squirrel. Nothing else was different. | {"t":29979784.75,"who":["officer-dan"],"k":"night","w":"clear"}
 02:05 | Rocco is winning an argument with Theo in the shower. | {"t":29979785.0,"who":["rocco"],"k":"night","w":"clear"}
 02:05 | Doris ate nachos in the dark at 100 percent speed. | {"t":29979785.25,"who":["doris"],"k":"night","w":"clear"}
+02:05 | Earl is standing very still next to Town Hall. A cat is copying him. | {"t":29979785.5,"at":"town-hall","who":["earl"],"k":"night","mv":{"earl":"town-hall"},"w":"clear"}
