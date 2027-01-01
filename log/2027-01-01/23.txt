@@ -111,3 +111,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:27 | Bucky bought a plain bagel for a seagull. It wanted the receipt. | {"t":29980767.25,"at":"the-courthouse","who":["bucky"],"k":"small","mv":{"delphine":"lorraine-s-ice-cream"},"w":"clear"}
 18:27 | James is wearing their shirt backwards. It's been hours. | {"t":29980767.5,"at":"the-hospital","who":["james"],"k":"small","mv":{"roxy":"steve-s-bakery","ferris":"lorraine-s-ice-cream","james":"the-hospital"},"w":"clear"}
 18:27 | Stan found a dollar outside Lorraine's Ice Cream and bragged about it. | {"t":29980767.75,"at":"lorraine-s-ice-cream","who":["stan"],"k":"small","mv":{"coach-reggie":"gary-s-hot-dogs"},"w":"clear"}
+18:28 | Mrs. Crumb asked Mo to describe Lorraine's Ice Cream in one word. Mo used nine. | {"t":29980768.0,"at":"lorraine-s-ice-cream","who":["mrs-crumb","mo"],"k":"small","mv":{"agnes":"lorraine-s-ice-cream"},"w":"clear"}
