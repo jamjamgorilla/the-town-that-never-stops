@@ -164,3 +164,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:40 | A balloon came down behind Gary's Hot Dogs. It's from a party nobody remembers. | {"t":29979640.5,"at":"gary-s-hot-dogs","k":"night","mv":{"earl":"mo-s-garage"},"w":"rain"}
 23:40 | A shopping cart rolled past The Library on its own. | {"t":29979640.75,"at":"the-library","k":"night","mv":{"officer-dan":"birch-house"},"w":"rain"}
 23:41 | Agnes is lying completely still and being hopeful about it. | {"t":29979641.0,"who":["agnes"],"k":"night","mv":{"earl":"town-hall"},"w":"rain"}
+23:41 | Earl shook hands with a raccoon. It looked official. | {"t":29979641.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
