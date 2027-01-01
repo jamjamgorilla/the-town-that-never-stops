@@ -100,3 +100,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:24 | Small Steve looked at Hank's Farm for a while and felt nostalgic. | {"t":29980044.5,"at":"hank-s-farm","who":["small-steve"],"k":"small","mv":{"small-steve":"hank-s-farm"},"w":"clear"}
 06:24 | Bucky asked Penny to hold the rubber chicken for "one second." It's been an hour. | {"t":29980044.75,"at":"the-school","who":["bucky","penny"],"k":"small","mv":{"mo":"cedar-house","lou":"willow-house","bucky":"the-school","penny":"the-school"},"w":"clear"}
 06:25 | Coach Reggie challenged Small Steve to a walk-off. Neither of them knows what that is. | {"t":29980045.0,"at":"the-fire-station","who":["coach-reggie","small-steve"],"k":"small","mv":{"small-steve":"the-fire-station"},"w":"clear"}
+06:25 | Coach Reggie practiced their signature on a napkin and then autographed The Fire Station. | {"t":29980045.25,"at":"the-fire-station","who":["coach-reggie"],"k":"small","w":"clear"}
