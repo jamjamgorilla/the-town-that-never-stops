@@ -60,3 +60,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:14 | A raccoon tried the door at Gary's Hot Dogs. Then the window. Then it knocked. | {"t":29979734.5,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
 01:14 | Marge heard a splash from the kitchen and blamed the kitchen. | {"t":29979734.75,"who":["marge"],"k":"night","w":"rain"}
 01:15 | Harold remembered Pickles's birthday. It was in the spring. | {"t":29979735.0,"who":["harold"],"k":"night","w":"rain"}
+01:15 | A turtle is asleep on the steps of The Arcade. | {"t":29979735.25,"at":"the-arcade","k":"night","w":"rain"}
