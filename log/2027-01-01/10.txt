@@ -17,3 +17,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:03 | The mannequin in the window of The School is facing the other way now. | {"t":29979963.75,"at":"the-school","k":"night","w":"clear"}
 05:04 | The moon came out over The Courthouse for exactly one minute. | {"t":29979964.0,"at":"the-courthouse","k":"night","w":"clear"}
 05:04 | Somebody left a chair facing the wall outside Suds Laundromat. | {"t":29979964.25,"at":"suds-laundromat","k":"night","w":"clear"}
+05:04 | Linda spent an hour at Suds Laundromat and bought one screw. | {"t":29979964.5,"at":"suds-laundromat","who":["linda"],"k":"small","mv":{"earl":"the-fire-station","linda":"suds-laundromat"},"w":"clear"}
