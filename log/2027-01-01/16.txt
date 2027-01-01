@@ -202,3 +202,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","lor
 11:50 | Beatrix moved a chair at The Park one inch. Much better. | {"t":29980370.0,"at":"the-park","who":["beatrix"],"k":"small","mv":{"ferris":"town-hall","james":"train-station"},"w":"clear"}
 11:50 | Walt named a crow Barbara. The crow did not agree to this. | {"t":29980370.25,"at":"town-hall","who":["walt"],"k":"small","mv":{"mo":"duck-pond","walt":"town-hall"},"w":"clear"}
 11:50 | Marge asked Delphine "do I look betrayed to you?" and Delphine said yes. | {"t":29980370.5,"at":"steve-s-bakery","who":["marge","delphine"],"k":"small","mv":{"pickles":"the-hospital","beatrix":"mo-s-garage","delphine":"steve-s-bakery"},"w":"clear"}
+11:50 | Lou had a picnic alone at Hank's Farm. A chicken made it two. | {"t":29980370.75,"at":"hank-s-farm","who":["lou"],"k":"small","mv":{"mrs-crumb":"the-diner","otis":"train-station","lou":"hank-s-farm"},"w":"clear"}
