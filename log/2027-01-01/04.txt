@@ -37,3 +37,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:08 | Gary tried counting sheep and got a turtle. | {"t":29979608.75,"who":["gary"],"k":"night","w":"rain"}
 23:09 | Doris whispered "a wet sock teaches twice" to the ceiling. The ceiling has heard it before. | {"t":29979609.0,"who":["doris"],"k":"night","mv":{"earl":"the-school"},"w":"rain"}
 23:09 | Walt dreamed that a king with no kingdom knew their password. | {"t":29979609.25,"who":["walt"],"k":"night","w":"rain"}
+23:09 | Fog rolled in around The Diner, stayed a bit, and left without buying anything. | {"t":29979609.5,"at":"the-diner","k":"night","w":"rain"}
