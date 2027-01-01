@@ -30,3 +30,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:07 | Big Steve told a seagull to act natural. | {"t":29980627.0,"at":"suds-laundromat","who":["big-steve"],"k":"small","mv":{"wendell":"steve-s-bakery","beatrix":"the-fire-station","big-steve":"suds-laundromat"},"w":"clear"}
 16:07 | Otis said "never trust a quiet goose" to a full room at Town Hall. Silence. | {"t":29980627.25,"at":"town-hall","who":["otis"],"k":"small","mv":{"stan":"hank-s-farm","coach-reggie":"steve-s-bakery"},"w":"clear"}
 16:07 | Gladys named the framed photo of soup Moss. | {"t":29980627.5,"at":"suds-laundromat","who":["gladys"],"k":"small","mv":{"roxy":"mo-s-garage","beatrix":"the-hospital"},"w":"clear"}
+16:07 | Brenda found a lawn chair in a bush near Suds Laundromat and kept it. | {"t":29980627.75,"at":"suds-laundromat","who":["brenda"],"k":"small","mv":{"small-steve":"gary-s-hot-dogs","mrs-crumb":"the-school"},"w":"clear"}
