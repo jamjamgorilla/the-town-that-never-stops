@@ -196,3 +196,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:48 | Doris asked what's good at Steve's Bakery. Everybody looked at the floor. | {"t":29980308.5,"at":"steve-s-bakery","who":["doris"],"k":"small","mv":{"otis":"the-fire-station","doris":"steve-s-bakery"},"w":"clear"}
 10:48 | Fern had a picnic alone at The Park. A crow made it two. | {"t":29980308.75,"at":"the-park","who":["fern"],"k":"small","mv":{"mo":"hank-s-farm","otis":"duck-pond","fern":"the-park"},"w":"clear"}
 10:49 | Mo ate a whole onion and said it tasted like a Wednesday. | {"t":29980309.0,"at":"the-bank","who":["mo"],"k":"small","mv":{"lorraine":"town-hall","beatrix":"the-fire-station","mo":"the-bank"},"w":"clear"}
+10:49 | Lorraine challenged Rocco to a walk-off. Neither of them knows what that is. | {"t":29980309.25,"at":"town-hall","who":["lorraine","rocco"],"k":"small","mv":{"pickles":"the-bank","walt":"the-fire-station","rocco":"town-hall"},"w":"clear"}
