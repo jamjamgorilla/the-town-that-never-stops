@@ -65,3 +65,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","hazel-
 21:15 | Bucky asked Duck Pond how it was doing. It rippled. | {"t":29979495.75,"at":"duck-pond","who":["bucky"],"k":"small","mv":{"brenda":"lorraine-s-ice-cream","bucky":"duck-pond"},"w":"clear"}
 21:16 | Coach Reggie teaches gym, but not today, apparently. | {"t":29979496.0,"at":"the-library","who":["coach-reggie"],"k":"small","mv":{"juniper":"hazel-house","penny":"spruce-house","coach-reggie":"the-library"},"w":"clear"}
 21:16 | Marge named a pigeon Greg. The pigeon did not agree to this. | {"t":29979496.25,"at":"mo-s-garage","who":["marge"],"k":"small","mv":{"mrs-crumb":"steve-s-bakery","lou":"lorraine-s-ice-cream"},"w":"clear"}
+21:16 | Otis is burying something at Hank's Farm and humming. | {"t":29979496.5,"at":"hank-s-farm","who":["otis"],"k":"small","mv":{"doris":"lorraine-s-ice-cream","gary":"the-arcade","otis":"hank-s-farm"},"w":"clear"}
