@@ -191,3 +191,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:47 | Walt has been "about to go to bed" since nine. | {"t":29979947.25,"who":["walt"],"k":"night","w":"clear"}
 04:47 | Linda texted Moira "you up?" by mistake. Moira was up. | {"t":29979947.5,"who":["linda"],"k":"night","w":"clear"}
 04:47 | Two stray dogs ran past The Hospital. One of them had a sandwich. | {"t":29979947.75,"at":"the-hospital","k":"night","mv":{"earl":"town-hall"},"w":"clear"}
+04:48 | The front window of Suds Laundromat fogged up from the inside. | {"t":29979948.0,"at":"suds-laundromat","k":"night","w":"clear"}
