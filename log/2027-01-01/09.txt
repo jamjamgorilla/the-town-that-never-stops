@@ -128,3 +128,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:31 | Small Steve wrote down a dream. In the morning it'll just say "nachos." | {"t":29979931.5,"who":["small-steve"],"k":"night","w":"clear"}
 04:31 | Earl walked past The Bank, nodded at nothing, and kept going. | {"t":29979931.75,"at":"the-bank","who":["earl"],"k":"night","mv":{"earl":"the-bank"},"w":"clear"}
 04:32 | Bucky dreamed about chili. It dreamed back. | {"t":29979932.0,"who":["bucky"],"k":"night","mv":{"earl":"suds-laundromat"},"w":"clear"}
+04:32 | Nurse Kim called Beatrix about a cheese wheel. It couldn't wait. | {"t":29979932.25,"who":["nurse-kim"],"k":"night","w":"clear"}
