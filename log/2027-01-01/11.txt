@@ -225,3 +225,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:55 | Harold named a goose The Colonel. The goose did not agree to this. | {"t":29980075.75,"at":"the-library","who":["harold"],"k":"small","mv":{"earl":"pine-house"},"w":"clouds"}
 06:56 | Theo got recognized as "the one who paints things" and signed a napkin. | {"t":29980076.0,"at":"the-courthouse","who":["theo"],"k":"small","w":"clouds"}
 06:56 | Rocco practiced their signature on a napkin and then autographed The Observatory. | {"t":29980076.25,"at":"the-observatory","who":["rocco"],"k":"small","mv":{"rocco":"the-observatory"},"w":"clouds"}
+06:56 | James and Harold high fived and missed. They are both pretending it was planned. | {"t":29980076.5,"at":"train-station","who":["james","harold"],"k":"small","mv":{"otis":"maple-house","harold":"train-station"},"w":"clouds"}
