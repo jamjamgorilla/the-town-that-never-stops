@@ -121,3 +121,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:29 | The clock at Mo's Garage struck thirteen. Everyone let it. | {"t":29979869.75,"at":"mo-s-garage","k":"night","w":"clear"}
 03:30 | A stray dog got into the trash behind Suds Laundromat. It has a system. | {"t":29979870.0,"at":"suds-laundromat","k":"night","w":"clear"}
 03:30 | Stan keeps hearing distant accordion music. It's the pipes. It's probably the pipes. | {"t":29979870.25,"who":["stan"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
+03:30 | Somebody whispering "no" came from Train Station. Then nothing. | {"t":29979870.5,"at":"train-station","k":"night","w":"clear"}
