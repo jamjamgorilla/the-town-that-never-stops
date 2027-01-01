@@ -194,3 +194,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:48 | A squirrel walked down the middle of the road like it owns The Courthouse. | {"t":29979828.0,"at":"the-courthouse","k":"night","mv":{"beatrix":"pine-house"},"w":"clear"}
 02:48 | Fog rolled in around Duck Pond, stayed a bit, and left without buying anything. | {"t":29979828.25,"at":"duck-pond","k":"night","w":"clear"}
 02:48 | Earl wrote something down, looked at Duck Pond, and crossed it out. | {"t":29979828.5,"at":"duck-pond","who":["earl"],"k":"night","mv":{"walt":"pine-house","earl":"duck-pond"},"w":"clear"}
+02:48 | Wendell tried sleeping on the other side of the bed. It's a different country over there. | {"t":29979828.75,"who":["wendell"],"k":"night","w":"clear"}
