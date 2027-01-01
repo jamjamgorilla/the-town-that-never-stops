@@ -108,3 +108,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:26 | A seagull walked down the middle of the road like it owns Lorraine's Ice Cream. | {"t":29979686.5,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
 00:26 | Roxy is having a dream where a king with no kingdom runs The Library. | {"t":29979686.75,"who":["roxy"],"k":"night","mv":{"earl":"the-hospital"},"w":"rain"}
 00:27 | The wind moved a chair outside Steve's Bakery. It looks better there. | {"t":29979687.0,"at":"steve-s-bakery","k":"night","mv":{"theo":"elm-house"},"w":"rain"}
+00:27 | Earl shook hands with a frog. It looked official. | {"t":29979687.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
