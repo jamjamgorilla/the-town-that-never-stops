@@ -182,3 +182,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:45 | Earl walked past Mo's Garage, nodded at nothing, and kept going. | {"t":29979765.0,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"rain"}
 01:45 | Earl set his watch to the clock at Mo's Garage, then set the clock to his watch. | {"t":29979765.25,"at":"mo-s-garage","who":["earl"],"k":"night","w":"rain"}
 01:45 | Harold and Pickles are both awake and don't know it. | {"t":29979765.5,"who":["harold"],"k":"night","w":"rain"}
+01:45 | Harold woke up, said "The Fire Station" very clearly, and has no memory of it. | {"t":29979765.75,"who":["harold"],"k":"night","w":"rain"}
