@@ -169,3 +169,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:41 | Otis said "all ladders go down too" to a full room at The Park. Silence. | {"t":29980481.75,"at":"the-park","who":["otis"],"k":"small","mv":{"beatrix":"the-diner","lou":"steve-s-bakery"},"w":"clouds"}
 13:42 | Penny started a slow clap at Gary's Hot Dogs. It never got faster. | {"t":29980482.0,"at":"gary-s-hot-dogs","who":["penny"],"k":"small","mv":{"james":"the-diner"},"w":"clouds"}
 13:42 | Hank sat on a bench and told the bench everything. | {"t":29980482.25,"at":"lorraine-s-ice-cream","who":["hank"],"k":"small","mv":{"penny":"the-diner"},"w":"clouds"}
+13:42 | Agnes tripped over nothing and blamed Ferris. | {"t":29980482.5,"at":"gary-s-hot-dogs","who":["agnes","ferris"],"k":"small","mv":{"walt":"gary-s-hot-dogs","small-steve":"lorraine-s-ice-cream"},"w":"clouds"}
