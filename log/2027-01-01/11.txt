@@ -159,3 +159,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:39 | Juniper asked Marge "do I look betrayed to you?" and Marge said yes. | {"t":29980059.25,"at":"lorraine-s-ice-cream","who":["juniper","marge"],"k":"small","mv":{"brenda":"hazel-house","marge":"lorraine-s-ice-cream"},"w":"clouds"}
 06:39 | Nurse Kim tried to impress Gladys with magic tricks. Gladys left halfway through. | {"t":29980059.5,"at":"the-observatory","who":["nurse-kim","gladys"],"k":"small","mv":{"nurse-kim":"the-observatory","gladys":"the-observatory"},"w":"clouds"}
 06:39 | Gary told Juniper a joke. Juniper laughed before the ending. | {"t":29980059.75,"at":"mo-s-garage","who":["gary","juniper"],"k":"small","mv":{"gladys":"cedar-house","gary":"mo-s-garage","juniper":"mo-s-garage"},"w":"clouds"}
+06:40 | Coach Reggie sat on a bench and told the bench everything. | {"t":29980060.0,"at":"the-fire-station","who":["coach-reggie"],"k":"small","w":"clouds"}
