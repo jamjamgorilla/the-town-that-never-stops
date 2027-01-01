@@ -196,3 +196,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:48 | Penny spent an hour at Suds Laundromat and bought one screw. | {"t":29980668.5,"at":"suds-laundromat","who":["penny"],"k":"small","mv":{"nurse-kim":"mo-s-garage","delphine":"steve-s-bakery","penny":"suds-laundromat"},"w":"clear"}
 16:48 | Brenda is wearing their shirt backwards. It's been hours. | {"t":29980668.75,"at":"suds-laundromat","who":["brenda"],"k":"small","mv":{"penny":"the-hospital","gladys":"hank-s-farm"},"w":"clear"}
 16:49 | Beatrix is grading everybody at The Fire Station. Highest so far: C plus. | {"t":29980669.0,"at":"the-fire-station","who":["beatrix"],"k":"small","mv":{"james":"lorraine-s-ice-cream","mo":"the-bank"},"w":"clear"}
+16:49 | Pickles polished the anvil again. It's the third time today. | {"t":29980669.25,"at":"the-bank","who":["pickles"],"k":"small","mv":{"stan":"the-fire-station","officer-dan":"duck-pond"},"w":"clear"}
