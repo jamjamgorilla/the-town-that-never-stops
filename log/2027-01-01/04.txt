@@ -172,3 +172,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:42 | Roxy waved at a mannequin at The Fire Station and waited for an answer. | {"t":29979642.5,"at":"the-fire-station","who":["roxy"],"k":"small","mv":{"roxy":"the-fire-station"},"w":"rain"}
 23:42 | Roxy turned the pillow over to the cold side. Best moment of the week. | {"t":29979642.75,"who":["roxy"],"k":"night","w":"rain"}
 23:43 | Beatrix texted Marge "you up?" by mistake. Marge was up. | {"t":29979643.0,"who":["beatrix"],"k":"night","mv":{"roxy":"hazel-house"},"w":"rain"}
+23:43 | Mo sat up, said "the moon owes me money", and went back to sleep. | {"t":29979643.25,"who":["mo"],"k":"night","w":"rain"}
