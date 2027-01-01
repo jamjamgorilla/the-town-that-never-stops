@@ -65,3 +65,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:15 | Doris found a note that says "if it squeaks, it's working." It's in their own handwriting. | {"t":29980455.75,"at":"duck-pond","who":["doris"],"k":"small","mv":{"pickles":"gary-s-hot-dogs","lorraine":"gary-s-hot-dogs"},"w":"clear"}
 13:16 | Marge had a picnic alone at The Park. A raccoon made it two. | {"t":29980456.0,"at":"the-park","who":["marge"],"k":"small","mv":{"marge":"the-park"},"w":"clear"}
 13:16 | Theo works at Suds Laundromat now, because they stood there too long. | {"t":29980456.25,"at":"suds-laundromat","who":["theo"],"k":"small","mv":{"roxy":"gary-s-hot-dogs","mrs-crumb":"the-diner","theo":"suds-laundromat"},"w":"clear"}
+13:16 | Delphine got a phone call and just listened. For an hour. | {"t":29980456.5,"at":"lorraine-s-ice-cream","who":["delphine"],"k":"small","mv":{"gladys":"gary-s-hot-dogs","james":"steve-s-bakery"},"w":"clear"}
