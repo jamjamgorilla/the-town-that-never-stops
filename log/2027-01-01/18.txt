@@ -144,3 +144,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:35 | Bucky made a sandcastle at Duck Pond. There's no sand there. | {"t":29980475.5,"at":"duck-pond","who":["bucky"],"k":"small","mv":{"nurse-kim":"lorraine-s-ice-cream","bucky":"duck-pond"},"w":"clouds"}
 13:35 | Dizzy found a grandfather clock in a bush near The Bank and kept it. | {"t":29980475.75,"at":"the-bank","who":["dizzy"],"k":"small","mv":{"mo":"steve-s-bakery","dizzy":"the-bank"},"w":"clouds"}
 13:36 | James sneezed so loud that The Park went quiet. | {"t":29980476.0,"at":"the-park","who":["james"],"k":"small","mv":{"lou":"the-diner","james":"the-park"},"w":"clouds"}
+13:36 | Brenda whistled the same four notes for half an hour. | {"t":29980476.25,"at":"suds-laundromat","who":["brenda"],"k":"small","mv":{"stan":"steve-s-bakery","nurse-kim":"steve-s-bakery"},"w":"clouds"}
