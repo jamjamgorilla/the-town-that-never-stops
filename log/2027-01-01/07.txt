@@ -170,3 +170,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:42 | Earl ate a cheese wheel on a bench and checked the time every ten seconds. | {"t":29979822.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 02:42 | Marge just remembered they left gas station sushi at Mo's Garage. | {"t":29979822.25,"who":["marge"],"k":"night","w":"clear"}
 02:42 | It's so quiet at The School that you can hear the signs. | {"t":29979822.5,"at":"the-school","k":"night","w":"clear"}
+02:42 | Quiet. Even the frogs are asleep. | {"t":29979822.75,"at":"walnut-house","k":"night","w":"clear"}
