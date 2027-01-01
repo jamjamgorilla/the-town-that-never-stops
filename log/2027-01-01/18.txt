@@ -186,3 +186,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:46 | Oscar drew a picture of Delphine. Delphine asked why there's a tail. | {"t":29980486.0,"at":"the-fire-station","who":["oscar","delphine"],"k":"small","mv":{"stan":"steve-s-bakery","lorraine":"the-diner","delphine":"the-fire-station"},"w":"clouds"}
 13:46 | Rocco left the inflatable dolphin at Mo's Garage, ran back, and hugged it. | {"t":29980486.25,"at":"mo-s-garage","who":["rocco"],"k":"small","mv":{"beatrix":"lorraine-s-ice-cream"},"w":"clouds"}
 13:46 | Stan asked Duck Pond how it was doing. It rippled. | {"t":29980486.5,"at":"duck-pond","who":["stan"],"k":"small","mv":{"small-steve":"gary-s-hot-dogs","stan":"duck-pond"},"w":"clouds"}
+13:46 | Delphine lost the traffic cone somewhere near The Courthouse. | {"t":29980486.75,"at":"the-courthouse","who":["delphine"],"k":"small","mv":{"pickles":"lorraine-s-ice-cream","delphine":"the-courthouse"},"w":"clouds"}
