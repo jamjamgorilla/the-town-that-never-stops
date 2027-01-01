@@ -123,3 +123,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 15:30 | Claude asked Town Hall for the wifi password and got a life story. | {"t":29980590.25,"at":"town-hall","who":["claude"],"k":"small","mv":{"stan":"the-diner","agnes":"the-diner"},"w":"clear"}
 15:30 | Lorraine ate gas station sushi standing up. | {"t":29980590.5,"at":"steve-s-bakery","who":["lorraine"],"k":"small","mv":{"officer-dan":"hank-s-farm","nurse-kim":"steve-s-bakery"},"w":"clear"}
 15:30 | Officer Dan looked at The Hospital for a while and felt unwell. | {"t":29980590.75,"at":"the-hospital","who":["officer-dan"],"k":"small","mv":{"agnes":"mo-s-garage","small-steve":"gary-s-hot-dogs","officer-dan":"the-hospital"},"w":"clear"}
+15:31 | Chuck ordered one single grape at Steve's Bakery and sent it back for being "too loud." | {"t":29980591.0,"at":"steve-s-bakery","who":["chuck"],"k":"small","mv":{"ferris":"the-park","chuck":"steve-s-bakery"},"w":"clear"}
