@@ -168,3 +168,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:41 | Stan raced a squirrel up a tree at The Park and is still up there. | {"t":29979581.5,"at":"the-park","who":["stan"],"k":"small","mv":{"stan":"the-park","penny":"spruce-house"},"w":"rain"}
 22:41 | Gary got a phone call and just listened. For an hour. | {"t":29979581.75,"at":"the-arcade","who":["gary"],"k":"small","mv":{"gary":"the-arcade"},"w":"rain"}
 22:42 | Gary asked for cereal with orange juice "but make it sad." Steve's Bakery knew exactly what that meant. | {"t":29979582.0,"at":"steve-s-bakery","who":["gary"],"k":"small","mv":{"gary":"steve-s-bakery","officer-dan":"birch-house"},"w":"rain"}
+22:42 | Claude gave Hank a compliment by accident. | {"t":29979582.25,"at":"the-hospital","who":["claude","hank"],"k":"small","mv":{"earl":"the-bank","claude":"the-hospital","hank":"the-hospital"},"w":"rain"}
