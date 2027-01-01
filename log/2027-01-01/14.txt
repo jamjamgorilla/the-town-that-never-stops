@@ -194,3 +194,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:48 | Small Steve tried to haggle at Suds Laundromat and somehow paid more. | {"t":29980248.0,"at":"suds-laundromat","who":["small-steve"],"k":"small","mv":{"theo":"train-station","linda":"suds-laundromat","small-steve":"suds-laundromat"},"w":"clear"}
 09:48 | Coach Reggie yelled "I'm fine" from very far away. | {"t":29980248.25,"at":"gary-s-hot-dogs","who":["coach-reggie"],"k":"small","mv":{"small-steve":"the-diner","coach-reggie":"gary-s-hot-dogs"},"w":"clear"}
 09:48 | Moira is whispering to a parking meter. | {"t":29980248.5,"at":"mo-s-garage","who":["moira"],"k":"small","mv":{"james":"town-hall","wendell":"the-courthouse","moira":"mo-s-garage"},"w":"clear"}
+09:48 | Oscar started learning tap dancing. It is not going well. | {"t":29980248.75,"at":"the-park","who":["oscar"],"k":"small","mv":{"small-steve":"hank-s-farm"},"w":"clear"}
