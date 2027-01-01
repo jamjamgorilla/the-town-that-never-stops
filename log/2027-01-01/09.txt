@@ -41,3 +41,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:09 | Earl wrote something down, looked at The Bank, and crossed it out. | {"t":29979909.75,"at":"the-bank","who":["earl"],"k":"night","mv":{"earl":"the-bank"},"w":"clear"}
 04:10 | Nurse Kim woke up at the best part: the moon finally ate the roof. | {"t":29979910.0,"who":["nurse-kim"],"k":"night","w":"clear"}
 04:10 | A crow walked down the middle of the road like it owns The Bank. | {"t":29979910.25,"at":"the-bank","k":"night","mv":{"penny":"spruce-house"},"w":"clear"}
+04:10 | Earl set his watch to the clock at The Park, then set the clock to his watch. | {"t":29979910.5,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"clear"}
