@@ -7,3 +7,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:01 | Moira put way too much salt on a corn dog and ate it out of pride. | {"t":29980021.25,"at":"steve-s-bakery","who":["moira"],"k":"small","mv":{"moira":"steve-s-bakery"},"w":"clear"}
 06:01 | Hank is a farmer, but not today, apparently. | {"t":29980021.5,"at":"steve-s-bakery","who":["hank"],"k":"small","mv":{"hank":"steve-s-bakery"},"w":"clear"}
 06:01 | Lou asked to speak to whoever is in charge at The Courthouse. It was them. | {"t":29980021.75,"at":"the-courthouse","who":["lou"],"k":"small","mv":{"lou":"the-courthouse"},"w":"clear"}
+06:02 | Theo parked across three spaces. Theo does not have a car. | {"t":29980022.0,"at":"duck-pond","who":["theo"],"k":"small","mv":{"dizzy":"maple-house","theo":"duck-pond"},"w":"clear"}
