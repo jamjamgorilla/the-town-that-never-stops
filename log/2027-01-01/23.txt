@@ -166,3 +166,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:41 | Big Steve asked what's good at Lorraine's Ice Cream. Everybody looked at the floor. | {"t":29980781.0,"at":"lorraine-s-ice-cream","who":["big-steve"],"k":"small","mv":{"wendell":"lorraine-s-ice-cream","lorraine":"the-diner","big-steve":"lorraine-s-ice-cream"},"w":"clear"}
 18:41 | Mrs. Crumb said "bees have meetings" to a full room at The Diner. Silence. | {"t":29980781.25,"at":"the-diner","who":["mrs-crumb"],"k":"small","mv":{"penny":"lorraine-s-ice-cream"},"w":"clear"}
 18:41 | James came to Steve's Bakery dressed for a different event. | {"t":29980781.5,"at":"steve-s-bakery","who":["james"],"k":"small","mv":{"stan":"steve-s-bakery"},"w":"clear"}
+18:41 | Delphine keeps saying "long story short" and then telling all of it. | {"t":29980781.75,"at":"the-diner","who":["delphine"],"k":"small","mv":{"coach-reggie":"lorraine-s-ice-cream","ferris":"gary-s-hot-dogs"},"w":"clear"}
