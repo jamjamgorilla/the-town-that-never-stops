@@ -222,3 +222,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:55 | One clap came from the roof of Lorraine's Ice Cream, then a pause, then an apology. | {"t":29979955.0,"at":"lorraine-s-ice-cream","k":"night","mv":{"ferris":"walnut-house"},"w":"clear"}
 04:55 | Rocco tried counting sheep and got a chicken. | {"t":29979955.25,"who":["rocco"],"k":"night","w":"clear"}
 04:55 | Earl set his watch to the clock at The Diner, then set the clock to his watch. | {"t":29979955.5,"at":"the-diner","who":["earl"],"k":"night","mv":{"earl":"the-diner"},"w":"clear"}
+04:55 | Claude talked in their sleep. It was mostly the word "soup." | {"t":29979955.75,"who":["claude"],"k":"night","w":"clear"}
