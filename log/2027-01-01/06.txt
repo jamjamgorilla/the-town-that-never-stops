@@ -198,3 +198,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:49 | Juniper turned the pillow over to the cold side. Best moment of the week. | {"t":29979769.0,"who":["juniper"],"k":"night","mv":{"penny":"spruce-house"},"w":"rain"}
 01:49 | Somebody whispering "no" came from under The School. | {"t":29979769.25,"at":"the-school","k":"night","w":"rain"}
 01:49 | Mrs. Crumb can't sleep and has sorted every sock by how unwell it looks. | {"t":29979769.5,"who":["mrs-crumb"],"k":"night","mv":{"walt":"pine-house"},"w":"rain"}
+01:49 | Claude is whispering to a parking meter. | {"t":29979769.75,"at":"steve-s-bakery","who":["claude"],"k":"small","mv":{"claude":"steve-s-bakery"},"w":"rain"}
