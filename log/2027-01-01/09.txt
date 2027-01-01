@@ -68,3 +68,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:16 | The awning at Train Station let go of all its water at once. | {"t":29979916.5,"at":"train-station","k":"night","w":"clear"}
 04:16 | Walt sat up, said "every door is a maybe", and went back to sleep. | {"t":29979916.75,"who":["walt"],"k":"night","w":"clear"}
 04:17 | Earl ate waffles on a bench and checked the time every ten seconds. | {"t":29979917.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
+04:17 | Wendell dreamed they were calm. Woke up hopeful. | {"t":29979917.25,"who":["wendell"],"k":"night","w":"clear"}
