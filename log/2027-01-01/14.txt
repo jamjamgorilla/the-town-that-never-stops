@@ -42,3 +42,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:10 | Oscar raced a squirrel up a tree at The Park and is still up there. | {"t":29980210.0,"at":"the-park","who":["oscar"],"k":"small","mv":{"beatrix":"the-diner","mo":"duck-pond","oscar":"the-park"},"w":"clouds"}
 09:10 | Lou drew Doris as a cat. Doris wants a copy. | {"t":29980210.25,"at":"the-hospital","who":["lou","doris"],"k":"small","fx":"heart","mv":{"roxy":"hank-s-farm","stan":"the-diner","doris":"the-hospital"},"w":"clouds"}
 09:10 | Fern is wearing their shirt backwards. It's been hours. | {"t":29980210.5,"at":"the-hospital","who":["fern"],"k":"small","mv":{"nurse-kim":"lorraine-s-ice-cream","hank":"the-fire-station"},"w":"clouds"}
+09:10 | Nurse Kim ate a whole onion standing up. | {"t":29980210.75,"at":"lorraine-s-ice-cream","who":["nurse-kim"],"k":"small","mv":{"otis":"lorraine-s-ice-cream","ferris":"lorraine-s-ice-cream"},"w":"clouds"}
