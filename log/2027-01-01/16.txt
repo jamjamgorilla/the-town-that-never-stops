@@ -185,3 +185,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","lor
 11:45 | Harold is wearing two hats in case one gets tired. | {"t":29980365.75,"at":"mo-s-garage","who":["harold"],"k":"small","mv":{"officer-dan":"the-hospital","otis":"gary-s-hot-dogs"},"w":"clear"}
 11:46 | Priya tried to high five a street sign. | {"t":29980366.0,"at":"lorraine-s-ice-cream","who":["priya"],"k":"small","mv":{"nurse-kim":"the-school","walt":"lorraine-s-ice-cream"},"w":"clear"}
 11:46 | Coach Reggie tripped over nothing and blamed Gary. | {"t":29980366.25,"at":"the-courthouse","who":["coach-reggie","gary"],"k":"small","mv":{"otis":"suds-laundromat","lou":"the-diner","gary":"the-courthouse"},"w":"clear"}
+11:46 | Oscar guessed Harold's age and had to leave Mo's Garage. | {"t":29980366.5,"at":"mo-s-garage","who":["oscar","harold"],"k":"small","mv":{"roxy":"mo-s-garage","gladys":"hank-s-farm"},"w":"clear"}
