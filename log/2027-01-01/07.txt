@@ -102,3 +102,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:25 | Somebody left a chair facing the wall outside The Library. | {"t":29979805.0,"at":"the-library","k":"night","w":"clear"}
 02:25 | Linda keeps hearing a splash. It's the pipes. It's probably the pipes. | {"t":29979805.25,"who":["linda"],"k":"night","w":"clear"}
 02:25 | A possum and Earl looked at each other for a while. Earl went first. | {"t":29979805.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
+02:25 | Earl tried counting sheep and got a frog. | {"t":29979805.75,"who":["earl"],"k":"night","w":"clear"}
