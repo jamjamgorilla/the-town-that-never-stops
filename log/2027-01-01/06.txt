@@ -31,3 +31,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:07 | Somebody left a chair facing the wall outside Lorraine's Ice Cream. | {"t":29979727.25,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
 01:07 | Earl returned a library book through the mail slot at Mo's Garage. It isn't the library. | {"t":29979727.5,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"officer-dan":"birch-house","earl":"mo-s-garage"},"w":"rain"}
 01:07 | Earl opened a door at Duck Pond that nobody has seen before. Closed it. | {"t":29979727.75,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"rain"}
+01:08 | Pickles is awake thinking about something they said in 2009. | {"t":29979728.0,"who":["pickles"],"k":"night","w":"rain"}
