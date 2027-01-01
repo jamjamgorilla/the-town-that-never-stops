@@ -180,3 +180,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:44 | Pickles asked Roxy to describe The Observatory in one word. Roxy used nine. | {"t":29979584.5,"at":"the-observatory","who":["pickles","roxy"],"k":"small","mv":{"wendell":"maple-house","roxy":"the-observatory"},"w":"rain"}
 22:44 | Stan wrote a strongly worded letter to a raccoon. | {"t":29979584.75,"at":"the-park","who":["stan"],"k":"small","w":"rain"}
 22:45 | Marge left the unicycle at Gary's Hot Dogs, ran back, and hugged it. | {"t":29979585.0,"at":"gary-s-hot-dogs","who":["marge"],"k":"small","mv":{"marge":"gary-s-hot-dogs"},"w":"rain"}
+22:45 | Otis sneezed so loud that Train Station went quiet. | {"t":29979585.25,"at":"train-station","who":["otis"],"k":"small","mv":{"stan":"spruce-house"},"w":"rain"}
