@@ -185,3 +185,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 19:45 | Harold took the long way to The Park and is proud of it. | {"t":29979405.75,"at":"the-park","who":["harold"],"k":"small","mv":{"theo":"hank-s-farm","claude":"the-arcade"},"w":"clear"}
 19:46 | Otis applauded a possum for crossing the road. | {"t":29979406.0,"at":"train-station","who":["otis"],"k":"small","mv":{"dizzy":"the-park","otis":"train-station"},"w":"clear"}
 19:46 | Tobias lost a thumb war against themselves. | {"t":29979406.25,"at":"the-fire-station","who":["tobias"],"k":"small","mv":{"marge":"steve-s-bakery","brenda":"steve-s-bakery"},"w":"clear"}
+19:46 | Big Steve looked at Lorraine's Ice Cream for a while and felt hungry. | {"t":29979406.5,"at":"lorraine-s-ice-cream","who":["big-steve"],"k":"small","mv":{"roxy":"spruce-house"},"w":"clear"}
