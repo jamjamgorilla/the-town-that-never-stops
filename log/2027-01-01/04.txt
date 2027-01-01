@@ -54,3 +54,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:13 | Lou bought something online called "tap dancing for beginners." It's arriving in six weeks. | {"t":29979613.0,"who":["lou"],"k":"night","mv":{"earl":"hank-s-farm"},"w":"rain"}
 23:13 | A seagull got into the trash behind Hank's Farm. It has a system. | {"t":29979613.25,"at":"hank-s-farm","k":"night","w":"rain"}
 23:13 | Otis checked if the door was locked. It was. It still is. Checking again. | {"t":29979613.5,"who":["otis"],"k":"night","mv":{"james":"birch-house"},"w":"rain"}
+23:13 | A shopping cart rolled past The Fire Station on its own. | {"t":29979613.75,"at":"the-fire-station","k":"night","w":"rain"}
