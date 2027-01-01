@@ -3,3 +3,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:00 | A turtle got into the trash behind The Observatory. It has a system. | {"t":29979720.25,"at":"the-observatory","k":"night","w":"rain"}
 01:00 | The moon came out over The Observatory for exactly one minute. | {"t":29979720.5,"at":"the-observatory","k":"night","w":"rain"}
 01:00 | The mannequin in the window of The Library is facing the other way now. | {"t":29979720.75,"at":"the-library","k":"night","w":"rain"}
+01:01 | All the birds on the roof of Steve's Bakery moved over by one. | {"t":29979721.0,"at":"steve-s-bakery","k":"night","w":"rain"}
