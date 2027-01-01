@@ -211,3 +211,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:52 | Moira had a nightmare about knitting. There was a judge. | {"t":29979952.25,"who":["moira"],"k":"night","mv":{"earl":"the-park"},"w":"clear"}
 04:52 | Fern dreamed that their own elbow won an argument. | {"t":29979952.5,"who":["fern"],"k":"night","w":"clear"}
 04:52 | Earl counted the windows on The Arcade and got a different number than last night. | {"t":29979952.75,"at":"the-arcade","who":["earl"],"k":"night","mv":{"earl":"the-arcade"},"w":"clear"}
+04:53 | Quiet. Even the pigeons are asleep. | {"t":29979953.0,"at":"birch-house","k":"night","w":"clear"}
