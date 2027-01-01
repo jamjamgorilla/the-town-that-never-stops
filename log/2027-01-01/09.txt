@@ -60,3 +60,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:14 | Dizzy remembered Otis's birthday. It was in the spring. | {"t":29979914.5,"who":["dizzy"],"k":"night","w":"clear"}
 04:14 | Delphine looked up "can a pigeon hold a grudge" and is reading page nine. | {"t":29979914.75,"who":["delphine"],"k":"night","w":"clear"}
 04:15 | Earl had the same dream again: their third grade teacher sold them a bridge. | {"t":29979915.0,"who":["earl"],"k":"night","w":"clear"}
+04:15 | James started one chapter four chapters ago. | {"t":29979915.25,"who":["james"],"k":"night","w":"clear"}
