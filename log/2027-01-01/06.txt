@@ -116,3 +116,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:28 | The sign at The Courthouse buzzed, said "PEN", and went dark. | {"t":29979748.5,"at":"the-courthouse","k":"night","mv":{"theo":"elm-house"},"w":"rain"}
 01:28 | Hank and Ferris waved at each other from their windows and will never bring it up. | {"t":29979748.75,"who":["hank"],"k":"night","w":"rain"}
 01:29 | All the birds on the roof of The Bank moved over by one. | {"t":29979749.0,"at":"the-bank","k":"night","w":"rain"}
+01:29 | The phone at Duck Pond rang eleven times. On the twelfth, it stopped itself. | {"t":29979749.25,"at":"duck-pond","k":"night","w":"rain"}
