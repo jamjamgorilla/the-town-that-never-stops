@@ -119,3 +119,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","lor
 11:29 | Bucky sneezed so loud that Duck Pond went quiet. | {"t":29980349.25,"at":"duck-pond","who":["bucky"],"k":"small","mv":{"beatrix":"steve-s-bakery"},"w":"clear"}
 11:29 | Fern said "watch this" at The Park. Nobody was watching. | {"t":29980349.5,"at":"the-park","who":["fern"],"k":"small","mv":{"mrs-crumb":"the-diner","officer-dan":"the-diner"},"w":"clear"}
 11:29 | Lou practiced their signature on a napkin and then autographed The Courthouse. | {"t":29980349.75,"at":"the-courthouse","who":["lou"],"k":"small","mv":{"mo":"the-park","ferris":"the-courthouse"},"w":"clear"}
+11:30 | Pickles challenged Gary to a walk-off. Neither of them knows what that is. | {"t":29980350.0,"at":"hank-s-farm","who":["pickles","gary"],"k":"small","mv":{"james":"the-fire-station","mrs-crumb":"train-station","pickles":"hank-s-farm","gary":"hank-s-farm"},"w":"clear"}
