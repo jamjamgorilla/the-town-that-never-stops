@@ -39,3 +39,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:09 | Mo tried to pay at Suds Laundromat with a really good story. | {"t":29980029.25,"at":"suds-laundromat","who":["mo"],"k":"small","mv":{"roxy":"hazel-house","penny":"spruce-house","mo":"suds-laundromat"},"w":"clear"}
 06:09 | Rocco made a sandcastle at Gary's Hot Dogs. There's no sand there. | {"t":29980029.5,"at":"gary-s-hot-dogs","who":["rocco"],"k":"small","mv":{"stan":"spruce-house","rocco":"gary-s-hot-dogs"},"w":"clear"}
 06:09 | Theo and Lou did the thing where you both step the same way. Six times. | {"t":29980029.75,"at":"the-diner","who":["theo","lou"],"k":"small","mv":{"small-steve":"maple-house","theo":"the-diner","lou":"the-diner"},"w":"clear"}
+06:10 | Linda has a new theory: the library has a basement. | {"t":29980030.0,"at":"duck-pond","who":["linda"],"k":"small","mv":{"linda":"duck-pond"},"w":"clear"}
