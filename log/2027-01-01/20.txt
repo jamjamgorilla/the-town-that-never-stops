@@ -238,3 +238,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 15:59 | Doris found a note that says "rain is free." It's in their own handwriting. | {"t":29980619.0,"at":"suds-laundromat","who":["doris"],"k":"small","mv":{"stan":"the-hospital"},"w":"clear"}
 15:59 | Priya whistled the same four notes for half an hour. | {"t":29980619.25,"at":"the-library","who":["priya"],"k":"small","mv":{"pickles":"train-station","mrs-crumb":"town-hall"},"w":"clear"}
 15:59 | Bucky named a goat Paul. The goat did not agree to this. | {"t":29980619.5,"at":"the-courthouse","who":["bucky"],"k":"small","mv":{"ferris":"town-hall","delphine":"the-park"},"w":"clear"}
+15:59 | A raccoon followed Lou all the way to The Diner. | {"t":29980619.75,"at":"the-diner","who":["lou"],"k":"small","mv":{"gladys":"the-bank","lorraine":"the-fire-station"},"w":"clear"}
