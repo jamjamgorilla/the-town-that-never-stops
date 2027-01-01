@@ -39,3 +39,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:09 | Gladys dreamed about a second town. It had the same people but better parking. | {"t":29979729.25,"who":["gladys"],"k":"night","w":"rain"}
 01:09 | It's so quiet at Train Station that you can hear the signs. | {"t":29979729.5,"at":"train-station","k":"night","w":"rain"}
 01:09 | Small Steve gave directions to The Observatory. They were for a different town. | {"t":29979729.75,"at":"the-observatory","who":["small-steve"],"k":"small","mv":{"small-steve":"the-observatory"},"w":"rain"}
+01:10 | A crow walked down the middle of the road like it owns The Arcade. | {"t":29979730.0,"at":"the-arcade","k":"night","w":"rain"}
