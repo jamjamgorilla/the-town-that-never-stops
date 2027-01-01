@@ -85,3 +85,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:20 | Officer Dan proposed a toast at The Diner, to toast. | {"t":29979560.75,"at":"the-diner","who":["officer-dan"],"k":"small","mv":{"officer-dan":"the-diner"},"w":"clear"}
 22:21 | Coach Reggie returned something to Mo's Garage that was never from Mo's Garage. | {"t":29979561.0,"at":"mo-s-garage","who":["coach-reggie"],"k":"small","mv":{"coach-reggie":"mo-s-garage"},"w":"clear"}
 22:21 | James asked a duck for advice and seems happy with it. | {"t":29979561.25,"at":"gary-s-hot-dogs","who":["james"],"k":"small","mv":{"james":"gary-s-hot-dogs"},"w":"rain"}
+22:21 | Lorraine and Beatrix started a club. The only rule is "rain is free." | {"t":29979561.5,"at":"the-observatory","who":["lorraine","beatrix"],"k":"small","fx":"heart","mv":{"wendell":"maple-house","beatrix":"the-observatory"},"w":"rain"}
