@@ -33,3 +33,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:07 | Earl opened a door at Duck Pond that nobody has seen before. Closed it. | {"t":29979727.75,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"rain"}
 01:08 | Pickles is awake thinking about something they said in 2009. | {"t":29979728.0,"who":["pickles"],"k":"night","w":"rain"}
 01:08 | The vending machine near Hank's Farm hummed a song. | {"t":29979728.25,"at":"hank-s-farm","k":"night","w":"rain"}
+01:08 | Earl counted the windows on The Park and got a different number than last night. | {"t":29979728.5,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"rain"}
