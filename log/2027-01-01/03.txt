@@ -54,3 +54,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:13 | Otis rang the little bell at The Hospital and ran. | {"t":29979553.0,"at":"the-hospital","who":["otis"],"k":"small","mv":{"wendell":"maple-house","otis":"the-hospital"},"w":"clear"}
 22:13 | Mo challenged Mrs. Crumb to a walk-off. Neither of them knows what that is. | {"t":29979553.25,"at":"lorraine-s-ice-cream","who":["mo","mrs-crumb"],"k":"small","mv":{"ferris":"walnut-house","gary":"birch-house","mrs-crumb":"lorraine-s-ice-cream"},"w":"clear"}
 22:13 | Marge gave directions to The Arcade. They were for a different town. | {"t":29979553.5,"at":"the-arcade","who":["marge"],"k":"small","mv":{"earl":"suds-laundromat","marge":"the-arcade"},"w":"clear"}
+22:13 | Chuck put a sign outside The Observatory that just says "soon." | {"t":29979553.75,"at":"the-observatory","who":["chuck"],"k":"small","mv":{"james":"birch-house","beatrix":"pine-house"},"w":"clear"}
