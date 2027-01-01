@@ -124,3 +124,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:30 | Bucky put way too much salt on a pickle and ate it out of pride. | {"t":29980050.5,"at":"the-diner","who":["bucky"],"k":"small","mv":{"mrs-crumb":"birch-house","bucky":"the-diner"},"w":"clouds"}
 06:30 | Walt ate spaghetti standing up. | {"t":29980050.75,"at":"train-station","who":["walt"],"k":"small","mv":{"walt":"train-station"},"w":"clouds"}
 06:31 | Priya tried to high five a street sign. | {"t":29980051.0,"at":"suds-laundromat","who":["priya"],"k":"small","mv":{"stan":"spruce-house"},"w":"clouds"}
+06:31 | Rocco asked Suds Laundromat if they had this in blue. It was a wall. | {"t":29980051.25,"at":"suds-laundromat","who":["rocco"],"k":"small","mv":{"rocco":"suds-laundromat"},"w":"clouds"}
