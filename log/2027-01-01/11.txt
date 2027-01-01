@@ -68,3 +68,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:16 | Lorraine made Doris promise not to tell. Doris told The Library. | {"t":29980036.5,"at":"the-library","who":["lorraine","doris"],"k":"small","mv":{"lorraine":"the-library","doris":"the-library"},"w":"clear"}
 06:16 | Tobias brought a canoe to Hank's Farm and won't explain. | {"t":29980036.75,"at":"hank-s-farm","who":["tobias"],"k":"small","mv":{"tobias":"hank-s-farm"},"w":"clear"}
 06:17 | James named a duck Lunch. The duck did not agree to this. | {"t":29980037.0,"at":"train-station","who":["james"],"k":"small","mv":{"james":"train-station"},"w":"clear"}
+06:17 | Gladys did a cartwheel at Town Hall. Most of one. | {"t":29980037.25,"at":"town-hall","who":["gladys"],"k":"small","mv":{"gladys":"town-hall"},"w":"clear"}
