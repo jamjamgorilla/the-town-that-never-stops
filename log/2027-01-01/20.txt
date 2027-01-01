@@ -205,3 +205,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 15:50 | Rocco sneezed so loud that The Bank went quiet. | {"t":29980610.75,"at":"the-bank","who":["rocco"],"k":"small","mv":{"gladys":"lorraine-s-ice-cream","officer-dan":"the-bank"},"w":"clear"}
 15:51 | Lou offered Walt forty bucks for the typewriter. Walt was offended. | {"t":29980611.0,"at":"mo-s-garage","who":["walt","lou"],"k":"small","mv":{"james":"town-hall","mo":"mo-s-garage","lou":"mo-s-garage"},"w":"clear"}
 15:51 | Rocco held a tiny funeral for spaghetti. | {"t":29980611.25,"at":"the-bank","who":["rocco"],"k":"small","mv":{"mo":"gary-s-hot-dogs","pickles":"hank-s-farm"},"w":"clear"}
+15:51 | Big Steve is a firefighter, but not today, apparently. | {"t":29980611.5,"at":"hank-s-farm","who":["big-steve"],"k":"small","mv":{"lou":"steve-s-bakery","mo":"the-fire-station"},"w":"clear"}
