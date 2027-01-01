@@ -222,3 +222,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:55 | Rocco keeps saying "long story short" and then telling all of it. | {"t":29980495.0,"at":"the-diner","who":["rocco"],"k":"small","mv":{"nurse-kim":"the-diner","gladys":"lorraine-s-ice-cream","rocco":"the-diner"},"w":"clouds"}
 13:55 | Ferris bought Stan spaghetti. Stan cried a little. | {"t":29980495.25,"at":"the-diner","who":["ferris","stan"],"k":"small","fx":"heart","mv":{"james":"gary-s-hot-dogs","mrs-crumb":"steve-s-bakery"},"w":"clouds"}
 13:55 | Wendell rang the little bell at The School and ran. | {"t":29980495.5,"at":"the-school","who":["wendell"],"k":"small","mv":{"lou":"lorraine-s-ice-cream","lorraine":"steve-s-bakery","wendell":"the-school"},"w":"clouds"}
+13:55 | Chuck read a whole sign at The Library out loud, slowly. | {"t":29980495.75,"at":"the-library","who":["chuck"],"k":"small","mv":{"officer-dan":"gary-s-hot-dogs","chuck":"the-library"},"w":"clouds"}
