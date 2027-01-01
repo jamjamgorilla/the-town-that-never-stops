@@ -110,3 +110,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:27 | Earl counted the windows on Mo's Garage and got a different number than last night. | {"t":29979927.0,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"clear"}
 04:27 | Earl paid a goat in cash. | {"t":29979927.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 04:27 | Claude woke up, said "Mo's Garage" very clearly, and has no memory of it. | {"t":29979927.5,"who":["claude"],"k":"night","w":"clear"}
+04:27 | Otis rolled over and is now fully off the bed. | {"t":29979927.75,"who":["otis"],"k":"night","w":"clear"}
