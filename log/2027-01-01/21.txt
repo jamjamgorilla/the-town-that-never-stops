@@ -223,3 +223,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:55 | Chuck is still talking about the time one bench was two countries. | {"t":29980675.25,"at":"the-diner","who":["chuck"],"k":"small","mv":{"mrs-crumb":"the-park","small-steve":"suds-laundromat"},"w":"clear"}
 16:55 | Walt took the long way to The School and is proud of it. | {"t":29980675.5,"at":"the-school","who":["walt"],"k":"small","mv":{"delphine":"train-station","lorraine":"town-hall"},"w":"clear"}
 16:55 | Delphine walked into Train Station, forgot why, and left. | {"t":29980675.75,"at":"train-station","who":["delphine"],"k":"small","mv":{"penny":"duck-pond","small-steve":"mo-s-garage"},"w":"clear"}
+16:56 | Nurse Kim tripped over nothing and blamed Bucky. | {"t":29980676.0,"at":"train-station","who":["nurse-kim","bucky"],"k":"small","mv":{"lou":"the-fire-station","small-steve":"the-bank","nurse-kim":"train-station","bucky":"train-station"},"w":"clear"}
