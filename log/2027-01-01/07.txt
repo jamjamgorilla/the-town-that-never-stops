@@ -87,3 +87,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:21 | A bus nobody has a schedule for stopped at Duck Pond. No one got off. | {"t":29979801.25,"at":"duck-pond","k":"night","w":"clear"}
 02:21 | A balloon came down behind The Park. It's from a party nobody remembers. | {"t":29979801.5,"at":"the-park","k":"night","w":"clear"}
 02:21 | James is still talking about the time Ferris brought a door to dinner. | {"t":29979801.75,"at":"mo-s-garage","who":["james"],"k":"small","mv":{"earl":"steve-s-bakery"},"w":"clear"}
+02:22 | Doris wrote down a dream. In the morning it'll just say "a bun with no hot dog." | {"t":29979802.0,"who":["doris"],"k":"night","w":"clear"}
