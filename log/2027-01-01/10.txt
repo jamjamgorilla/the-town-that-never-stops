@@ -228,3 +228,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:56 | A door that isn't there closing came from the roof of The Bank, then a pause, then an apology. | {"t":29980016.5,"at":"the-bank","k":"night","w":"clear"}
 05:56 | Earl opened a door at The Arcade that nobody has seen before. Closed it. | {"t":29980016.75,"at":"the-arcade","who":["earl"],"k":"night","mv":{"earl":"the-arcade"},"w":"clear"}
 05:57 | A raccoon is on the roof of Mo's Garage. It got there somehow. | {"t":29980017.0,"at":"mo-s-garage","k":"night","w":"clear"}
+05:57 | Big Steve and Oscar are both awake and don't know it. | {"t":29980017.25,"who":["big-steve"],"k":"night","w":"clear"}
