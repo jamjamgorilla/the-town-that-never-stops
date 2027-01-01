@@ -204,3 +204,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:50 | Moira dreamed about Harold. In the dream, Harold had their face. | {"t":29979890.5,"who":["moira"],"k":"night","w":"clear"}
 03:50 | Oscar turned the pillow over to the cold side. Best moment of the week. | {"t":29979890.75,"who":["oscar"],"k":"night","w":"clear"}
 03:51 | Earl paid a squirrel in cash. | {"t":29979891.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
+03:51 | Walt sat up, said "a chair is a bed for sitting", and went back to sleep. | {"t":29979891.25,"who":["walt"],"k":"night","w":"clear"}
