@@ -228,3 +228,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:56 | James and Harold high fived and missed. They are both pretending it was planned. | {"t":29980076.5,"at":"train-station","who":["james","harold"],"k":"small","mv":{"otis":"maple-house","harold":"train-station"},"w":"clouds"}
 06:56 | Lou and Gary sat at Gary's Hot Dogs and said nothing. It was nice. | {"t":29980076.75,"at":"gary-s-hot-dogs","who":["lou","gary"],"k":"small","fx":"heart","mv":{"theo":"elm-house","lou":"gary-s-hot-dogs","gary":"gary-s-hot-dogs"},"w":"clouds"}
 06:57 | James stared into Train Station's window, then realized people were inside. | {"t":29980077.0,"at":"train-station","who":["james"],"k":"small","mv":{"lou":"willow-house","gladys":"cedar-house"},"w":"clouds"}
+06:57 | Bucky is wearing their shirt backwards. It's been hours. | {"t":29980077.25,"at":"suds-laundromat","who":["bucky"],"k":"small","mv":{"bucky":"suds-laundromat"},"w":"clouds"}
