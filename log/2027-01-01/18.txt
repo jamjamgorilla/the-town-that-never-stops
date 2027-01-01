@@ -190,3 +190,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:47 | James ate one single grape and said it tasted like a Wednesday. | {"t":29980487.0,"at":"train-station","who":["james"],"k":"small","mv":{"beatrix":"gary-s-hot-dogs","james":"train-station"},"w":"clouds"}
 13:47 | Theo flew a kite at Hank's Farm. The kite had other plans. | {"t":29980487.25,"at":"hank-s-farm","who":["theo"],"k":"small","mv":{"pickles":"gary-s-hot-dogs","theo":"hank-s-farm"},"w":"clouds"}
 13:47 | Doris got lost inside The Observatory. It is one room. | {"t":29980487.5,"at":"the-observatory","who":["doris"],"k":"small","mv":{"mrs-crumb":"lorraine-s-ice-cream","doris":"the-observatory"},"w":"clouds"}
+13:47 | Lorraine spelled Big Steve's name wrong on purpose. | {"t":29980487.75,"at":"the-diner","who":["lorraine","big-steve"],"k":"small","mv":{"beatrix":"the-diner","lou":"gary-s-hot-dogs","big-steve":"the-diner"},"w":"clouds"}
