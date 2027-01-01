@@ -27,3 +27,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:06 | Moira and Claude sat at Duck Pond and said nothing. It was nice. | {"t":29979726.25,"at":"duck-pond","who":["moira","claude"],"k":"small","fx":"heart","mv":{"claude":"duck-pond"},"w":"rain"}
 01:06 | Quiet. Even the squirrels are asleep. | {"t":29979726.5,"at":"hazel-house","k":"night","w":"rain"}
 01:06 | Moira fell asleep at Hank's Farm and woke up with a possum on them. | {"t":29979726.75,"at":"hank-s-farm","who":["moira"],"k":"small","mv":{"earl":"hazel-house","moira":"hank-s-farm"},"w":"rain"}
+01:07 | The awning at Suds Laundromat let go of all its water at once. | {"t":29979727.0,"at":"suds-laundromat","k":"night","w":"rain"}
