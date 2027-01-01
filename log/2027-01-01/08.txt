@@ -117,3 +117,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:28 | Big Steve is reading old messages from Oscar and getting brave all over again. | {"t":29979868.75,"who":["big-steve"],"k":"night","w":"clear"}
 03:29 | Beatrix proposed a toast at Gary's Hot Dogs, to toast. | {"t":29979869.0,"at":"gary-s-hot-dogs","who":["beatrix"],"k":"small","mv":{"beatrix":"gary-s-hot-dogs"},"w":"clear"}
 03:29 | Coach Reggie is looking out the window at a turtle. The turtle is looking in. | {"t":29979869.25,"who":["coach-reggie"],"k":"night","w":"clear"}
+03:29 | Stan laughed out loud in their sleep. Brenda would like to know why. | {"t":29979869.5,"who":["stan"],"k":"night","w":"clear"}
