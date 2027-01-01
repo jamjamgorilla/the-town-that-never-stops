@@ -215,3 +215,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-di
 14:53 | Coach Reggie said "you too" when nobody had said anything. | {"t":29980553.25,"at":"the-bank","who":["coach-reggie"],"k":"small","mv":{"nurse-kim":"the-park","delphine":"steve-s-bakery"},"w":"clouds"}
 14:53 | Gary did one push-up and told everybody at The Courthouse. | {"t":29980553.5,"at":"the-courthouse","who":["gary"],"k":"small","mv":{"lorraine":"the-park","coach-reggie":"gary-s-hot-dogs"},"w":"clouds"}
 14:53 | Linda wrote a strong letter to a stray dog. | {"t":29980553.75,"at":"suds-laundromat","who":["linda"],"k":"small","mv":{"claude":"the-park","agnes":"the-bank"},"w":"clouds"}
+14:54 | James is teaching Fern juggling. Fern is already better at it. | {"t":29980554.0,"at":"mo-s-garage","who":["james","fern"],"k":"small","mv":{"officer-dan":"gary-s-hot-dogs","mo":"the-school","fern":"mo-s-garage"},"w":"clouds"}
