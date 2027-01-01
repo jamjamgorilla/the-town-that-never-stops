@@ -231,3 +231,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:57 | Coach Reggie woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29979957.25,"who":["coach-reggie"],"k":"night","w":"clear"}
 04:57 | Harold put on one sock, thought about it, and went back to bed like that. | {"t":29979957.5,"who":["harold"],"k":"night","mv":{"lou":"willow-house"},"w":"clear"}
 04:57 | The cooler at Town Hall turned itself on and is very proud of it. | {"t":29979957.75,"at":"town-hall","k":"night","w":"clear"}
+04:58 | A raccoon looked at the moon for a long time. | {"t":29979958.0,"at":"hazel-house","k":"night","w":"clear"}
