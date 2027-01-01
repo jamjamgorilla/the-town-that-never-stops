@@ -29,3 +29,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:06 | Officer Dan tipped Gary's Hot Dogs in buttons. | {"t":29980746.75,"at":"gary-s-hot-dogs","who":["officer-dan"],"k":"small","mv":{"lorraine":"steve-s-bakery","james":"lorraine-s-ice-cream","officer-dan":"gary-s-hot-dogs"},"w":"clear"}
 18:07 | Lorraine looked at Steve's Bakery for a while and felt nostalgic. | {"t":29980747.0,"at":"steve-s-bakery","who":["lorraine"],"k":"small","mv":{"lou":"steve-s-bakery"},"w":"clear"}
 18:07 | Moira showed Roxy a whistle. Roxy was not ready. | {"t":29980747.25,"at":"the-library","who":["moira","roxy"],"k":"small","mv":{"james":"steve-s-bakery","roxy":"the-library"},"w":"clear"}
+18:07 | Wendell tried to high five a street sign. | {"t":29980747.5,"at":"gary-s-hot-dogs","who":["wendell"],"k":"small","mv":{"claude":"gary-s-hot-dogs","nurse-kim":"lorraine-s-ice-cream","wendell":"gary-s-hot-dogs"},"w":"clear"}
