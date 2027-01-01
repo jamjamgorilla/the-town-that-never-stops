@@ -8,3 +8,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-di
 14:01 | Nurse Kim asked Tobias "do I look hungry to you?" and Tobias said yes. | {"t":29980501.5,"at":"the-diner","who":["nurse-kim","tobias"],"k":"small","mv":{"tobias":"the-diner"},"w":"clouds"}
 14:01 | Lou made a sandcastle at Steve's Bakery. There's no sand there. | {"t":29980501.75,"at":"steve-s-bakery","who":["lou"],"k":"small","mv":{"ferris":"the-park","penny":"hank-s-farm"},"w":"clouds"}
 14:02 | Ferris sneezed so loud that The Park went quiet. | {"t":29980502.0,"at":"the-park","who":["ferris"],"k":"small","mv":{"james":"duck-pond","roxy":"the-diner"},"w":"clouds"}
+14:02 | Fern and Mo started a club. The only rule is "a chair is a bed for sitting." | {"t":29980502.25,"at":"the-park","who":["fern","mo"],"k":"small","fx":"heart","mv":{"nurse-kim":"the-courthouse","penny":"the-courthouse","fern":"the-park","mo":"the-park"},"w":"clouds"}
