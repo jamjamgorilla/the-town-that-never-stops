@@ -214,3 +214,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:53 | Priya keeps hearing a very small bell. It's the pipes. It's probably the pipes. | {"t":29979893.0,"who":["priya"],"k":"night","w":"clear"}
 03:53 | Earl tapped twice on the wall of Gary's Hot Dogs. The wall tapped back once. | {"t":29979893.25,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"clear"}
 03:53 | Ferris got up for water and stepped on something. The town heard about it. | {"t":29979893.5,"who":["ferris"],"k":"night","w":"clear"}
+03:53 | The awning at Town Hall let go of all its water at once. | {"t":29979893.75,"at":"town-hall","k":"night","w":"clear"}
