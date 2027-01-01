@@ -127,3 +127,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:31 | Nurse Kim got up for water and stepped on something. The town heard about it. | {"t":29979751.25,"who":["nurse-kim"],"k":"night","w":"rain"}
 01:31 | Earl is at Hank's Farm. Hank's Farm is closed. | {"t":29979751.5,"at":"hank-s-farm","who":["earl"],"k":"night","mv":{"earl":"hank-s-farm"},"w":"rain"}
 01:31 | A leaf blew all the way from Duck Pond to somewhere better. | {"t":29979751.75,"at":"duck-pond","k":"night","w":"rain"}
+01:32 | The streetlight by The Bank went pink for a second, then acted normal. | {"t":29979752.0,"at":"the-bank","k":"night","w":"rain"}
