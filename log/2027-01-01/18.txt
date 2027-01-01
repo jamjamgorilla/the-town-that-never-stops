@@ -49,3 +49,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:11 | Brenda filled out a form at The Courthouse about losing a form. | {"t":29980451.75,"at":"the-courthouse","who":["brenda"],"k":"small","mv":{"lou":"the-diner","pickles":"the-diner","brenda":"the-courthouse"},"w":"clear"}
 13:12 | Penny got lost inside The Arcade. It is one room. | {"t":29980452.0,"at":"the-arcade","who":["penny"],"k":"small","mv":{"james":"steve-s-bakery","delphine":"lorraine-s-ice-cream","penny":"the-arcade"},"w":"clear"}
 13:12 | Coach Reggie proposed a toast at Steve's Bakery, to toast. | {"t":29980452.25,"at":"steve-s-bakery","who":["coach-reggie"],"k":"small","mv":{"coach-reggie":"steve-s-bakery"},"w":"clear"}
+13:12 | Delphine asked Gary to describe The Library in one word. Gary used nine. | {"t":29980452.5,"at":"the-library","who":["delphine","gary"],"k":"small","mv":{"pickles":"gary-s-hot-dogs","delphine":"the-library","gary":"the-library"},"w":"clear"}
