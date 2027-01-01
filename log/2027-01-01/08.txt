@@ -145,3 +145,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:35 | Wendell dreamed that the bakery uses store-bought bread. | {"t":29979875.75,"who":["wendell"],"k":"night","w":"clear"}
 03:36 | Earl counted the windows on The Library and got a different number than last night. | {"t":29979876.0,"at":"the-library","who":["earl"],"k":"night","mv":{"earl":"the-library"},"w":"clear"}
 03:36 | Earl shook hands with a duck. It looked official. | {"t":29979876.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
+03:36 | Chuck woke up, said "Steve's Bakery" very clearly, and has no memory of it. | {"t":29979876.5,"who":["chuck"],"k":"night","w":"clear"}
