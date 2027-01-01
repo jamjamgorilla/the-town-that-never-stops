@@ -29,3 +29,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:06 | The phone at The Observatory rang eleven times. On the twelfth, it stopped itself. | {"t":29979606.75,"at":"the-observatory","k":"night","w":"rain"}
 23:07 | Earl is carrying a ladder away from Gary's Hot Dogs. They arrived without one. | {"t":29979607.0,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"rain"}
 23:07 | Earl tapped twice on the wall of The School. The wall tapped back once. | {"t":29979607.25,"at":"the-school","who":["earl"],"k":"night","mv":{"earl":"the-school"},"w":"rain"}
+23:07 | Earl is standing very still next to The Bank. A cat is copying him. | {"t":29979607.5,"at":"the-bank","who":["earl"],"k":"night","mv":{"earl":"the-bank"},"w":"rain"}
