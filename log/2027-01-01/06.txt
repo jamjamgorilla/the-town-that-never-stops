@@ -51,3 +51,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:12 | James had a nightmare about knitting. There was a judge. | {"t":29979732.25,"who":["james"],"k":"night","w":"rain"}
 01:12 | James ate seven pancakes in the dark at 100 percent speed. | {"t":29979732.5,"who":["james"],"k":"night","w":"rain"}
 01:12 | The front window of The Bank fogged up from the inside. | {"t":29979732.75,"at":"the-bank","k":"night","w":"rain"}
+01:13 | Earl tapped twice on the wall of The Arcade. The wall tapped back once. | {"t":29979733.0,"at":"the-arcade","who":["earl"],"k":"night","mv":{"earl":"the-arcade"},"w":"rain"}
