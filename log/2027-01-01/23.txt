@@ -91,3 +91,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:22 | Otis is on a third plate of something at The Diner. Nobody knows what it is. | {"t":29980762.25,"at":"the-diner","who":["otis"],"k":"small","mv":{"roxy":"gary-s-hot-dogs","officer-dan":"the-diner"},"w":"clear"}
 18:22 | Lorraine stared into The Diner's window, then realized people were inside. | {"t":29980762.5,"at":"the-diner","who":["lorraine"],"k":"small","mv":{"wendell":"the-diner","pickles":"lorraine-s-ice-cream"},"w":"clear"}
 18:22 | Ferris asked Gary's Hot Dogs for a menu and read it like a novel. | {"t":29980762.75,"at":"gary-s-hot-dogs","who":["ferris"],"k":"small","mv":{"ferris":"gary-s-hot-dogs"},"w":"clear"}
+18:23 | Mo skipped a rock at Duck Pond. It skipped back. | {"t":29980763.0,"at":"duck-pond","who":["mo"],"k":"small","mv":{"mo":"duck-pond","stan":"gary-s-hot-dogs"},"w":"clear"}
