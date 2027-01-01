@@ -9,3 +9,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:01 | Wendell is still talking about the time a goose ran The Arcade. | {"t":29980261.75,"at":"the-fire-station","who":["wendell"],"k":"small","mv":{"lorraine":"train-station"},"w":"clear"}
 10:02 | Claude said "you can't un-toast bread" to a full room at Steve's Bakery. Silence. | {"t":29980262.0,"at":"steve-s-bakery","who":["claude"],"k":"small","mv":{"wendell":"duck-pond"},"w":"clear"}
 10:02 | Doris sneezed so loud that Mo's Garage went quiet. | {"t":29980262.25,"at":"mo-s-garage","who":["doris"],"k":"small","mv":{"pickles":"the-park","lorraine":"the-courthouse"},"w":"clear"}
+10:02 | Theo told Walt the story of how Brenda paid for a louder trumpet. Walt was there. | {"t":29980262.5,"at":"gary-s-hot-dogs","who":["theo","walt"],"k":"small","mv":{"delphine":"lorraine-s-ice-cream","james":"lorraine-s-ice-cream","theo":"gary-s-hot-dogs"},"w":"clear"}
