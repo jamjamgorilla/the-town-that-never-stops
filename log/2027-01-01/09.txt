@@ -221,3 +221,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:54 | Chuck had the same dream again: a talking sandwich knew their password. | {"t":29979954.75,"who":["chuck"],"k":"night","w":"clear"}
 04:55 | One clap came from the roof of Lorraine's Ice Cream, then a pause, then an apology. | {"t":29979955.0,"at":"lorraine-s-ice-cream","k":"night","mv":{"ferris":"walnut-house"},"w":"clear"}
 04:55 | Rocco tried counting sheep and got a chicken. | {"t":29979955.25,"who":["rocco"],"k":"night","w":"clear"}
+04:55 | Earl set his watch to the clock at The Diner, then set the clock to his watch. | {"t":29979955.5,"at":"the-diner","who":["earl"],"k":"night","mv":{"earl":"the-diner"},"w":"clear"}
