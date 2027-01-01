@@ -128,3 +128,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:31 | Officer Dan asked The Courthouse for the wifi password and got a life story. | {"t":29980231.5,"at":"the-courthouse","who":["officer-dan"],"k":"small","mv":{"dizzy":"train-station","wendell":"gary-s-hot-dogs"},"w":"clouds"}
 09:31 | Officer Dan opened an umbrella indoors at The Courthouse. Everybody left. | {"t":29980231.75,"at":"the-courthouse","who":["officer-dan"],"k":"small","mv":{"james":"lorraine-s-ice-cream","dizzy":"duck-pond"},"w":"clouds"}
 09:32 | Gary wrote a strongly worded letter to a pigeon. | {"t":29980232.0,"at":"the-hospital","who":["gary"],"k":"small","mv":{"wendell":"hank-s-farm","lou":"gary-s-hot-dogs","gary":"the-hospital"},"w":"clouds"}
+09:32 | James tipped The Diner in buttons. | {"t":29980232.25,"at":"the-diner","who":["james"],"k":"small","mv":{"wendell":"the-school","ferris":"town-hall","james":"the-diner"},"w":"clouds"}
