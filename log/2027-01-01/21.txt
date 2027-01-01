@@ -6,3 +6,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:01 | Oscar did one push-up and told everybody at Steve's Bakery. | {"t":29980621.0,"at":"steve-s-bakery","who":["oscar"],"k":"small","mv":{"nurse-kim":"steve-s-bakery","ferris":"the-park","oscar":"steve-s-bakery"},"w":"clear"}
 16:01 | Chuck is whispering to a parking meter. | {"t":29980621.25,"at":"the-school","who":["chuck"],"k":"small","mv":{"ferris":"town-hall","coach-reggie":"suds-laundromat"},"w":"clear"}
 16:01 | Moira opened an umbrella indoors at Suds Laundromat. Everybody left. | {"t":29980621.5,"at":"suds-laundromat","who":["moira"],"k":"small","mv":{"officer-dan":"duck-pond","claude":"the-courthouse","moira":"suds-laundromat"},"w":"clear"}
+16:01 | Lou pushed a door that says pull. Then again. | {"t":29980621.75,"at":"the-courthouse","who":["lou"],"k":"small","mv":{"roxy":"the-bank","nurse-kim":"duck-pond"},"w":"clear"}
