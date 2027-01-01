@@ -31,3 +31,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:07 | Penny is telling people that the bank is out of pens. | {"t":29979427.25,"at":"town-hall","who":["penny"],"k":"small","mv":{"mrs-crumb":"walnut-house","agnes":"birch-house","penny":"town-hall"},"w":"clear"}
 20:07 | Coach Reggie got a splinter from a handshake. | {"t":29979427.5,"at":"steve-s-bakery","who":["coach-reggie"],"k":"small","mv":{"linda":"maple-house","pickles":"walnut-house","coach-reggie":"steve-s-bakery"},"w":"clear"}
 20:07 | Penny ate cold pizza standing up. | {"t":29979427.75,"at":"town-hall","who":["penny"],"k":"small","mv":{"small-steve":"the-diner","pickles":"lorraine-s-ice-cream"},"w":"clear"}
+20:08 | Delphine tried to haggle at Mo's Garage and somehow paid more. | {"t":29979428.0,"at":"mo-s-garage","who":["delphine"],"k":"small","mv":{"pickles":"hank-s-farm","small-steve":"steve-s-bakery","delphine":"mo-s-garage"},"w":"clear"}
