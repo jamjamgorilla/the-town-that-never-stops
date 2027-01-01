@@ -131,3 +131,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-ar
 20:32 | Fern is burying something at Hank's Farm and humming. | {"t":29979452.25,"at":"hank-s-farm","who":["fern"],"k":"small","mv":{"harold":"pine-house","fern":"hank-s-farm"},"w":"clear"}
 20:32 | Brenda parked across three spaces. Brenda does not have a car. | {"t":29979452.5,"at":"the-observatory","who":["brenda"],"k":"small","mv":{"priya":"the-diner","james":"steve-s-bakery","brenda":"the-observatory"},"w":"clear"}
 20:32 | Gary waved at Wendell. Wendell was waving at somebody else. | {"t":29979452.75,"at":"train-station","who":["gary","wendell"],"k":"small","mv":{"harold":"willow-house","gary":"train-station","wendell":"train-station"},"w":"clear"}
+20:33 | Stan told a stranger "the best time was 3:15" and walked off. | {"t":29979453.0,"at":"the-diner","who":["stan"],"k":"small","mv":{"ferris":"maple-house","hank":"birch-house"},"w":"clear"}
