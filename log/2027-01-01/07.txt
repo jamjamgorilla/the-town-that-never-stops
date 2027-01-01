@@ -37,3 +37,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:08 | Officer Dan dreamed that Earl is actually three people. | {"t":29979788.75,"who":["officer-dan"],"k":"night","w":"clear"}
 02:09 | Harold wrote a strongly worded letter to a possum. | {"t":29979789.0,"at":"the-school","who":["harold"],"k":"small","w":"clear"}
 02:09 | Somebody left the door at The Bank open. The seagull is inside. | {"t":29979789.25,"at":"the-bank","k":"night","w":"clear"}
+02:09 | Two stray dogs ran past The Library. One of them had a sandwich. | {"t":29979789.5,"at":"the-library","k":"night","w":"clear"}
