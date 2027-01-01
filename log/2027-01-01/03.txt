@@ -171,3 +171,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:42 | Claude gave Hank a compliment by accident. | {"t":29979582.25,"at":"the-hospital","who":["claude","hank"],"k":"small","mv":{"earl":"the-bank","claude":"the-hospital","hank":"the-hospital"},"w":"rain"}
 22:42 | Walt polished the tuba again. It's the third time today. | {"t":29979582.5,"at":"the-bank","who":["walt"],"k":"small","mv":{"beatrix":"pine-house","walt":"the-bank"},"w":"rain"}
 22:42 | Juniper asked Chuck for help. Chuck said "it was already like that." | {"t":29979582.75,"at":"the-fire-station","who":["chuck","juniper"],"k":"small","mv":{"chuck":"the-fire-station","juniper":"the-fire-station"},"w":"rain"}
+22:43 | Hank sat on a bench and told the bench everything. | {"t":29979583.0,"at":"the-hospital","who":["hank"],"k":"small","mv":{"hank":"the-hospital","walt":"pine-house","earl":"the-arcade"},"w":"rain"}
