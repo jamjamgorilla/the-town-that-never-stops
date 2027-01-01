@@ -104,3 +104,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:25 | A balloon came down behind Duck Pond. It's from a party nobody remembers. | {"t":29979985.5,"at":"duck-pond","k":"night","w":"clear"}
 05:25 | Somebody left a chair facing the wall outside The Courthouse. | {"t":29979985.75,"at":"the-courthouse","k":"night","mv":{"earl":"the-bank"},"w":"clear"}
 05:26 | Earl tapped twice on the wall of The Bank. The wall tapped back once. | {"t":29979986.0,"at":"the-bank","who":["earl"],"k":"night","w":"clear"}
+05:26 | Marge had a nightmare about juggling. There was a judge. | {"t":29979986.25,"who":["marge"],"k":"night","w":"clear"}
