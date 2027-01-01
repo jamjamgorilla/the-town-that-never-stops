@@ -19,3 +19,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:04 | Lorraine keeps saying "long story short" and then telling all of it. | {"t":29980024.25,"at":"the-diner","who":["lorraine"],"k":"small","mv":{"lorraine":"the-diner"},"w":"clear"}
 06:04 | Gladys told a goose to act natural. | {"t":29980024.5,"at":"the-bank","who":["gladys"],"k":"small","mv":{"hank":"cedar-house","stan":"spruce-house","gladys":"the-bank"},"w":"clear"}
 06:04 | Doris said "you too" when nobody had said anything. | {"t":29980024.75,"at":"train-station","who":["doris"],"k":"small","w":"clear"}
+06:05 | Stan told Gladys a joke. Gladys laughed before the ending. | {"t":29980025.0,"at":"hank-s-farm","who":["stan","gladys"],"k":"small","mv":{"otis":"maple-house","stan":"hank-s-farm","gladys":"hank-s-farm"},"w":"clear"}
