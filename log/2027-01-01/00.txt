@@ -21,3 +21,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","the
 19:04 | Nurse Kim held a tiny funeral for a burrito the size of a boot. | {"t":29979364.75,"at":"the-diner","who":["nurse-kim"],"k":"small","mv":{"officer-dan":"the-arcade","pickles":"walnut-house"},"w":"clear"}
 19:05 | Penny brought a waffle iron to The Fire Station and won't explain. | {"t":29979365.0,"at":"the-fire-station","who":["penny"],"k":"small","mv":{"gary":"elm-house","claude":"hank-s-farm","penny":"the-fire-station"},"w":"clear"}
 19:05 | Delphine said "you too" when nobody had said anything. | {"t":29979365.25,"at":"the-library","who":["delphine"],"k":"small","mv":{"dizzy":"pine-house","lou":"birch-house"},"w":"clear"}
+19:05 | Otis proposed a toast at Steve's Bakery, to toast. | {"t":29979365.5,"at":"steve-s-bakery","who":["otis"],"k":"small","mv":{"mrs-crumb":"hazel-house","marge":"spruce-house"},"w":"clear"}
