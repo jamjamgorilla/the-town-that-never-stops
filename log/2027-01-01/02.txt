@@ -227,3 +227,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","hazel-
 21:56 | Harold said "you too" when nobody had said anything. | {"t":29979536.25,"at":"train-station","who":["harold"],"k":"small","mv":{"coach-reggie":"maple-house","fern":"the-park"},"w":"clear"}
 21:56 | Harold started a slow clap for Walt. It stayed slow. | {"t":29979536.5,"at":"train-station","who":["harold","walt"],"k":"small","mv":{"walt":"train-station","juniper":"lorraine-s-ice-cream"},"w":"clear"}
 21:56 | Lou got lost in Hank's Farm, which has one room. | {"t":29979536.75,"at":"hank-s-farm","who":["lou"],"k":"small","mv":{"pickles":"elm-house"},"w":"clear"}
+21:57 | Walt and Doris did the thing where you both step the same way. Six times. | {"t":29979537.0,"at":"the-hospital","who":["walt","doris"],"k":"small","mv":{"beatrix":"the-diner","officer-dan":"the-observatory","walt":"the-hospital","doris":"the-hospital"},"w":"clear"}
