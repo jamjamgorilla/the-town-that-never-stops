@@ -80,3 +80,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:19 | A goose walked down the middle of the road like it owns The Observatory. | {"t":29979799.5,"at":"the-observatory","k":"night","w":"clear"}
 02:19 | It's so quiet at Mo's Garage that you can hear the signs. | {"t":29979799.75,"at":"mo-s-garage","k":"night","w":"clear"}
 02:20 | Fog rolled in around Gary's Hot Dogs, stayed a bit, and left without buying anything. | {"t":29979800.0,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
+02:20 | James works at Mo's Garage now, because they stood there too long. | {"t":29979800.25,"at":"mo-s-garage","who":["james"],"k":"small","mv":{"earl":"mo-s-garage","james":"mo-s-garage"},"w":"clear"}
