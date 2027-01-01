@@ -130,3 +130,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:32 | A car drove up to The Bank slowly, changed its mind, and drove back. | {"t":29979632.0,"at":"the-bank","k":"night","mv":{"earl":"birch-house"},"w":"rain"}
 23:32 | Two goats ran past Hank's Farm. One of them had a sandwich. | {"t":29979632.25,"at":"hank-s-farm","k":"night","w":"rain"}
 23:32 | Earl wrote something down, looked at The Park, and crossed it out. | {"t":29979632.5,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"rain"}
+23:32 | Fog rolled in around The Bank, stayed a bit, and left without buying anything. | {"t":29979632.75,"at":"the-bank","k":"night","w":"rain"}
