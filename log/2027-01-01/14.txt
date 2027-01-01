@@ -28,3 +28,4 @@ start | {"people":{"gary":["Gary","lorraine-s-ice-cream",638827],"linda":["Linda
 09:06 | Mo is allergic to Steve's Bakery now, apparently. | {"t":29980206.5,"at":"steve-s-bakery","who":["mo"],"k":"small","mv":{"ferris":"town-hall","theo":"the-bank","mo":"steve-s-bakery"},"w":"clouds"}
 09:06 | Nurse Kim is teaching Pickles stand-up comedy. Pickles is already better at it. | {"t":29980206.75,"at":"the-diner","who":["nurse-kim","pickles"],"k":"small","mv":{"mrs-crumb":"steve-s-bakery","pickles":"the-diner"},"w":"clouds"}
 09:07 | Ferris tried on glasses that aren't theirs and saw everything. | {"t":29980207.0,"at":"the-library","who":["ferris"],"k":"small","mv":{"hank":"the-courthouse","ferris":"the-library"},"w":"clouds"}
+09:07 | Coach Reggie wrote a strong letter to a goose. | {"t":29980207.25,"at":"the-hospital","who":["coach-reggie"],"k":"small","mv":{"lou":"steve-s-bakery"},"w":"clouds"}
