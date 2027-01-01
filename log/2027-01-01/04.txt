@@ -109,3 +109,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:26 | Rocco has been "about to go to bed" since nine. | {"t":29979626.75,"who":["rocco"],"k":"night","w":"rain"}
 23:27 | Lorraine tried sleeping on the other side of the bed. It's a different country over there. | {"t":29979627.0,"who":["lorraine"],"k":"night","w":"rain"}
 23:27 | Stan dreamed they were hungry. Woke up proud. | {"t":29979627.25,"who":["stan"],"k":"night","w":"rain"}
+23:27 | It's so quiet at The Hospital that you can hear the signs. | {"t":29979627.5,"at":"the-hospital","k":"night","w":"rain"}
