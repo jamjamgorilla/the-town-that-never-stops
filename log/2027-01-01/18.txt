@@ -19,3 +19,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:04 | Mrs. Crumb thanked Penny for something somebody else did. Penny took it. | {"t":29980444.25,"at":"the-diner","who":["mrs-crumb","penny"],"k":"small","mv":{"gladys":"gary-s-hot-dogs","harold":"lorraine-s-ice-cream"},"w":"clear"}
 13:04 | Gary opened an umbrella indoors at The School. Everybody left. | {"t":29980444.5,"at":"the-school","who":["gary"],"k":"small","mv":{"lorraine":"steve-s-bakery","james":"gary-s-hot-dogs"},"w":"clear"}
 13:04 | Otis is growing a pumpkin behind The Diner. It's normal sized. For now. | {"t":29980444.75,"at":"the-diner","who":["otis"],"k":"giant","mv":{"mo":"steve-s-bakery","delphine":"lorraine-s-ice-cream"},"w":"clear"}
+13:05 | Pickles set a record at The Arcade. Nobody was keeping records. | {"t":29980445.0,"at":"the-arcade","who":["pickles"],"k":"small","mv":{"walt":"gary-s-hot-dogs","pickles":"the-arcade"},"w":"clear"}
