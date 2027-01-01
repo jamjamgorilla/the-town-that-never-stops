@@ -116,3 +116,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:28 | Small Steve pushed a door that says pull. Then again. | {"t":29980048.5,"at":"mo-s-garage","who":["small-steve"],"k":"small","mv":{"wendell":"maple-house","small-steve":"mo-s-garage"},"w":"clouds"}
 06:28 | Mrs. Crumb returned something to Suds Laundromat that was never from Suds Laundromat. | {"t":29980048.75,"at":"suds-laundromat","who":["mrs-crumb"],"k":"small","mv":{"mrs-crumb":"suds-laundromat"},"w":"clouds"}
 06:29 | Ferris came to The Observatory dressed for a different event. | {"t":29980049.0,"at":"the-observatory","who":["ferris"],"k":"small","mv":{"penny":"spruce-house","ferris":"the-observatory"},"w":"clouds"}
+06:29 | Gladys is wearing their shirt backwards. It's been hours. | {"t":29980049.25,"at":"duck-pond","who":["gladys"],"k":"small","w":"clouds"}
