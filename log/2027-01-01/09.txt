@@ -81,3 +81,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:19 | The light at Suds Laundromat flickered twice. Nobody was there to see it. | {"t":29979919.75,"at":"suds-laundromat","k":"night","w":"clear"}
 04:20 | Earl had a nightmare about chess. There was a judge. | {"t":29979920.0,"who":["earl"],"k":"night","w":"clear"}
 04:20 | Otis asked Delphine for help. Delphine said "it's Tuesday somewhere." | {"t":29979920.25,"at":"the-courthouse","who":["delphine","otis"],"k":"small","mv":{"delphine":"the-courthouse","otis":"the-courthouse"},"w":"clear"}
+04:20 | Dizzy ate a burrito the size of a boot in the dark at 100 percent speed. | {"t":29979920.5,"who":["dizzy"],"k":"night","w":"clear"}
