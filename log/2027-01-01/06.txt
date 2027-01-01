@@ -152,3 +152,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:37 | The mannequin in the window of The Park is facing the other way now. | {"t":29979757.5,"at":"the-park","k":"night","w":"rain"}
 01:37 | Earl tapped twice on the wall of Lorraine's Ice Cream. The wall tapped back once. | {"t":29979757.75,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"rain"}
 01:38 | Earl is carrying a ladder away from The Arcade. They arrived without one. | {"t":29979758.0,"at":"the-arcade","who":["earl"],"k":"night","mv":{"earl":"the-arcade"},"w":"rain"}
+01:38 | Somebody mopped the sidewalk in front of Train Station and didn't leave a name. | {"t":29979758.25,"at":"train-station","k":"night","w":"rain"}
