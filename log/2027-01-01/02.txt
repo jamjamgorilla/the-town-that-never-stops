@@ -152,3 +152,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","hazel-
 21:37 | Lorraine practiced their signature on a napkin and then autographed The School. | {"t":29979517.5,"at":"the-school","who":["lorraine"],"k":"small","mv":{"beatrix":"pine-house","agnes":"lorraine-s-ice-cream"},"w":"clear"}
 21:37 | Nurse Kim found a map, followed it, and ended up at Hank's Farm again. | {"t":29979517.75,"at":"hank-s-farm","who":["nurse-kim"],"k":"small","mv":{"small-steve":"elm-house","theo":"the-arcade"},"w":"clear"}
 21:38 | Marge polished the unicycle again. It's the third time today. | {"t":29979518.0,"at":"the-hospital","who":["marge"],"k":"small","mv":{"marge":"the-hospital","delphine":"hazel-house"},"w":"clear"}
+21:38 | Harold set a record at The Observatory. Nobody was keeping records. | {"t":29979518.25,"at":"the-observatory","who":["harold"],"k":"small","mv":{"walt":"the-park","marge":"steve-s-bakery","harold":"the-observatory"},"w":"clear"}
