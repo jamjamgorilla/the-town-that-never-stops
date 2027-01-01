@@ -149,3 +149,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:36 | Stan beat Delphine at rock paper scissors, nine to nothing. | {"t":29979576.75,"at":"the-fire-station","who":["stan","delphine"],"k":"small","mv":{"stan":"the-fire-station","delphine":"the-fire-station"},"w":"rain"}
 22:37 | Otis did pottery for the talent show. Two people clapped. One was Otis. | {"t":29979577.0,"at":"train-station","who":["otis"],"k":"talent","fx":"music","mv":{"linda":"cedar-house","otis":"train-station"},"w":"rain"}
 22:37 | James read a whole sign at The Fire Station out loud, slowly. | {"t":29979577.25,"at":"the-fire-station","who":["james"],"k":"small","mv":{"stan":"spruce-house","james":"the-fire-station"},"w":"rain"}
+22:37 | Mrs. Crumb saved Rocco a seat at The Courthouse. | {"t":29979577.5,"at":"the-courthouse","who":["mrs-crumb","rocco"],"k":"small","mv":{"mrs-crumb":"the-courthouse","rocco":"the-courthouse"},"w":"rain"}
