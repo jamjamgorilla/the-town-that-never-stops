@@ -163,3 +163,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:40 | Gladys is asleep with one eye open. The other one is the problem. | {"t":29979880.25,"who":["gladys"],"k":"night","mv":{"earl":"walnut-house"},"w":"clear"}
 03:40 | Earl is standing very still next to The Courthouse. A crow is copying him. | {"t":29979880.5,"at":"the-courthouse","who":["earl"],"k":"night","mv":{"earl":"the-courthouse"},"w":"clear"}
 03:40 | The moon came out over The Hospital for exactly one minute. | {"t":29979880.75,"at":"the-hospital","k":"night","w":"clear"}
+03:41 | A shopping cart rolled past Duck Pond on its own. | {"t":29979881.0,"at":"duck-pond","k":"night","w":"clear"}
