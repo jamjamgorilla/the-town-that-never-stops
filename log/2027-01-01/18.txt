@@ -43,3 +43,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:10 | Mrs. Crumb told a goat to act natural. | {"t":29980450.25,"at":"the-diner","who":["mrs-crumb"],"k":"small","mv":{"penny":"gary-s-hot-dogs"},"w":"clear"}
 13:10 | Stan tried on glasses that aren't theirs and saw everything. | {"t":29980450.5,"at":"steve-s-bakery","who":["stan"],"k":"small","mv":{"wendell":"steve-s-bakery"},"w":"clear"}
 13:10 | Harold and Coach Reggie agreed on something, then checked if they were sick. | {"t":29980450.75,"at":"lorraine-s-ice-cream","who":["harold","coach-reggie"],"k":"small","mv":{"coach-reggie":"lorraine-s-ice-cream"},"w":"clear"}
+13:11 | Gladys is a wrestling champion, but not today, apparently. | {"t":29980451.0,"at":"the-observatory","who":["gladys"],"k":"small","mv":{"mo":"the-diner","beatrix":"lorraine-s-ice-cream","gladys":"the-observatory"},"w":"clear"}
