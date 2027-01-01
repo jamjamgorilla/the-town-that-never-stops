@@ -91,3 +91,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:22 | Brenda whispered "soup is just hot weather" to the ceiling. The ceiling has heard it before. | {"t":29979802.25,"who":["brenda"],"k":"night","w":"clear"}
 02:22 | The awning at The Park let go of all its water at once. | {"t":29979802.5,"at":"the-park","k":"night","w":"clear"}
 02:22 | Penny dreamed of winning the lottery and spending it all on a pickle. | {"t":29979802.75,"who":["penny"],"k":"night","w":"clear"}
+02:23 | Chuck got up for water and stepped on something. The town heard about it. | {"t":29979803.0,"who":["chuck"],"k":"night","w":"clear"}
