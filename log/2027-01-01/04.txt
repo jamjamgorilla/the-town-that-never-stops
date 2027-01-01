@@ -137,3 +137,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:33 | Earl is standing very still next to The Park. A turtle is copying him. | {"t":29979633.75,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"rain"}
 23:34 | Gladys tried counting sheep and got a possum. | {"t":29979634.0,"who":["gladys"],"k":"night","w":"rain"}
 23:34 | Gary had the same dream again: their third grade teacher ate the roof. | {"t":29979634.25,"who":["gary"],"k":"night","w":"rain"}
+23:34 | A bus nobody has a schedule for stopped at Steve's Bakery. No one got off. | {"t":29979634.5,"at":"steve-s-bakery","k":"night","w":"rain"}
