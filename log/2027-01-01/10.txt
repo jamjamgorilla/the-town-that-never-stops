@@ -64,3 +64,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 05:15 | Two raccoons had a meeting outside The Fire Station. | {"t":29979975.5,"at":"the-fire-station","k":"night","w":"clear"}
 05:15 | Penny tipped Lorraine's Ice Cream in buttons. | {"t":29979975.75,"at":"lorraine-s-ice-cream","who":["penny"],"k":"small","mv":{"penny":"lorraine-s-ice-cream"},"w":"clear"}
 05:16 | Somebody is playing birdwatching music far away. Nobody knows what that means. | {"t":29979976.0,"at":"willow-house","k":"night","mv":{"penny":"spruce-house"},"w":"clear"}
+05:16 | Somebody mopped the sidewalk in front of The School and didn't leave a name. | {"t":29979976.25,"at":"the-school","k":"night","mv":{"earl":"spruce-house"},"w":"clear"}
