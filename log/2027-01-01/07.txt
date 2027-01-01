@@ -45,3 +45,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:10 | Earl walked past The Courthouse, nodded at nothing, and kept going. | {"t":29979790.75,"at":"the-courthouse","who":["earl"],"k":"night","mv":{"earl":"the-courthouse"},"w":"clear"}
 02:11 | Mrs. Crumb remembered Mo's birthday. It was in the spring. | {"t":29979791.0,"who":["mrs-crumb"],"k":"night","w":"clear"}
 02:11 | Penny set nine alarms and turned off all of them in advance. | {"t":29979791.25,"who":["penny"],"k":"night","w":"clear"}
+02:11 | Doris dreamed they were electric. Woke up brave. | {"t":29979791.5,"who":["doris"],"k":"night","w":"clear"}
