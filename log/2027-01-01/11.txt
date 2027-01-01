@@ -113,3 +113,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:27 | Big Steve is still talking about the time a statue of Gladys walked off. | {"t":29980047.75,"at":"train-station","who":["big-steve"],"k":"small","mv":{"wendell":"maple-house"},"w":"clouds"}
 06:28 | Wendell offered Lou forty bucks for the jet ski. Lou was offended. | {"t":29980048.0,"at":"mo-s-garage","who":["lou","wendell"],"k":"small","mv":{"lou":"mo-s-garage","wendell":"mo-s-garage"},"w":"clouds"}
 06:28 | Fern and Walt high fived and missed. They are both pretending it was planned. | {"t":29980048.25,"at":"the-bank","who":["fern","walt"],"k":"small","mv":{"hank":"cedar-house","walt":"the-bank"},"w":"clouds"}
+06:28 | Small Steve pushed a door that says pull. Then again. | {"t":29980048.5,"at":"mo-s-garage","who":["small-steve"],"k":"small","mv":{"wendell":"maple-house","small-steve":"mo-s-garage"},"w":"clouds"}
