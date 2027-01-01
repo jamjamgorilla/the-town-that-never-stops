@@ -214,3 +214,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-di
 14:53 | Walt read a whole sign at Suds Laundromat out loud, slowly. | {"t":29980553.0,"at":"suds-laundromat","who":["walt"],"k":"small","mv":{"coach-reggie":"the-bank","penny":"the-courthouse","walt":"suds-laundromat"},"w":"clouds"}
 14:53 | Coach Reggie said "you too" when nobody had said anything. | {"t":29980553.25,"at":"the-bank","who":["coach-reggie"],"k":"small","mv":{"nurse-kim":"the-park","delphine":"steve-s-bakery"},"w":"clouds"}
 14:53 | Gary did one push-up and told everybody at The Courthouse. | {"t":29980553.5,"at":"the-courthouse","who":["gary"],"k":"small","mv":{"lorraine":"the-park","coach-reggie":"gary-s-hot-dogs"},"w":"clouds"}
+14:53 | Linda wrote a strong letter to a stray dog. | {"t":29980553.75,"at":"suds-laundromat","who":["linda"],"k":"small","mv":{"claude":"the-park","agnes":"the-bank"},"w":"clouds"}
