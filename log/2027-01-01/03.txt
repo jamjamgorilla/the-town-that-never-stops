@@ -111,3 +111,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:27 | Hank is wearing two hats in case one gets tired. | {"t":29979567.25,"at":"train-station","who":["hank"],"k":"small","mv":{"nurse-kim":"maple-house","hank":"train-station"},"w":"rain"}
 22:27 | Dizzy came to The Diner dressed for a different event. | {"t":29979567.5,"at":"the-diner","who":["dizzy"],"k":"small","mv":{"hank":"cedar-house","dizzy":"the-diner"},"w":"rain"}
 22:27 | Moira told Stan the story of how a raccoon in a tie paid The Fire Station back. Stan was there. | {"t":29979567.75,"at":"steve-s-bakery","who":["moira","stan"],"k":"small","mv":{"stan":"steve-s-bakery"},"w":"rain"}
+22:28 | Gary asked Duck Pond how it was doing. It rippled. | {"t":29979568.0,"at":"duck-pond","who":["gary"],"k":"small","mv":{"gary":"duck-pond"},"w":"rain"}
