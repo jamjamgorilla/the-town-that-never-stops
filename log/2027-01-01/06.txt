@@ -141,3 +141,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:34 | James just remembered they left waffles at Suds Laundromat. | {"t":29979754.75,"who":["james"],"k":"night","w":"rain"}
 01:35 | Earl sat up, said "a wet sock teaches twice", and went back to sleep. | {"t":29979755.0,"who":["earl"],"k":"night","w":"rain"}
 01:35 | A car drove up to The Observatory slowly, changed its mind, and drove back. | {"t":29979755.25,"at":"the-observatory","k":"night","w":"rain"}
+01:35 | The front window of Lorraine's Ice Cream fogged up from the inside. | {"t":29979755.5,"at":"lorraine-s-ice-cream","k":"night","w":"rain"}
