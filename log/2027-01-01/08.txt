@@ -106,3 +106,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:26 | The stars came out over Suds Laundromat. One of them left early. | {"t":29979866.0,"at":"suds-laundromat","k":"night","w":"clear"}
 03:26 | Officer Dan dreamed about a second town. It had the same people but better parking. | {"t":29979866.25,"who":["officer-dan"],"k":"night","w":"clear"}
 03:26 | Brenda ate seven pancakes in the dark at 100 percent speed. | {"t":29979866.5,"who":["brenda"],"k":"night","w":"clear"}
+03:26 | Somebody is playing parkour music far away. Nobody knows what that means. | {"t":29979866.75,"at":"hazel-house","k":"night","mv":{"earl":"spruce-house"},"w":"clear"}
