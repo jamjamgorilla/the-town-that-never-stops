@@ -18,3 +18,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 15:04 | Moira found a whistle in a bush near The Bank and kept it. | {"t":29980564.0,"at":"the-bank","who":["moira"],"k":"small","mv":{"delphine":"the-diner","lorraine":"the-bank"},"w":"clouds"}
 15:04 | Tobias counted the windows at The Observatory twice and got two answers. | {"t":29980564.25,"at":"the-observatory","who":["tobias"],"k":"small","mv":{"james":"the-hospital","penny":"the-diner","tobias":"the-observatory"},"w":"clouds"}
 15:04 | Chuck borrowed ten bucks from Big Steve and said the word "tomorrow." | {"t":29980564.5,"at":"duck-pond","who":["chuck","big-steve"],"k":"small","mv":{"ferris":"steve-s-bakery","big-steve":"duck-pond"},"w":"clouds"}
+15:04 | Hank said "watch this" at Gary's Hot Dogs. Nobody was watching. | {"t":29980564.75,"at":"gary-s-hot-dogs","who":["hank"],"k":"small","mv":{"coach-reggie":"the-diner","nurse-kim":"the-park"},"w":"clouds"}
