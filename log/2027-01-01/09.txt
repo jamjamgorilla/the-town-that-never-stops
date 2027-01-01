@@ -70,3 +70,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:17 | Earl ate waffles on a bench and checked the time every ten seconds. | {"t":29979917.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 04:17 | Wendell dreamed they were calm. Woke up hopeful. | {"t":29979917.25,"who":["wendell"],"k":"night","w":"clear"}
 04:17 | Delphine dreamed about a second town. It had the same people but better parking. | {"t":29979917.5,"who":["delphine"],"k":"night","w":"clear"}
+04:17 | A paper bag did a full lap around Train Station. | {"t":29979917.75,"at":"train-station","k":"night","w":"clear"}
