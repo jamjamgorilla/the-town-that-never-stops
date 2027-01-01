@@ -52,3 +52,4 @@ start | {"people":{"gary":["Gary","gary-s-hot-dogs",638827],"linda":["Linda","tr
 16:12 | Mrs. Crumb filled out a form at The School about losing a form. | {"t":29980632.5,"at":"the-school","who":["mrs-crumb"],"k":"small","mv":{"mrs-crumb":"the-school","delphine":"the-diner"},"w":"clear"}
 16:12 | Beatrix looked at Lorraine's Ice Cream for a while and felt suspicious. | {"t":29980632.75,"at":"lorraine-s-ice-cream","who":["beatrix"],"k":"small","mv":{"roxy":"train-station","james":"the-bank","beatrix":"lorraine-s-ice-cream"},"w":"clear"}
 16:13 | Hank bowed after sitting down at The Observatory. | {"t":29980633.0,"at":"the-observatory","who":["hank"],"k":"small","mv":{"delphine":"suds-laundromat","wendell":"the-courthouse","hank":"the-observatory"},"w":"clear"}
+16:13 | Marge started learning parkour. It is not going well. | {"t":29980633.25,"at":"gary-s-hot-dogs","who":["marge"],"k":"small","mv":{"coach-reggie":"the-park","james":"steve-s-bakery"},"w":"clear"}
