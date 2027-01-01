@@ -49,3 +49,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-di
 14:11 | Lou spent an hour at Mo's Garage and bought one screw. | {"t":29980511.75,"at":"mo-s-garage","who":["lou"],"k":"small","mv":{"ferris":"steve-s-bakery","lou":"mo-s-garage"},"w":"clouds"}
 14:12 | Otis did one push-up and told everybody at Duck Pond. | {"t":29980512.0,"at":"duck-pond","who":["otis"],"k":"small","mv":{"delphine":"the-courthouse"},"w":"clouds"}
 14:12 | Beatrix wrote a strongly worded letter to a chicken. | {"t":29980512.25,"at":"town-hall","who":["beatrix"],"k":"small","mv":{"coach-reggie":"suds-laundromat","mo":"the-diner","beatrix":"town-hall"},"w":"clouds"}
+14:12 | Theo applauded a goose for crossing the road. | {"t":29980512.5,"at":"hank-s-farm","who":["theo"],"k":"small","mv":{"james":"mo-s-garage"},"w":"clouds"}
