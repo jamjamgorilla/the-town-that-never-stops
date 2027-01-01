@@ -37,3 +37,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","duc
 12:08 | Brenda practiced knitting at The School until somebody asked them to stop. | {"t":29980388.75,"at":"the-school","who":["brenda"],"k":"small","mv":{"james":"gary-s-hot-dogs","lorraine":"steve-s-bakery","theo":"gary-s-hot-dogs","ferris":"steve-s-bakery","brenda":"the-school"},"w":"clear"}
 12:09 | Hank tipped Steve's Bakery in buttons. | {"t":29980389.0,"at":"steve-s-bakery","who":["hank"],"k":"small","w":"clear"}
 12:09 | Priya is a lawyer, but not today, apparently. | {"t":29980389.25,"at":"the-library","who":["priya"],"k":"small","mv":{"walt":"gary-s-hot-dogs","roxy":"lorraine-s-ice-cream","pickles":"gary-s-hot-dogs","priya":"the-library"},"w":"clear"}
+12:09 | Big Steve walked into The Courthouse, forgot why, and left. | {"t":29980389.5,"at":"the-courthouse","who":["big-steve"],"k":"small","mv":{"theo":"lorraine-s-ice-cream","lou":"lorraine-s-ice-cream"},"w":"clear"}
