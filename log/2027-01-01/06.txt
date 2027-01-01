@@ -78,3 +78,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:19 | Somebody left the door at Lorraine's Ice Cream open. The goose is inside. | {"t":29979739.0,"at":"lorraine-s-ice-cream","k":"night","mv":{"earl":"the-observatory"},"w":"rain"}
 01:19 | Earl wrote something down, looked at The Library, and crossed it out. | {"t":29979739.25,"at":"the-library","who":["earl"],"k":"night","mv":{"earl":"the-library"},"w":"rain"}
 01:19 | Earl left a pickle on the steps of The School with a note that says "for later." | {"t":29979739.5,"at":"the-school","who":["earl"],"k":"night","mv":{"earl":"the-school"},"w":"rain"}
+01:19 | Brenda lost a race against a paper bag. | {"t":29979739.75,"at":"steve-s-bakery","who":["brenda"],"k":"small","mv":{"roxy":"hazel-house","brenda":"steve-s-bakery"},"w":"rain"}
