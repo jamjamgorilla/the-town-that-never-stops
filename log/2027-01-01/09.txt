@@ -29,3 +29,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:06 | A frog is on the roof of Gary's Hot Dogs. It got there somehow. | {"t":29979906.75,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
 04:07 | Rocco is practicing bonsai in the dark. The neighbors know. | {"t":29979907.0,"who":["rocco"],"k":"night","w":"clear"}
 04:07 | Hank and Officer Dan are both awake and don't know it. | {"t":29979907.25,"who":["hank"],"k":"night","w":"clear"}
+04:07 | Linda tried counting sheep and got a duck. | {"t":29979907.5,"who":["linda"],"k":"night","w":"clear"}
