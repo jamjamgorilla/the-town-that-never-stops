@@ -88,3 +88,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:21 | The vending machine near Steve's Bakery hummed a song. | {"t":29979861.5,"at":"steve-s-bakery","k":"night","w":"clear"}
 03:21 | Linda bought a parking meter at The Diner. There was no plan. | {"t":29979861.75,"at":"the-diner","who":["linda"],"k":"small","mv":{"linda":"the-diner"},"w":"clear"}
 03:22 | Earl opened a door at The Courthouse that nobody has seen before. Closed it. | {"t":29979862.0,"at":"the-courthouse","who":["earl"],"k":"night","mv":{"linda":"cedar-house","earl":"the-courthouse"},"w":"clear"}
+03:22 | A frog is asleep on the steps of Duck Pond. | {"t":29979862.25,"at":"duck-pond","k":"night","w":"clear"}
