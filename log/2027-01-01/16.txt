@@ -22,3 +22,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","lor
 11:05 | Delphine is burying something at The Park and humming. | {"t":29980325.0,"at":"the-park","who":["delphine"],"k":"small","mv":{"walt":"suds-laundromat","james":"train-station","delphine":"the-park"},"w":"clear"}
 11:05 | Claude waved at Pickles. Pickles was waving at somebody else. | {"t":29980325.25,"at":"town-hall","who":["claude","pickles"],"k":"small","mv":{"pickles":"town-hall","penny":"the-hospital"},"w":"clear"}
 11:05 | Linda feels sleepy and won't say why. | {"t":29980325.5,"at":"mo-s-garage","who":["linda"],"k":"small","mv":{"stan":"suds-laundromat","delphine":"the-fire-station"},"w":"clear"}
+11:05 | Brenda tried to haggle at Suds Laundromat and somehow paid more. | {"t":29980325.75,"at":"suds-laundromat","who":["brenda"],"k":"small","mv":{"james":"the-fire-station","harold":"the-courthouse","brenda":"suds-laundromat"},"w":"clear"}
