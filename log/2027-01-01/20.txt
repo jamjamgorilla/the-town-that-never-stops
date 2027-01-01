@@ -196,3 +196,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 15:48 | Big Steve raced a squirrel up a tree at Hank's Farm and is still up there. | {"t":29980608.5,"at":"hank-s-farm","who":["big-steve"],"k":"small","mv":{"mrs-crumb":"the-bank","big-steve":"hank-s-farm"},"w":"clear"}
 15:48 | Stan found a dollar outside The Diner and bragged about it. | {"t":29980608.75,"at":"the-diner","who":["stan"],"k":"small","mv":{"lou":"the-fire-station","ferris":"mo-s-garage"},"w":"clear"}
 15:49 | Otis stood in the wrong line at The School for forty minutes. | {"t":29980609.0,"at":"the-school","who":["otis"],"k":"small","mv":{"small-steve":"duck-pond","mo":"duck-pond","otis":"the-school"},"w":"clear"}
+15:49 | Oscar caught a boot at Duck Pond. It fits. | {"t":29980609.25,"at":"duck-pond","who":["oscar"],"k":"small","mv":{"ferris":"the-hospital","oscar":"duck-pond"},"w":"clear"}
