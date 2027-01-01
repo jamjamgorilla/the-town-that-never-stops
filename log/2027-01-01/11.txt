@@ -82,3 +82,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:20 | Harold waved at a mannequin at The Arcade and waited for an answer. | {"t":29980040.0,"at":"the-arcade","who":["harold"],"k":"small","mv":{"theo":"elm-house","harold":"the-arcade"},"w":"clear"}
 06:20 | Delphine stared into The Observatory's window, then realized people were inside. | {"t":29980040.25,"at":"the-observatory","who":["delphine"],"k":"small","mv":{"delphine":"the-observatory"},"w":"clear"}
 06:20 | Mrs. Crumb is allergic to The Courthouse now, apparently. | {"t":29980040.5,"at":"the-courthouse","who":["mrs-crumb"],"k":"small","mv":{"mrs-crumb":"the-courthouse"},"w":"clear"}
+06:20 | Mo got lost inside The Library. It is one room. | {"t":29980040.75,"at":"the-library","who":["mo"],"k":"small","mv":{"mo":"the-library"},"w":"clear"}
