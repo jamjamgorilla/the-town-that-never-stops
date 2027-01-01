@@ -58,3 +58,4 @@ start | {"people":{"gary":["Gary","steve-s-bakery",638827],"linda":["Linda","ste
 15:14 | Marge and Roxy agreed to meet at The Observatory and waited on opposite sides of it. | {"t":29980574.0,"at":"the-observatory","who":["marge","roxy"],"k":"small","mv":{"walt":"mo-s-garage","mrs-crumb":"train-station","roxy":"the-observatory"},"w":"clouds"}
 15:14 | Stan took the long way to The Arcade and is proud of it. | {"t":29980574.25,"at":"the-arcade","who":["stan"],"k":"small","mv":{"nurse-kim":"train-station"},"w":"clouds"}
 15:14 | Hank rang the little bell at The Hospital and ran. | {"t":29980574.5,"at":"the-hospital","who":["hank"],"k":"small","mv":{"officer-dan":"the-fire-station","delphine":"the-hospital","hank":"the-hospital"},"w":"clouds"}
+15:14 | Lou got lost inside The Arcade. It is one room. | {"t":29980574.75,"at":"the-arcade","who":["lou"],"k":"small","mv":{"claude":"duck-pond","roxy":"train-station","lou":"the-arcade"},"w":"clouds"}
