@@ -110,3 +110,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 03:27 | Somebody left the door at Train Station open. The chicken is inside. | {"t":29979867.0,"at":"train-station","k":"night","w":"clear"}
 03:27 | Gary opened the curtains, saw a goose, and closed the curtains. | {"t":29979867.25,"who":["gary"],"k":"night","w":"clear"}
 03:27 | Mo heard marbles from the kitchen and blamed the kitchen. | {"t":29979867.5,"who":["mo"],"k":"night","mv":{"earl":"the-library"},"w":"clear"}
+03:27 | Beatrix is eating toast over the sink so it doesn't count. | {"t":29979867.75,"who":["beatrix"],"k":"night","w":"clear"}
