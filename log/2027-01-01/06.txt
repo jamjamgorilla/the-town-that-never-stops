@@ -217,3 +217,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:53 | Earl left soup on the steps of The Hospital with a note that says "for later." | {"t":29979773.75,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"clear"}
 01:54 | Brenda called Stan about a mystery sandwich. It couldn't wait. | {"t":29979774.0,"who":["brenda"],"k":"night","w":"clear"}
 01:54 | Mrs. Crumb keeps hearing a thud. It's the pipes. It's probably the pipes. | {"t":29979774.25,"who":["mrs-crumb"],"k":"night","w":"clear"}
+01:54 | The stars came out over Mo's Garage. One of them left early. | {"t":29979774.5,"at":"mo-s-garage","k":"night","w":"clear"}
