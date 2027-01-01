@@ -226,3 +226,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:56 | Linda is trying to return a baked potato without a receipt. | {"t":29980496.0,"at":"the-bank","who":["linda"],"k":"small","mv":{"mrs-crumb":"the-diner","lou":"gary-s-hot-dogs","linda":"the-bank"},"w":"clouds"}
 13:56 | Delphine got a splinter from a handshake. | {"t":29980496.25,"at":"suds-laundromat","who":["delphine"],"k":"small","mv":{"roxy":"lorraine-s-ice-cream","delphine":"suds-laundromat"},"w":"clouds"}
 13:56 | Gary and Dizzy raced to The Library. A raccoon beat both. | {"t":29980496.5,"at":"the-library","who":["gary","dizzy"],"k":"small","mv":{"gladys":"gary-s-hot-dogs","dizzy":"the-library"},"w":"clouds"}
+13:56 | Chuck borrowed a pen from Train Station three years ago and brought it back today. | {"t":29980496.75,"at":"train-station","who":["chuck"],"k":"small","mv":{"james":"the-diner","chuck":"train-station"},"w":"clouds"}
