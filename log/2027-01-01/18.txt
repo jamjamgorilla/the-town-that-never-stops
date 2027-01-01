@@ -23,3 +23,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:05 | Earl taught Rocco a secret handshake. It takes four minutes. | {"t":29980445.25,"at":"town-hall","who":["earl","rocco"],"k":"small","fx":"heart","mv":{"penny":"gary-s-hot-dogs","lou":"gary-s-hot-dogs","earl":"town-hall","rocco":"town-hall"},"w":"clear"}
 13:05 | James yelled "I'm fine" from very far away. | {"t":29980445.5,"at":"suds-laundromat","who":["james"],"k":"small","mv":{"small-steve":"gary-s-hot-dogs","pickles":"gary-s-hot-dogs","james":"suds-laundromat"},"w":"clear"}
 13:05 | Roxy named the cape The Colonel. | {"t":29980445.75,"at":"the-park","who":["roxy"],"k":"small","mv":{"ferris":"gary-s-hot-dogs","roxy":"the-park"},"w":"clear"}
+13:06 | Ferris counted the windows at Gary's Hot Dogs twice and got two answers. | {"t":29980446.0,"at":"gary-s-hot-dogs","who":["ferris"],"k":"small","mv":{"penny":"the-diner"},"w":"clear"}
