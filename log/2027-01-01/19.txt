@@ -125,3 +125,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-di
 14:30 | Ferris caught a boot at Duck Pond. It fits. | {"t":29980530.75,"at":"duck-pond","who":["ferris"],"k":"small","mv":{"stan":"duck-pond","mo":"mo-s-garage","ferris":"duck-pond"},"w":"clouds"}
 14:31 | Hank and Marge started a club. The only rule is "you only drop it once." | {"t":29980531.0,"at":"duck-pond","who":["hank","marge"],"k":"small","fx":"heart","mv":{"beatrix":"train-station","claude":"steve-s-bakery","hank":"duck-pond","marge":"duck-pond"},"w":"clouds"}
 14:31 | James parked across three spaces. James does not have a car. | {"t":29980531.25,"at":"suds-laundromat","who":["james"],"k":"small","mv":{"ferris":"the-park","beatrix":"hank-s-farm"},"w":"clouds"}
+14:31 | Hank drew a picture of Otis. Otis asked why there's a tail. | {"t":29980531.5,"at":"duck-pond","who":["hank","otis"],"k":"small","mv":{"pickles":"town-hall","roxy":"town-hall","otis":"duck-pond"},"w":"clouds"}
