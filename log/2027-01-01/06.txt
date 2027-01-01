@@ -55,3 +55,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:13 | A car drove up to The Hospital slowly, changed its mind, and drove back. | {"t":29979733.25,"at":"the-hospital","k":"night","w":"rain"}
 01:13 | The clock at The Fire Station struck thirteen. Everyone let it. | {"t":29979733.5,"at":"the-fire-station","k":"night","w":"rain"}
 01:13 | Earl is standing very still next to The Library. A chicken is copying him. | {"t":29979733.75,"at":"the-library","who":["earl"],"k":"night","mv":{"earl":"the-library"},"w":"rain"}
+01:14 | A seagull and Earl looked at each other for a while. Earl went first. | {"t":29979734.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
