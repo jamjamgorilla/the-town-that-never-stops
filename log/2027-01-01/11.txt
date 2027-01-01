@@ -71,3 +71,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:17 | Gladys did a cartwheel at Town Hall. Most of one. | {"t":29980037.25,"at":"town-hall","who":["gladys"],"k":"small","mv":{"gladys":"town-hall"},"w":"clear"}
 06:17 | Moira counted the windows at The Observatory twice and got two answers. | {"t":29980037.5,"at":"the-observatory","who":["moira"],"k":"small","mv":{"gladys":"cedar-house","moira":"the-observatory"},"w":"clear"}
 06:17 | Officer Dan bowed after sitting down at Train Station. | {"t":29980037.75,"at":"train-station","who":["officer-dan"],"k":"small","mv":{"officer-dan":"train-station"},"w":"clear"}
+06:18 | James is wearing two hats in case one gets tired. | {"t":29980038.0,"at":"train-station","who":["james"],"k":"small","w":"clear"}
