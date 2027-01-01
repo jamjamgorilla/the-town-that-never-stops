@@ -222,3 +222,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 06:55 | Earl read a whole sign at Town Hall out loud, slowly. | {"t":29980075.0,"at":"town-hall","who":["earl"],"k":"small","mv":{"hank":"cedar-house","earl":"town-hall"},"w":"clouds"}
 06:55 | Theo offered Hank forty bucks for the inflatable dolphin. Hank was offended. | {"t":29980075.25,"at":"the-courthouse","who":["hank","theo"],"k":"small","mv":{"hank":"the-courthouse","theo":"the-courthouse"},"w":"clouds"}
 06:55 | Gladys pushed a door that says pull. Then again. | {"t":29980075.5,"at":"mo-s-garage","who":["gladys"],"k":"small","mv":{"gladys":"mo-s-garage"},"w":"clouds"}
+06:55 | Harold named a goose The Colonel. The goose did not agree to this. | {"t":29980075.75,"at":"the-library","who":["harold"],"k":"small","mv":{"earl":"pine-house"},"w":"clouds"}
