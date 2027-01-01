@@ -24,3 +24,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:05 | A bus nobody has a schedule for stopped at Mo's Garage. No one got off. | {"t":29979725.5,"at":"mo-s-garage","k":"night","w":"rain"}
 01:05 | Penny got up for water and stepped on something. The town heard about it. | {"t":29979725.75,"who":["penny"],"k":"night","w":"rain"}
 01:06 | Earl paid a pigeon in cash. | {"t":29979726.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"rain"}
+01:06 | Moira and Claude sat at Duck Pond and said nothing. It was nice. | {"t":29979726.25,"at":"duck-pond","who":["moira","claude"],"k":"small","fx":"heart","mv":{"claude":"duck-pond"},"w":"rain"}
