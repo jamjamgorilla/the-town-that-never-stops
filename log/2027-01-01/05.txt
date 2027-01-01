@@ -56,3 +56,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:13 | Big Steve checked if the door was locked. It was. It still is. Checking again. | {"t":29979673.5,"who":["big-steve"],"k":"night","w":"rain"}
 00:13 | Moira is looking out the window at a cat. The cat is looking in. | {"t":29979673.75,"who":["moira"],"k":"night","w":"rain"}
 00:14 | Big Steve talked in their sleep. It was mostly the word "soup." | {"t":29979674.0,"who":["big-steve"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"rain"}
+00:14 | Walt turned the pillow over to the cold side. Best moment of the week. | {"t":29979674.25,"who":["walt"],"k":"night","w":"rain"}
