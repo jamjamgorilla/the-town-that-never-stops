@@ -160,3 +160,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:39 | Beatrix turned the pillow over to the cold side. Best moment of the week. | {"t":29979819.5,"who":["beatrix"],"k":"night","w":"clear"}
 02:39 | Earl paid a possum in cash. | {"t":29979819.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 02:40 | A raccoon is on the roof of Mo's Garage. It got there somehow. | {"t":29979820.0,"at":"mo-s-garage","k":"night","w":"clear"}
+02:40 | The wind moved a chair outside Duck Pond. It looks better there. | {"t":29979820.25,"at":"duck-pond","k":"night","w":"clear"}
