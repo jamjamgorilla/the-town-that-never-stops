@@ -69,3 +69,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:16 | Hank stood in the wrong line at The Hospital for forty minutes. | {"t":29980276.75,"at":"the-hospital","who":["hank"],"k":"small","mv":{"lou":"steve-s-bakery","hank":"the-hospital"},"w":"clear"}
 10:17 | Agnes walked into The Bank, forgot why, and left. | {"t":29980277.0,"at":"the-bank","who":["agnes"],"k":"small","mv":{"penny":"the-courthouse","roxy":"the-fire-station","agnes":"the-bank"},"w":"clear"}
 10:17 | Agnes and Oscar agreed to meet at The Bank and waited on opposite sides of it. | {"t":29980277.25,"at":"the-bank","who":["agnes","oscar"],"k":"small","mv":{"mo":"mo-s-garage","james":"lorraine-s-ice-cream","oscar":"the-bank"},"w":"clear"}
+10:17 | Big Steve said "watch this" at The Bank. Nobody was watching. | {"t":29980277.5,"at":"the-bank","who":["big-steve"],"k":"small","mv":{"beatrix":"the-diner","walt":"the-hospital","big-steve":"the-bank"},"w":"clear"}
