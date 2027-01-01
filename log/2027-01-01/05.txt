@@ -225,3 +225,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:55 | Earl wrote something down, looked at Duck Pond, and crossed it out. | {"t":29979715.75,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"rain"}
 00:56 | A leaf blew all the way from The Library to somewhere better. | {"t":29979716.0,"at":"the-library","k":"night","w":"rain"}
 00:56 | Somebody left the door at The Park open. The chicken is inside. | {"t":29979716.25,"at":"the-park","k":"night","w":"rain"}
+00:56 | Lorraine heard a long, slow creak outside and decided it was none of their business. | {"t":29979716.5,"who":["lorraine"],"k":"night","w":"rain"}
