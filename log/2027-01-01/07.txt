@@ -168,3 +168,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 02:41 | Nurse Kim dreamed that the park bench is worth millions. | {"t":29979821.5,"who":["nurse-kim"],"k":"night","w":"clear"}
 02:41 | Bucky sat up, said "all ladders go down too", and went back to sleep. | {"t":29979821.75,"who":["bucky"],"k":"night","w":"clear"}
 02:42 | Earl ate a cheese wheel on a bench and checked the time every ten seconds. | {"t":29979822.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
+02:42 | Marge just remembered they left gas station sushi at Mo's Garage. | {"t":29979822.25,"who":["marge"],"k":"night","w":"clear"}
