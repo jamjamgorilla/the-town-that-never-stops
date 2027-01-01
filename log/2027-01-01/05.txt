@@ -143,3 +143,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:35 | Earl wrote something down, looked at The Diner, and crossed it out. | {"t":29979695.25,"at":"the-diner","who":["earl"],"k":"night","mv":{"earl":"the-diner"},"w":"rain"}
 00:35 | Quiet. Even the ducks are asleep. | {"t":29979695.5,"at":"elm-house","k":"night","w":"rain"}
 00:35 | Fern woke up, checked the fridge, and went back to bed disappointed. | {"t":29979695.75,"who":["fern"],"k":"night","w":"rain"}
+00:36 | Tobias woke up, said "Lorraine's Ice Cream" very clearly, and has no memory of it. | {"t":29979696.0,"who":["tobias"],"k":"night","w":"rain"}
