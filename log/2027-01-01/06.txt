@@ -129,3 +129,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 01:31 | A leaf blew all the way from Duck Pond to somewhere better. | {"t":29979751.75,"at":"duck-pond","k":"night","w":"rain"}
 01:32 | The streetlight by The Bank went pink for a second, then acted normal. | {"t":29979752.0,"at":"the-bank","k":"night","w":"rain"}
 01:32 | Two possums ran past The Bank. One of them had a sandwich. | {"t":29979752.25,"at":"the-bank","k":"night","mv":{"brenda":"hazel-house"},"w":"rain"}
+01:32 | Somebody left a chair facing the wall outside Gary's Hot Dogs. | {"t":29979752.5,"at":"gary-s-hot-dogs","k":"night","w":"rain"}
