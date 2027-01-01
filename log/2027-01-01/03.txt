@@ -33,3 +33,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:07 | Bucky is burying something at The Park and humming. | {"t":29979547.75,"at":"the-park","who":["bucky"],"k":"small","mv":{"bucky":"the-park"},"w":"clear"}
 22:08 | Oscar did a cartwheel at Hank's Farm. Most of one. | {"t":29979548.0,"at":"hank-s-farm","who":["oscar"],"k":"small","w":"clear"}
 22:08 | Lorraine told a stranger "the best time was 3:15" and walked off. | {"t":29979548.25,"at":"the-observatory","who":["lorraine"],"k":"small","mv":{"doris":"pine-house"},"w":"clear"}
+22:08 | Beatrix flew a kite at Hank's Farm. The kite had other plans. | {"t":29979548.5,"at":"hank-s-farm","who":["beatrix"],"k":"small","mv":{"marge":"cedar-house","beatrix":"hank-s-farm"},"w":"clear"}
