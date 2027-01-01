@@ -132,3 +132,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:32 | Earl is carrying a ladder away from Suds Laundromat. They arrived without one. | {"t":29979692.5,"at":"suds-laundromat","who":["earl"],"k":"night","mv":{"earl":"suds-laundromat"},"w":"rain"}
 00:32 | The clock at The School struck thirteen. Everyone let it. | {"t":29979692.75,"at":"the-school","k":"night","w":"rain"}
 00:33 | Ferris bought a corn dog for a cat. It wanted the receipt. | {"t":29979693.0,"at":"the-bank","who":["ferris"],"k":"small","mv":{"ferris":"the-bank"},"w":"rain"}
+00:33 | A crow got into the trash behind Train Station. It has a system. | {"t":29979693.25,"at":"train-station","k":"night","w":"rain"}
