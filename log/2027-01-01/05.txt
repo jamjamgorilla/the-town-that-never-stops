@@ -160,3 +160,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 00:39 | The vending machine near The Fire Station hummed a song. | {"t":29979699.5,"at":"the-fire-station","k":"night","w":"rain"}
 00:39 | Somebody is playing puppetry music far away. Nobody knows what that means. | {"t":29979699.75,"at":"elm-house","k":"night","w":"rain"}
 00:40 | The mannequin in the window of The Arcade is facing the other way now. | {"t":29979700.0,"at":"the-arcade","k":"night","w":"rain"}
+00:40 | Earl waved up at the roof of The Observatory. Something waved back. | {"t":29979700.25,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"rain"}
