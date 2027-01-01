@@ -198,3 +198,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","hank
 13:49 | Coach Reggie started learning birdwatching. It is not going well. | {"t":29980489.0,"at":"duck-pond","who":["coach-reggie"],"k":"small","mv":{"pickles":"steve-s-bakery","stan":"the-diner"},"w":"clouds"}
 13:49 | Tobias fixed a wobbly table at Lorraine's Ice Cream with gas station sushi. | {"t":29980489.25,"at":"lorraine-s-ice-cream","who":["tobias"],"k":"small","mv":{"penny":"gary-s-hot-dogs","mo":"steve-s-bakery"},"w":"clouds"}
 13:49 | James held the door at The Library for eleven people and is now stuck there. | {"t":29980489.5,"at":"the-library","who":["james"],"k":"small","mv":{"gladys":"gary-s-hot-dogs","james":"the-library"},"w":"clouds"}
+13:49 | Brenda got into a staring contest with a stray dog. The stray dog won. | {"t":29980489.75,"at":"gary-s-hot-dogs","who":["brenda"],"k":"small","mv":{"wendell":"the-diner","small-steve":"lorraine-s-ice-cream"},"w":"clouds"}
