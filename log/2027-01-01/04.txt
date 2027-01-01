@@ -22,3 +22,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:05 | The front window of Town Hall fogged up from the inside. | {"t":29979605.0,"at":"town-hall","k":"night","w":"rain"}
 23:05 | Otis fell asleep with the TV on. The TV is watching Otis now. | {"t":29979605.25,"who":["otis"],"k":"night","w":"rain"}
 23:05 | Tobias is reading old messages from Stan and getting suspicious all over again. | {"t":29979605.5,"who":["tobias"],"k":"night","w":"rain"}
+23:05 | Ferris set nine alarms and turned off all of them in advance. | {"t":29979605.75,"who":["ferris"],"k":"night","w":"rain"}
