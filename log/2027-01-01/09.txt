@@ -14,3 +14,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 04:03 | Earl is at Train Station. Train Station is closed. | {"t":29979903.0,"at":"train-station","who":["earl"],"k":"night","mv":{"earl":"train-station"},"w":"clear"}
 04:03 | Small Steve asked The Bank for the wifi password and got a life story. | {"t":29979903.25,"at":"the-bank","who":["small-steve"],"k":"small","mv":{"small-steve":"the-bank"},"w":"clear"}
 04:03 | Mo and Stan had the same dream and will never find out. | {"t":29979903.5,"who":["mo"],"k":"night","mv":{"earl":"the-bank"},"w":"clear"}
+04:03 | Claude dreamed that a king with no kingdom was the mayor. | {"t":29979903.75,"who":["claude"],"k":"night","w":"clear"}
