@@ -176,3 +176,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:43 | Oscar works at Mo's Garage now, because they stood there too long. | {"t":29979583.5,"at":"mo-s-garage","who":["oscar"],"k":"small","mv":{"earl":"birch-house"},"w":"rain"}
 22:43 | Hank tried to impress Tobias with lifting medium weights. Tobias left halfway through. | {"t":29979583.75,"at":"suds-laundromat","who":["hank","tobias"],"k":"small","mv":{"hank":"suds-laundromat","tobias":"suds-laundromat"},"w":"rain"}
 22:44 | Wendell told a seagull to act natural. | {"t":29979584.0,"at":"lorraine-s-ice-cream","who":["wendell"],"k":"small","mv":{"wendell":"lorraine-s-ice-cream"},"w":"rain"}
+22:44 | Doris got stuck in a chair at Town Hall and acted like it was on purpose. | {"t":29979584.25,"at":"town-hall","who":["doris"],"k":"small","mv":{"hank":"cedar-house","doris":"town-hall"},"w":"rain"}
