@@ -90,3 +90,4 @@ start | {"people":{"gary":["Gary","birch-house",638827],"linda":["Linda","cedar-
 23:22 | Earl walked past Duck Pond, nodded at nothing, and kept going. | {"t":29979622.0,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"rain"}
 23:22 | Wendell woke up at the best part: forty identical dogs finally gave them a parade. | {"t":29979622.25,"who":["wendell"],"k":"night","mv":{"earl":"walnut-house"},"w":"rain"}
 23:22 | The clock at The Library struck thirteen. Everyone let it. | {"t":29979622.5,"at":"the-library","k":"night","w":"rain"}
+23:22 | Mo said "watch this" at Train Station. Nobody was watching. | {"t":29979622.75,"at":"train-station","who":["mo"],"k":"small","mv":{"mo":"train-station"},"w":"rain"}
