@@ -88,3 +88,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","the-fi
 10:21 | Dizzy stared into Train Station's window, then realized people were inside. | {"t":29980281.5,"at":"train-station","who":["dizzy"],"k":"small","mv":{"roxy":"hank-s-farm","lorraine":"the-diner"},"w":"clear"}
 10:21 | Harold told Doris a secret. Doris already told Harold that one. | {"t":29980281.75,"at":"lorraine-s-ice-cream","who":["harold","doris"],"k":"small","mv":{"penny":"duck-pond","mo":"the-hospital","doris":"lorraine-s-ice-cream"},"w":"clear"}
 10:22 | Otis read a whole sign at Mo's Garage out loud, slowly. | {"t":29980282.0,"at":"mo-s-garage","who":["otis"],"k":"small","mv":{"theo":"gary-s-hot-dogs","mo":"hank-s-farm"},"w":"clear"}
+10:22 | Nurse Kim skipped a rock at Duck Pond. It skipped back. | {"t":29980282.25,"at":"duck-pond","who":["nurse-kim"],"k":"small","mv":{"mrs-crumb":"suds-laundromat","theo":"mo-s-garage","nurse-kim":"duck-pond"},"w":"clear"}
