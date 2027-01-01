@@ -228,3 +228,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:56 | Ferris stood in the wrong line at The School for forty minutes. | {"t":29980796.5,"at":"the-school","who":["ferris"],"k":"small","mv":{"ferris":"the-school","agnes":"lorraine-s-ice-cream"},"w":"clear"}
 18:56 | Linda said "watch this" at The Courthouse. Nobody was watching. | {"t":29980796.75,"at":"the-courthouse","who":["linda"],"k":"small","mv":{"mrs-crumb":"the-diner","nurse-kim":"the-diner"},"w":"clear"}
 18:57 | Doris got into a staring contest with a crow. The crow won. | {"t":29980797.0,"at":"the-arcade","who":["doris"],"k":"small","mv":{"gladys":"steve-s-bakery"},"w":"clear"}
+18:57 | Doris is wearing their shirt backwards. It's been hours. | {"t":29980797.25,"at":"town-hall","who":["doris"],"k":"small","mv":{"roxy":"gary-s-hot-dogs","penny":"steve-s-bakery","doris":"town-hall"},"w":"clear"}
