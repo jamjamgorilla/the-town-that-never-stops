@@ -159,3 +159,4 @@ start | {"people":{"gary":["Gary","hank-s-farm",638827],"linda":["Linda","hazel-
 21:39 | Marge gave a long speech about being somebody who runs the diner. | {"t":29979519.25,"at":"steve-s-bakery","who":["marge"],"k":"small","mv":{"earl":"spruce-house","officer-dan":"the-observatory"},"w":"clear"}
 21:39 | Nurse Kim is telling people that there are only 11 real trees. | {"t":29979519.5,"at":"hank-s-farm","who":["nurse-kim"],"k":"small","mv":{"roxy":"birch-house","officer-dan":"maple-house"},"w":"clear"}
 21:39 | Officer Dan is walking backwards so the day lasts longer. | {"t":29979519.75,"at":"the-park","who":["officer-dan"],"k":"small","mv":{"wendell":"hank-s-farm","earl":"elm-house","officer-dan":"the-park"},"w":"clear"}
+21:40 | Mo asked Marge "do I look important to you?" and Marge said yes. | {"t":29979520.0,"at":"the-diner","who":["mo","marge"],"k":"small","mv":{"claude":"the-diner","walt":"cedar-house","marge":"the-diner"},"w":"clear"}
