@@ -197,3 +197,4 @@ start | {"people":{"gary":["Gary","the-library",638827],"linda":["Linda","the-di
 14:48 | Agnes and Dizzy agreed on something, then checked if they were sick. | {"t":29980548.75,"at":"the-arcade","who":["agnes","dizzy"],"k":"small","mv":{"roxy":"suds-laundromat","agnes":"the-arcade","dizzy":"the-arcade"},"w":"clouds"}
 14:49 | Gladys works at Mo's Garage now, because they stood there too long. | {"t":29980549.0,"at":"mo-s-garage","who":["gladys"],"k":"small","mv":{"mrs-crumb":"town-hall","gladys":"mo-s-garage"},"w":"clouds"}
 14:49 | Marge got lost inside The Library. It is one room. | {"t":29980549.25,"at":"the-library","who":["marge"],"k":"small","mv":{"delphine":"the-hospital","small-steve":"the-park","marge":"the-library"},"w":"clouds"}
+14:49 | Oscar told a frog to act natural. | {"t":29980549.5,"at":"the-fire-station","who":["oscar"],"k":"small","mv":{"nurse-kim":"the-diner","officer-dan":"the-park"},"w":"clouds"}
