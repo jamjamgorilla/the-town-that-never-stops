@@ -176,3 +176,4 @@ start | {"people":{"gary":["Gary","suds-laundromat",638827],"linda":["Linda","th
 18:43 | Juniper did a cartwheel at The Park. Most of one. | {"t":29980783.5,"at":"the-park","who":["juniper"],"k":"small","mv":{"claude":"the-diner"},"w":"clear"}
 18:43 | Tobias is wearing two hats in case one gets tired. | {"t":29980783.75,"at":"steve-s-bakery","who":["tobias"],"k":"small","mv":{"mo":"steve-s-bakery","claude":"gary-s-hot-dogs"},"w":"clear"}
 18:44 | Coach Reggie took the long way to The Arcade and is proud of it. | {"t":29980784.0,"at":"the-arcade","who":["coach-reggie"],"k":"small","mv":{"roxy":"the-diner","mo":"gary-s-hot-dogs","coach-reggie":"the-arcade"},"w":"clear"}
+18:44 | Stan wrote a strong letter to a chicken. | {"t":29980784.25,"at":"duck-pond","who":["stan"],"k":"small","mv":{"small-steve":"steve-s-bakery","stan":"duck-pond"},"w":"clear"}
