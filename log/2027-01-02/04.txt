@@ -156,3 +156,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:38 | A balloon came down behind The Courthouse. It's from a party nobody remembers. | {"t":29981078.5,"at":"the-courthouse","k":"night","w":"clear"}
 23:38 | Agnes lost the blanket at some point tonight. The investigation is open. | {"t":29981078.75,"who":["agnes"],"k":"night","w":"clear"}
 23:39 | Gladys is reading old messages from Roxy and getting confused all over again. | {"t":29981079.0,"who":["gladys"],"k":"night","w":"clear"}
+23:39 | A very small bell came from under The Bank. | {"t":29981079.25,"at":"the-bank","k":"night","w":"clear"}
