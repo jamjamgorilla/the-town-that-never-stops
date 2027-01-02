@@ -235,3 +235,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:58 | Laughing, then coughing came from the roof of Train Station, then a pause, then an apology. | {"t":29981158.25,"at":"train-station","k":"night","w":"clear"}
 00:58 | Coach Reggie woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29981158.5,"who":["coach-reggie"],"k":"night","w":"clear"}
 00:58 | Doris has been "about to go to bed" since nine. | {"t":29981158.75,"who":["doris"],"k":"night","w":"clear"}
+00:59 | Earl ate cereal with orange juice on a bench and checked the time every ten seconds. | {"t":29981159.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"james":"birch-house","earl":"pine-house"},"w":"clear"}
