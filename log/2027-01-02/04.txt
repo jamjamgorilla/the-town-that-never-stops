@@ -150,3 +150,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:37 | Pickles got recognized as "the one who is a clown" and signed a napkin. | {"t":29981077.0,"at":"the-diner","who":["pickles"],"k":"small","mv":{"pickles":"the-diner"},"w":"clear"}
 23:37 | Chuck just remembered they left a baked potato at Steve's Bakery. | {"t":29981077.25,"who":["chuck"],"k":"night","mv":{"mrs-crumb":"birch-house"},"w":"clear"}
 23:37 | Doris is snoring. Nurse Kim can hear it from across town. | {"t":29981077.5,"who":["doris"],"k":"night","w":"clear"}
+23:37 | Earl tapped twice on the wall of Steve's Bakery. The wall tapped back once. | {"t":29981077.75,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"clear"}
