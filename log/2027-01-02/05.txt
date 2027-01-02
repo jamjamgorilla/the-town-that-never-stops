@@ -215,3 +215,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:53 | Coach Reggie is reading old messages from Ferris and getting unstoppable all over again. | {"t":29981153.25,"who":["coach-reggie"],"k":"night","w":"clear"}
 00:53 | Dizzy woke up at the best part: their third grade teacher finally asked for directions. | {"t":29981153.5,"who":["dizzy"],"k":"night","w":"clear"}
 00:53 | Fog rolled in around Duck Pond, stayed a bit, and left without buying anything. | {"t":29981153.75,"at":"duck-pond","k":"night","w":"clear"}
+00:54 | Gladys whispered "bees have meetings" to the ceiling. The ceiling has heard it before. | {"t":29981154.0,"who":["gladys"],"k":"night","w":"clear"}
