@@ -132,3 +132,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 21:32 | Claude put a sign outside The Arcade that just says "soon." | {"t":29980952.5,"at":"the-arcade","who":["claude"],"k":"small","mv":{"pickles":"the-arcade","claude":"the-arcade"},"w":"clear"}
 21:32 | Lorraine asked Duck Pond how it was doing. It rippled. | {"t":29980952.75,"at":"duck-pond","who":["lorraine"],"k":"small","mv":{"nurse-kim":"elm-house","claude":"willow-house","lorraine":"duck-pond"},"w":"clear"}
 21:33 | Moira brought a pool noodle to The Fire Station and won't explain. | {"t":29980953.0,"at":"the-fire-station","who":["moira"],"k":"small","mv":{"nurse-kim":"walnut-house","penny":"lorraine-s-ice-cream","moira":"the-fire-station"},"w":"clear"}
+21:33 | Pickles is a clown, but not today, apparently. | {"t":29980953.25,"at":"the-arcade","who":["pickles"],"k":"small","mv":{"lorraine":"cedar-house","penny":"steve-s-bakery"},"w":"clear"}
