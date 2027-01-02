@@ -138,3 +138,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:34 | Earl returned a library book through the mail slot at Town Hall. It isn't the library. | {"t":29981074.0,"at":"town-hall","who":["earl"],"k":"night","mv":{"earl":"town-hall"},"w":"clear"}
 23:34 | Priya is asleep with one eye open. The other one is the problem. | {"t":29981074.25,"who":["priya"],"k":"night","w":"clear"}
 23:34 | The mannequin in the window of The School is facing the other way now. | {"t":29981074.5,"at":"the-school","k":"night","w":"clear"}
+23:34 | Nurse Kim said "watch this" at Mo's Garage. Nobody was watching. | {"t":29981074.75,"at":"mo-s-garage","who":["nurse-kim"],"k":"small","mv":{"nurse-kim":"mo-s-garage"},"w":"clear"}
