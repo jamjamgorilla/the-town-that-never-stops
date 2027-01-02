@@ -35,3 +35,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-court
 19:08 | Rocco has decided to only walk in straight lines today. | {"t":29980808.25,"at":"mo-s-garage","who":["rocco"],"k":"small","mv":{"delphine":"the-observatory","pickles":"pine-house"},"w":"clear"}
 19:08 | Mo and James split a pickle and it got awkward. | {"t":29980808.5,"at":"the-bank","who":["mo","james"],"k":"small","mv":{"pickles":"gary-s-hot-dogs","small-steve":"maple-house","mo":"the-bank","james":"the-bank"},"w":"clear"}
 19:08 | Priya is whispering to a parking meter. | {"t":29980808.75,"at":"the-diner","who":["priya"],"k":"small","mv":{"roxy":"gary-s-hot-dogs","stan":"elm-house"},"w":"clear"}
+19:09 | Big Steve works at Mo's Garage now, because they stood there too long. | {"t":29980809.0,"at":"mo-s-garage","who":["big-steve"],"k":"small","mv":{"gladys":"elm-house","lorraine":"gary-s-hot-dogs","big-steve":"mo-s-garage"},"w":"clear"}
