@@ -165,3 +165,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:40 | Stan is practicing falconry without the falcon in the dark. The neighbors know. | {"t":29981140.75,"who":["stan"],"k":"night","w":"clear"}
 00:41 | Coach Reggie keeps hearing marbles. It's the pipes. It's probably the pipes. | {"t":29981141.0,"who":["coach-reggie"],"k":"night","w":"clear"}
 00:41 | Two ducks ran past Duck Pond. One of them had a sandwich. | {"t":29981141.25,"at":"duck-pond","k":"night","w":"clear"}
+00:41 | A pigeon tried the door at Mo's Garage. Then the window. Then it knocked. | {"t":29981141.5,"at":"mo-s-garage","k":"night","w":"clear"}
