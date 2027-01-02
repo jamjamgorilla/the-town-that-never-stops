@@ -72,3 +72,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:17 | Roxy got lost in The Library, which has one room. | {"t":29980877.5,"at":"the-library","who":["roxy"],"k":"small","mv":{"claude":"the-arcade","wendell":"elm-house"},"w":"clear"}
 20:17 | Linda ate a plain bagel standing up. | {"t":29980877.75,"at":"the-observatory","who":["linda"],"k":"small","mv":{"penny":"the-arcade","linda":"the-observatory"},"w":"clear"}
 20:18 | Earl is trying to return a pickle without a receipt. | {"t":29980878.0,"at":"lorraine-s-ice-cream","who":["earl"],"k":"small","mv":{"ferris":"the-arcade","small-steve":"maple-house","earl":"lorraine-s-ice-cream"},"w":"clear"}
+20:18 | Stan got into a staring contest with a raccoon. The raccoon won. | {"t":29980878.25,"at":"train-station","who":["stan"],"k":"small","mv":{"stan":"train-station","mo":"hazel-house"},"w":"clear"}
