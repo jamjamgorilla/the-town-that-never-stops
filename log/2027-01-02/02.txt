@@ -125,3 +125,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 21:30 | Rocco got into a staring contest with a chicken. The chicken won. | {"t":29980950.75,"at":"the-library","who":["rocco"],"k":"small","mv":{"james":"maple-house","lorraine":"hazel-house"},"w":"clear"}
 21:31 | Linda has a new theory: the library has a basement. | {"t":29980951.0,"at":"town-hall","who":["linda"],"k":"small","mv":{"agnes":"hank-s-farm","roxy":"the-library"},"w":"clear"}
 21:31 | Wendell and Fern argued about whether fried rice counts as a meal. | {"t":29980951.25,"at":"the-library","who":["wendell","fern"],"k":"small","mv":{"pickles":"hazel-house","fern":"the-library"},"w":"clear"}
+21:31 | Theo asked what's good at Gary's Hot Dogs. Everybody looked at the floor. | {"t":29980951.5,"at":"gary-s-hot-dogs","who":["theo"],"k":"small","mv":{"agnes":"cedar-house","lorraine":"walnut-house"},"w":"clear"}
