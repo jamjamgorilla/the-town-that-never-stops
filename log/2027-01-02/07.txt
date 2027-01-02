@@ -33,3 +33,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:07 | Theo heard a very small bell from the kitchen and blamed the kitchen. | {"t":29981227.75,"who":["theo"],"k":"night","w":"clear"}
 02:08 | Somebody left a chair facing the wall outside The Diner. | {"t":29981228.0,"at":"the-diner","k":"night","w":"clear"}
 02:08 | A turtle walked down the middle of the road like it owns Town Hall. | {"t":29981228.25,"at":"town-hall","k":"night","w":"clear"}
+02:08 | Earl set nine alarms and turned off all of them in advance. | {"t":29981228.5,"who":["earl"],"k":"night","w":"clear"}
