@@ -24,3 +24,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:05 | Gary is snoring. Agnes can hear it from across town. | {"t":29981105.5,"who":["gary"],"k":"night","w":"clear"}
 00:05 | Doris talked in their sleep. It was mostly the word "soup." | {"t":29981105.75,"who":["doris"],"k":"night","w":"clear"}
 00:06 | Theo just remembered they left a whole onion at Suds Laundromat. | {"t":29981106.0,"who":["theo"],"k":"night","w":"clear"}
+00:06 | Walt woke up, checked the fridge, and went back to bed disappointed. | {"t":29981106.25,"who":["walt"],"k":"night","w":"clear"}
