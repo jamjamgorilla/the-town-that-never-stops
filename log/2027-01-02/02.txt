@@ -66,3 +66,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 21:16 | Wendell entered the cape in a contest at The Park. It came in third. | {"t":29980936.0,"at":"the-park","who":["wendell"],"k":"small","mv":{"stan":"the-observatory","coach-reggie":"the-arcade"},"w":"clear"}
 21:16 | Nurse Kim wrote a strong letter to a cat. | {"t":29980936.25,"at":"the-diner","who":["nurse-kim"],"k":"small","mv":{"ferris":"hazel-house","mo":"the-library"},"w":"clear"}
 21:16 | Theo tried to haggle at Mo's Garage and somehow paid more. | {"t":29980936.5,"at":"mo-s-garage","who":["theo"],"k":"small","mv":{"gladys":"spruce-house","mrs-crumb":"willow-house","theo":"mo-s-garage"},"w":"clear"}
+21:16 | Juniper asked Rocco for help. Rocco said "I thought it was mine." | {"t":29980936.75,"at":"the-fire-station","who":["rocco","juniper"],"k":"small","mv":{"james":"birch-house","roxy":"spruce-house","juniper":"the-fire-station"},"w":"clear"}
