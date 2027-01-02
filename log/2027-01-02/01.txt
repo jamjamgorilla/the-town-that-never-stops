@@ -191,3 +191,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:47 | Moira traded the whistle for seven pancakes. Worth it. | {"t":29980907.25,"at":"the-diner","who":["moira"],"k":"small","mv":{"claude":"gary-s-hot-dogs","pickles":"steve-s-bakery"},"w":"clear"}
 20:47 | Chuck bowed after sitting down at The Observatory. | {"t":29980907.5,"at":"the-observatory","who":["chuck"],"k":"small","mv":{"pickles":"pine-house","agnes":"gary-s-hot-dogs"},"w":"clear"}
 20:47 | Chuck asked Bucky for help. Bucky said "it was already like that." | {"t":29980907.75,"at":"the-park","who":["bucky","chuck"],"k":"small","mv":{"james":"the-diner","small-steve":"spruce-house","chuck":"the-park"},"w":"clear"}
+20:48 | Marge did a cartwheel at Suds Laundromat. Most of one. | {"t":29980908.0,"at":"suds-laundromat","who":["marge"],"k":"small","mv":{"stan":"the-library","nurse-kim":"birch-house"},"w":"clear"}
