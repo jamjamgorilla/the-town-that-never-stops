@@ -25,3 +25,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:05 | Earl and Otis had the same dream and will never find out. | {"t":29981045.75,"who":["earl"],"k":"night","w":"clear"}
 23:06 | A duck got into the trash behind Gary's Hot Dogs. It has a system. | {"t":29981046.0,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
 23:06 | Beatrix dreamed that a talking sandwich asked for directions. | {"t":29981046.25,"who":["beatrix"],"k":"night","w":"clear"}
+23:06 | Mo is teaching Pickles bonsai. Pickles is already better at it. | {"t":29981046.5,"at":"the-library","who":["mo","pickles"],"k":"small","mv":{"mo":"the-library","pickles":"the-library"},"w":"clear"}
