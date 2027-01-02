@@ -125,3 +125,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:30 | Harold asked The Library for a refund on a good time. | {"t":29981010.75,"at":"the-library","who":["harold"],"k":"small","mv":{"harold":"the-library"},"w":"clear"}
 22:31 | Harold held a tiny funeral for a corn dog. | {"t":29981011.0,"at":"the-park","who":["harold"],"k":"small","mv":{"harold":"the-park"},"w":"clear"}
 22:31 | Chuck sent seven pancakes to Juniper's table at Lorraine's Ice Cream. With a note. The note says "eat it." | {"t":29981011.25,"at":"lorraine-s-ice-cream","who":["chuck","juniper"],"k":"small","mv":{"chuck":"lorraine-s-ice-cream","juniper":"lorraine-s-ice-cream"},"w":"clear"}
+22:31 | Dizzy plays the trumpet, but not today, apparently. | {"t":29981011.5,"at":"gary-s-hot-dogs","who":["dizzy"],"k":"small","mv":{"dizzy":"gary-s-hot-dogs"},"w":"clear"}
