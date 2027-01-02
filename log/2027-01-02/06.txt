@@ -77,3 +77,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:18 | Two turtles had a meeting outside The Bank. | {"t":29981178.75,"at":"the-bank","k":"night","w":"clear"}
 01:19 | A very small bell came from the roof of Suds Laundromat, then a pause, then an apology. | {"t":29981179.0,"at":"suds-laundromat","k":"night","w":"clear"}
 01:19 | Brenda keeps hearing distant accordion music. It's the pipes. It's probably the pipes. | {"t":29981179.25,"who":["brenda"],"k":"night","w":"clear"}
+01:19 | Otis asked Lou to describe The Park in one word. Lou used nine. | {"t":29981179.5,"at":"the-park","who":["otis","lou"],"k":"small","mv":{"lou":"the-park"},"w":"clear"}
