@@ -157,3 +157,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:38 | Tobias is sleepwalking near The Diner. Very polite about it. | {"t":29981198.75,"at":"the-diner","who":["tobias"],"k":"night","mv":{"tobias":"the-diner"},"w":"clear"}
 01:39 | The wind moved a chair outside Gary's Hot Dogs. It looks better there. | {"t":29981199.0,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
 01:39 | Earl returned a library book through the mail slot at Mo's Garage. It isn't the library. | {"t":29981199.25,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"clear"}
+01:39 | Oscar bought something online called "yoga for beginners." It's arriving in six weeks. | {"t":29981199.5,"who":["oscar"],"k":"night","w":"clear"}
