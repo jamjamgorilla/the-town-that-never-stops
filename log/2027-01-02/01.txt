@@ -34,3 +34,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:08 | Wendell practiced lifting medium weights at Train Station until somebody asked them to stop. | {"t":29980868.0,"at":"train-station","who":["wendell"],"k":"small","mv":{"mo":"walnut-house","pickles":"the-observatory","wendell":"train-station"},"w":"clear"}
 20:08 | Theo looked at The Library for a while and felt proud. | {"t":29980868.25,"at":"the-library","who":["theo"],"k":"small","mv":{"mrs-crumb":"the-observatory","wendell":"gary-s-hot-dogs"},"w":"clear"}
 20:08 | Priya lost the unicycle somewhere near The Courthouse. | {"t":29980868.5,"at":"the-courthouse","who":["priya"],"k":"small","mv":{"penny":"hank-s-farm","mo":"hank-s-farm","priya":"the-courthouse"},"w":"clear"}
+20:08 | Chuck did one push-up and told everybody at The Diner. | {"t":29980868.75,"at":"the-diner","who":["chuck"],"k":"small","mv":{"mo":"lorraine-s-ice-cream","nurse-kim":"gary-s-hot-dogs"},"w":"clear"}
