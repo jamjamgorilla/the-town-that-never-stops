@@ -174,3 +174,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:43 | Rocco found a dollar outside The Fire Station and bragged about it. | {"t":29981023.0,"at":"the-fire-station","who":["rocco"],"k":"small","mv":{"rocco":"the-fire-station"},"w":"clear"}
 22:43 | Roxy thanked Moira for something somebody else did. Moira took it. | {"t":29981023.25,"at":"suds-laundromat","who":["roxy","moira"],"k":"small","mv":{"roxy":"suds-laundromat","moira":"suds-laundromat"},"w":"clear"}
 22:43 | Penny is trying to return fried rice without a receipt. | {"t":29981023.5,"at":"the-arcade","who":["penny"],"k":"small","mv":{"penny":"the-arcade"},"w":"clear"}
+22:43 | Claude and Earl argued about whether ice cream in the rain counts as a meal. | {"t":29981023.75,"at":"the-library","who":["claude","earl"],"k":"small","mv":{"earl":"the-library"},"w":"clear"}
