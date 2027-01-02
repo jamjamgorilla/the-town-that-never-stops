@@ -202,3 +202,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:50 | Every light near Town Hall went off for one second. Then they came back. | {"t":29981150.0,"at":"town-hall","k":"night","w":"clear"}
 00:50 | Earl shook hands with a seagull. It looked official. | {"t":29981150.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 00:50 | A raccoon is on the roof of The Diner. It got there somehow. | {"t":29981150.5,"at":"the-diner","k":"night","w":"clear"}
+00:50 | Somebody left a chair facing the wall outside The Arcade. | {"t":29981150.75,"at":"the-arcade","k":"night","w":"clear"}
