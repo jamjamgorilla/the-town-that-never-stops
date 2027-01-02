@@ -106,3 +106,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:26 | Beatrix did one push-up and told everybody at Train Station. | {"t":29981006.0,"at":"train-station","who":["beatrix"],"k":"small","w":"clear"}
 22:26 | Three people turned in Beatrix. | {"t":29981006.25,"at":"walnut-house","who":["beatrix"],"k":"pet","mv":{"oscar":"pine-house","beatrix":"walnut-house"},"w":"clear"}
 22:26 | Earl ate nachos standing up. | {"t":29981006.5,"at":"the-diner","who":["earl"],"k":"small","w":"clear"}
+22:26 | A turtle followed Dizzy all the way to Suds Laundromat. | {"t":29981006.75,"at":"suds-laundromat","who":["dizzy"],"k":"small","mv":{"dizzy":"suds-laundromat"},"w":"clear"}
