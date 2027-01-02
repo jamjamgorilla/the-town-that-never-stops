@@ -146,3 +146,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:36 | The light at Lorraine's Ice Cream flickered twice. Nobody was there to see it. | {"t":29981076.0,"at":"lorraine-s-ice-cream","k":"night","w":"clear"}
 23:36 | Dizzy ate a burrito the size of a boot in the dark at 100 percent speed. | {"t":29981076.25,"who":["dizzy"],"k":"night","w":"clear"}
 23:36 | Mrs. Crumb wrote a strong letter to a frog. | {"t":29981076.5,"at":"the-library","who":["mrs-crumb"],"k":"small","mv":{"mrs-crumb":"the-library"},"w":"clear"}
+23:36 | Fern remembered Coach Reggie's birthday. It was in the spring. | {"t":29981076.75,"who":["fern"],"k":"night","w":"clear"}
