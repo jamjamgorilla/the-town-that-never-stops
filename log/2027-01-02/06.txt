@@ -98,3 +98,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:24 | Rocco turned the pillow over to the cold side. Best moment of the week. | {"t":29981184.0,"who":["rocco"],"k":"night","w":"clear"}
 01:24 | Gary dreamed they were dizzy. Woke up important. | {"t":29981184.25,"who":["gary"],"k":"night","w":"clear"}
 01:24 | Theo asked Duck Pond for the wifi password and got a life story. | {"t":29981184.5,"at":"duck-pond","who":["theo"],"k":"small","w":"clear"}
+01:24 | A paper bag did a full lap around The Observatory. | {"t":29981184.75,"at":"the-observatory","k":"night","w":"clear"}
