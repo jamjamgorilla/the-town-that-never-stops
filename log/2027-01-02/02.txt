@@ -63,3 +63,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 21:15 | Chuck got banned from The Arcade, apologized, and got un-banned. | {"t":29980935.25,"at":"the-arcade","who":["chuck"],"k":"small","mv":{"coach-reggie":"cedar-house","wendell":"the-park","chuck":"the-arcade"},"w":"clear"}
 21:15 | Marge gave a long speech about being somebody who runs the diner. | {"t":29980935.5,"at":"the-diner","who":["marge"],"k":"small","mv":{"coach-reggie":"steve-s-bakery","penny":"hank-s-farm"},"w":"clear"}
 21:15 | Penny traded the lawn chair for toast. Worth it. | {"t":29980935.75,"at":"hank-s-farm","who":["penny"],"k":"small","mv":{"agnes":"the-observatory","nurse-kim":"the-diner"},"w":"clear"}
+21:16 | Wendell entered the cape in a contest at The Park. It came in third. | {"t":29980936.0,"at":"the-park","who":["wendell"],"k":"small","mv":{"stan":"the-observatory","coach-reggie":"the-arcade"},"w":"clear"}
