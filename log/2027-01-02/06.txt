@@ -163,3 +163,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:40 | Fern remembered Linda's birthday. It was in the spring. | {"t":29981200.25,"who":["fern"],"k":"night","w":"clear"}
 01:40 | Earl paid a duck in cash. | {"t":29981200.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 01:40 | Stan woke up, checked the fridge, and went back to bed disappointed. | {"t":29981200.75,"who":["stan"],"k":"night","w":"clear"}
+01:41 | Earl swept the path to Gary's Hot Dogs and then walked on the grass. | {"t":29981201.0,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"clear"}
