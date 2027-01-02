@@ -50,3 +50,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:12 | Tobias came to The Library dressed for a different event. | {"t":29980992.0,"at":"the-library","who":["tobias"],"k":"small","w":"clear"}
 22:12 | Harold made a sandcastle at The Observatory. There's no sand there. | {"t":29980992.25,"at":"the-observatory","who":["harold"],"k":"small","w":"clear"}
 22:12 | Gary offered Agnes forty bucks for the bag of gravel. Agnes was offended. | {"t":29980992.5,"at":"the-bank","who":["agnes","gary"],"k":"small","mv":{"agnes":"the-bank","gary":"the-bank"},"w":"clear"}
+22:12 | Hank borrowed a pen from The Bank three years ago and brought it back today. | {"t":29980992.75,"at":"the-bank","who":["hank"],"k":"small","mv":{"hank":"the-bank"},"w":"clear"}
