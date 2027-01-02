@@ -98,3 +98,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:24 | Bucky got lost inside The Arcade. It is one room. | {"t":29981004.0,"at":"the-arcade","who":["bucky"],"k":"small","mv":{"roxy":"hazel-house"},"w":"clear"}
 22:24 | Coach Reggie yelled "I'm fine" from very far away. | {"t":29981004.25,"at":"gary-s-hot-dogs","who":["coach-reggie"],"k":"small","mv":{"coach-reggie":"gary-s-hot-dogs"},"w":"clear"}
 22:24 | Lou ordered soup at The Diner and sent it back for being "too loud." | {"t":29981004.5,"at":"the-diner","who":["lou"],"k":"small","mv":{"lou":"the-diner"},"w":"clear"}
+22:24 | Small Steve asked Marge for help. Marge said "I'm wearing a hat." | {"t":29981004.75,"at":"duck-pond","who":["marge","small-steve"],"k":"small","mv":{"small-steve":"duck-pond"},"w":"clear"}
