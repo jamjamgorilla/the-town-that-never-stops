@@ -60,3 +60,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:14 | A car drove up to The Fire Station slowly, changed its mind, and drove back. | {"t":29981234.5,"at":"the-fire-station","k":"night","w":"clear"}
 02:14 | Lorraine put on one sock, thought about it, and went back to bed like that. | {"t":29981234.75,"who":["lorraine"],"k":"night","w":"clear"}
 02:15 | Beatrix dreamed that the gym teacher can't swim. | {"t":29981235.0,"who":["beatrix"],"k":"night","w":"clear"}
+02:15 | Officer Dan lost the blanket at some point tonight. The investigation is open. | {"t":29981235.25,"who":["officer-dan"],"k":"night","mv":{"priya":"elm-house"},"w":"clear"}
