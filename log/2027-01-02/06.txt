@@ -34,3 +34,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:08 | Wendell put way too much salt on gas station sushi and ate it out of pride. | {"t":29981168.0,"at":"steve-s-bakery","who":["wendell"],"k":"small","mv":{"wendell":"steve-s-bakery"},"w":"clear"}
 01:08 | The front window of The Courthouse fogged up from the inside. | {"t":29981168.25,"at":"the-courthouse","k":"night","w":"clear"}
 01:08 | Rocco had the same dream again: a polite shark taught them to fly, badly. | {"t":29981168.5,"who":["rocco"],"k":"night","w":"clear"}
+01:08 | Priya is eating soup over the sink so it doesn't count. | {"t":29981168.75,"who":["priya"],"k":"night","w":"clear"}
