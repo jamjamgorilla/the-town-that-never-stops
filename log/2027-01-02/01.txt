@@ -39,3 +39,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:09 | Moira applauded a crow for crossing the road. | {"t":29980869.25,"at":"suds-laundromat","who":["moira"],"k":"small","mv":{"nurse-kim":"cedar-house","agnes":"maple-house","moira":"suds-laundromat"},"w":"clear"}
 20:09 | Theo asked The Library for a refund on a good time. | {"t":29980869.5,"at":"the-library","who":["theo"],"k":"small","mv":{"small-steve":"hazel-house","ferris":"steve-s-bakery"},"w":"clear"}
 20:09 | Lorraine bowed after sitting down at Duck Pond. | {"t":29980869.75,"at":"duck-pond","who":["lorraine"],"k":"small","mv":{"nurse-kim":"lorraine-s-ice-cream","stan":"steve-s-bakery"},"w":"clear"}
+20:10 | Doris is allergic to The Park now, apparently. | {"t":29980870.0,"at":"the-park","who":["doris"],"k":"small","mv":{"agnes":"willow-house","coach-reggie":"birch-house"},"w":"clear"}
