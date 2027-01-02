@@ -153,3 +153,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:37 | Marge laughed out loud in their sleep. Doris would like to know why. | {"t":29981137.75,"who":["marge"],"k":"night","w":"clear"}
 00:38 | Somebody left the door at The Courthouse open. The chicken is inside. | {"t":29981138.0,"at":"the-courthouse","k":"night","w":"clear"}
 00:38 | The mannequin in the window of Gary's Hot Dogs is facing the other way now. | {"t":29981138.25,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
+00:38 | Mrs. Crumb opened an umbrella indoors at The School. Everybody left. | {"t":29981138.5,"at":"the-school","who":["mrs-crumb"],"k":"small","mv":{"mrs-crumb":"the-school"},"w":"clear"}
