@@ -238,3 +238,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:59 | Gladys dreamed of winning the lottery and spending it all on waffles. | {"t":29981099.0,"who":["gladys"],"k":"night","w":"clear"}
 23:59 | A balloon came down behind The Observatory. It's from a party nobody remembers. | {"t":29981099.25,"at":"the-observatory","k":"night","w":"clear"}
 23:59 | A leaf blew all the way from Gary's Hot Dogs to somewhere better. | {"t":29981099.5,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
+23:59 | The moon came out over The Diner for exactly one minute. | {"t":29981099.75,"at":"the-diner","k":"night","w":"clear"}
