@@ -34,3 +34,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:08 | Marge wrote a strong letter to a pigeon. | {"t":29980988.0,"at":"the-arcade","who":["marge"],"k":"small","w":"clear"}
 22:08 | Dizzy filled out a form at Town Hall about losing a form. | {"t":29980988.25,"at":"town-hall","who":["dizzy"],"k":"small","mv":{"dizzy":"town-hall"},"w":"clear"}
 22:08 | Agnes bought a bag of gravel at Suds Laundromat. There was no plan. | {"t":29980988.5,"at":"suds-laundromat","who":["agnes"],"k":"small","mv":{"agnes":"suds-laundromat"},"w":"clear"}
+22:08 | Harold did a very slow lap around The Observatory. | {"t":29980988.75,"at":"the-observatory","who":["harold"],"k":"small","mv":{"penny":"spruce-house","harold":"the-observatory"},"w":"clear"}
