@@ -67,3 +67,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:16 | Marge caught a boot at Duck Pond. It fits. | {"t":29980996.25,"at":"duck-pond","who":["marge"],"k":"small","mv":{"marge":"duck-pond"},"w":"clear"}
 22:16 | Big Steve applauded a raccoon for crossing the road. | {"t":29980996.5,"at":"the-diner","who":["big-steve"],"k":"small","mv":{"james":"birch-house","big-steve":"the-diner"},"w":"clear"}
 22:16 | Lorraine and Oscar agreed on something, then checked if they were sick. | {"t":29980996.75,"at":"hank-s-farm","who":["lorraine","oscar"],"k":"small","mv":{"lorraine":"hank-s-farm"},"w":"clear"}
+22:17 | James lost a race against a paper bag. | {"t":29980997.0,"at":"the-courthouse","who":["james"],"k":"small","mv":{"james":"the-courthouse"},"w":"clear"}
