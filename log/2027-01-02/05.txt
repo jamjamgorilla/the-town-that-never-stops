@@ -188,3 +188,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:46 | Earl paid a goat in cash. | {"t":29981146.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 00:46 | Earl returned a library book through the mail slot at Town Hall. It isn't the library. | {"t":29981146.75,"at":"town-hall","who":["earl"],"k":"night","mv":{"earl":"town-hall"},"w":"clear"}
 00:47 | Theo just remembered they left fried rice at The Fire Station. | {"t":29981147.0,"who":["theo"],"k":"night","w":"clear"}
+00:47 | Otis remembered Nurse Kim's birthday. It was in the spring. | {"t":29981147.25,"who":["otis"],"k":"night","w":"clear"}
