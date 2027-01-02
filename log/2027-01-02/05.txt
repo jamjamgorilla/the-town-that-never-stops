@@ -68,3 +68,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:16 | James texted Bucky "you up?" by mistake. Bucky was up. | {"t":29981116.5,"who":["james"],"k":"night","w":"clear"}
 00:16 | James checked if the door was locked. It was. It still is. Checking again. | {"t":29981116.75,"who":["james"],"k":"night","w":"clear"}
 00:17 | Earl said "not yet" to Steve's Bakery and left. | {"t":29981117.0,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"clear"}
+00:17 | Officer Dan dreamed about a pickle. It dreamed back. | {"t":29981117.25,"who":["officer-dan"],"k":"night","w":"clear"}
