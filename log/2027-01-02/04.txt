@@ -224,3 +224,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:55 | Ferris rehearsed a phone call to Suds Laundromat. It went badly even in rehearsal. | {"t":29981095.5,"who":["ferris"],"k":"night","w":"clear"}
 23:55 | Big Steve set nine alarms and turned off all of them in advance. | {"t":29981095.75,"who":["big-steve"],"k":"night","w":"clear"}
 23:56 | A seagull is on the roof of Gary's Hot Dogs. It got there somehow. | {"t":29981096.0,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
+23:56 | The mannequin in the window of Suds Laundromat is facing the other way now. | {"t":29981096.25,"at":"suds-laundromat","k":"night","w":"clear"}
