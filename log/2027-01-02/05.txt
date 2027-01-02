@@ -118,3 +118,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:29 | Marge fell asleep with the TV on. The TV is watching Marge now. | {"t":29981129.0,"who":["marge"],"k":"night","w":"clear"}
 00:29 | A goose sat outside The Park until the light went off, then left like its shift was over. | {"t":29981129.25,"at":"the-park","k":"night","w":"clear"}
 00:29 | Mo set nine alarms and turned off all of them in advance. | {"t":29981129.5,"who":["mo"],"k":"night","w":"clear"}
+00:29 | James dreamed about a second town. It had the same people but better parking. | {"t":29981129.75,"who":["james"],"k":"night","w":"clear"}
