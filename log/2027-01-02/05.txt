@@ -205,3 +205,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:50 | Somebody left a chair facing the wall outside The Arcade. | {"t":29981150.75,"at":"the-arcade","k":"night","w":"clear"}
 00:51 | The clock at The Diner struck thirteen. Everyone let it. | {"t":29981151.0,"at":"the-diner","k":"night","w":"clear"}
 00:51 | Beatrix rolled over and is now fully off the bed. | {"t":29981151.25,"who":["beatrix"],"k":"night","w":"clear"}
+00:51 | The stars came out over The Library. One of them left early. | {"t":29981151.5,"at":"the-library","k":"night","w":"clear"}
