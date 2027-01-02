@@ -25,3 +25,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:05 | Bucky gave the rubber chicken to Penny. Penny said "oh" for a long time. | {"t":29980985.75,"at":"the-park","who":["bucky","penny"],"k":"small","fx":"heart","mv":{"bucky":"the-park","penny":"the-park"},"w":"clear"}
 22:06 | Nurse Kim got a phone call and just listened. For an hour. | {"t":29980986.0,"at":"the-fire-station","who":["nurse-kim"],"k":"small","mv":{"nurse-kim":"the-fire-station"},"w":"clear"}
 22:06 | Bucky is grading everybody at The Arcade. Highest so far: C plus. | {"t":29980986.25,"at":"the-arcade","who":["bucky"],"k":"small","mv":{"bucky":"the-arcade"},"w":"clear"}
+22:06 | Otis described Dizzy as "has not played the trumpet well." Dizzy is thinking about it. | {"t":29980986.5,"at":"duck-pond","who":["dizzy","otis"],"k":"small","mv":{"otis":"duck-pond"},"w":"clear"}
