@@ -137,3 +137,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:33 | Lou sneezed so loud that The Diner went quiet. | {"t":29981013.75,"at":"the-diner","who":["lou"],"k":"small","w":"clear"}
 22:34 | Otis had a picnic alone at The Park. A crow made it two. | {"t":29981014.0,"at":"the-park","who":["otis"],"k":"small","w":"clear"}
 22:34 | Coach Reggie named a stray dog Barbara. The stray dog did not agree to this. | {"t":29981014.25,"at":"lorraine-s-ice-cream","who":["coach-reggie"],"k":"small","mv":{"coach-reggie":"lorraine-s-ice-cream"},"w":"clear"}
+22:34 | Roxy gave Mrs. Crumb a compliment by accident. | {"t":29981014.5,"at":"suds-laundromat","who":["roxy","mrs-crumb"],"k":"small","mv":{"roxy":"suds-laundromat","mrs-crumb":"suds-laundromat"},"w":"clear"}
