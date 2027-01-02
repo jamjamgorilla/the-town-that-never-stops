@@ -161,3 +161,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:39 | Big Steve dreamed of winning the lottery and spending it all on a hot dog with no bun. | {"t":29981139.75,"who":["big-steve"],"k":"night","w":"clear"}
 00:40 | Dizzy is eating toast over the sink so it doesn't count. | {"t":29981140.0,"who":["dizzy"],"k":"night","w":"clear"}
 00:40 | It's so quiet at Gary's Hot Dogs that you can hear the signs. | {"t":29981140.25,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
+00:40 | Earl said "not yet" to Train Station and left. | {"t":29981140.5,"at":"train-station","who":["earl"],"k":"night","mv":{"earl":"train-station"},"w":"clear"}
