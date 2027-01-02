@@ -89,3 +89,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:21 | James dreamed that a king with no kingdom taught them to fly, badly. | {"t":29981241.75,"who":["james"],"k":"night","w":"clear"}
 02:22 | Earl is at Town Hall. Town Hall is closed. | {"t":29981242.0,"at":"town-hall","who":["earl"],"k":"night","mv":{"earl":"town-hall"},"w":"clear"}
 02:22 | Big Steve whispered "the best time was 3:15" to the ceiling. The ceiling has heard it before. | {"t":29981242.25,"who":["big-steve"],"k":"night","w":"clear"}
+02:22 | Distant accordion music came from under Town Hall. | {"t":29981242.5,"at":"town-hall","k":"night","w":"clear"}
