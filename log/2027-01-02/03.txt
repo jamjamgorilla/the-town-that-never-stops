@@ -172,3 +172,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:42 | Claude laughed at something from last week. | {"t":29981022.5,"at":"the-library","who":["claude"],"k":"small","mv":{"mo":"cedar-house","claude":"the-library"},"w":"clear"}
 22:42 | Ferris counted the windows at The Arcade twice and got two answers. | {"t":29981022.75,"at":"the-arcade","who":["ferris"],"k":"small","mv":{"ferris":"the-arcade"},"w":"clear"}
 22:43 | Rocco found a dollar outside The Fire Station and bragged about it. | {"t":29981023.0,"at":"the-fire-station","who":["rocco"],"k":"small","mv":{"rocco":"the-fire-station"},"w":"clear"}
+22:43 | Roxy thanked Moira for something somebody else did. Moira took it. | {"t":29981023.25,"at":"suds-laundromat","who":["roxy","moira"],"k":"small","mv":{"roxy":"suds-laundromat","moira":"suds-laundromat"},"w":"clear"}
