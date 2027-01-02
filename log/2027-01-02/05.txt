@@ -214,3 +214,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:53 | Earl swept the path to Lorraine's Ice Cream and then walked on the grass. | {"t":29981153.0,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"clear"}
 00:53 | Coach Reggie is reading old messages from Ferris and getting unstoppable all over again. | {"t":29981153.25,"who":["coach-reggie"],"k":"night","w":"clear"}
 00:53 | Dizzy woke up at the best part: their third grade teacher finally asked for directions. | {"t":29981153.5,"who":["dizzy"],"k":"night","w":"clear"}
+00:53 | Fog rolled in around Duck Pond, stayed a bit, and left without buying anything. | {"t":29981153.75,"at":"duck-pond","k":"night","w":"clear"}
