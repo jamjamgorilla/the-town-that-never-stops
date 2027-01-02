@@ -11,3 +11,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 21:02 | Mo made a sandcastle at The Library. There's no sand there. | {"t":29980922.25,"at":"the-library","who":["mo"],"k":"small","mv":{"delphine":"gary-s-hot-dogs","small-steve":"cedar-house"},"w":"clear"}
 21:02 | Roxy moved a chair at The Observatory one inch. Much better. | {"t":29980922.5,"at":"the-observatory","who":["roxy"],"k":"small","mv":{"stan":"steve-s-bakery","coach-reggie":"walnut-house","roxy":"the-observatory"},"w":"clear"}
 21:02 | Agnes got a splinter from a handshake. | {"t":29980922.75,"at":"the-park","who":["agnes"],"k":"small","mv":{"roxy":"the-park","ferris":"lorraine-s-ice-cream","agnes":"the-park"},"w":"clear"}
+21:03 | Roxy stood in the wrong line at The Hospital for forty minutes. | {"t":29980923.0,"at":"the-hospital","who":["roxy"],"k":"small","mv":{"stan":"walnut-house","mrs-crumb":"elm-house","roxy":"the-hospital"},"w":"clear"}
