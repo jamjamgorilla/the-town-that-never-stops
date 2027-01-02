@@ -135,3 +135,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:33 | A frog tried the door at Duck Pond. Then the window. Then it knocked. | {"t":29981193.25,"at":"duck-pond","k":"night","w":"clear"}
 01:33 | Gladys is having a dream where a very tall baby runs Train Station. | {"t":29981193.5,"who":["gladys"],"k":"night","mv":{"delphine":"hazel-house"},"w":"clear"}
 01:33 | Earl shook hands with a cat. It looked official. | {"t":29981193.75,"at":"pine-house","who":["earl"],"k":"night","w":"clear"}
+01:34 | A stray dog looked at the moon for a long time. | {"t":29981194.0,"at":"cedar-house","k":"night","w":"clear"}
