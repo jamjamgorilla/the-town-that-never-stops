@@ -152,3 +152,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:37 | Mrs. Crumb dreamed about a second town. It had the same people but better parking. | {"t":29981197.5,"who":["mrs-crumb"],"k":"night","w":"clear"}
 01:37 | Fern found a corn dog in a coat pocket at a very bad time to find it. | {"t":29981197.75,"who":["fern"],"k":"night","w":"clear"}
 01:38 | A turtle walked down the middle of the road like it owns The Diner. | {"t":29981198.0,"at":"the-diner","k":"night","w":"clear"}
+01:38 | Earl set his watch to the clock at The Observatory, then set the clock to his watch. | {"t":29981198.25,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"clear"}
