@@ -74,3 +74,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:18 | The phone at The Fire Station rang eleven times. On the twelfth, it stopped itself. | {"t":29981178.0,"at":"the-fire-station","k":"night","w":"clear"}
 01:18 | Small Steve put on one sock, thought about it, and went back to bed like that. | {"t":29981178.25,"who":["small-steve"],"k":"night","w":"clear"}
 01:18 | Harold dreamed that a king with no kingdom sold them a bridge. | {"t":29981178.5,"who":["harold"],"k":"night","w":"clear"}
+01:18 | Two turtles had a meeting outside The Bank. | {"t":29981178.75,"at":"the-bank","k":"night","w":"clear"}
