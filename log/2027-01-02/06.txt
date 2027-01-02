@@ -180,3 +180,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:44 | Earl wrote something down, looked at The Library, and crossed it out. | {"t":29981204.5,"at":"the-library","who":["earl"],"k":"night","mv":{"earl":"the-library"},"w":"clear"}
 01:44 | Mrs. Crumb has been "about to go to bed" since nine. | {"t":29981204.75,"who":["mrs-crumb"],"k":"night","w":"clear"}
 01:45 | Gladys woke up, said "The Library" very clearly, and has no memory of it. | {"t":29981205.0,"who":["gladys"],"k":"night","w":"clear"}
+01:45 | Theo is winning an argument with Otis in the shower. | {"t":29981205.25,"who":["theo"],"k":"night","w":"clear"}
