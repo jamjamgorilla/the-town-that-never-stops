@@ -19,3 +19,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:04 | Marge set a record at The Arcade. Nobody was keeping records. | {"t":29981224.25,"at":"the-arcade","who":["marge"],"k":"small","mv":{"marge":"the-arcade"},"w":"clear"}
 02:04 | Lorraine just remembered they left seven pancakes at The Hospital. | {"t":29981224.5,"who":["lorraine"],"k":"night","w":"clear"}
 02:04 | The moon came out over The Bank for exactly one minute. | {"t":29981224.75,"at":"the-bank","k":"night","mv":{"james":"birch-house"},"w":"clear"}
+02:05 | Lorraine turned the pillow over to the cold side. Best moment of the week. | {"t":29981225.0,"who":["lorraine"],"k":"night","w":"clear"}
