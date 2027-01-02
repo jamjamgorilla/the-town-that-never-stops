@@ -92,3 +92,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 21:22 | Rocco sat on a bench and told the bench everything. | {"t":29980942.5,"at":"the-fire-station","who":["rocco"],"k":"small","mv":{"small-steve":"elm-house","pickles":"lorraine-s-ice-cream"},"w":"clear"}
 21:22 | Beatrix showed Earl a beanbag. Earl was not ready. | {"t":29980942.75,"at":"the-bank","who":["beatrix","earl"],"k":"small","mv":{"wendell":"willow-house","mo":"hazel-house","earl":"the-bank"},"w":"clear"}
 21:23 | Bucky sneezed so loud that The Courthouse went quiet. | {"t":29980943.0,"at":"the-courthouse","who":["bucky"],"k":"small","mv":{"wendell":"walnut-house","penny":"birch-house"},"w":"clear"}
+21:23 | Pickles counted the windows at Lorraine's Ice Cream twice and got two answers. | {"t":29980943.25,"at":"lorraine-s-ice-cream","who":["pickles"],"k":"small","mv":{"roxy":"willow-house","delphine":"hank-s-farm"},"w":"clear"}
