@@ -188,3 +188,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:46 | Gary fell in at Duck Pond and said it was on purpose. | {"t":29981026.5,"at":"duck-pond","who":["gary"],"k":"small","mv":{"penny":"spruce-house","gary":"duck-pond"},"w":"clear"}
 22:46 | Lorraine got lost in The Observatory, which has one room. | {"t":29981026.75,"at":"the-observatory","who":["lorraine"],"k":"small","mv":{"lorraine":"the-observatory"},"w":"clear"}
 22:47 | Mo and Oscar are swapping jobs for a day. | {"t":29981027.0,"at":"steve-s-bakery","who":["mo","oscar"],"k":"swap","mv":{"mo":"steve-s-bakery","oscar":"steve-s-bakery"},"w":"clear"}
+22:47 | Marge challenged Tobias to a walk-off. Neither of them knows what that is. | {"t":29981027.25,"at":"the-fire-station","who":["marge","tobias"],"k":"small","mv":{"lorraine":"spruce-house","marge":"the-fire-station","tobias":"the-fire-station"},"w":"clear"}
