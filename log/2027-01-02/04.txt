@@ -79,3 +79,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:19 | Earl dreamed about a second town. It had the same people but better parking. | {"t":29981059.25,"who":["earl"],"k":"night","w":"clear"}
 23:19 | Dizzy checked if the door was locked. It was. It still is. Checking again. | {"t":29981059.5,"who":["dizzy"],"k":"night","w":"clear"}
 23:19 | Somebody whispering "no" came from The Observatory. Then nothing. | {"t":29981059.75,"at":"the-observatory","k":"night","w":"clear"}
+23:20 | Brenda had a nightmare about knitting. There was a judge. | {"t":29981060.0,"who":["brenda"],"k":"night","w":"clear"}
