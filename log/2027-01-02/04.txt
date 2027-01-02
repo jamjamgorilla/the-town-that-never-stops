@@ -143,3 +143,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:35 | Mo looked up "can a squirrel hold a grudge" and is reading page nine. | {"t":29981075.25,"who":["mo"],"k":"night","w":"clear"}
 23:35 | Pickles is awake thinking about something they said in 2009. | {"t":29981075.5,"who":["pickles"],"k":"night","w":"clear"}
 23:35 | Moira heard a honk outside and decided it was none of their business. | {"t":29981075.75,"who":["moira"],"k":"night","w":"clear"}
+23:36 | The light at Lorraine's Ice Cream flickered twice. Nobody was there to see it. | {"t":29981076.0,"at":"lorraine-s-ice-cream","k":"night","w":"clear"}
