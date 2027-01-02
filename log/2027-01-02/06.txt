@@ -147,3 +147,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:36 | Juniper got up for water and stepped on something. The town heard about it. | {"t":29981196.25,"who":["juniper"],"k":"night","w":"clear"}
 01:36 | Agnes wrote down a dream. In the morning it'll just say "a baked potato." | {"t":29981196.5,"who":["agnes"],"k":"night","w":"clear"}
 01:36 | The mannequin in the window of The Fire Station is facing the other way now. | {"t":29981196.75,"at":"the-fire-station","k":"night","w":"clear"}
+01:37 | The front window of Town Hall fogged up from the inside. | {"t":29981197.0,"at":"town-hall","k":"night","w":"clear"}
