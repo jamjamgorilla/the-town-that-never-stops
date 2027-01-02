@@ -29,3 +29,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:06 | Roxy asked Duck Pond how it was doing. It rippled. | {"t":29980986.75,"at":"duck-pond","who":["roxy"],"k":"small","mv":{"nurse-kim":"maple-house","roxy":"duck-pond"},"w":"clear"}
 22:07 | Rocco is wearing two hats in case one gets tired. | {"t":29980987.0,"at":"mo-s-garage","who":["rocco"],"k":"small","w":"clear"}
 22:07 | Rocco told a stray dog to act natural. | {"t":29980987.25,"at":"the-park","who":["rocco"],"k":"small","mv":{"penny":"spruce-house","rocco":"the-park"},"w":"clear"}
+22:07 | Penny asked what's good at Steve's Bakery. Everybody looked at the floor. | {"t":29980987.5,"at":"steve-s-bakery","who":["penny"],"k":"small","mv":{"penny":"steve-s-bakery"},"w":"clear"}
