@@ -8,3 +8,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:01 | Brenda is winning an argument with Big Steve in the shower. | {"t":29981101.5,"who":["brenda"],"k":"night","w":"clear"}
 00:01 | Juniper dreamed that Dizzy was a crow. Nothing else was different. | {"t":29981101.75,"who":["juniper"],"k":"night","w":"clear"}
 00:02 | Penny heard one clap outside and decided it was none of their business. | {"t":29981102.0,"who":["penny"],"k":"night","w":"clear"}
+00:02 | Brenda runs the soup club, but not today, apparently. | {"t":29981102.25,"at":"the-park","who":["brenda"],"k":"small","w":"clear"}
