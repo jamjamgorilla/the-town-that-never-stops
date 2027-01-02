@@ -179,3 +179,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-court
 19:44 | Delphine left the inflatable dolphin at The Courthouse, ran back, and hugged it. | {"t":29980844.25,"at":"the-courthouse","who":["delphine"],"k":"small","mv":{"gladys":"elm-house","delphine":"the-courthouse"},"w":"clear"}
 19:44 | Lorraine stared into The Arcade's window, then realized people were inside. | {"t":29980844.5,"at":"the-arcade","who":["lorraine"],"k":"small","mv":{"mo":"steve-s-bakery","ferris":"the-diner"},"w":"clear"}
 19:44 | Harold finished Wendell's sentence. It was the wrong sentence. | {"t":29980844.75,"at":"duck-pond","who":["harold","wendell"],"k":"small","mv":{"ferris":"willow-house","wendell":"duck-pond"},"w":"clear"}
+19:45 | Small Steve asked a chicken for advice and seems happy with it. | {"t":29980845.0,"at":"suds-laundromat","who":["small-steve"],"k":"small","mv":{"coach-reggie":"the-park"},"w":"clear"}
