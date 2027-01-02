@@ -63,3 +63,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:15 | Roxy got into a staring contest with a goose. The goose won. | {"t":29980995.25,"at":"the-school","who":["roxy"],"k":"small","mv":{"roxy":"the-school"},"w":"clear"}
 22:15 | Lou skipped a rock at Duck Pond. It skipped back. | {"t":29980995.5,"at":"duck-pond","who":["lou"],"k":"small","mv":{"officer-dan":"birch-house","lou":"duck-pond"},"w":"clear"}
 22:15 | Oscar told Juniper "we need to talk", then forgot about what. | {"t":29980995.75,"at":"hank-s-farm","who":["oscar","juniper"],"k":"small","mv":{"delphine":"hazel-house","juniper":"hank-s-farm"},"w":"clear"}
+22:16 | James got stuck in a chair at Suds Laundromat and acted like it was on purpose. | {"t":29980996.0,"at":"suds-laundromat","who":["james"],"k":"small","mv":{"roxy":"hazel-house","james":"suds-laundromat"},"w":"clear"}
