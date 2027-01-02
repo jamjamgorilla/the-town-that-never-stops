@@ -46,3 +46,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:11 | A seagull walked down the middle of the road like it owns The Library. | {"t":29981171.0,"at":"the-library","k":"night","w":"clear"}
 01:11 | The mannequin in the window of Duck Pond is facing the other way now. | {"t":29981171.25,"at":"duck-pond","k":"night","w":"clear"}
 01:11 | Earl set his watch to the clock at Lorraine's Ice Cream, then set the clock to his watch. | {"t":29981171.5,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"clear"}
+01:11 | Otis dreamed about a second town. It had the same people but better parking. | {"t":29981171.75,"who":["otis"],"k":"night","mv":{"wendell":"maple-house"},"w":"clear"}
