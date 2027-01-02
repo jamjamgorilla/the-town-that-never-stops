@@ -64,3 +64,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:15 | Pickles bought something online called "parkour for beginners." It's arriving in six weeks. | {"t":29981055.5,"who":["pickles"],"k":"night","w":"clear"}
 23:15 | Delphine woke up, checked the fridge, and went back to bed disappointed. | {"t":29981055.75,"who":["delphine"],"k":"night","w":"clear"}
 23:16 | Earl said "not yet" to The Bank and left. | {"t":29981056.0,"at":"the-bank","who":["earl"],"k":"night","mv":{"earl":"the-bank"},"w":"clear"}
+23:16 | Tobias woke up, said "The Hospital" very clearly, and has no memory of it. | {"t":29981056.25,"who":["tobias"],"k":"night","w":"clear"}
