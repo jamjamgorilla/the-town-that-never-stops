@@ -122,3 +122,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:30 | Claude feels calm and won't say why. | {"t":29981010.0,"at":"steve-s-bakery","who":["claude"],"k":"small","mv":{"mrs-crumb":"birch-house","tobias":"elm-house","claude":"steve-s-bakery"},"w":"clear"}
 22:30 | Big Steve and James are having a contest to see who cares less. Both are losing. | {"t":29981010.25,"at":"gary-s-hot-dogs","who":["big-steve","james"],"k":"small","mv":{"claude":"willow-house","big-steve":"gary-s-hot-dogs","james":"gary-s-hot-dogs"},"w":"clear"}
 22:30 | Fern tipped Gary's Hot Dogs in buttons. | {"t":29981010.5,"at":"gary-s-hot-dogs","who":["fern"],"k":"small","mv":{"james":"birch-house","officer-dan":"birch-house","fern":"gary-s-hot-dogs"},"w":"clear"}
+22:30 | Harold asked The Library for a refund on a good time. | {"t":29981010.75,"at":"the-library","who":["harold"],"k":"small","mv":{"harold":"the-library"},"w":"clear"}
