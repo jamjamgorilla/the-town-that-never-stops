@@ -152,3 +152,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:37 | Doris is snoring. Nurse Kim can hear it from across town. | {"t":29981077.5,"who":["doris"],"k":"night","w":"clear"}
 23:37 | Earl tapped twice on the wall of Steve's Bakery. The wall tapped back once. | {"t":29981077.75,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"clear"}
 23:38 | A seagull tried the door at The Bank. Then the window. Then it knocked. | {"t":29981078.0,"at":"the-bank","k":"night","mv":{"pickles":"willow-house"},"w":"clear"}
+23:38 | Harold sat up, said "all ladders go down too", and went back to sleep. | {"t":29981078.25,"who":["harold"],"k":"night","w":"clear"}
