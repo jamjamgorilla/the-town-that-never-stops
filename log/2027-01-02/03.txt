@@ -213,3 +213,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:52 | A possum followed Linda all the way to Suds Laundromat. | {"t":29981032.75,"at":"suds-laundromat","who":["linda"],"k":"small","mv":{"james":"birch-house","linda":"suds-laundromat"},"w":"clear"}
 22:53 | Nurse Kim is carrying one shoe. It isn't theirs. | {"t":29981033.0,"at":"town-hall","who":["nurse-kim"],"k":"small","mv":{"gladys":"cedar-house","nurse-kim":"town-hall"},"w":"clear"}
 22:53 | Fern tried to pet a cat that turned out to be a hat. | {"t":29981033.25,"at":"the-courthouse","who":["fern"],"k":"small","w":"clear"}
+22:53 | Moira asked Coach Reggie for help. Coach Reggie said "the wind did it." | {"t":29981033.5,"at":"the-library","who":["coach-reggie","moira"],"k":"small","mv":{"coach-reggie":"the-library","moira":"the-library"},"w":"clear"}
