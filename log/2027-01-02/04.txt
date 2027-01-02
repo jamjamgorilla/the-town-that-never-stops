@@ -74,3 +74,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:18 | Distant accordion music came from the roof of The Library, then a pause, then an apology. | {"t":29981058.0,"at":"the-library","k":"night","w":"clear"}
 23:18 | Earl is standing very still next to Gary's Hot Dogs. A frog is copying him. | {"t":29981058.25,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"clear"}
 23:18 | Priya found a pickle in a coat pocket at a very bad time to find it. | {"t":29981058.5,"who":["priya"],"k":"night","w":"clear"}
+23:18 | Fog rolled in around Duck Pond, stayed a bit, and left without buying anything. | {"t":29981058.75,"at":"duck-pond","k":"night","w":"clear"}
