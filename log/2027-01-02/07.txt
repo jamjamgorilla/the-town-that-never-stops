@@ -97,3 +97,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:23 | Earl walked past The Courthouse, nodded at nothing, and kept going. | {"t":29981243.75,"at":"the-courthouse","who":["earl"],"k":"night","mv":{"earl":"the-courthouse"},"w":"clear"}
 02:24 | Bucky remembered Penny's birthday. It was in the spring. | {"t":29981244.0,"who":["bucky"],"k":"night","w":"clear"}
 02:24 | Earl tapped twice on the wall of Town Hall. The wall tapped back once. | {"t":29981244.25,"at":"town-hall","who":["earl"],"k":"night","mv":{"earl":"town-hall"},"w":"clear"}
+02:24 | Earl swept the path to The Hospital and then walked on the grass. | {"t":29981244.5,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"clear"}
