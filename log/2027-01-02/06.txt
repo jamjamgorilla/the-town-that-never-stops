@@ -13,3 +13,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:02 | Rocco opened the curtains, saw a possum, and closed the curtains. | {"t":29981162.75,"who":["rocco"],"k":"night","w":"clear"}
 01:03 | Somebody left the door at Duck Pond open. The goat is inside. | {"t":29981163.0,"at":"duck-pond","k":"night","w":"clear"}
 01:03 | A car drove up to Lorraine's Ice Cream slowly, changed its mind, and drove back. | {"t":29981163.25,"at":"lorraine-s-ice-cream","k":"night","w":"clear"}
+01:03 | Penny is looking out the window at a goose. The goose is looking in. | {"t":29981163.5,"who":["penny"],"k":"night","w":"clear"}
