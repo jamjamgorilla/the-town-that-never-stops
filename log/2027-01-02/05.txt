@@ -155,3 +155,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:38 | The mannequin in the window of Gary's Hot Dogs is facing the other way now. | {"t":29981138.25,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
 00:38 | Mrs. Crumb opened an umbrella indoors at The School. Everybody left. | {"t":29981138.5,"at":"the-school","who":["mrs-crumb"],"k":"small","mv":{"mrs-crumb":"the-school"},"w":"clear"}
 00:38 | Brenda tried sleeping on the other side of the bed. It's a different country over there. | {"t":29981138.75,"who":["brenda"],"k":"night","w":"clear"}
+00:39 | A shopping cart rolled past Duck Pond on its own. | {"t":29981139.0,"at":"duck-pond","k":"night","w":"clear"}
