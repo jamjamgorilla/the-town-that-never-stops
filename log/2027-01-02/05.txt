@@ -32,3 +32,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:07 | Claude lost the blanket at some point tonight. The investigation is open. | {"t":29981107.5,"who":["claude"],"k":"night","w":"clear"}
 00:07 | Mo turned the pillow over to the cold side. Best moment of the week. | {"t":29981107.75,"who":["mo"],"k":"night","w":"clear"}
 00:08 | The streetlight by The Observatory went pink for a second, then acted normal. | {"t":29981108.0,"at":"the-observatory","k":"night","w":"clear"}
+00:08 | Marge guessed Oscar's age and had to leave The Observatory. | {"t":29981108.25,"at":"the-observatory","who":["marge","oscar"],"k":"small","mv":{"marge":"the-observatory","oscar":"the-observatory"},"w":"clear"}
