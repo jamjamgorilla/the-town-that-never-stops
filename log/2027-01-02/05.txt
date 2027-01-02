@@ -162,3 +162,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:40 | Dizzy is eating toast over the sink so it doesn't count. | {"t":29981140.0,"who":["dizzy"],"k":"night","w":"clear"}
 00:40 | It's so quiet at Gary's Hot Dogs that you can hear the signs. | {"t":29981140.25,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
 00:40 | Earl said "not yet" to Train Station and left. | {"t":29981140.5,"at":"train-station","who":["earl"],"k":"night","mv":{"earl":"train-station"},"w":"clear"}
+00:40 | Stan is practicing falconry without the falcon in the dark. The neighbors know. | {"t":29981140.75,"who":["stan"],"k":"night","w":"clear"}
