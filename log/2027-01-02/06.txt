@@ -125,3 +125,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:30 | Two goats ran past Suds Laundromat. One of them had a sandwich. | {"t":29981190.75,"at":"suds-laundromat","k":"night","w":"clear"}
 01:31 | Tobias called Big Steve about chili. It couldn't wait. | {"t":29981191.0,"who":["tobias"],"k":"night","w":"clear"}
 01:31 | Coach Reggie had the same dream again: a horse in a suit was the mayor. | {"t":29981191.25,"who":["coach-reggie"],"k":"night","w":"clear"}
+01:31 | A leaf blew all the way from The School to somewhere better. | {"t":29981191.5,"at":"the-school","k":"night","w":"clear"}
