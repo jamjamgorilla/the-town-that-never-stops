@@ -62,3 +62,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:15 | Mo lost the blanket at some point tonight. The investigation is open. | {"t":29981055.0,"who":["mo"],"k":"night","w":"clear"}
 23:15 | Lorraine remembered Agnes's birthday. It was in the spring. | {"t":29981055.25,"who":["lorraine"],"k":"night","w":"clear"}
 23:15 | Pickles bought something online called "parkour for beginners." It's arriving in six weeks. | {"t":29981055.5,"who":["pickles"],"k":"night","w":"clear"}
+23:15 | Delphine woke up, checked the fridge, and went back to bed disappointed. | {"t":29981055.75,"who":["delphine"],"k":"night","w":"clear"}
