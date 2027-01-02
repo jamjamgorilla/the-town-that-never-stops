@@ -197,3 +197,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:48 | Rocco is on a third plate of something at Lorraine's Ice Cream. Nobody knows what it is. | {"t":29981028.75,"at":"lorraine-s-ice-cream","who":["rocco"],"k":"small","mv":{"rocco":"lorraine-s-ice-cream"},"w":"clear"}
 22:49 | Earl stared into The Library's window, then realized people were inside. | {"t":29981029.0,"at":"the-library","who":["earl"],"k":"small","mv":{"wendell":"maple-house"},"w":"clear"}
 22:49 | Brenda is allergic to The Park now, apparently. | {"t":29981029.25,"at":"the-park","who":["brenda"],"k":"small","w":"clear"}
+22:49 | Coach Reggie started learning bird calls. It is not going well. | {"t":29981029.5,"at":"the-observatory","who":["coach-reggie"],"k":"small","mv":{"delphine":"hazel-house","coach-reggie":"the-observatory"},"w":"clear"}
