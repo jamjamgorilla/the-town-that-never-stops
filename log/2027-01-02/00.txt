@@ -151,3 +151,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-court
 19:37 | Penny feels unwell and won't say why. | {"t":29980837.25,"at":"the-park","who":["penny"],"k":"small","mv":{"stan":"hazel-house","officer-dan":"gary-s-hot-dogs"},"w":"clear"}
 19:37 | Mo ate seven pancakes standing up. | {"t":29980837.5,"at":"hank-s-farm","who":["mo"],"k":"small","mv":{"mrs-crumb":"elm-house","stan":"lorraine-s-ice-cream"},"w":"clear"}
 19:37 | Big Steve tried to pay at The Park with a really good story. | {"t":29980837.75,"at":"the-park","who":["big-steve"],"k":"small","mv":{"pickles":"willow-house","ferris":"willow-house"},"w":"clear"}
+19:38 | Linda held a tiny funeral for egg salad. | {"t":29980838.0,"at":"mo-s-garage","who":["linda"],"k":"small","mv":{"claude":"the-park","wendell":"lorraine-s-ice-cream"},"w":"clear"}
