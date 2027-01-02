@@ -148,3 +148,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 21:36 | Lou got lost in Mo's Garage, which has one room. | {"t":29980956.5,"at":"mo-s-garage","who":["lou"],"k":"small","mv":{"lorraine":"the-diner","pickles":"steve-s-bakery","lou":"mo-s-garage"},"w":"clear"}
 21:36 | Claude left the bowling ball at Mo's Garage, ran back, and hugged it. | {"t":29980956.75,"at":"mo-s-garage","who":["claude"],"k":"small","mv":{"penny":"walnut-house","roxy":"spruce-house","claude":"mo-s-garage"},"w":"clear"}
 21:37 | Dizzy is trying to return leftover cake without a receipt. | {"t":29980957.0,"at":"the-library","who":["dizzy"],"k":"small","mv":{"small-steve":"elm-house","penny":"lorraine-s-ice-cream"},"w":"clear"}
+21:37 | Mo asked Mo's Garage if they had this in blue. It was a wall. | {"t":29980957.25,"at":"mo-s-garage","who":["mo"],"k":"small","mv":{"coach-reggie":"maple-house","pickles":"lorraine-s-ice-cream","mo":"mo-s-garage"},"w":"clear"}
