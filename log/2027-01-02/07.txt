@@ -11,3 +11,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:02 | James remembered Stan's birthday. It was in the spring. | {"t":29981222.25,"who":["james"],"k":"night","w":"clear"}
 02:02 | Small Steve got up for water and stepped on something. The town heard about it. | {"t":29981222.5,"who":["small-steve"],"k":"night","w":"clear"}
 02:02 | Marge and James high fived and missed. They are both pretending it was planned. | {"t":29981222.75,"at":"suds-laundromat","who":["marge","james"],"k":"small","mv":{"marge":"suds-laundromat","james":"suds-laundromat"},"w":"clear"}
+02:03 | Brenda called Oscar about fried rice. It couldn't wait. | {"t":29981223.0,"who":["brenda"],"k":"night","w":"clear"}
