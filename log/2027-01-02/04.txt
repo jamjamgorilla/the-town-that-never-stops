@@ -184,3 +184,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:45 | Officer Dan is lying completely still and being hopeful about it. | {"t":29981085.5,"who":["officer-dan"],"k":"night","w":"clear"}
 23:45 | Nurse Kim is practicing tap dancing in the dark. The neighbors know. | {"t":29981085.75,"who":["nurse-kim"],"k":"night","w":"clear"}
 23:46 | Two turtles ran past Lorraine's Ice Cream. One of them had a sandwich. | {"t":29981086.0,"at":"lorraine-s-ice-cream","k":"night","w":"clear"}
+23:46 | A paper bag did a full lap around Town Hall. | {"t":29981086.25,"at":"town-hall","k":"night","w":"clear"}
