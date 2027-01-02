@@ -77,3 +77,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:18 | Fog rolled in around Duck Pond, stayed a bit, and left without buying anything. | {"t":29981058.75,"at":"duck-pond","k":"night","w":"clear"}
 23:19 | Small Steve dreamed that there are only 11 real trees. | {"t":29981059.0,"who":["small-steve"],"k":"night","w":"clear"}
 23:19 | Earl dreamed about a second town. It had the same people but better parking. | {"t":29981059.25,"who":["earl"],"k":"night","w":"clear"}
+23:19 | Dizzy checked if the door was locked. It was. It still is. Checking again. | {"t":29981059.5,"who":["dizzy"],"k":"night","w":"clear"}
