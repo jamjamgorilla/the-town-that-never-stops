@@ -80,3 +80,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:19 | Priya practiced birdwatching at Hank's Farm until somebody asked them to stop. | {"t":29980999.5,"at":"hank-s-farm","who":["priya"],"k":"small","w":"clear"}
 22:19 | Lou caught Rocco talking to a frog about them. | {"t":29980999.75,"at":"suds-laundromat","who":["rocco","lou"],"k":"small","mv":{"pickles":"willow-house","rocco":"suds-laundromat","lou":"suds-laundromat"},"w":"clear"}
 22:20 | Hank said "watch this" at Town Hall. Nobody was watching. | {"t":29981000.0,"at":"town-hall","who":["hank"],"k":"small","mv":{"hank":"town-hall"},"w":"clear"}
+22:20 | Chuck asked Nurse Kim "do I look sleepy to you?" and Nurse Kim said yes. | {"t":29981000.25,"at":"the-fire-station","who":["chuck","nurse-kim"],"k":"small","mv":{"chuck":"the-fire-station","nurse-kim":"the-fire-station"},"w":"clear"}
