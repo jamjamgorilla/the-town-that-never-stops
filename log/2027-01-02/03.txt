@@ -10,3 +10,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:02 | Wendell and Mo argued about whether one single grape counts as a meal. | {"t":29980982.0,"at":"the-bank","who":["wendell","mo"],"k":"small","mv":{"gladys":"cedar-house","wendell":"the-bank","mo":"the-bank"},"w":"clear"}
 22:02 | Tobias is trying to return toast without a receipt. | {"t":29980982.25,"at":"the-library","who":["tobias"],"k":"small","mv":{"mo":"cedar-house","small-steve":"maple-house","tobias":"the-library"},"w":"clear"}
 22:02 | Officer Dan lost the door somewhere near Gary's Hot Dogs. | {"t":29980982.5,"at":"gary-s-hot-dogs","who":["officer-dan"],"k":"small","mv":{"penny":"spruce-house","pickles":"willow-house"},"w":"clear"}
+22:02 | Marge asked The Arcade if it does birthdays. It does not matter what The Arcade is. | {"t":29980982.75,"at":"the-arcade","who":["marge"],"k":"small","mv":{"claude":"willow-house","marge":"the-arcade"},"w":"clear"}
