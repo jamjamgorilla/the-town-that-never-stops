@@ -29,3 +29,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 21:06 | Chuck found a disco ball in a bush near Duck Pond and kept it. | {"t":29980926.75,"at":"duck-pond","who":["chuck"],"k":"small","mv":{"claude":"maple-house"},"w":"clear"}
 21:07 | Lou asked The Observatory for the wifi password and got a life story. | {"t":29980927.0,"at":"the-observatory","who":["lou"],"k":"small","mv":{"coach-reggie":"maple-house","pickles":"hazel-house"},"w":"clear"}
 21:07 | Wendell took a picture of Lorraine's Ice Cream. It's mostly thumb. | {"t":29980927.25,"at":"lorraine-s-ice-cream","who":["wendell"],"k":"small","mv":{"stan":"pine-house"},"w":"clear"}
+21:07 | Officer Dan drew a picture of Priya. Priya asked why there's a tail. | {"t":29980927.5,"at":"the-fire-station","who":["officer-dan","priya"],"k":"small","mv":{"mrs-crumb":"pine-house","mo":"elm-house","officer-dan":"the-fire-station","priya":"the-fire-station"},"w":"clear"}
