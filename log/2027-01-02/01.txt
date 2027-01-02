@@ -165,3 +165,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:40 | Rocco wrote a strong letter to a seagull. | {"t":29980900.75,"at":"the-school","who":["rocco"],"k":"small","mv":{"james":"the-diner","officer-dan":"the-observatory","rocco":"the-school"},"w":"clear"}
 20:41 | Lou took the long way to The Fire Station and is proud of it. | {"t":29980901.0,"at":"the-fire-station","who":["lou"],"k":"small","mv":{"gladys":"hank-s-farm","mo":"cedar-house","lou":"the-fire-station"},"w":"clear"}
 20:41 | Mrs. Crumb feels nostalgic and won't say why. | {"t":29980901.25,"at":"train-station","who":["mrs-crumb"],"k":"small","mv":{"small-steve":"the-library","pickles":"birch-house","mrs-crumb":"train-station"},"w":"clear"}
+20:41 | Officer Dan is walking backwards so the day lasts longer. | {"t":29980901.5,"at":"the-observatory","who":["officer-dan"],"k":"small","mv":{"roxy":"willow-house"},"w":"clear"}
