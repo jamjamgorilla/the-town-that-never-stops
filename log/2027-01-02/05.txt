@@ -149,3 +149,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:36 | Earl ate a baked potato on a bench and checked the time every ten seconds. | {"t":29981136.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 00:37 | James lost the box labeled DO NOT somewhere near Mo's Garage. | {"t":29981137.0,"at":"mo-s-garage","who":["james"],"k":"small","mv":{"james":"mo-s-garage"},"w":"clear"}
 00:37 | Linda and Big Steve had the same dream and will never find out. | {"t":29981137.25,"who":["linda"],"k":"night","w":"clear"}
+00:37 | Rocco is awake thinking about something they said in 2009. | {"t":29981137.5,"who":["rocco"],"k":"night","w":"clear"}
