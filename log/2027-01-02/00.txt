@@ -156,3 +156,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-court
 19:38 | Penny wrote a strong letter to a stray dog. | {"t":29980838.5,"at":"the-park","who":["penny"],"k":"small","mv":{"small-steve":"pine-house","claude":"spruce-house"},"w":"clear"}
 19:38 | Claude laughed at something from last week. | {"t":29980838.75,"at":"the-library","who":["claude"],"k":"small","mv":{"officer-dan":"the-arcade","small-steve":"walnut-house","claude":"the-library"},"w":"clear"}
 19:39 | Chuck looked at The Diner for a while and felt damp. | {"t":29980839.0,"at":"the-diner","who":["chuck"],"k":"small","mv":{"roxy":"the-park","mrs-crumb":"the-library"},"w":"clear"}
+19:39 | Tobias told Delphine a secret. Delphine already told Tobias that one. | {"t":29980839.25,"at":"the-fire-station","who":["tobias","delphine"],"k":"small","mv":{"claude":"hank-s-farm","small-steve":"elm-house","tobias":"the-fire-station","delphine":"the-fire-station"},"w":"clear"}
