@@ -93,3 +93,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:22 | Earl shook hands with a cat. It looked official. | {"t":29981242.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 02:23 | Harold fell asleep with the TV on. The TV is watching Harold now. | {"t":29981243.0,"who":["harold"],"k":"night","w":"clear"}
 02:23 | Somebody mopped the sidewalk in front of Hank's Farm and didn't leave a name. | {"t":29981243.25,"at":"hank-s-farm","k":"night","w":"clear"}
+02:23 | Penny woke up at the best part: a librarian made of fog finally was driving the bus. | {"t":29981243.5,"who":["penny"],"k":"night","w":"clear"}
