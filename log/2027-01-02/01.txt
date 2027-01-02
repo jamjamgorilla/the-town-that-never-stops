@@ -194,3 +194,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:48 | Marge did a cartwheel at Suds Laundromat. Most of one. | {"t":29980908.0,"at":"suds-laundromat","who":["marge"],"k":"small","mv":{"stan":"the-library","nurse-kim":"birch-house"},"w":"clear"}
 20:48 | Theo stared into The Library's window, then realized people were inside. | {"t":29980908.25,"at":"the-library","who":["theo"],"k":"small","mv":{"stan":"willow-house","mo":"the-arcade"},"w":"clear"}
 20:48 | Walt is still talking about the time Ferris brought a door to dinner. | {"t":29980908.5,"at":"the-observatory","who":["walt"],"k":"small","mv":{"agnes":"the-library"},"w":"clear"}
+20:48 | Lorraine fed the ducks at Duck Pond. The ducks want more. The ducks want everything. | {"t":29980908.75,"at":"duck-pond","who":["lorraine"],"k":"small","mv":{"roxy":"maple-house","lorraine":"duck-pond"},"w":"clear"}
