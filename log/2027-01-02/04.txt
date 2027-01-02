@@ -216,3 +216,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:53 | Earl is standing very still next to The Bank. A frog is copying him. | {"t":29981093.5,"at":"the-bank","who":["earl"],"k":"night","mv":{"earl":"the-bank"},"w":"clear"}
 23:53 | Somebody is playing stand-up comedy music far away. Nobody knows what that means. | {"t":29981093.75,"at":"willow-house","k":"night","w":"clear"}
 23:54 | Earl walked past Mo's Garage, nodded at nothing, and kept going. | {"t":29981094.0,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"clear"}
+23:54 | Earl left cereal with orange juice on the steps of Mo's Garage with a note that says "for later." | {"t":29981094.25,"at":"mo-s-garage","who":["earl"],"k":"night","w":"clear"}
