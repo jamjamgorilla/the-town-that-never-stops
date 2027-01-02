@@ -173,3 +173,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:42 | A crow got into the trash behind The Fire Station. It has a system. | {"t":29981082.75,"at":"the-fire-station","k":"night","w":"clear"}
 23:43 | Linda whispered "soup is just hot weather" to the ceiling. The ceiling has heard it before. | {"t":29981083.0,"who":["linda"],"k":"night","w":"clear"}
 23:43 | Lorraine woke up, checked the fridge, and went back to bed disappointed. | {"t":29981083.25,"who":["lorraine"],"k":"night","w":"clear"}
+23:43 | Doris heard a thud from the kitchen and blamed the kitchen. | {"t":29981083.5,"who":["doris"],"k":"night","w":"clear"}
