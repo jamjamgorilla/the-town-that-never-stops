@@ -37,3 +37,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:08 | Priya is eating soup over the sink so it doesn't count. | {"t":29981168.75,"who":["priya"],"k":"night","w":"clear"}
 01:09 | A stray dog looked at the moon for a long time. | {"t":29981169.0,"at":"elm-house","k":"night","w":"clear"}
 01:09 | Brenda got up for water and stepped on something. The town heard about it. | {"t":29981169.25,"who":["brenda"],"k":"night","w":"clear"}
+01:09 | Earl paid a squirrel in cash. | {"t":29981169.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
