@@ -168,3 +168,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:41 | Roxy dreamed that a talking sandwich gave them a parade. | {"t":29981201.5,"who":["roxy"],"k":"night","w":"clear"}
 01:41 | One clap came from the roof of Lorraine's Ice Cream, then a pause, then an apology. | {"t":29981201.75,"at":"lorraine-s-ice-cream","k":"night","w":"clear"}
 01:42 | Fog rolled in around The Hospital, stayed a bit, and left without buying anything. | {"t":29981202.0,"at":"the-hospital","k":"night","w":"clear"}
+01:42 | Linda is asleep with one eye open. The other one is the problem. | {"t":29981202.25,"who":["linda"],"k":"night","w":"clear"}
