@@ -5,3 +5,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-court
 19:00 | Harold caught Roxy talking to a stray dog about them. | {"t":29980800.75,"at":"the-park","who":["roxy","harold"],"k":"small","mv":{"ferris":"gary-s-hot-dogs","james":"the-park","harold":"the-park"},"w":"clear"}
 19:01 | A tourist asked Gladys if it's true that somebody stole every left shoe at Cedar House. Gladys charged them two bucks. | {"t":29980801.0,"at":"lorraine-s-ice-cream","who":["gladys"],"k":"small","mv":{"stan":"willow-house","mo":"hank-s-farm"},"w":"clear"}
 19:01 | Fern ate a burrito the size of a boot standing up. | {"t":29980801.25,"at":"the-hospital","who":["fern"],"k":"small","mv":{"roxy":"elm-house","james":"birch-house"},"w":"clear"}
+19:01 | Beatrix sat on a bench and told the bench everything. | {"t":29980801.5,"at":"suds-laundromat","who":["beatrix"],"k":"small","mv":{"agnes":"willow-house","gladys":"maple-house","beatrix":"suds-laundromat"},"w":"clear"}
