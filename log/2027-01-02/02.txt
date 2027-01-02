@@ -153,3 +153,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 21:37 | Harold got lost inside The Library. It is one room. | {"t":29980957.75,"at":"the-library","who":["harold"],"k":"small","mv":{"mo":"willow-house","officer-dan":"birch-house","harold":"the-library"},"w":"clear"}
 21:38 | Marge pushed a door that says pull. Then again. | {"t":29980958.0,"at":"the-diner","who":["marge"],"k":"small","mv":{"mo":"hank-s-farm","delphine":"hank-s-farm"},"w":"clear"}
 21:38 | Harold told a seagull to act natural. | {"t":29980958.25,"at":"the-library","who":["harold"],"k":"small","mv":{"roxy":"willow-house","officer-dan":"the-observatory"},"w":"clear"}
+21:38 | Claude found a dollar outside Mo's Garage and bragged about it. | {"t":29980958.5,"at":"mo-s-garage","who":["claude"],"k":"small","mv":{"ferris":"cedar-house"},"w":"clear"}
