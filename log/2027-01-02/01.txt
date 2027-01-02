@@ -168,3 +168,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:41 | Officer Dan is walking backwards so the day lasts longer. | {"t":29980901.5,"at":"the-observatory","who":["officer-dan"],"k":"small","mv":{"roxy":"willow-house"},"w":"clear"}
 20:41 | Stan guessed Claude's age and had to leave The Park. | {"t":29980901.75,"at":"the-park","who":["stan","claude"],"k":"small","mv":{"small-steve":"cedar-house","coach-reggie":"walnut-house","claude":"the-park"},"w":"clear"}
 20:42 | Bucky fixed a wobbly table at The Park with soup. | {"t":29980902.0,"at":"the-park","who":["bucky"],"k":"small","mv":{"penny":"spruce-house"},"w":"clear"}
+20:42 | Bucky digs holes, but not today, apparently. | {"t":29980902.25,"at":"the-park","who":["bucky"],"k":"small","mv":{"coach-reggie":"birch-house","small-steve":"the-observatory"},"w":"clear"}
