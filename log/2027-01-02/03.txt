@@ -184,3 +184,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:45 | Bucky and Roxy raced to The School. A squirrel beat both. | {"t":29981025.5,"at":"the-school","who":["bucky","roxy"],"k":"small","mv":{"stan":"spruce-house","claude":"willow-house","bucky":"the-school","roxy":"the-school"},"w":"clear"}
 22:45 | Marge applauded a seagull for crossing the road. | {"t":29981025.75,"at":"the-park","who":["marge"],"k":"small","mv":{"mrs-crumb":"birch-house","marge":"the-park"},"w":"clear"}
 22:46 | James said "never trust a quiet goose" to a full room at Train Station. Silence. | {"t":29981026.0,"at":"train-station","who":["james"],"k":"small","mv":{"bucky":"hazel-house","roxy":"hazel-house","james":"train-station"},"w":"clear"}
+22:46 | Moira keeps saying "long story short" and then telling all of it. | {"t":29981026.25,"at":"suds-laundromat","who":["moira"],"k":"small","w":"clear"}
