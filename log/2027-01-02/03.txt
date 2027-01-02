@@ -156,3 +156,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:38 | Nurse Kim is wearing two hats in case one gets tired. | {"t":29981018.5,"at":"mo-s-garage","who":["nurse-kim"],"k":"small","mv":{"nurse-kim":"mo-s-garage"},"w":"clear"}
 22:38 | Moira filled out a form at The Bank about losing a form. | {"t":29981018.75,"at":"the-bank","who":["moira"],"k":"small","mv":{"nurse-kim":"maple-house","moira":"the-bank"},"w":"clear"}
 22:39 | Marge has been walking behind Delphine for ten minutes and it's too late to say anything. | {"t":29981019.0,"at":"duck-pond","who":["marge","delphine"],"k":"small","mv":{"delphine":"duck-pond"},"w":"clear"}
+22:39 | Officer Dan described Earl as "nobody knows what he does." Earl is thinking about it. | {"t":29981019.25,"at":"train-station","who":["earl","officer-dan"],"k":"small","mv":{"oscar":"pine-house","officer-dan":"train-station"},"w":"clear"}
