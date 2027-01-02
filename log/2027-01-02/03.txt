@@ -142,3 +142,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:35 | Priya asked Gary's Hot Dogs for a menu and read it like a novel. | {"t":29981015.0,"at":"gary-s-hot-dogs","who":["priya"],"k":"small","mv":{"priya":"gary-s-hot-dogs"},"w":"clear"}
 22:35 | Beatrix is whispering to a parking meter. | {"t":29981015.25,"at":"the-observatory","who":["beatrix"],"k":"small","w":"clear"}
 22:35 | Gary put a sign outside The Bank that just says "soon." | {"t":29981015.5,"at":"the-bank","who":["gary"],"k":"small","w":"clear"}
+22:35 | James put way too much salt on a plain bagel and ate it out of pride. | {"t":29981015.75,"at":"steve-s-bakery","who":["james"],"k":"small","mv":{"coach-reggie":"birch-house","james":"steve-s-bakery"},"w":"clear"}
