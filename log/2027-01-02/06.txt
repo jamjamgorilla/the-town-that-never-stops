@@ -63,3 +63,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:15 | Earl is standing very still next to The Fire Station. A crow is copying him. | {"t":29981175.25,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"clear"}
 01:15 | Earl said "not yet" to The Bank and left. | {"t":29981175.5,"at":"the-bank","who":["earl"],"k":"night","mv":{"earl":"the-bank"},"w":"clear"}
 01:15 | Roxy fell asleep with the TV on. The TV is watching Roxy now. | {"t":29981175.75,"who":["roxy"],"k":"night","w":"clear"}
+01:16 | Tobias is wearing two hats in case one gets tired. | {"t":29981176.0,"at":"mo-s-garage","who":["tobias"],"k":"small","mv":{"tobias":"mo-s-garage"},"w":"clear"}
