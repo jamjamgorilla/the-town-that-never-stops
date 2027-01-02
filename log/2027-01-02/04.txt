@@ -193,3 +193,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:47 | A stray dog looked at the moon for a long time. | {"t":29981087.75,"at":"elm-house","k":"night","w":"clear"}
 23:48 | The vending machine near The Park hummed a song. | {"t":29981088.0,"at":"the-park","k":"night","mv":{"claude":"willow-house"},"w":"clear"}
 23:48 | Two squirrels had a meeting outside Hank's Farm. | {"t":29981088.25,"at":"hank-s-farm","k":"night","w":"clear"}
+23:48 | Somebody left the door at Gary's Hot Dogs open. The chicken is inside. | {"t":29981088.5,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
