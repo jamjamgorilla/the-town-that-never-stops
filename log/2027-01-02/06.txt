@@ -26,3 +26,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:06 | The awning at The Hospital let go of all its water at once. | {"t":29981166.0,"at":"the-hospital","k":"night","w":"clear"}
 01:06 | Rocco is sleepwalking near Gary's Hot Dogs. Very polite about it. | {"t":29981166.25,"at":"gary-s-hot-dogs","who":["rocco"],"k":"night","mv":{"rocco":"gary-s-hot-dogs"},"w":"clear"}
 01:06 | James and Chuck are both awake and don't know it. | {"t":29981166.5,"who":["james"],"k":"night","w":"clear"}
+01:06 | A pigeon tried the door at Hank's Farm. Then the window. Then it knocked. | {"t":29981166.75,"at":"hank-s-farm","k":"night","w":"clear"}
