@@ -82,3 +82,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:20 | Hank said "watch this" at Town Hall. Nobody was watching. | {"t":29981000.0,"at":"town-hall","who":["hank"],"k":"small","mv":{"hank":"town-hall"},"w":"clear"}
 22:20 | Chuck asked Nurse Kim "do I look sleepy to you?" and Nurse Kim said yes. | {"t":29981000.25,"at":"the-fire-station","who":["chuck","nurse-kim"],"k":"small","mv":{"chuck":"the-fire-station","nurse-kim":"the-fire-station"},"w":"clear"}
 22:20 | Ferris tried on glasses that aren't theirs and saw everything. | {"t":29981000.5,"at":"steve-s-bakery","who":["ferris"],"k":"small","mv":{"ferris":"steve-s-bakery"},"w":"clear"}
+22:20 | Wendell asked a possum for advice and seems happy with it. | {"t":29981000.75,"at":"steve-s-bakery","who":["wendell"],"k":"small","mv":{"wendell":"steve-s-bakery"},"w":"clear"}
