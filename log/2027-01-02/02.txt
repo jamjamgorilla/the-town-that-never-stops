@@ -186,3 +186,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 21:46 | Moira parked across three spaces. Moira does not have a car. | {"t":29980966.0,"at":"train-station","who":["moira"],"k":"small","mv":{"mo":"maple-house","agnes":"willow-house"},"w":"clear"}
 21:46 | Oscar found a map, followed it, and ended up at Train Station again. | {"t":29980966.25,"at":"train-station","who":["oscar"],"k":"small","mv":{"stan":"gary-s-hot-dogs","small-steve":"the-library"},"w":"clear"}
 21:46 | Agnes traded the snow globe for gas station sushi. Worth it. | {"t":29980966.5,"at":"suds-laundromat","who":["agnes"],"k":"small","mv":{"gladys":"willow-house","lorraine":"willow-house","agnes":"suds-laundromat"},"w":"clear"}
+21:46 | Officer Dan fixed a wobbly table at The Park with cold pizza. | {"t":29980966.75,"at":"the-park","who":["officer-dan"],"k":"small","mv":{"claude":"steve-s-bakery","delphine":"birch-house","officer-dan":"the-park"},"w":"clear"}
