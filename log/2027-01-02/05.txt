@@ -178,3 +178,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:44 | The awning at The Arcade let go of all its water at once. | {"t":29981144.0,"at":"the-arcade","k":"night","w":"clear"}
 00:44 | A bus nobody has a schedule for stopped at The Observatory. No one got off. | {"t":29981144.25,"at":"the-observatory","k":"night","w":"clear"}
 00:44 | Harold got up for water and stepped on something. The town heard about it. | {"t":29981144.5,"who":["harold"],"k":"night","w":"clear"}
+00:44 | Stan woke up, said "The Hospital" very clearly, and has no memory of it. | {"t":29981144.75,"who":["stan"],"k":"night","w":"clear"}
