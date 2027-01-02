@@ -55,3 +55,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:13 | Somebody left the door at The Courthouse open. The turtle is inside. | {"t":29981053.25,"at":"the-courthouse","k":"night","w":"clear"}
 23:13 | Earl wrote something down, looked at The Observatory, and crossed it out. | {"t":29981053.5,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"clear"}
 23:13 | Doris woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29981053.75,"who":["doris"],"k":"night","w":"clear"}
+23:14 | Claude just remembered they left soup at Duck Pond. | {"t":29981054.0,"who":["claude"],"k":"night","w":"clear"}
