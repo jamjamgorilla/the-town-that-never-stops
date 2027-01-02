@@ -211,3 +211,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:52 | Officer Dan ate a baked potato standing up. | {"t":29981032.25,"at":"the-library","who":["officer-dan"],"k":"small","mv":{"officer-dan":"the-library"},"w":"clear"}
 22:52 | James and Marge split leftover cake and it got awkward. | {"t":29981032.5,"at":"suds-laundromat","who":["james","marge"],"k":"small","mv":{"officer-dan":"birch-house","roxy":"hazel-house","james":"suds-laundromat","marge":"suds-laundromat"},"w":"clear"}
 22:52 | A possum followed Linda all the way to Suds Laundromat. | {"t":29981032.75,"at":"suds-laundromat","who":["linda"],"k":"small","mv":{"james":"birch-house","linda":"suds-laundromat"},"w":"clear"}
+22:53 | Nurse Kim is carrying one shoe. It isn't theirs. | {"t":29981033.0,"at":"town-hall","who":["nurse-kim"],"k":"small","mv":{"gladys":"cedar-house","nurse-kim":"town-hall"},"w":"clear"}
