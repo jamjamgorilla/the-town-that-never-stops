@@ -167,3 +167,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:41 | Two ducks ran past Duck Pond. One of them had a sandwich. | {"t":29981141.25,"at":"duck-pond","k":"night","w":"clear"}
 00:41 | A pigeon tried the door at Mo's Garage. Then the window. Then it knocked. | {"t":29981141.5,"at":"mo-s-garage","k":"night","w":"clear"}
 00:41 | Earl dreamed about cold pizza. It dreamed back. | {"t":29981141.75,"who":["earl"],"k":"night","w":"clear"}
+00:42 | The sign at The School buzzed, said "PEN", and went dark. | {"t":29981142.0,"at":"the-school","k":"night","w":"clear"}
