@@ -95,3 +95,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:23 | Rocco held a tiny funeral for ice cream in the rain. | {"t":29980883.25,"at":"the-diner","who":["rocco"],"k":"small","mv":{"mrs-crumb":"gary-s-hot-dogs","officer-dan":"hank-s-farm"},"w":"clear"}
 20:23 | Lou drew Delphine as a possum. Delphine wants a copy. | {"t":29980883.5,"at":"the-arcade","who":["lou","delphine"],"k":"small","fx":"heart","mv":{"penny":"the-arcade","nurse-kim":"cedar-house","delphine":"the-arcade"},"w":"clear"}
 20:23 | Gladys waved at a mannequin at The Bank and waited for an answer. | {"t":29980883.75,"at":"the-bank","who":["gladys"],"k":"small","mv":{"mrs-crumb":"elm-house","gladys":"the-bank"},"w":"clear"}
+20:24 | Hank is wearing two hats in case one gets tired. | {"t":29980884.0,"at":"the-courthouse","who":["hank"],"k":"small","mv":{"stan":"the-observatory","agnes":"gary-s-hot-dogs"},"w":"clear"}
