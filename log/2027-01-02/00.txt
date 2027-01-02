@@ -165,3 +165,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-court
 19:40 | Pickles bowed after sitting down at Hank's Farm. | {"t":29980840.75,"at":"hank-s-farm","who":["pickles"],"k":"small","mv":{"small-steve":"hazel-house","coach-reggie":"elm-house","pickles":"hank-s-farm"},"w":"clear"}
 19:41 | Coach Reggie took the long way to The Observatory and is proud of it. | {"t":29980841.0,"at":"the-observatory","who":["coach-reggie"],"k":"small","mv":{"stan":"hank-s-farm","nurse-kim":"the-diner","coach-reggie":"the-observatory"},"w":"clear"}
 19:41 | Gladys is wearing two hats in case one gets tired. | {"t":29980841.25,"at":"hank-s-farm","who":["gladys"],"k":"small","mv":{"pickles":"hazel-house","james":"the-observatory"},"w":"clear"}
+19:41 | Nurse Kim took a picture of The Diner. It's mostly thumb. | {"t":29980841.5,"at":"the-diner","who":["nurse-kim"],"k":"small","mv":{"lorraine":"the-diner","small-steve":"the-park"},"w":"clear"}
