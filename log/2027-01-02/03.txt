@@ -163,3 +163,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:40 | Officer Dan lost the metal detector somewhere near The Arcade. | {"t":29981020.25,"at":"the-arcade","who":["officer-dan"],"k":"small","mv":{"officer-dan":"the-arcade"},"w":"clear"}
 22:40 | Doris moved a chair at The School one inch. Much better. | {"t":29981020.5,"at":"the-school","who":["doris"],"k":"small","mv":{"delphine":"hazel-house"},"w":"clear"}
 22:40 | Ferris looked at Suds Laundromat for a while and felt proud. | {"t":29981020.75,"at":"suds-laundromat","who":["ferris"],"k":"small","mv":{"claude":"willow-house","ferris":"suds-laundromat"},"w":"clear"}
+22:41 | Doris started a slow clap at The Bank. It never got faster. | {"t":29981021.0,"at":"the-bank","who":["doris"],"k":"small","mv":{"officer-dan":"birch-house","doris":"the-bank"},"w":"clear"}
