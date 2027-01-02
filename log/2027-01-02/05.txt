@@ -121,3 +121,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:29 | James dreamed about a second town. It had the same people but better parking. | {"t":29981129.75,"who":["james"],"k":"night","w":"clear"}
 00:30 | Earl waved up at the roof of The Fire Station. Something waved back. | {"t":29981130.0,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"clear"}
 00:30 | All the birds on the roof of Gary's Hot Dogs moved over by one. | {"t":29981130.25,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
+00:30 | Harold woke up, checked the fridge, and went back to bed disappointed. | {"t":29981130.5,"who":["harold"],"k":"night","w":"clear"}
