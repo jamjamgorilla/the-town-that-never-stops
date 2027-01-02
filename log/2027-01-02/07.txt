@@ -40,3 +40,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:09 | A shopping cart rolled past The Fire Station on its own. | {"t":29981229.5,"at":"the-fire-station","k":"night","w":"clear"}
 02:09 | A possum is asleep on the steps of The Courthouse. | {"t":29981229.75,"at":"the-courthouse","k":"night","w":"clear"}
 02:10 | Earl said "not yet" to The Hospital and left. | {"t":29981230.0,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"clear"}
+02:10 | A duck sat outside Steve's Bakery until the light went off, then left like its shift was over. | {"t":29981230.25,"at":"steve-s-bakery","k":"night","w":"clear"}
