@@ -89,3 +89,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:21 | Somebody mopped the sidewalk in front of The Bank and didn't leave a name. | {"t":29981121.75,"at":"the-bank","k":"night","w":"clear"}
 00:22 | The cooler at Steve's Bakery turned itself on and is very proud of it. | {"t":29981122.0,"at":"steve-s-bakery","k":"night","w":"clear"}
 00:22 | Earl opened a door at Hank's Farm that nobody has seen before. Closed it. | {"t":29981122.25,"at":"hank-s-farm","who":["earl"],"k":"night","mv":{"earl":"hank-s-farm"},"w":"clear"}
+00:22 | Priya rehearsed a phone call to Mo's Garage. It went badly even in rehearsal. | {"t":29981122.5,"who":["priya"],"k":"night","mv":{"officer-dan":"birch-house"},"w":"clear"}
