@@ -164,3 +164,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:40 | Linda left the sword from a gift shop at Gary's Hot Dogs, ran back, and hugged it. | {"t":29981080.5,"at":"gary-s-hot-dogs","who":["linda"],"k":"small","mv":{"linda":"gary-s-hot-dogs"},"w":"clear"}
 23:40 | Marge can't sleep and has sorted every sock by how damp it looks. | {"t":29981080.75,"who":["marge"],"k":"night","w":"clear"}
 23:41 | James found fried rice in a coat pocket at a very bad time to find it. | {"t":29981081.0,"who":["james"],"k":"night","w":"clear"}
+23:41 | Wendell tried sleeping on the other side of the bed. It's a different country over there. | {"t":29981081.25,"who":["wendell"],"k":"night","w":"clear"}
