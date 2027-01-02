@@ -149,3 +149,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-court
 19:36 | Tobias asked for leftover cake "but make it sad." Steve's Bakery knew exactly what that meant. | {"t":29980836.75,"at":"steve-s-bakery","who":["tobias"],"k":"small","mv":{"mrs-crumb":"the-park","delphine":"lorraine-s-ice-cream","tobias":"steve-s-bakery"},"w":"clear"}
 19:37 | Wendell spelled Gary's name wrong on purpose. | {"t":29980837.0,"at":"the-bank","who":["wendell","gary"],"k":"small","mv":{"nurse-kim":"the-park","coach-reggie":"maple-house","wendell":"the-bank","gary":"the-bank"},"w":"clear"}
 19:37 | Penny feels unwell and won't say why. | {"t":29980837.25,"at":"the-park","who":["penny"],"k":"small","mv":{"stan":"hazel-house","officer-dan":"gary-s-hot-dogs"},"w":"clear"}
+19:37 | Mo ate seven pancakes standing up. | {"t":29980837.5,"at":"hank-s-farm","who":["mo"],"k":"small","mv":{"mrs-crumb":"elm-house","stan":"lorraine-s-ice-cream"},"w":"clear"}
