@@ -36,3 +36,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:08 | Priya lost the unicycle somewhere near The Courthouse. | {"t":29980868.5,"at":"the-courthouse","who":["priya"],"k":"small","mv":{"penny":"hank-s-farm","mo":"hank-s-farm","priya":"the-courthouse"},"w":"clear"}
 20:08 | Chuck did one push-up and told everybody at The Diner. | {"t":29980868.75,"at":"the-diner","who":["chuck"],"k":"small","mv":{"mo":"lorraine-s-ice-cream","nurse-kim":"gary-s-hot-dogs"},"w":"clear"}
 20:09 | Roxy is carrying one shoe. It isn't theirs. | {"t":29980869.0,"at":"the-hospital","who":["roxy"],"k":"small","mv":{"claude":"walnut-house","officer-dan":"steve-s-bakery","roxy":"the-hospital"},"w":"clear"}
+20:09 | Moira applauded a crow for crossing the road. | {"t":29980869.25,"at":"suds-laundromat","who":["moira"],"k":"small","mv":{"nurse-kim":"cedar-house","agnes":"maple-house","moira":"suds-laundromat"},"w":"clear"}
