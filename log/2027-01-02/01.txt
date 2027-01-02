@@ -75,3 +75,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:18 | Stan got into a staring contest with a raccoon. The raccoon won. | {"t":29980878.25,"at":"train-station","who":["stan"],"k":"small","mv":{"stan":"train-station","mo":"hazel-house"},"w":"clear"}
 20:18 | Lorraine finished Rocco's sentence. It was the wrong sentence. | {"t":29980878.5,"at":"the-diner","who":["lorraine","rocco"],"k":"small","mv":{"officer-dan":"gary-s-hot-dogs","nurse-kim":"gary-s-hot-dogs","rocco":"the-diner"},"w":"clear"}
 20:18 | Gary started a slow clap at The Bank. It never got faster. | {"t":29980878.75,"at":"the-bank","who":["gary"],"k":"small","mv":{"agnes":"willow-house","roxy":"willow-house"},"w":"clear"}
+20:19 | Beatrix put a sign outside The Diner that just says "soon." | {"t":29980879.0,"at":"the-diner","who":["beatrix"],"k":"small","mv":{"agnes":"the-observatory","mo":"steve-s-bakery","beatrix":"the-diner"},"w":"clear"}
