@@ -140,3 +140,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:34 | Harold tried to high five a street sign. | {"t":29980894.5,"at":"the-fire-station","who":["harold"],"k":"small","mv":{"claude":"steve-s-bakery","mo":"lorraine-s-ice-cream","harold":"the-fire-station"},"w":"clear"}
 20:34 | Fern keeps saying "long story short" and then telling all of it. | {"t":29980894.75,"at":"lorraine-s-ice-cream","who":["fern"],"k":"small","mv":{"coach-reggie":"elm-house","small-steve":"hazel-house"},"w":"clear"}
 20:35 | Otis parked across three spaces. Otis does not have a car. | {"t":29980895.0,"at":"suds-laundromat","who":["otis"],"k":"small","mv":{"officer-dan":"pine-house","wendell":"hazel-house"},"w":"clear"}
+20:35 | Gary said "watch this" at Gary's Hot Dogs. Nobody was watching. | {"t":29980895.25,"at":"gary-s-hot-dogs","who":["gary"],"k":"small","mv":{"agnes":"lorraine-s-ice-cream"},"w":"clear"}
