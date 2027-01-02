@@ -225,3 +225,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:55 | Roxy fell asleep at Hank's Farm and woke up with a turtle on them. | {"t":29981035.75,"at":"hank-s-farm","who":["roxy"],"k":"small","mv":{"roxy":"hank-s-farm"},"w":"clear"}
 22:56 | Harold tried to pay at The Park with a really good story. | {"t":29981036.0,"at":"the-park","who":["harold"],"k":"small","mv":{"coach-reggie":"birch-house","mrs-crumb":"birch-house"},"w":"clear"}
 22:56 | Juniper is walking waffles on a leash. Nobody has said anything yet. | {"t":29981036.25,"at":"the-bank","who":["juniper"],"k":"small","mv":{"juniper":"the-bank"},"w":"clear"}
+22:56 | Walt and Priya are having a contest to see who cares less. Both are losing. | {"t":29981036.5,"at":"the-diner","who":["walt","priya"],"k":"small","mv":{"priya":"the-diner"},"w":"clear"}
