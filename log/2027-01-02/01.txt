@@ -87,3 +87,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:21 | Hank yelled "I'm fine" from very far away. | {"t":29980881.25,"at":"the-courthouse","who":["hank"],"k":"small","mv":{"penny":"the-library","mo":"hank-s-farm"},"w":"clear"}
 20:21 | Agnes and Rocco raced to The Diner. A squirrel beat both. | {"t":29980881.5,"at":"the-diner","who":["agnes","rocco"],"k":"small","mv":{"penny":"the-park","james":"the-diner","rocco":"the-diner"},"w":"clear"}
 20:21 | Wendell thanked Coach Reggie for something somebody else did. Coach Reggie took it. | {"t":29980881.75,"at":"the-arcade","who":["wendell","coach-reggie"],"k":"small","mv":{"claude":"the-library","roxy":"hazel-house","coach-reggie":"the-arcade"},"w":"clear"}
+20:22 | Agnes wrote a strongly worded letter to a duck. | {"t":29980882.0,"at":"the-diner","who":["agnes"],"k":"small","mv":{"james":"pine-house","delphine":"elm-house"},"w":"clear"}
