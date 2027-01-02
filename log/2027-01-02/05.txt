@@ -105,3 +105,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:25 | A very small bell came from The Observatory. Then nothing. | {"t":29981125.75,"at":"the-observatory","k":"night","w":"clear"}
 00:26 | Rocco tried counting sheep and got a stray dog. | {"t":29981126.0,"who":["rocco"],"k":"night","w":"clear"}
 00:26 | A goat and Earl looked at each other for a while. Earl went first. | {"t":29981126.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
+00:26 | Theo talked in their sleep. It was mostly the word "soup." | {"t":29981126.5,"who":["theo"],"k":"night","w":"clear"}
