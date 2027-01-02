@@ -123,3 +123,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:30 | Linda whistled the same four notes for half an hour. | {"t":29980890.25,"at":"the-park","who":["linda"],"k":"small","mv":{"mrs-crumb":"birch-house","gladys":"the-arcade"},"w":"clear"}
 20:30 | Theo and Rocco both think they invented leftover cake. | {"t":29980890.5,"at":"the-diner","who":["theo","rocco"],"k":"small","mv":{"james":"maple-house","coach-reggie":"steve-s-bakery","rocco":"the-diner"},"w":"clear"}
 20:30 | Otis bought a parking meter at Suds Laundromat. There was no plan. | {"t":29980890.75,"at":"suds-laundromat","who":["otis"],"k":"small","mv":{"officer-dan":"maple-house","penny":"hazel-house","otis":"suds-laundromat"},"w":"clear"}
+20:31 | Oscar started learning juggling. It is not going well. | {"t":29980891.0,"at":"suds-laundromat","who":["oscar"],"k":"small","mv":{"stan":"hazel-house","james":"elm-house"},"w":"clear"}
