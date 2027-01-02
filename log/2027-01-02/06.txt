@@ -52,3 +52,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:12 | Stan ate a burrito the size of a boot in the dark at 100 percent speed. | {"t":29981172.5,"who":["stan"],"k":"night","mv":{"bucky":"hazel-house"},"w":"clear"}
 01:12 | A frog got into the trash behind The Library. It has a system. | {"t":29981172.75,"at":"the-library","k":"night","w":"clear"}
 01:13 | Somebody left a chair facing the wall outside The Diner. | {"t":29981173.0,"at":"the-diner","k":"night","w":"clear"}
+01:13 | Pickles is asleep with one eye open. The other one is the problem. | {"t":29981173.25,"who":["pickles"],"k":"night","w":"clear"}
