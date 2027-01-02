@@ -160,3 +160,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:39 | Oscar bought something online called "yoga for beginners." It's arriving in six weeks. | {"t":29981199.5,"who":["oscar"],"k":"night","w":"clear"}
 01:39 | Small Steve just remembered they left a cheese wheel at Hank's Farm. | {"t":29981199.75,"who":["small-steve"],"k":"night","w":"clear"}
 01:40 | Dizzy ate a hot dog with no bun in the dark at 100 percent speed. | {"t":29981200.0,"who":["dizzy"],"k":"night","mv":{"tobias":"elm-house"},"w":"clear"}
+01:40 | Fern remembered Linda's birthday. It was in the spring. | {"t":29981200.25,"who":["fern"],"k":"night","w":"clear"}
