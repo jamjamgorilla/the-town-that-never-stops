@@ -52,3 +52,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:12 | Somebody left a chair facing the wall outside The Arcade. | {"t":29981112.5,"at":"the-arcade","k":"night","w":"clear"}
 00:12 | Gary dreamed they were hungry. Woke up suspicious. | {"t":29981112.75,"who":["gary"],"k":"night","w":"clear"}
 00:13 | Priya is looking out the window at a frog. The frog is looking in. | {"t":29981113.0,"who":["priya"],"k":"night","w":"clear"}
+00:13 | Somebody left the door at The Diner open. The squirrel is inside. | {"t":29981113.25,"at":"the-diner","k":"night","w":"clear"}
