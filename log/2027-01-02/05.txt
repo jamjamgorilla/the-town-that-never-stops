@@ -81,3 +81,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:19 | Marge wrote down a dream. In the morning it'll just say "seven pancakes." | {"t":29981119.75,"who":["marge"],"k":"night","w":"clear"}
 00:20 | A car drove up to The School slowly, changed its mind, and drove back. | {"t":29981120.0,"at":"the-school","k":"night","w":"clear"}
 00:20 | Priya rolled over and is now fully off the bed. | {"t":29981120.25,"who":["priya"],"k":"night","w":"clear"}
+00:20 | Earl is standing very still next to Mo's Garage. A pigeon is copying him. | {"t":29981120.5,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"clear"}
