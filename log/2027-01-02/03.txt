@@ -3,3 +3,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:00 | Tobias put a sign outside The Hospital that just says "soon." | {"t":29980980.25,"at":"the-hospital","who":["tobias"],"k":"small","mv":{"delphine":"hazel-house","james":"birch-house","mo":"cedar-house"},"w":"clear"}
 22:00 | A turtle followed Dizzy all the way to Steve's Bakery. | {"t":29980980.5,"at":"steve-s-bakery","who":["dizzy"],"k":"small","w":"clear"}
 22:00 | Earl feels dizzy and won't say why. | {"t":29980980.75,"at":"the-observatory","who":["earl"],"k":"small","mv":{"nurse-kim":"maple-house","officer-dan":"birch-house","earl":"the-observatory"},"w":"clear"}
+22:01 | Claude finished Earl's sentence. It was the wrong sentence. | {"t":29980981.0,"at":"train-station","who":["claude","earl"],"k":"small","mv":{"coach-reggie":"birch-house","claude":"train-station","penny":"spruce-house","earl":"train-station"},"w":"clear"}
