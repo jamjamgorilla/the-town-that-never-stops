@@ -71,3 +71,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:17 | Stan asked to speak to whoever is in charge at Train Station. It was them. | {"t":29980997.25,"at":"train-station","who":["stan"],"k":"small","mv":{"small-steve":"maple-house","lorraine":"spruce-house","stan":"train-station"},"w":"clear"}
 22:17 | Fern fell in at Duck Pond and said it was on purpose. | {"t":29980997.5,"at":"duck-pond","who":["fern"],"k":"small","mv":{"james":"birch-house","fern":"duck-pond"},"w":"clear"}
 22:17 | Priya is allergic to Hank's Farm now, apparently. | {"t":29980997.75,"at":"hank-s-farm","who":["priya"],"k":"small","mv":{"priya":"hank-s-farm"},"w":"clear"}
+22:18 | Oscar got recognized as "the one who is a plumber" and signed a napkin. | {"t":29980998.0,"at":"the-school","who":["oscar"],"k":"small","mv":{"oscar":"the-school"},"w":"clear"}
