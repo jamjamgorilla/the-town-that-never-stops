@@ -131,3 +131,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:32 | Gladys took a picture of Duck Pond. It's mostly thumb. | {"t":29981012.25,"at":"duck-pond","who":["gladys"],"k":"small","mv":{"penny":"spruce-house","gladys":"duck-pond"},"w":"clear"}
 22:32 | Roxy and Mrs. Crumb both think they invented egg salad. | {"t":29981012.5,"at":"the-library","who":["roxy","mrs-crumb"],"k":"small","mv":{"roxy":"the-library","mrs-crumb":"the-library"},"w":"clear"}
 22:32 | Marge tried to impress Bucky with pottery. Bucky left halfway through. | {"t":29981012.75,"at":"duck-pond","who":["marge","bucky"],"k":"small","mv":{"bucky":"duck-pond"},"w":"clear"}
+22:33 | Fern has decided to only walk in straight lines today. | {"t":29981013.0,"at":"gary-s-hot-dogs","who":["fern"],"k":"small","mv":{"gladys":"cedar-house"},"w":"clear"}
