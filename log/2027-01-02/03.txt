@@ -15,3 +15,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:03 | Rocco tripped over nothing and blamed James. | {"t":29980983.25,"at":"mo-s-garage","who":["rocco","james"],"k":"small","mv":{"officer-dan":"birch-house","james":"mo-s-garage"},"w":"clear"}
 22:03 | Dizzy waved at a mannequin at Duck Pond and waited for an answer. | {"t":29980983.5,"at":"duck-pond","who":["dizzy"],"k":"small","mv":{"stan":"spruce-house","dizzy":"duck-pond"},"w":"clear"}
 22:03 | Big Steve tipped Lorraine's Ice Cream in buttons. | {"t":29980983.75,"at":"lorraine-s-ice-cream","who":["big-steve"],"k":"small","mv":{"wendell":"maple-house","big-steve":"lorraine-s-ice-cream"},"w":"clear"}
+22:04 | Bucky started a slow clap at The Fire Station. It never got faster. | {"t":29980984.0,"at":"the-fire-station","who":["bucky"],"k":"small","w":"clear"}
