@@ -178,3 +178,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:44 | Theo finished Wendell's sentence. It was the wrong sentence. | {"t":29980904.0,"at":"the-library","who":["theo","wendell"],"k":"small","mv":{"pickles":"the-park","gladys":"the-observatory","wendell":"the-library"},"w":"clear"}
 20:44 | Big Steve pressed every button at Hank's Farm. | {"t":29980904.25,"at":"hank-s-farm","who":["big-steve"],"k":"small","mv":{"delphine":"the-park","james":"hank-s-farm","big-steve":"hank-s-farm"},"w":"clear"}
 20:44 | Stan caught a boot at Duck Pond. It fits. | {"t":29980904.5,"at":"duck-pond","who":["stan"],"k":"small","mv":{"gladys":"gary-s-hot-dogs","stan":"duck-pond"},"w":"clear"}
+20:44 | Linda and Nurse Kim did the thing where you both step the same way. Six times. | {"t":29980904.75,"at":"the-park","who":["linda","nurse-kim"],"k":"small","mv":{"coach-reggie":"gary-s-hot-dogs","claude":"the-diner","nurse-kim":"the-park"},"w":"clear"}
