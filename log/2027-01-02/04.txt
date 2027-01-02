@@ -124,3 +124,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:30 | Ferris fell asleep with the TV on. The TV is watching Ferris now. | {"t":29981070.5,"who":["ferris"],"k":"night","w":"clear"}
 23:30 | Earl is carrying a ladder away from The Fire Station. They arrived without one. | {"t":29981070.75,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"clear"}
 23:31 | Gary offered Claude forty bucks for the trophy that says 2nd. Claude was offended. | {"t":29981071.0,"at":"the-school","who":["claude","gary"],"k":"small","mv":{"claude":"the-school","gary":"the-school"},"w":"clear"}
+23:31 | A stray dog and Earl looked at each other for a while. Earl went first. | {"t":29981071.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
