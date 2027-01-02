@@ -116,3 +116,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:28 | Rocco and Chuck are both awake and don't know it. | {"t":29981188.5,"who":["rocco"],"k":"night","w":"clear"}
 01:28 | Marge pushed a door that says pull. Then again. | {"t":29981188.75,"at":"mo-s-garage","who":["marge"],"k":"small","mv":{"marge":"mo-s-garage"},"w":"clear"}
 01:29 | Pickles dreamed of winning the lottery and spending it all on toast. | {"t":29981189.0,"who":["pickles"],"k":"night","w":"clear"}
+01:29 | The cooler at Steve's Bakery turned itself on and is very proud of it. | {"t":29981189.25,"at":"steve-s-bakery","k":"night","w":"clear"}
