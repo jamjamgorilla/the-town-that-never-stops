@@ -36,3 +36,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:08 | Agnes bought a bag of gravel at Suds Laundromat. There was no plan. | {"t":29980988.5,"at":"suds-laundromat","who":["agnes"],"k":"small","mv":{"agnes":"suds-laundromat"},"w":"clear"}
 22:08 | Harold did a very slow lap around The Observatory. | {"t":29980988.75,"at":"the-observatory","who":["harold"],"k":"small","mv":{"penny":"spruce-house","harold":"the-observatory"},"w":"clear"}
 22:09 | Penny moved a chair at The Observatory one inch. Much better. | {"t":29980989.0,"at":"the-observatory","who":["penny"],"k":"small","mv":{"agnes":"walnut-house","penny":"the-observatory"},"w":"clear"}
+22:09 | Gladys pressed every button at Mo's Garage. | {"t":29980989.25,"at":"mo-s-garage","who":["gladys"],"k":"small","w":"clear"}
