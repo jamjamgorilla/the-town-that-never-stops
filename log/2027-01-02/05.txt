@@ -87,3 +87,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:21 | The awning at Steve's Bakery let go of all its water at once. | {"t":29981121.25,"at":"steve-s-bakery","k":"night","w":"clear"}
 00:21 | The phone at Lorraine's Ice Cream rang eleven times. On the twelfth, it stopped itself. | {"t":29981121.5,"at":"lorraine-s-ice-cream","k":"night","w":"clear"}
 00:21 | Somebody mopped the sidewalk in front of The Bank and didn't leave a name. | {"t":29981121.75,"at":"the-bank","k":"night","w":"clear"}
+00:22 | The cooler at Steve's Bakery turned itself on and is very proud of it. | {"t":29981122.0,"at":"steve-s-bakery","k":"night","w":"clear"}
