@@ -77,3 +77,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:18 | Delphine woke up at the best part: their own elbow finally won an argument. | {"t":29981118.75,"who":["delphine"],"k":"night","w":"clear"}
 00:19 | Earl returned a library book through the mail slot at The Hospital. It isn't the library. | {"t":29981119.0,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"clear"}
 00:19 | Officer Dan held a tiny funeral for a mystery sandwich. | {"t":29981119.25,"at":"the-park","who":["officer-dan"],"k":"small","mv":{"officer-dan":"the-park"},"w":"clear"}
+00:19 | The vending machine near Town Hall hummed a song. | {"t":29981119.5,"at":"town-hall","k":"night","w":"clear"}
