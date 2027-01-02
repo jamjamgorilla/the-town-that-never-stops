@@ -89,3 +89,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:21 | Every light near Train Station went off for one second. Then they came back. | {"t":29981181.75,"at":"train-station","k":"night","w":"clear"}
 01:22 | Bucky is winning an argument with Walt in the shower. | {"t":29981182.0,"who":["bucky"],"k":"night","w":"clear"}
 01:22 | Earl waved up at the roof of The Diner. Something waved back. | {"t":29981182.25,"at":"the-diner","who":["earl"],"k":"night","mv":{"earl":"the-diner"},"w":"clear"}
+01:22 | Tobias works at Mo's Garage now, because they stood there too long. | {"t":29981182.5,"at":"mo-s-garage","who":["tobias"],"k":"small","mv":{"tobias":"mo-s-garage"},"w":"clear"}
