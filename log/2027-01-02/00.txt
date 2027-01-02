@@ -183,3 +183,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-court
 19:45 | Stan got a splinter from a handshake. | {"t":29980845.25,"at":"duck-pond","who":["stan"],"k":"small","mv":{"nurse-kim":"hazel-house","wendell":"hazel-house","stan":"duck-pond"},"w":"clear"}
 19:45 | Otis opened an umbrella indoors at The Arcade. Everybody left. | {"t":29980845.5,"at":"the-arcade","who":["otis"],"k":"small","mv":{"delphine":"hank-s-farm","penny":"hazel-house"},"w":"clear"}
 19:45 | Oscar found a trophy that says 2nd in a bush near Gary's Hot Dogs and kept it. | {"t":29980845.75,"at":"gary-s-hot-dogs","who":["oscar"],"k":"small","mv":{"lorraine":"the-library","mo":"cedar-house","oscar":"gary-s-hot-dogs"},"w":"clear"}
+19:46 | Theo stood in the wrong line at The Hospital for forty minutes. | {"t":29980846.0,"at":"the-hospital","who":["theo"],"k":"small","mv":{"roxy":"the-observatory","gladys":"the-observatory","theo":"the-hospital"},"w":"clear"}
