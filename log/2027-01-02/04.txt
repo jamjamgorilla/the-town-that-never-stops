@@ -106,3 +106,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:26 | Earl is at The Diner. The Diner is closed. | {"t":29981066.0,"at":"the-diner","who":["earl"],"k":"night","mv":{"earl":"the-diner"},"w":"clear"}
 23:26 | Earl wrote down a dream. In the morning it'll just say "seven pancakes." | {"t":29981066.25,"who":["earl"],"k":"night","w":"clear"}
 23:26 | The clock at The Arcade struck thirteen. Everyone let it. | {"t":29981066.5,"at":"the-arcade","k":"night","w":"clear"}
+23:26 | The stars came out over Steve's Bakery. One of them left early. | {"t":29981066.75,"at":"steve-s-bakery","k":"night","w":"clear"}
