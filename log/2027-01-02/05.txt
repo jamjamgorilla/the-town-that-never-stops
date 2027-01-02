@@ -210,3 +210,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:52 | Earl walked past The Hospital, nodded at nothing, and kept going. | {"t":29981152.0,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"clear"}
 00:52 | Mrs. Crumb fell asleep with the TV on. The TV is watching Mrs. Crumb now. | {"t":29981152.25,"who":["mrs-crumb"],"k":"night","w":"clear"}
 00:52 | Somebody mopped the sidewalk in front of The Bank and didn't leave a name. | {"t":29981152.5,"at":"the-bank","k":"night","w":"clear"}
+00:52 | Chuck put on one sock, thought about it, and went back to bed like that. | {"t":29981152.75,"who":["chuck"],"k":"night","w":"clear"}
