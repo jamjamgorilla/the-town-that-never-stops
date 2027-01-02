@@ -182,3 +182,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:45 | Gladys woke up, said "The Library" very clearly, and has no memory of it. | {"t":29981205.0,"who":["gladys"],"k":"night","w":"clear"}
 01:45 | Theo is winning an argument with Otis in the shower. | {"t":29981205.25,"who":["theo"],"k":"night","w":"clear"}
 01:45 | Otis is reading old messages from James and getting proud all over again. | {"t":29981205.5,"who":["otis"],"k":"night","w":"clear"}
+01:45 | Tobias heard laughing, then coughing from the kitchen and blamed the kitchen. | {"t":29981205.75,"who":["tobias"],"k":"night","w":"clear"}
