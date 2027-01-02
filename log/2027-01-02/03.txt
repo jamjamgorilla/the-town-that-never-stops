@@ -218,3 +218,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:54 | Juniper's mailbox is back. It's cleaner. | {"t":29981034.0,"at":"the-park","who":["juniper"],"k":"light","mv":{"bucky":"hazel-house","juniper":"the-park"},"w":"clear"}
 22:54 | Pickles is wearing their shirt backwards. It's been hours. | {"t":29981034.25,"at":"the-courthouse","who":["pickles"],"k":"small","mv":{"pickles":"the-courthouse"},"w":"clear"}
 22:54 | Nurse Kim returned something to Mo's Garage that was never from Mo's Garage. | {"t":29981034.5,"at":"mo-s-garage","who":["nurse-kim"],"k":"small","mv":{"tobias":"elm-house","juniper":"willow-house","nurse-kim":"mo-s-garage"},"w":"clear"}
+22:54 | Coach Reggie tripped over nothing and blamed Priya. | {"t":29981034.75,"at":"mo-s-garage","who":["coach-reggie","priya"],"k":"small","mv":{"priya":"mo-s-garage","coach-reggie":"mo-s-garage"},"w":"clear"}
