@@ -221,3 +221,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:54 | Coach Reggie tripped over nothing and blamed Priya. | {"t":29981034.75,"at":"mo-s-garage","who":["coach-reggie","priya"],"k":"small","mv":{"priya":"mo-s-garage","coach-reggie":"mo-s-garage"},"w":"clear"}
 22:55 | Stan asked Duck Pond how it was doing. It rippled. | {"t":29981035.0,"at":"duck-pond","who":["stan"],"k":"small","mv":{"stan":"duck-pond"},"w":"clear"}
 22:55 | Doris dropped their keys, picked them up, and dropped them again. | {"t":29981035.25,"at":"duck-pond","who":["doris"],"k":"small","mv":{"stan":"spruce-house"},"w":"clear"}
+22:55 | Mrs. Crumb found a note that says "a chair is a bed for sitting." It's in their own handwriting. | {"t":29981035.5,"at":"the-courthouse","who":["mrs-crumb"],"k":"small","mv":{"marge":"cedar-house","pickles":"willow-house","mrs-crumb":"the-courthouse"},"w":"clear"}
