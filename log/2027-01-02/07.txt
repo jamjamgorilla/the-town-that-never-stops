@@ -118,3 +118,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:29 | Somebody left a chair facing the wall outside Hank's Farm. | {"t":29981249.0,"at":"hank-s-farm","k":"night","w":"clear"}
 02:29 | Fern just remembered they left cereal with orange juice at Mo's Garage. | {"t":29981249.25,"who":["fern"],"k":"night","w":"clear"}
 02:29 | Tobias is practicing karate in the dark. The neighbors know. | {"t":29981249.5,"who":["tobias"],"k":"night","w":"clear"}
+02:29 | Moira woke up, checked the fridge, and went back to bed disappointed. | {"t":29981249.75,"who":["moira"],"k":"night","w":"clear"}
