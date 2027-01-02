@@ -16,3 +16,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:03 | Earl swept the path to Suds Laundromat and then walked on the grass. | {"t":29981223.5,"at":"suds-laundromat","who":["earl"],"k":"night","mv":{"earl":"suds-laundromat"},"w":"clear"}
 02:03 | Lorraine looked up "can a raccoon hold a grudge" and is reading page nine. | {"t":29981223.75,"who":["lorraine"],"k":"night","w":"clear"}
 02:04 | Walt rolled over and is now fully off the bed. | {"t":29981224.0,"who":["walt"],"k":"night","w":"clear"}
+02:04 | Marge set a record at The Arcade. Nobody was keeping records. | {"t":29981224.25,"at":"the-arcade","who":["marge"],"k":"small","mv":{"marge":"the-arcade"},"w":"clear"}
