@@ -176,3 +176,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:43 | Penny is trying to return fried rice without a receipt. | {"t":29981023.5,"at":"the-arcade","who":["penny"],"k":"small","mv":{"penny":"the-arcade"},"w":"clear"}
 22:43 | Claude and Earl argued about whether ice cream in the rain counts as a meal. | {"t":29981023.75,"at":"the-library","who":["claude","earl"],"k":"small","mv":{"earl":"the-library"},"w":"clear"}
 22:44 | Delphine entered the disco ball in a contest at Duck Pond. It came in third. | {"t":29981024.0,"at":"duck-pond","who":["delphine"],"k":"small","mv":{"roxy":"hazel-house","delphine":"duck-pond"},"w":"clear"}
+22:44 | Claude wrote a strongly worded letter to a pigeon. | {"t":29981024.25,"at":"the-library","who":["claude"],"k":"small","mv":{"ferris":"walnut-house"},"w":"clear"}
