@@ -135,3 +135,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:33 | The cooler at The Park turned itself on and is very proud of it. | {"t":29981073.25,"at":"the-park","k":"night","mv":{"claude":"willow-house"},"w":"clear"}
 23:33 | Hank got up for water and stepped on something. The town heard about it. | {"t":29981073.5,"who":["hank"],"k":"night","w":"clear"}
 23:33 | It's so quiet at Suds Laundromat that you can hear the signs. | {"t":29981073.75,"at":"suds-laundromat","k":"night","w":"clear"}
+23:34 | Earl returned a library book through the mail slot at Town Hall. It isn't the library. | {"t":29981074.0,"at":"town-hall","who":["earl"],"k":"night","mv":{"earl":"town-hall"},"w":"clear"}
