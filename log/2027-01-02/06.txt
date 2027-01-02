@@ -203,3 +203,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:50 | Small Steve woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29981210.25,"who":["small-steve"],"k":"night","w":"clear"}
 01:50 | The stars came out over Gary's Hot Dogs. One of them left early. | {"t":29981210.5,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
 01:50 | A long, slow creak came from under The Park. | {"t":29981210.75,"at":"the-park","k":"night","w":"clear"}
+01:51 | Coach Reggie is practicing parkour in the dark. The neighbors know. | {"t":29981211.0,"who":["coach-reggie"],"k":"night","w":"clear"}
