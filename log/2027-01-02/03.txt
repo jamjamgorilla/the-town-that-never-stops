@@ -147,3 +147,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:36 | Lou left the framed photo of soup at The Diner, ran back, and hugged it. | {"t":29981016.25,"at":"the-diner","who":["lou"],"k":"small","mv":{"james":"birch-house"},"w":"clear"}
 22:36 | Wendell tried to haggle at Suds Laundromat and somehow paid more. | {"t":29981016.5,"at":"suds-laundromat","who":["wendell"],"k":"small","mv":{"wendell":"suds-laundromat"},"w":"clear"}
 22:36 | Brenda told Fern the story of how Gary got stuck on the roof of Train Station. Fern was there. | {"t":29981016.75,"at":"the-courthouse","who":["brenda","fern"],"k":"small","mv":{"fern":"the-courthouse"},"w":"clear"}
+22:37 | Lorraine sold Linda a map of The Bank. It's a drawing of a door. | {"t":29981017.0,"at":"the-bank","who":["lorraine","linda"],"k":"small","mv":{"lorraine":"the-bank","linda":"the-bank"},"w":"clear"}
