@@ -117,3 +117,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 21:28 | Fern asked a pigeon for advice and seems happy with it. | {"t":29980948.75,"at":"duck-pond","who":["fern"],"k":"small","mv":{"mo":"cedar-house","penny":"pine-house"},"w":"clear"}
 21:29 | Mrs. Crumb lost a thumb war against themselves. | {"t":29980949.0,"at":"the-courthouse","who":["mrs-crumb"],"k":"small","mv":{"nurse-kim":"hank-s-farm","gladys":"pine-house","mrs-crumb":"the-courthouse"},"w":"clear"}
 21:29 | Penny said "soup is just hot weather" to a full room at Train Station. Silence. | {"t":29980949.25,"at":"train-station","who":["penny"],"k":"small","mv":{"small-steve":"steve-s-bakery","james":"the-observatory","penny":"train-station"},"w":"clear"}
+21:29 | Small Steve held a tiny funeral for nachos. | {"t":29980949.5,"at":"steve-s-bakery","who":["small-steve"],"k":"small","mv":{"claude":"the-diner","agnes":"the-observatory"},"w":"clear"}
