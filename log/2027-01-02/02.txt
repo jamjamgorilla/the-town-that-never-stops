@@ -218,3 +218,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 21:54 | Delphine is burying something at Hank's Farm and humming. | {"t":29980974.0,"at":"hank-s-farm","who":["delphine"],"k":"small","mv":{"officer-dan":"walnut-house","delphine":"hank-s-farm"},"w":"clear"}
 21:54 | Rocco did a cartwheel at Mo's Garage. Most of one. | {"t":29980974.25,"at":"mo-s-garage","who":["rocco"],"k":"small","mv":{"gladys":"the-library","delphine":"lorraine-s-ice-cream"},"w":"clear"}
 21:54 | Lou has been walking behind Theo for ten minutes and it's too late to say anything. | {"t":29980974.5,"at":"mo-s-garage","who":["lou","theo"],"k":"small","mv":{"pickles":"walnut-house","nurse-kim":"elm-house","theo":"mo-s-garage"},"w":"clear"}
+21:54 | Beatrix asked Rocco for help. Rocco said "my cousin said it was fine." | {"t":29980974.75,"at":"mo-s-garage","who":["rocco","beatrix"],"k":"small","mv":{"mrs-crumb":"walnut-house","officer-dan":"birch-house"},"w":"clear"}
