@@ -126,3 +126,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:31 | Oscar started learning juggling. It is not going well. | {"t":29980891.0,"at":"suds-laundromat","who":["oscar"],"k":"small","mv":{"stan":"hazel-house","james":"elm-house"},"w":"clear"}
 20:31 | Stan is whispering to a parking meter. | {"t":29980891.25,"at":"train-station","who":["stan"],"k":"small","mv":{"agnes":"hazel-house","james":"the-diner","stan":"train-station"},"w":"clear"}
 20:31 | Fern asked Lorraine's Ice Cream for a menu and read it like a novel. | {"t":29980891.5,"at":"lorraine-s-ice-cream","who":["fern"],"k":"small","mv":{"mo":"maple-house","nurse-kim":"willow-house","fern":"lorraine-s-ice-cream"},"w":"clear"}
+20:31 | Doris tipped Steve's Bakery in buttons. | {"t":29980891.75,"at":"steve-s-bakery","who":["doris"],"k":"small","mv":{"stan":"the-library","doris":"steve-s-bakery"},"w":"clear"}
