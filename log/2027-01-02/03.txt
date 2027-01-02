@@ -119,3 +119,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:29 | Earl bet Agnes five bucks that a duck could read. Agnes is five bucks richer. | {"t":29981009.25,"at":"train-station","who":["earl","agnes"],"k":"small","mv":{"mrs-crumb":"birch-house","earl":"train-station","agnes":"train-station"},"w":"clear"}
 22:29 | Mrs. Crumb pushed a door that says pull. Then again. | {"t":29981009.5,"at":"duck-pond","who":["mrs-crumb"],"k":"small","mv":{"wendell":"maple-house","mrs-crumb":"duck-pond"},"w":"clear"}
 22:29 | Fern opened an umbrella indoors at The Library. Everybody left. | {"t":29981009.75,"at":"the-library","who":["fern"],"k":"small","mv":{"agnes":"walnut-house","fern":"the-library"},"w":"clear"}
+22:30 | Claude feels calm and won't say why. | {"t":29981010.0,"at":"steve-s-bakery","who":["claude"],"k":"small","mv":{"mrs-crumb":"birch-house","tobias":"elm-house","claude":"steve-s-bakery"},"w":"clear"}
