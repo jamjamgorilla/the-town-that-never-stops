@@ -214,3 +214,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:53 | Small Steve tried sleeping on the other side of the bed. It's a different country over there. | {"t":29981213.0,"who":["small-steve"],"k":"night","w":"clear"}
 01:53 | Somebody left the door at Mo's Garage open. The stray dog is inside. | {"t":29981213.25,"at":"mo-s-garage","k":"night","w":"clear"}
 01:53 | Wendell tried counting sheep and got a turtle. | {"t":29981213.5,"who":["wendell"],"k":"night","w":"clear"}
+01:53 | Gary wrote a strongly worded letter to a cat. | {"t":29981213.75,"at":"the-courthouse","who":["gary"],"k":"small","mv":{"gary":"the-courthouse"},"w":"clear"}
