@@ -74,3 +74,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:18 | Moira is sleepwalking near Hank's Farm. Very polite about it. | {"t":29981238.0,"at":"hank-s-farm","who":["moira"],"k":"night","mv":{"moira":"hank-s-farm"},"w":"clear"}
 02:18 | Theo took a picture of The School. It's mostly thumb. | {"t":29981238.25,"at":"the-school","who":["theo"],"k":"small","mv":{"theo":"the-school"},"w":"clear"}
 02:18 | Somebody left the door at Mo's Garage open. The stray dog is inside. | {"t":29981238.5,"at":"mo-s-garage","k":"night","w":"clear"}
+02:18 | The streetlight by The Fire Station went pink for a second, then acted normal. | {"t":29981238.75,"at":"the-fire-station","k":"night","w":"clear"}
