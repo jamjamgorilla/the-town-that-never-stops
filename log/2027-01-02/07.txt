@@ -84,3 +84,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:20 | Doris dreamed that Mrs. Crumb was a chicken. Nothing else was different. | {"t":29981240.5,"who":["doris"],"k":"night","w":"clear"}
 02:20 | Officer Dan and Penny waved at each other from their windows and will never bring it up. | {"t":29981240.75,"who":["officer-dan"],"k":"night","w":"clear"}
 02:21 | Somebody whispering "no" came from The School. Then nothing. | {"t":29981241.0,"at":"the-school","k":"night","w":"clear"}
+02:21 | The clock at Town Hall struck thirteen. Everyone let it. | {"t":29981241.25,"at":"town-hall","k":"night","w":"clear"}
