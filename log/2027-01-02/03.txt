@@ -14,3 +14,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:03 | Beatrix told Stan a joke. Stan laughed before the ending. | {"t":29980983.0,"at":"the-courthouse","who":["beatrix","stan"],"k":"small","mv":{"beatrix":"the-courthouse","stan":"the-courthouse"},"w":"clear"}
 22:03 | Rocco tripped over nothing and blamed James. | {"t":29980983.25,"at":"mo-s-garage","who":["rocco","james"],"k":"small","mv":{"officer-dan":"birch-house","james":"mo-s-garage"},"w":"clear"}
 22:03 | Dizzy waved at a mannequin at Duck Pond and waited for an answer. | {"t":29980983.5,"at":"duck-pond","who":["dizzy"],"k":"small","mv":{"stan":"spruce-house","dizzy":"duck-pond"},"w":"clear"}
+22:03 | Big Steve tipped Lorraine's Ice Cream in buttons. | {"t":29980983.75,"at":"lorraine-s-ice-cream","who":["big-steve"],"k":"small","mv":{"wendell":"maple-house","big-steve":"lorraine-s-ice-cream"},"w":"clear"}
