@@ -80,3 +80,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:19 | Otis asked Lou to describe The Park in one word. Lou used nine. | {"t":29981179.5,"at":"the-park","who":["otis","lou"],"k":"small","mv":{"lou":"the-park"},"w":"clear"}
 01:19 | Fog rolled in around Train Station, stayed a bit, and left without buying anything. | {"t":29981179.75,"at":"train-station","k":"night","w":"clear"}
 01:20 | The streetlight by The Diner went pink for a second, then acted normal. | {"t":29981180.0,"at":"the-diner","k":"night","w":"clear"}
+01:20 | A possum is on the roof of The Fire Station. It got there somehow. | {"t":29981180.25,"at":"the-fire-station","k":"night","w":"clear"}
