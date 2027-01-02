@@ -128,3 +128,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:31 | Marge whispered "the best time was 3:15" to the ceiling. The ceiling has heard it before. | {"t":29981131.5,"who":["marge"],"k":"night","w":"clear"}
 00:31 | Dizzy looked up "can a turtle hold a grudge" and is reading page nine. | {"t":29981131.75,"who":["dizzy"],"k":"night","w":"clear"}
 00:32 | Earl found ice cream in the rain in a coat pocket at a very bad time to find it. | {"t":29981132.0,"who":["earl"],"k":"night","w":"clear"}
+00:32 | A honk came from under The Arcade. | {"t":29981132.25,"at":"the-arcade","k":"night","w":"clear"}
