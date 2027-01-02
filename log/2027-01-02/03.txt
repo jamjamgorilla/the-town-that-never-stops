@@ -65,3 +65,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:15 | Oscar told Juniper "we need to talk", then forgot about what. | {"t":29980995.75,"at":"hank-s-farm","who":["oscar","juniper"],"k":"small","mv":{"delphine":"hazel-house","juniper":"hank-s-farm"},"w":"clear"}
 22:16 | James got stuck in a chair at Suds Laundromat and acted like it was on purpose. | {"t":29980996.0,"at":"suds-laundromat","who":["james"],"k":"small","mv":{"roxy":"hazel-house","james":"suds-laundromat"},"w":"clear"}
 22:16 | Marge caught a boot at Duck Pond. It fits. | {"t":29980996.25,"at":"duck-pond","who":["marge"],"k":"small","mv":{"marge":"duck-pond"},"w":"clear"}
+22:16 | Big Steve applauded a raccoon for crossing the road. | {"t":29980996.5,"at":"the-diner","who":["big-steve"],"k":"small","mv":{"james":"birch-house","big-steve":"the-diner"},"w":"clear"}
