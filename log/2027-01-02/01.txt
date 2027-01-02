@@ -152,3 +152,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:37 | Small Steve is grading everybody at Hank's Farm. Highest so far: C plus. | {"t":29980897.5,"at":"hank-s-farm","who":["small-steve"],"k":"small","mv":{"mo":"pine-house","ferris":"willow-house","small-steve":"hank-s-farm"},"w":"clear"}
 20:37 | Earl did one push-up and told everybody at Lorraine's Ice Cream. | {"t":29980897.75,"at":"lorraine-s-ice-cream","who":["earl"],"k":"small","mv":{"delphine":"pine-house","mrs-crumb":"the-arcade"},"w":"clear"}
 20:38 | Walt asked The Observatory for a refund on a good time. | {"t":29980898.0,"at":"the-observatory","who":["walt"],"k":"small","mv":{"james":"lorraine-s-ice-cream","walt":"the-observatory"},"w":"clear"}
+20:38 | Penny counted the windows at The Diner twice and got two answers. | {"t":29980898.25,"at":"the-diner","who":["penny"],"k":"small","mv":{"ferris":"steve-s-bakery","roxy":"pine-house","penny":"the-diner"},"w":"clear"}
