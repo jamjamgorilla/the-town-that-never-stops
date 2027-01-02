@@ -24,3 +24,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-court
 19:05 | Lorraine and Agnes carried a couch past The Park. Neither of them owns a couch. | {"t":29980805.5,"at":"the-park","who":["lorraine","agnes"],"k":"small","mv":{"pickles":"hazel-house","agnes":"the-park","lorraine":"the-park"},"w":"clear"}
 19:05 | Rocco tried to haggle at Mo's Garage and somehow paid more. | {"t":29980805.75,"at":"mo-s-garage","who":["rocco"],"k":"small","mv":{"coach-reggie":"willow-house","agnes":"the-library","rocco":"mo-s-garage"},"w":"clear"}
 19:06 | Priya is a lawyer, but not today, apparently. | {"t":29980806.0,"at":"the-diner","who":["priya"],"k":"small","mv":{"gladys":"maple-house","delphine":"elm-house"},"w":"clear"}
+19:06 | Marge got a phone call and just listened. For an hour. | {"t":29980806.25,"at":"the-library","who":["marge"],"k":"small","mv":{"coach-reggie":"elm-house","delphine":"maple-house","marge":"the-library"},"w":"clear"}
