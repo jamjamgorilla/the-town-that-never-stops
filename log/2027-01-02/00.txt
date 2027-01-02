@@ -131,3 +131,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-court
 19:32 | Brenda sat on a bench and told the bench everything. | {"t":29980832.25,"at":"suds-laundromat","who":["brenda"],"k":"small","mv":{"ferris":"cedar-house","nurse-kim":"the-diner"},"w":"clear"}
 19:32 | Penny told a stranger "rain is free" and walked off. | {"t":29980832.5,"at":"train-station","who":["penny"],"k":"small","mv":{"mo":"steve-s-bakery","james":"lorraine-s-ice-cream","penny":"train-station"},"w":"clear"}
 19:32 | Brenda tried to high five a street sign. | {"t":29980832.75,"at":"suds-laundromat","who":["brenda"],"k":"small","mv":{"james":"steve-s-bakery","officer-dan":"hazel-house"},"w":"clear"}
+19:33 | Juniper is walking a cheese wheel on a leash. Nobody has said anything yet. | {"t":29980833.0,"at":"the-bank","who":["juniper"],"k":"small","mv":{"claude":"the-park","juniper":"the-bank"},"w":"clear"}
