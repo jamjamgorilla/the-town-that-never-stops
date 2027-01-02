@@ -155,3 +155,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:38 | Penny counted the windows at The Diner twice and got two answers. | {"t":29980898.25,"at":"the-diner","who":["penny"],"k":"small","mv":{"ferris":"steve-s-bakery","roxy":"pine-house","penny":"the-diner"},"w":"clear"}
 20:38 | Claude drew a picture of Brenda. Brenda asked why there's a tail. | {"t":29980898.5,"at":"steve-s-bakery","who":["claude","brenda"],"k":"small","mv":{"mo":"walnut-house","brenda":"steve-s-bakery"},"w":"clear"}
 20:38 | Claude told Oscar a joke. Oscar laughed before the ending. | {"t":29980898.75,"at":"steve-s-bakery","who":["claude","oscar"],"k":"small","mv":{"coach-reggie":"the-park","pickles":"the-observatory"},"w":"clear"}
+20:39 | Ferris found a dollar outside Steve's Bakery and bragged about it. | {"t":29980899.0,"at":"steve-s-bakery","who":["ferris"],"k":"small","mv":{"penny":"steve-s-bakery","roxy":"the-arcade"},"w":"clear"}
