@@ -28,3 +28,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:06 | Agnes whispered "you only drop it once" to the ceiling. The ceiling has heard it before. | {"t":29981106.5,"who":["agnes"],"k":"night","w":"clear"}
 00:06 | The light at Mo's Garage flickered twice. Nobody was there to see it. | {"t":29981106.75,"at":"mo-s-garage","k":"night","w":"clear"}
 00:07 | Two stray dogs ran past Duck Pond. One of them had a sandwich. | {"t":29981107.0,"at":"duck-pond","k":"night","w":"clear"}
+00:07 | Rocco and Oscar are both awake and don't know it. | {"t":29981107.25,"who":["rocco"],"k":"night","w":"clear"}
