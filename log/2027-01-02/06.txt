@@ -85,3 +85,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:20 | Mo can't sleep and has sorted every sock by how suspicious it looks. | {"t":29981180.75,"who":["mo"],"k":"night","w":"clear"}
 01:21 | The stars came out over The Diner. One of them left early. | {"t":29981181.0,"at":"the-diner","k":"night","w":"clear"}
 01:21 | Gladys looked up "can a pigeon hold a grudge" and is reading page nine. | {"t":29981181.25,"who":["gladys"],"k":"night","w":"clear"}
+01:21 | Lou ate a bun with no hot dog and said it tasted like a Wednesday. | {"t":29981181.5,"at":"gary-s-hot-dogs","who":["lou"],"k":"small","mv":{"lou":"gary-s-hot-dogs"},"w":"clear"}
