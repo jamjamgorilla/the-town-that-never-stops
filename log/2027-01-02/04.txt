@@ -174,3 +174,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:43 | Linda whispered "soup is just hot weather" to the ceiling. The ceiling has heard it before. | {"t":29981083.0,"who":["linda"],"k":"night","w":"clear"}
 23:43 | Lorraine woke up, checked the fridge, and went back to bed disappointed. | {"t":29981083.25,"who":["lorraine"],"k":"night","w":"clear"}
 23:43 | Doris heard a thud from the kitchen and blamed the kitchen. | {"t":29981083.5,"who":["doris"],"k":"night","w":"clear"}
+23:43 | A shopping cart rolled past Gary's Hot Dogs on its own. | {"t":29981083.75,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
