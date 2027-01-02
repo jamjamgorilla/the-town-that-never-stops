@@ -159,3 +159,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:39 | Officer Dan described Earl as "nobody knows what he does." Earl is thinking about it. | {"t":29981019.25,"at":"train-station","who":["earl","officer-dan"],"k":"small","mv":{"oscar":"pine-house","officer-dan":"train-station"},"w":"clear"}
 22:39 | Marge read a whole sign at Duck Pond out loud, slowly. | {"t":29981019.5,"at":"duck-pond","who":["marge"],"k":"small","mv":{"officer-dan":"birch-house"},"w":"clear"}
 22:39 | Beatrix asked what's good at Steve's Bakery. Everybody looked at the floor. | {"t":29981019.75,"at":"steve-s-bakery","who":["beatrix"],"k":"small","mv":{"beatrix":"steve-s-bakery"},"w":"clear"}
+22:40 | Claude tried to high five a street sign. | {"t":29981020.0,"at":"duck-pond","who":["claude"],"k":"small","mv":{"claude":"duck-pond"},"w":"clear"}
