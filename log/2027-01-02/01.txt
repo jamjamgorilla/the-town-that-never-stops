@@ -109,3 +109,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:26 | Penny showed Priya a lawn chair. Priya was not ready. | {"t":29980886.75,"at":"the-arcade","who":["penny","priya"],"k":"small","mv":{"lorraine":"the-arcade","claude":"birch-house","priya":"the-arcade"},"w":"clear"}
 20:27 | Oscar saved Marge a seat at Suds Laundromat. | {"t":29980887.0,"at":"suds-laundromat","who":["oscar","marge"],"k":"small","mv":{"gladys":"cedar-house","marge":"suds-laundromat"},"w":"clear"}
 20:27 | Agnes lost a race against a paper bag. | {"t":29980887.25,"at":"the-courthouse","who":["agnes"],"k":"small","mv":{"officer-dan":"the-diner","coach-reggie":"willow-house"},"w":"clear"}
+20:27 | Linda and Juniper high fived and missed. They are both pretending it was planned. | {"t":29980887.5,"at":"the-park","who":["linda","juniper"],"k":"small","mv":{"gladys":"walnut-house","delphine":"hank-s-farm","linda":"the-park","juniper":"the-park"},"w":"clear"}
