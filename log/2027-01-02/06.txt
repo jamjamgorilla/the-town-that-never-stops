@@ -139,3 +139,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:34 | Coach Reggie is lying completely still and being hungry about it. | {"t":29981194.25,"who":["coach-reggie"],"k":"night","w":"clear"}
 01:34 | Bucky laughed out loud in their sleep. Coach Reggie would like to know why. | {"t":29981194.5,"who":["bucky"],"k":"night","w":"clear"}
 01:34 | A shopping cart rolled past Steve's Bakery on its own. | {"t":29981194.75,"at":"steve-s-bakery","k":"night","w":"clear"}
+01:35 | Lorraine rehearsed a phone call to Mo's Garage. It went badly even in rehearsal. | {"t":29981195.0,"who":["lorraine"],"k":"night","w":"clear"}
