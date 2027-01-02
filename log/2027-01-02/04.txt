@@ -132,3 +132,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:32 | Earl walked past The School, nodded at nothing, and kept going. | {"t":29981072.5,"at":"the-school","who":["earl"],"k":"night","mv":{"earl":"the-school"},"w":"clear"}
 23:32 | Somebody left a chair facing the wall outside Train Station. | {"t":29981072.75,"at":"train-station","k":"night","w":"clear"}
 23:33 | James is eating nachos over the sink so it doesn't count. | {"t":29981073.0,"who":["james"],"k":"night","w":"clear"}
+23:33 | The cooler at The Park turned itself on and is very proud of it. | {"t":29981073.25,"at":"the-park","k":"night","mv":{"claude":"willow-house"},"w":"clear"}
