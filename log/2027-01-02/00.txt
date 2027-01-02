@@ -9,3 +9,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-court
 19:01 | Pickles counted the windows at The Diner twice and got two answers. | {"t":29980801.75,"at":"the-diner","who":["pickles"],"k":"small","mv":{"nurse-kim":"pine-house","roxy":"the-observatory"},"w":"clear"}
 19:02 | Pickles tried to high five a street sign. | {"t":29980802.0,"at":"the-diner","who":["pickles"],"k":"small","mv":{"lorraine":"the-diner","penny":"birch-house"},"w":"clear"}
 19:02 | Penny put a sign outside Lorraine's Ice Cream that just says "soon." | {"t":29980802.25,"at":"lorraine-s-ice-cream","who":["penny"],"k":"small","mv":{"ferris":"the-observatory","gladys":"the-arcade","penny":"lorraine-s-ice-cream"},"w":"clear"}
+19:02 | Marge asked Duck Pond how it was doing. It rippled. | {"t":29980802.5,"at":"duck-pond","who":["marge"],"k":"small","mv":{"lorraine":"gary-s-hot-dogs","officer-dan":"lorraine-s-ice-cream","marge":"duck-pond"},"w":"clear"}
