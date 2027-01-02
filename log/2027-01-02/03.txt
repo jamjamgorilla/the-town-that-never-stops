@@ -33,3 +33,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:07 | Gladys returned something to Mo's Garage that was never from Mo's Garage. | {"t":29980987.75,"at":"mo-s-garage","who":["gladys"],"k":"small","mv":{"roxy":"hazel-house","gladys":"mo-s-garage"},"w":"clear"}
 22:08 | Marge wrote a strong letter to a pigeon. | {"t":29980988.0,"at":"the-arcade","who":["marge"],"k":"small","w":"clear"}
 22:08 | Dizzy filled out a form at Town Hall about losing a form. | {"t":29980988.25,"at":"town-hall","who":["dizzy"],"k":"small","mv":{"dizzy":"town-hall"},"w":"clear"}
+22:08 | Agnes bought a bag of gravel at Suds Laundromat. There was no plan. | {"t":29980988.5,"at":"suds-laundromat","who":["agnes"],"k":"small","mv":{"agnes":"suds-laundromat"},"w":"clear"}
