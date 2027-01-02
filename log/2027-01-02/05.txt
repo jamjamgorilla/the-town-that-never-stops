@@ -175,3 +175,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:43 | Lou had the same dream again: a talking sandwich wouldn't stop clapping. | {"t":29981143.25,"who":["lou"],"k":"night","w":"clear"}
 00:43 | Rocco and Harold waved at each other from their windows and will never bring it up. | {"t":29981143.5,"who":["rocco"],"k":"night","w":"clear"}
 00:43 | Roxy is having a dream where forty identical dogs runs Gary's Hot Dogs. | {"t":29981143.75,"who":["roxy"],"k":"night","mv":{"mrs-crumb":"birch-house"},"w":"clear"}
+00:44 | The awning at The Arcade let go of all its water at once. | {"t":29981144.0,"at":"the-arcade","k":"night","w":"clear"}
