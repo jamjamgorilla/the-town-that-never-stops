@@ -128,3 +128,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:31 | Fern asked Lorraine's Ice Cream for a menu and read it like a novel. | {"t":29980891.5,"at":"lorraine-s-ice-cream","who":["fern"],"k":"small","mv":{"mo":"maple-house","nurse-kim":"willow-house","fern":"lorraine-s-ice-cream"},"w":"clear"}
 20:31 | Doris tipped Steve's Bakery in buttons. | {"t":29980891.75,"at":"steve-s-bakery","who":["doris"],"k":"small","mv":{"stan":"the-library","doris":"steve-s-bakery"},"w":"clear"}
 20:32 | Lorraine laughed at something from last week. | {"t":29980892.0,"at":"the-arcade","who":["lorraine"],"k":"small","mv":{"penny":"elm-house","gladys":"walnut-house","lorraine":"the-arcade"},"w":"clear"}
+20:32 | Stan and Theo sat at The Library and said nothing. It was nice. | {"t":29980892.25,"at":"the-library","who":["stan","theo"],"k":"small","fx":"heart","mv":{"claude":"maple-house","pickles":"hank-s-farm","theo":"the-library"},"w":"clear"}
