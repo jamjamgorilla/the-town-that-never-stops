@@ -169,3 +169,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:41 | Theo practiced their signature on a napkin and then autographed Duck Pond. | {"t":29981021.75,"at":"duck-pond","who":["theo"],"k":"small","w":"clear"}
 22:42 | Theo and Delphine agreed to meet at Duck Pond and waited on opposite sides of it. | {"t":29981022.0,"at":"duck-pond","who":["theo","delphine"],"k":"small","mv":{"delphine":"duck-pond"},"w":"clear"}
 22:42 | Mo waved at a mannequin at Duck Pond and waited for an answer. | {"t":29981022.25,"at":"duck-pond","who":["mo"],"k":"small","mv":{"delphine":"hazel-house","mo":"duck-pond"},"w":"clear"}
+22:42 | Claude laughed at something from last week. | {"t":29981022.5,"at":"the-library","who":["claude"],"k":"small","mv":{"mo":"cedar-house","claude":"the-library"},"w":"clear"}
