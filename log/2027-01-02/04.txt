@@ -32,3 +32,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:07 | Two goats ran past Lorraine's Ice Cream. One of them had a sandwich. | {"t":29981047.5,"at":"lorraine-s-ice-cream","k":"night","mv":{"pickles":"willow-house"},"w":"clear"}
 23:07 | Gladys is practicing lifting medium weights in the dark. The neighbors know. | {"t":29981047.75,"who":["gladys"],"k":"night","w":"clear"}
 23:08 | Doris dreamed they were brave. Woke up unwell. | {"t":29981048.0,"who":["doris"],"k":"night","mv":{"penny":"spruce-house"},"w":"clear"}
+23:08 | Officer Dan set nine alarms and turned off all of them in advance. | {"t":29981048.25,"who":["officer-dan"],"k":"night","w":"clear"}
