@@ -57,3 +57,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:13 | Stan rolled over and is now fully off the bed. | {"t":29981173.75,"who":["stan"],"k":"night","w":"clear"}
 01:14 | Big Steve just remembered they left waffles at The Park. | {"t":29981174.0,"who":["big-steve"],"k":"night","w":"clear"}
 01:14 | Earl is at Steve's Bakery. Steve's Bakery is closed. | {"t":29981174.25,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"clear"}
+01:14 | The vending machine near Gary's Hot Dogs hummed a song. | {"t":29981174.5,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
