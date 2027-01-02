@@ -181,3 +181,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-court
 19:44 | Harold finished Wendell's sentence. It was the wrong sentence. | {"t":29980844.75,"at":"duck-pond","who":["harold","wendell"],"k":"small","mv":{"ferris":"willow-house","wendell":"duck-pond"},"w":"clear"}
 19:45 | Small Steve asked a chicken for advice and seems happy with it. | {"t":29980845.0,"at":"suds-laundromat","who":["small-steve"],"k":"small","mv":{"coach-reggie":"the-park"},"w":"clear"}
 19:45 | Stan got a splinter from a handshake. | {"t":29980845.25,"at":"duck-pond","who":["stan"],"k":"small","mv":{"nurse-kim":"hazel-house","wendell":"hazel-house","stan":"duck-pond"},"w":"clear"}
+19:45 | Otis opened an umbrella indoors at The Arcade. Everybody left. | {"t":29980845.5,"at":"the-arcade","who":["otis"],"k":"small","mv":{"delphine":"hank-s-farm","penny":"hazel-house"},"w":"clear"}
