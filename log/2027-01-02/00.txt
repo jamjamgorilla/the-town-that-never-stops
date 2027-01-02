@@ -49,3 +49,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-court
 19:11 | Rocco keeps saying "long story short" and then telling all of it. | {"t":29980811.75,"at":"mo-s-garage","who":["rocco"],"k":"small","mv":{"lorraine":"the-arcade","small-steve":"lorraine-s-ice-cream"},"w":"clear"}
 19:12 | Walt gave a long speech about being somebody who fishes. | {"t":29980812.0,"at":"steve-s-bakery","who":["walt"],"k":"small","mv":{"pickles":"walnut-house","mrs-crumb":"lorraine-s-ice-cream"},"w":"clear"}
 19:12 | Juniper thanked Stan for something somebody else did. Stan took it. | {"t":29980812.25,"at":"mo-s-garage","who":["juniper","stan"],"k":"small","mv":{"stan":"mo-s-garage","nurse-kim":"gary-s-hot-dogs"},"w":"clear"}
+19:12 | Ferris moved a chair at The Library one inch. Much better. | {"t":29980812.5,"at":"the-library","who":["ferris"],"k":"small","mv":{"stan":"spruce-house","mo":"the-observatory"},"w":"clear"}
