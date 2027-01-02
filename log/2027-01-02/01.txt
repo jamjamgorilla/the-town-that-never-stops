@@ -187,3 +187,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:46 | Tobias raced a squirrel up a tree at The Park and is still up there. | {"t":29980906.25,"at":"the-park","who":["tobias"],"k":"small","mv":{"nurse-kim":"cedar-house","wendell":"the-diner","tobias":"the-park"},"w":"clear"}
 20:46 | Delphine gave a long speech about being somebody who paints tiny portraits of ducks. | {"t":29980906.5,"at":"the-library","who":["delphine"],"k":"small","mv":{"delphine":"the-library","james":"birch-house"},"w":"clear"}
 20:46 | Pickles tried on glasses that aren't theirs and saw everything. | {"t":29980906.75,"at":"the-park","who":["pickles"],"k":"small","mv":{"wendell":"maple-house","roxy":"pine-house"},"w":"clear"}
+20:47 | Otis got into a staring contest with a cat. The cat won. | {"t":29980907.0,"at":"suds-laundromat","who":["otis"],"k":"small","mv":{"roxy":"steve-s-bakery","mo":"the-observatory"},"w":"clear"}
