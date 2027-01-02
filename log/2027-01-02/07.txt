@@ -112,3 +112,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:27 | Somebody is playing pottery music far away. Nobody knows what that means. | {"t":29981247.5,"at":"willow-house","k":"night","mv":{"tobias":"elm-house"},"w":"clear"}
 02:27 | A microwave finishing came from the roof of The Courthouse, then a pause, then an apology. | {"t":29981247.75,"at":"the-courthouse","k":"night","w":"clear"}
 02:28 | A possum got into the trash behind Gary's Hot Dogs. It has a system. | {"t":29981248.0,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
+02:28 | A paper bag did a full lap around Suds Laundromat. | {"t":29981248.25,"at":"suds-laundromat","k":"night","mv":{"wendell":"maple-house"},"w":"clear"}
