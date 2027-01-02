@@ -65,3 +65,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:15 | Roxy fell asleep with the TV on. The TV is watching Roxy now. | {"t":29981175.75,"who":["roxy"],"k":"night","w":"clear"}
 01:16 | Tobias is wearing two hats in case one gets tired. | {"t":29981176.0,"at":"mo-s-garage","who":["tobias"],"k":"small","mv":{"tobias":"mo-s-garage"},"w":"clear"}
 01:16 | Theo is reading old messages from Gladys and getting calm all over again. | {"t":29981176.25,"who":["theo"],"k":"night","w":"clear"}
+01:16 | Earl returned a library book through the mail slot at Suds Laundromat. It isn't the library. | {"t":29981176.5,"at":"suds-laundromat","who":["earl"],"k":"night","mv":{"earl":"suds-laundromat"},"w":"clear"}
