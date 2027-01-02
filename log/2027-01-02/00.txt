@@ -218,3 +218,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-court
 19:54 | Theo gave Bucky a nickname. Bucky hates it. | {"t":29980854.0,"at":"the-hospital","who":["theo","bucky"],"k":"small","mv":{"small-steve":"hazel-house","penny":"willow-house","bucky":"the-hospital"},"w":"clear"}
 19:54 | Oscar parked across three spaces. Oscar does not have a car. | {"t":29980854.25,"at":"mo-s-garage","who":["oscar"],"k":"small","mv":{"james":"the-park","mo":"willow-house"},"w":"clear"}
 19:54 | Wendell and Pickles raced to Duck Pond. A duck beat both. | {"t":29980854.5,"at":"duck-pond","who":["wendell","pickles"],"k":"small","mv":{"james":"spruce-house","stan":"gary-s-hot-dogs","wendell":"duck-pond","pickles":"duck-pond"},"w":"clear"}
+19:54 | Dizzy is still talking about the time Ferris brought a door to dinner. | {"t":29980854.75,"at":"the-arcade","who":["dizzy"],"k":"small","mv":{"delphine":"the-library","dizzy":"the-arcade"},"w":"clear"}
