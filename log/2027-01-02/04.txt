@@ -188,3 +188,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:46 | The sign at Train Station buzzed, said "PEN", and went dark. | {"t":29981086.5,"at":"train-station","k":"night","w":"clear"}
 23:46 | James found a box labeled DO NOT in a bush near Suds Laundromat and kept it. | {"t":29981086.75,"at":"suds-laundromat","who":["james"],"k":"small","mv":{"james":"suds-laundromat"},"w":"clear"}
 23:47 | Gary dreamed Mo's Garage was underwater and everybody was fine with it. | {"t":29981087.0,"who":["gary"],"k":"night","w":"clear"}
+23:47 | Claude asked The Library for a refund on a good time. | {"t":29981087.25,"at":"the-library","who":["claude"],"k":"small","mv":{"claude":"the-library"},"w":"clear"}
