@@ -229,3 +229,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:56 | Chuck whistled the same four notes for half an hour. | {"t":29980916.75,"at":"the-park","who":["chuck"],"k":"small","mv":{"james":"willow-house","agnes":"hazel-house"},"w":"clear"}
 20:57 | Marge set a record at The Library. Nobody was keeping records. | {"t":29980917.0,"at":"the-library","who":["marge"],"k":"small","mv":{"ferris":"walnut-house","small-steve":"the-diner","marge":"the-library"},"w":"clear"}
 20:57 | Chuck got a phone call and just listened. For an hour. | {"t":29980917.25,"at":"town-hall","who":["chuck"],"k":"small","mv":{"small-steve":"elm-house","claude":"willow-house","chuck":"town-hall"},"w":"clear"}
+20:57 | Marge tipped Lorraine's Ice Cream in buttons. | {"t":29980917.5,"at":"lorraine-s-ice-cream","who":["marge"],"k":"small","mv":{"penny":"walnut-house","coach-reggie":"spruce-house","marge":"lorraine-s-ice-cream"},"w":"clear"}
