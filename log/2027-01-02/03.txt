@@ -78,3 +78,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:19 | Theo fixed a wobbly table at Mo's Garage with cereal with orange juice. | {"t":29980999.0,"at":"mo-s-garage","who":["theo"],"k":"small","w":"clear"}
 22:19 | Pickles challenged Rocco to a walk-off. Neither of them knows what that is. | {"t":29980999.25,"at":"the-school","who":["pickles","rocco"],"k":"small","mv":{"pickles":"the-school","rocco":"the-school"},"w":"clear"}
 22:19 | Priya practiced birdwatching at Hank's Farm until somebody asked them to stop. | {"t":29980999.5,"at":"hank-s-farm","who":["priya"],"k":"small","w":"clear"}
+22:19 | Lou caught Rocco talking to a frog about them. | {"t":29980999.75,"at":"suds-laundromat","who":["rocco","lou"],"k":"small","mv":{"pickles":"willow-house","rocco":"suds-laundromat","lou":"suds-laundromat"},"w":"clear"}
