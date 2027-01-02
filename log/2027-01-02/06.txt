@@ -5,3 +5,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:00 | Officer Dan dreamed about Lou. In the dream, Lou owed them nine dollars. | {"t":29981160.75,"who":["officer-dan"],"k":"night","w":"clear"}
 01:01 | Walt dreamed they were damp. Woke up hopeful. | {"t":29981161.0,"who":["walt"],"k":"night","w":"clear"}
 01:01 | Linda heard somebody whispering "no" from the kitchen and blamed the kitchen. | {"t":29981161.25,"who":["linda"],"k":"night","w":"clear"}
+01:01 | Hank heard a door that isn't there closing outside and decided it was none of their business. | {"t":29981161.5,"who":["hank"],"k":"night","w":"clear"}
