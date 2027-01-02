@@ -211,3 +211,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:52 | Doris is on a third plate of something at Gary's Hot Dogs. Nobody knows what it is. | {"t":29980912.25,"at":"gary-s-hot-dogs","who":["doris"],"k":"small","mv":{"small-steve":"spruce-house","james":"the-park","doris":"gary-s-hot-dogs"},"w":"clear"}
 20:52 | Rocco asked a squirrel for advice and seems happy with it. | {"t":29980912.5,"at":"the-school","who":["rocco"],"k":"small","mv":{"wendell":"cedar-house"},"w":"clear"}
 20:52 | Lorraine yelled "I'm fine" from very far away. | {"t":29980912.75,"at":"the-bank","who":["lorraine"],"k":"small","mv":{"agnes":"the-arcade","nurse-kim":"cedar-house","lorraine":"the-bank"},"w":"clear"}
+20:53 | Dizzy told Bucky a secret. Bucky already told Dizzy that one. | {"t":29980913.0,"at":"the-bank","who":["dizzy","bucky"],"k":"small","mv":{"agnes":"the-observatory","ferris":"willow-house","dizzy":"the-bank","bucky":"the-bank"},"w":"clear"}
