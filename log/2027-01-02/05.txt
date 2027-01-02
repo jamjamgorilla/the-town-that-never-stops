@@ -43,3 +43,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:10 | Chuck started one chapter four chapters ago. | {"t":29981110.25,"who":["chuck"],"k":"night","w":"clear"}
 00:10 | Two raccoons had a meeting outside Steve's Bakery. | {"t":29981110.5,"at":"steve-s-bakery","k":"night","w":"clear"}
 00:10 | Beatrix dreamed about Fern. In the dream, Fern taught them to fly, badly. | {"t":29981110.75,"who":["beatrix"],"k":"night","w":"clear"}
+00:11 | Ferris heard distant accordion music from the kitchen and blamed the kitchen. | {"t":29981111.0,"who":["ferris"],"k":"night","w":"clear"}
