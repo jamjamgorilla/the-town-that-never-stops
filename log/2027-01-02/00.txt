@@ -119,3 +119,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-court
 19:29 | Priya named the haunted lamp Kevin. | {"t":29980829.25,"at":"the-library","who":["priya"],"k":"small","mv":{"nurse-kim":"hank-s-farm"},"w":"clear"}
 19:29 | Oscar and Priya argued about whether a hot dog with no bun counts as a meal. | {"t":29980829.5,"at":"the-hospital","who":["oscar","priya"],"k":"small","mv":{"delphine":"the-arcade","agnes":"birch-house","oscar":"the-hospital","priya":"the-hospital"},"w":"clear"}
 19:29 | Juniper had a picnic alone at Hank's Farm. A goat made it two. | {"t":29980829.75,"at":"hank-s-farm","who":["juniper"],"k":"small","mv":{"mo":"walnut-house","gladys":"maple-house","juniper":"hank-s-farm"},"w":"clear"}
+19:30 | Coach Reggie told Doris a joke. Doris laughed before the ending. | {"t":29980830.0,"at":"hank-s-farm","who":["coach-reggie","doris"],"k":"small","mv":{"penny":"hank-s-farm","doris":"hank-s-farm"},"w":"clear"}
