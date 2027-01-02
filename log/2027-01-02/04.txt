@@ -104,3 +104,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:25 | Gary rehearsed a phone call to Train Station. It went badly even in rehearsal. | {"t":29981065.5,"who":["gary"],"k":"night","w":"clear"}
 23:25 | Wendell is having a dream where a polite shark runs Train Station. | {"t":29981065.75,"who":["wendell"],"k":"night","w":"clear"}
 23:26 | Earl is at The Diner. The Diner is closed. | {"t":29981066.0,"at":"the-diner","who":["earl"],"k":"night","mv":{"earl":"the-diner"},"w":"clear"}
+23:26 | Earl wrote down a dream. In the morning it'll just say "seven pancakes." | {"t":29981066.25,"who":["earl"],"k":"night","w":"clear"}
