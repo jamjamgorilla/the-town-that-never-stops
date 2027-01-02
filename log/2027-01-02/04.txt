@@ -159,3 +159,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:39 | A very small bell came from under The Bank. | {"t":29981079.25,"at":"the-bank","k":"night","w":"clear"}
 23:39 | Lorraine started one chapter four chapters ago. | {"t":29981079.5,"who":["lorraine"],"k":"night","w":"clear"}
 23:39 | Earl shook hands with a goat. It looked official. | {"t":29981079.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
+23:40 | Earl swept the path to The Library and then walked on the grass. | {"t":29981080.0,"at":"the-library","who":["earl"],"k":"night","mv":{"earl":"the-library"},"w":"clear"}
