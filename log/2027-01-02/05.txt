@@ -73,3 +73,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:17 | Mrs. Crumb and Roxy waved at each other from their windows and will never bring it up. | {"t":29981117.75,"who":["mrs-crumb"],"k":"night","w":"clear"}
 00:18 | Marge can't sleep and has sorted every sock by how proud it looks. | {"t":29981118.0,"who":["marge"],"k":"night","w":"clear"}
 00:18 | Oscar opened the curtains, saw a crow, and closed the curtains. | {"t":29981118.25,"who":["oscar"],"k":"night","w":"clear"}
+00:18 | Small Steve had the same dream again: a horse in a suit was the mayor. | {"t":29981118.5,"who":["small-steve"],"k":"night","w":"clear"}
