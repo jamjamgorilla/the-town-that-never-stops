@@ -78,3 +78,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 21:19 | James started a slow clap at The Observatory. It never got faster. | {"t":29980939.0,"at":"the-observatory","who":["james"],"k":"small","mv":{"roxy":"the-library","james":"the-observatory"},"w":"clear"}
 21:19 | Linda told a stranger "bees have meetings" and walked off. | {"t":29980939.25,"at":"town-hall","who":["linda"],"k":"small","mv":{"stan":"willow-house","claude":"hank-s-farm"},"w":"clear"}
 21:19 | Big Steve keeps saying "long story short" and then telling all of it. | {"t":29980939.5,"at":"duck-pond","who":["big-steve"],"k":"small","mv":{"stan":"the-observatory","small-steve":"pine-house"},"w":"clear"}
+21:19 | Lou feels confused and won't say why. | {"t":29980939.75,"at":"the-park","who":["lou"],"k":"small","mv":{"agnes":"walnut-house","wendell":"the-park"},"w":"clear"}
