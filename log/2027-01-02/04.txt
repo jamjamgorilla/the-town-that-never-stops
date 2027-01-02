@@ -87,3 +87,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:21 | Priya put on one sock, thought about it, and went back to bed like that. | {"t":29981061.25,"who":["priya"],"k":"night","w":"clear"}
 23:21 | Mrs. Crumb laughed out loud in their sleep. James would like to know why. | {"t":29981061.5,"who":["mrs-crumb"],"k":"night","w":"clear"}
 23:21 | Quiet. Even the seagulls are asleep. | {"t":29981061.75,"at":"maple-house","k":"night","w":"clear"}
+23:22 | Marge dreamed about Fern. In the dream, Fern was driving the bus. | {"t":29981062.0,"who":["marge"],"k":"night","w":"clear"}
