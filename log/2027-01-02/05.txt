@@ -151,3 +151,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:37 | Linda and Big Steve had the same dream and will never find out. | {"t":29981137.25,"who":["linda"],"k":"night","w":"clear"}
 00:37 | Rocco is awake thinking about something they said in 2009. | {"t":29981137.5,"who":["rocco"],"k":"night","w":"clear"}
 00:37 | Marge laughed out loud in their sleep. Doris would like to know why. | {"t":29981137.75,"who":["marge"],"k":"night","w":"clear"}
+00:38 | Somebody left the door at The Courthouse open. The chicken is inside. | {"t":29981138.0,"at":"the-courthouse","k":"night","w":"clear"}
