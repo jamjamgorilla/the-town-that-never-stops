@@ -229,3 +229,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:56 | Claude lost a thumb war against themselves. | {"t":29981156.75,"at":"the-courthouse","who":["claude"],"k":"small","mv":{"claude":"the-courthouse"},"w":"clear"}
 00:57 | Lou put a sign outside Mo's Garage that just says "soon." | {"t":29981157.0,"at":"mo-s-garage","who":["lou"],"k":"small","w":"clear"}
 00:57 | The streetlight by The Fire Station went pink for a second, then acted normal. | {"t":29981157.25,"at":"the-fire-station","k":"night","w":"clear"}
+00:57 | The wind moved a chair outside The Courthouse. It looks better there. | {"t":29981157.5,"at":"the-courthouse","k":"night","w":"clear"}
