@@ -82,3 +82,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:20 | The streetlight by The Diner went pink for a second, then acted normal. | {"t":29981180.0,"at":"the-diner","k":"night","w":"clear"}
 01:20 | A possum is on the roof of The Fire Station. It got there somehow. | {"t":29981180.25,"at":"the-fire-station","k":"night","w":"clear"}
 01:20 | Brenda and Wendell waved at each other from their windows and will never bring it up. | {"t":29981180.5,"who":["brenda"],"k":"night","w":"clear"}
+01:20 | Mo can't sleep and has sorted every sock by how suspicious it looks. | {"t":29981180.75,"who":["mo"],"k":"night","w":"clear"}
