@@ -51,3 +51,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-court
 19:12 | Juniper thanked Stan for something somebody else did. Stan took it. | {"t":29980812.25,"at":"mo-s-garage","who":["juniper","stan"],"k":"small","mv":{"stan":"mo-s-garage","nurse-kim":"gary-s-hot-dogs"},"w":"clear"}
 19:12 | Ferris moved a chair at The Library one inch. Much better. | {"t":29980812.5,"at":"the-library","who":["ferris"],"k":"small","mv":{"stan":"spruce-house","mo":"the-observatory"},"w":"clear"}
 19:12 | Penny is still talking about the time a raccoon in a tie paid The Fire Station back. | {"t":29980812.75,"at":"the-fire-station","who":["penny"],"k":"small","mv":{"small-steve":"the-observatory","penny":"the-fire-station"},"w":"clear"}
+19:13 | Moira saved Beatrix a seat at The Diner. | {"t":29980813.0,"at":"the-diner","who":["moira","beatrix"],"k":"small","mv":{"mo":"pine-house","mrs-crumb":"hazel-house","moira":"the-diner","beatrix":"the-diner"},"w":"clear"}
