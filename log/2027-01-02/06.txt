@@ -44,3 +44,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:10 | Coach Reggie is lying completely still and being confused about it. | {"t":29981170.5,"who":["coach-reggie"],"k":"night","w":"clear"}
 01:10 | The light at The School flickered twice. Nobody was there to see it. | {"t":29981170.75,"at":"the-school","k":"night","w":"clear"}
 01:11 | A seagull walked down the middle of the road like it owns The Library. | {"t":29981171.0,"at":"the-library","k":"night","w":"clear"}
+01:11 | The mannequin in the window of Duck Pond is facing the other way now. | {"t":29981171.25,"at":"duck-pond","k":"night","w":"clear"}
