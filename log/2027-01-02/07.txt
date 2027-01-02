@@ -22,3 +22,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:05 | Lorraine turned the pillow over to the cold side. Best moment of the week. | {"t":29981225.0,"who":["lorraine"],"k":"night","w":"clear"}
 02:05 | Linda bought something online called "juggling for beginners." It's arriving in six weeks. | {"t":29981225.25,"who":["linda"],"k":"night","w":"clear"}
 02:05 | A squirrel and Earl looked at each other for a while. Earl went first. | {"t":29981225.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
+02:05 | Roxy checked if the door was locked. It was. It still is. Checking again. | {"t":29981225.75,"who":["roxy"],"k":"night","w":"clear"}
