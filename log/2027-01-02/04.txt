@@ -43,3 +43,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:10 | Two pigeons had a meeting outside The Bank. | {"t":29981050.25,"at":"the-bank","k":"night","w":"clear"}
 23:10 | A bus nobody has a schedule for stopped at Lorraine's Ice Cream. No one got off. | {"t":29981050.5,"at":"lorraine-s-ice-cream","k":"night","w":"clear"}
 23:10 | Doris is eating one single grape over the sink so it doesn't count. | {"t":29981050.75,"who":["doris"],"k":"night","w":"clear"}
+23:11 | Moira is reading old messages from Pickles and getting important all over again. | {"t":29981051.0,"who":["moira"],"k":"night","w":"clear"}
