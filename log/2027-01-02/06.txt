@@ -3,3 +3,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:00 | Earl opened a door at The Bank that nobody has seen before. Closed it. | {"t":29981160.25,"at":"the-bank","who":["earl"],"k":"night","mv":{"claude":"willow-house","earl":"the-bank"},"w":"clear"}
 01:00 | A splash came from The Diner. Then nothing. | {"t":29981160.5,"at":"the-diner","k":"night","w":"clear"}
 01:00 | Officer Dan dreamed about Lou. In the dream, Lou owed them nine dollars. | {"t":29981160.75,"who":["officer-dan"],"k":"night","w":"clear"}
+01:01 | Walt dreamed they were damp. Woke up hopeful. | {"t":29981161.0,"who":["walt"],"k":"night","w":"clear"}
