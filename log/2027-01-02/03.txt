@@ -83,3 +83,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:20 | Chuck asked Nurse Kim "do I look sleepy to you?" and Nurse Kim said yes. | {"t":29981000.25,"at":"the-fire-station","who":["chuck","nurse-kim"],"k":"small","mv":{"chuck":"the-fire-station","nurse-kim":"the-fire-station"},"w":"clear"}
 22:20 | Ferris tried on glasses that aren't theirs and saw everything. | {"t":29981000.5,"at":"steve-s-bakery","who":["ferris"],"k":"small","mv":{"ferris":"steve-s-bakery"},"w":"clear"}
 22:20 | Wendell asked a possum for advice and seems happy with it. | {"t":29981000.75,"at":"steve-s-bakery","who":["wendell"],"k":"small","mv":{"wendell":"steve-s-bakery"},"w":"clear"}
+22:21 | Penny told a stranger "the best time was 3:15" and walked off. | {"t":29981001.0,"at":"lorraine-s-ice-cream","who":["penny"],"k":"small","mv":{"wendell":"maple-house","penny":"lorraine-s-ice-cream"},"w":"clear"}
