@@ -229,3 +229,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:56 | A leaf blew all the way from The School to somewhere better. | {"t":29981216.75,"at":"the-school","k":"night","w":"clear"}
 01:57 | Marge is snoring. Lorraine can hear it from across town. | {"t":29981217.0,"who":["marge"],"k":"night","w":"clear"}
 01:57 | Ferris told Tobias "we need to talk", then forgot about what. | {"t":29981217.25,"at":"mo-s-garage","who":["ferris","tobias"],"k":"small","mv":{"ferris":"mo-s-garage","tobias":"mo-s-garage"},"w":"clear"}
+01:57 | The cooler at The Library turned itself on and is very proud of it. | {"t":29981217.5,"at":"the-library","k":"night","mv":{"tobias":"elm-house"},"w":"clear"}
