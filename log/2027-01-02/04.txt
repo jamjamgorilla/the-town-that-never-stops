@@ -204,3 +204,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:50 | Bucky laughed out loud in their sleep. Wendell would like to know why. | {"t":29981090.5,"who":["bucky"],"k":"night","w":"clear"}
 23:50 | Wendell checked if the door was locked. It was. It still is. Checking again. | {"t":29981090.75,"who":["wendell"],"k":"night","w":"clear"}
 23:51 | The phone at The Diner rang eleven times. On the twelfth, it stopped itself. | {"t":29981091.0,"at":"the-diner","k":"night","w":"clear"}
+23:51 | A door that isn't there closing came from Suds Laundromat. Then nothing. | {"t":29981091.25,"at":"suds-laundromat","k":"night","w":"clear"}
