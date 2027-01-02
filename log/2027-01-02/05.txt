@@ -35,3 +35,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:08 | Marge guessed Oscar's age and had to leave The Observatory. | {"t":29981108.25,"at":"the-observatory","who":["marge","oscar"],"k":"small","mv":{"marge":"the-observatory","oscar":"the-observatory"},"w":"clear"}
 00:08 | Gary dreamed that the town was built on a different town. | {"t":29981108.5,"who":["gary"],"k":"night","w":"clear"}
 00:08 | Earl is having a dream where a very tall baby runs Suds Laundromat. | {"t":29981108.75,"who":["earl"],"k":"night","mv":{"marge":"cedar-house"},"w":"clear"}
+00:09 | Every light near The Observatory went off for one second. Then they came back. | {"t":29981109.0,"at":"the-observatory","k":"night","w":"clear"}
