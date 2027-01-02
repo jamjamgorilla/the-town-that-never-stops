@@ -67,3 +67,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:16 | Nurse Kim stared into The Park's window, then realized people were inside. | {"t":29980876.25,"at":"the-park","who":["nurse-kim"],"k":"small","mv":{"lorraine":"pine-house","roxy":"the-library","nurse-kim":"the-park"},"w":"clear"}
 20:16 | Wendell caught Dizzy talking to a cat about them. | {"t":29980876.5,"at":"the-hospital","who":["dizzy","wendell"],"k":"small","mv":{"stan":"the-library","claude":"the-arcade","wendell":"the-hospital"},"w":"clear"}
 20:16 | Tobias had a picnic alone at Hank's Farm. A goat made it two. | {"t":29980876.75,"at":"hank-s-farm","who":["tobias"],"k":"small","mv":{"claude":"birch-house","stan":"pine-house"},"w":"clear"}
+20:17 | Bucky got stuck in a chair at The Park and acted like it was on purpose. | {"t":29980877.0,"at":"the-park","who":["bucky"],"k":"small","mv":{"penny":"birch-house","agnes":"pine-house"},"w":"clear"}
