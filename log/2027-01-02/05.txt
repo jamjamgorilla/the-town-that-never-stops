@@ -65,3 +65,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:15 | Earl walked past The Fire Station, nodded at nothing, and kept going. | {"t":29981115.75,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"clear"}
 00:16 | A seagull looked at the moon for a long time. | {"t":29981116.0,"at":"elm-house","k":"night","w":"clear"}
 00:16 | Earl is at The Fire Station. The Fire Station is closed. | {"t":29981116.25,"at":"the-fire-station","who":["earl"],"k":"night","w":"clear"}
+00:16 | James texted Bucky "you up?" by mistake. Bucky was up. | {"t":29981116.5,"who":["james"],"k":"night","w":"clear"}
