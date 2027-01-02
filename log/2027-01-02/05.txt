@@ -192,3 +192,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:47 | A possum walked down the middle of the road like it owns Suds Laundromat. | {"t":29981147.5,"at":"suds-laundromat","k":"night","w":"clear"}
 00:47 | Earl is standing very still next to Suds Laundromat. A turtle is copying him. | {"t":29981147.75,"at":"suds-laundromat","who":["earl"],"k":"night","mv":{"bucky":"hazel-house","earl":"suds-laundromat"},"w":"clear"}
 00:48 | Gary dreamed that somebody is hiding a pony. | {"t":29981148.0,"who":["gary"],"k":"night","w":"clear"}
+00:48 | A goose and Earl looked at each other for a while. Earl went first. | {"t":29981148.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
