@@ -52,3 +52,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:12 | Walt heard a honk outside and decided it was none of their business. | {"t":29981232.5,"who":["walt"],"k":"night","w":"clear"}
 02:12 | Lou has been "about to go to bed" since nine. | {"t":29981232.75,"who":["lou"],"k":"night","w":"clear"}
 02:13 | Priya brought a fake moustache to Hank's Farm and won't explain. | {"t":29981233.0,"at":"hank-s-farm","who":["priya"],"k":"small","mv":{"priya":"hank-s-farm"},"w":"clear"}
+02:13 | The stars came out over The Bank. One of them left early. | {"t":29981233.25,"at":"the-bank","k":"night","w":"clear"}
