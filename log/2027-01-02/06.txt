@@ -176,3 +176,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:43 | It's so quiet at Train Station that you can hear the signs. | {"t":29981203.5,"at":"train-station","k":"night","w":"clear"}
 01:43 | Roxy and Hank waved at each other from their windows and will never bring it up. | {"t":29981203.75,"who":["roxy"],"k":"night","w":"clear"}
 01:44 | A chicken sat outside Gary's Hot Dogs until the light went off, then left like its shift was over. | {"t":29981204.0,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
+01:44 | Lorraine checked if the door was locked. It was. It still is. Checking again. | {"t":29981204.25,"who":["lorraine"],"k":"night","w":"clear"}
