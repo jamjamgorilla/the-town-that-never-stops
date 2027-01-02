@@ -35,3 +35,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:08 | A turtle walked down the middle of the road like it owns Town Hall. | {"t":29981228.25,"at":"town-hall","k":"night","w":"clear"}
 02:08 | Earl set nine alarms and turned off all of them in advance. | {"t":29981228.5,"who":["earl"],"k":"night","w":"clear"}
 02:08 | Fern is having a dream where forty identical dogs runs The Diner. | {"t":29981228.75,"who":["fern"],"k":"night","w":"clear"}
+02:09 | The phone at The Arcade rang eleven times. On the twelfth, it stopped itself. | {"t":29981229.0,"at":"the-arcade","k":"night","w":"clear"}
