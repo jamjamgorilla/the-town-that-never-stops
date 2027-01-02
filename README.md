@@ -5,16 +5,16 @@ A little town that runs by itself, even when nobody's looking. **Every single th
 **[Watch the town](https://jamjamgorilla.github.io/the-town-that-never-stops/)**, or just scroll through the [commits](https://github.com/jamjamgorilla/the-town-that-never-stops/commits/main). They read like a diary.
 
 <!-- now -->
-**15,268** things have happened so far. **42** people, **28** places. Mayor: **James**.
+**16,844** things have happened so far. **42** people, **28** places. Mayor: **James**.
 
 ### Latest big news
 
-- **Jan 1, 06:00 AM** The statue is gone. There's a note. It says "brb."
 - **Jan 1, 11:58 AM** Coach Reggie confessed. Then Claude confessed. Then the goose looked guilty.
 - **Jan 1, 12:00 PM** Oscar gave up on the running at noon. It was a good year for it.
 - **Jan 1, 12:49 PM** Gary is suing Brenda. Both of them hired Priya.
 - **Jan 1, 02:03 PM** The shoes were in the lost and found. Nobody had checked.
 - **Jan 1, 03:27 PM** They blew up the wrong car. It was Hank's.
+- **Jan 1, 10:25 PM** The vending machine at The Bank asked for a day off. They gave it one.
 <!-- now -->
 
 ## How it works
