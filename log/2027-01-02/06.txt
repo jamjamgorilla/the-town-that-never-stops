@@ -90,3 +90,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:22 | Bucky is winning an argument with Walt in the shower. | {"t":29981182.0,"who":["bucky"],"k":"night","w":"clear"}
 01:22 | Earl waved up at the roof of The Diner. Something waved back. | {"t":29981182.25,"at":"the-diner","who":["earl"],"k":"night","mv":{"earl":"the-diner"},"w":"clear"}
 01:22 | Tobias works at Mo's Garage now, because they stood there too long. | {"t":29981182.5,"at":"mo-s-garage","who":["tobias"],"k":"small","mv":{"tobias":"mo-s-garage"},"w":"clear"}
+01:22 | Quiet. Even the chickens are asleep. | {"t":29981182.75,"at":"walnut-house","k":"night","w":"clear"}
