@@ -140,3 +140,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 21:34 | Agnes got a phone call and just listened. For an hour. | {"t":29980954.5,"at":"the-park","who":["agnes"],"k":"small","mv":{"james":"the-park","pickles":"the-observatory","agnes":"the-park"},"w":"clear"}
 21:34 | A squirrel followed Bucky all the way to The School. | {"t":29980954.75,"at":"the-school","who":["bucky"],"k":"small","mv":{"officer-dan":"cedar-house","gladys":"lorraine-s-ice-cream"},"w":"clear"}
 21:35 | Officer Dan found a note that says "every door is a maybe." It's in their own handwriting. | {"t":29980955.0,"at":"the-diner","who":["officer-dan"],"k":"small","mv":{"agnes":"maple-house","officer-dan":"the-diner"},"w":"clear"}
+21:35 | Theo came to The Hospital dressed for a different event. | {"t":29980955.25,"at":"the-hospital","who":["theo"],"k":"small","mv":{"roxy":"the-arcade","wendell":"the-arcade"},"w":"clear"}
