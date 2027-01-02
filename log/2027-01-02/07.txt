@@ -106,3 +106,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:26 | Earl is standing very still next to Gary's Hot Dogs. A seagull is copying him. | {"t":29981246.0,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"clear"}
 02:26 | Roxy is lying completely still and being confused about it. | {"t":29981246.25,"who":["roxy"],"k":"night","w":"clear"}
 02:26 | A turtle is on the roof of Steve's Bakery. It got there somehow. | {"t":29981246.5,"at":"steve-s-bakery","k":"night","w":"clear"}
+02:26 | Earl waved up at the roof of Town Hall. Something waved back. | {"t":29981246.75,"at":"town-hall","who":["earl"],"k":"night","mv":{"earl":"town-hall"},"w":"clear"}
