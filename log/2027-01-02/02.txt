@@ -57,3 +57,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 21:13 | Doris is carrying one shoe. It isn't theirs. | {"t":29980933.75,"at":"the-fire-station","who":["doris"],"k":"small","mv":{"nurse-kim":"maple-house","claude":"maple-house","doris":"the-fire-station"},"w":"clear"}
 21:14 | Linda saved Lou a seat at The Park. | {"t":29980934.0,"at":"the-park","who":["linda","lou"],"k":"small","mv":{"officer-dan":"walnut-house","lou":"the-park"},"w":"clear"}
 21:14 | Nurse Kim is wearing their shirt backwards. It's been hours. | {"t":29980934.25,"at":"the-park","who":["nurse-kim"],"k":"small","mv":{"mo":"the-diner","ferris":"gary-s-hot-dogs","nurse-kim":"the-park"},"w":"clear"}
+21:14 | Beatrix tried on glasses that aren't theirs and saw everything. | {"t":29980934.5,"at":"the-courthouse","who":["beatrix"],"k":"small","mv":{"gladys":"hank-s-farm","delphine":"steve-s-bakery","beatrix":"the-courthouse"},"w":"clear"}
