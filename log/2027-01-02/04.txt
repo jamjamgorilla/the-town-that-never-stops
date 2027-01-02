@@ -198,3 +198,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:49 | Delphine dreamed about Mo. In the dream, Mo had their face. | {"t":29981089.0,"who":["delphine"],"k":"night","w":"clear"}
 23:49 | Earl set his watch to the clock at Hank's Farm, then set the clock to his watch. | {"t":29981089.25,"at":"hank-s-farm","who":["earl"],"k":"night","mv":{"earl":"hank-s-farm"},"w":"clear"}
 23:49 | James bought something online called "karate for beginners." It's arriving in six weeks. | {"t":29981089.5,"who":["james"],"k":"night","w":"clear"}
+23:49 | Dizzy texted Roxy "you up?" by mistake. Roxy was up. | {"t":29981089.75,"who":["dizzy"],"k":"night","w":"clear"}
