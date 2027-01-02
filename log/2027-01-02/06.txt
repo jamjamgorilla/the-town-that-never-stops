@@ -101,3 +101,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:24 | A paper bag did a full lap around The Observatory. | {"t":29981184.75,"at":"the-observatory","k":"night","w":"clear"}
 01:25 | Coach Reggie tried sleeping on the other side of the bed. It's a different country over there. | {"t":29981185.0,"who":["coach-reggie"],"k":"night","mv":{"tobias":"elm-house"},"w":"clear"}
 01:25 | Penny is awake thinking about something they said in 2009. | {"t":29981185.25,"who":["penny"],"k":"night","w":"clear"}
+01:25 | Chuck woke up at the best part: a librarian made of fog finally won an argument. | {"t":29981185.5,"who":["chuck"],"k":"night","w":"clear"}
