@@ -79,3 +79,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:19 | Earl ate waffles on a bench and checked the time every ten seconds. | {"t":29981239.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 02:19 | Tobias started one chapter four chapters ago. | {"t":29981239.5,"who":["tobias"],"k":"night","w":"clear"}
 02:19 | Quiet. Even the frogs are asleep. | {"t":29981239.75,"at":"hazel-house","k":"night","w":"clear"}
+02:20 | Officer Dan woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29981240.0,"who":["officer-dan"],"k":"night","w":"clear"}
