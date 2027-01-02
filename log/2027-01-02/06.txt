@@ -60,3 +60,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:14 | The vending machine near Gary's Hot Dogs hummed a song. | {"t":29981174.5,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
 01:14 | Coach Reggie checked if the door was locked. It was. It still is. Checking again. | {"t":29981174.75,"who":["coach-reggie"],"k":"night","w":"clear"}
 01:15 | Earl wrote something down, looked at The Courthouse, and crossed it out. | {"t":29981175.0,"at":"the-courthouse","who":["earl"],"k":"night","mv":{"earl":"the-courthouse"},"w":"clear"}
+01:15 | Earl is standing very still next to The Fire Station. A crow is copying him. | {"t":29981175.25,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"clear"}
