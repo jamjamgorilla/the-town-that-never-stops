@@ -230,3 +230,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:57 | Bucky keeps hearing marbles. It's the pipes. It's probably the pipes. | {"t":29981097.0,"who":["bucky"],"k":"night","w":"clear"}
 23:57 | Chuck is asleep with one eye open. The other one is the problem. | {"t":29981097.25,"who":["chuck"],"k":"night","w":"clear"}
 23:57 | The cooler at Lorraine's Ice Cream turned itself on and is very proud of it. | {"t":29981097.5,"at":"lorraine-s-ice-cream","k":"night","w":"clear"}
+23:57 | Earl opened a door at The Arcade that nobody has seen before. Closed it. | {"t":29981097.75,"at":"the-arcade","who":["earl"],"k":"night","mv":{"earl":"the-arcade"},"w":"clear"}
