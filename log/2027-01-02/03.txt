@@ -150,3 +150,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:37 | Lorraine sold Linda a map of The Bank. It's a drawing of a door. | {"t":29981017.0,"at":"the-bank","who":["lorraine","linda"],"k":"small","mv":{"lorraine":"the-bank","linda":"the-bank"},"w":"clear"}
 22:37 | Oscar drew a picture of Delphine. Delphine asked why there's a tail. | {"t":29981017.25,"at":"the-school","who":["oscar","delphine"],"k":"small","mv":{"oscar":"the-school","delphine":"the-school"},"w":"clear"}
 22:37 | Marge lost a thumb war against themselves. | {"t":29981017.5,"at":"duck-pond","who":["marge"],"k":"small","mv":{"delphine":"hazel-house","lorraine":"spruce-house"},"w":"clear"}
+22:37 | Small Steve is walking backwards so the day lasts longer. | {"t":29981017.75,"at":"the-observatory","who":["small-steve"],"k":"small","mv":{"mo":"cedar-house","oscar":"pine-house","small-steve":"the-observatory"},"w":"clear"}
