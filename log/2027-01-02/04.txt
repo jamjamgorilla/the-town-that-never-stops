@@ -40,3 +40,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:09 | A leaf blew all the way from Gary's Hot Dogs to somewhere better. | {"t":29981049.5,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
 23:09 | It's so quiet at The School that you can hear the signs. | {"t":29981049.75,"at":"the-school","k":"night","w":"clear"}
 23:10 | The front window of Suds Laundromat fogged up from the inside. | {"t":29981050.0,"at":"suds-laundromat","k":"night","w":"clear"}
+23:10 | Two pigeons had a meeting outside The Bank. | {"t":29981050.25,"at":"the-bank","k":"night","w":"clear"}
