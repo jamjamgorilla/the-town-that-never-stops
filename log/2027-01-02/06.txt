@@ -200,3 +200,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:49 | Quiet. Even the possums are asleep. | {"t":29981209.5,"at":"spruce-house","k":"night","w":"clear"}
 01:49 | Ferris put on one sock, thought about it, and went back to bed like that. | {"t":29981209.75,"who":["ferris"],"k":"night","w":"clear"}
 01:50 | Earl ate egg salad on a bench and checked the time every ten seconds. | {"t":29981210.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
+01:50 | Small Steve woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29981210.25,"who":["small-steve"],"k":"night","w":"clear"}
