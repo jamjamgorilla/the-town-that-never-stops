@@ -61,3 +61,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:14 | Lorraine put on one sock, thought about it, and went back to bed like that. | {"t":29981234.75,"who":["lorraine"],"k":"night","w":"clear"}
 02:15 | Beatrix dreamed that the gym teacher can't swim. | {"t":29981235.0,"who":["beatrix"],"k":"night","w":"clear"}
 02:15 | Officer Dan lost the blanket at some point tonight. The investigation is open. | {"t":29981235.25,"who":["officer-dan"],"k":"night","mv":{"priya":"elm-house"},"w":"clear"}
+02:15 | Earl set his watch to the clock at Hank's Farm, then set the clock to his watch. | {"t":29981235.5,"at":"hank-s-farm","who":["earl"],"k":"night","mv":{"earl":"hank-s-farm"},"w":"clear"}
