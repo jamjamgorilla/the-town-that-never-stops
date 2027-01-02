@@ -99,3 +99,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 21:24 | Small Steve is burying something at The Park and humming. | {"t":29980944.25,"at":"the-park","who":["small-steve"],"k":"small","mv":{"penny":"walnut-house","small-steve":"the-park"},"w":"clear"}
 21:24 | Small Steve practiced their signature on a napkin and then autographed The Park. | {"t":29980944.5,"at":"the-park","who":["small-steve"],"k":"small","mv":{"lorraine":"hazel-house"},"w":"clear"}
 21:24 | Delphine beat Fern at rock paper scissors, nine to nothing. | {"t":29980944.75,"at":"duck-pond","who":["delphine","fern"],"k":"small","mv":{"wendell":"birch-house","delphine":"duck-pond","fern":"duck-pond"},"w":"clear"}
+21:25 | Theo told Gary "we need to talk", then forgot about what. | {"t":29980945.0,"at":"gary-s-hot-dogs","who":["theo","gary"],"k":"small","mv":{"agnes":"cedar-house","wendell":"the-park","theo":"gary-s-hot-dogs","gary":"gary-s-hot-dogs"},"w":"clear"}
