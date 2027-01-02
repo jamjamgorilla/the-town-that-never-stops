@@ -207,3 +207,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:51 | A door that isn't there closing came from Suds Laundromat. Then nothing. | {"t":29981091.25,"at":"suds-laundromat","k":"night","w":"clear"}
 23:51 | Juniper has been "about to go to bed" since nine. | {"t":29981091.5,"who":["juniper"],"k":"night","w":"clear"}
 23:51 | Fog rolled in around Steve's Bakery, stayed a bit, and left without buying anything. | {"t":29981091.75,"at":"steve-s-bakery","k":"night","w":"clear"}
+23:52 | Earl wrote something down, looked at Lorraine's Ice Cream, and crossed it out. | {"t":29981092.0,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"clear"}
