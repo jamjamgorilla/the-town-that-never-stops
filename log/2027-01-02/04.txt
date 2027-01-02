@@ -89,3 +89,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:21 | Quiet. Even the seagulls are asleep. | {"t":29981061.75,"at":"maple-house","k":"night","w":"clear"}
 23:22 | Marge dreamed about Fern. In the dream, Fern was driving the bus. | {"t":29981062.0,"who":["marge"],"k":"night","w":"clear"}
 23:22 | Earl counted the windows on The Courthouse and got a different number than last night. | {"t":29981062.25,"at":"the-courthouse","who":["earl"],"k":"night","mv":{"earl":"the-courthouse"},"w":"clear"}
+23:22 | Gary bowed after sitting down at Hank's Farm. | {"t":29981062.5,"at":"hank-s-farm","who":["gary"],"k":"small","mv":{"gary":"hank-s-farm"},"w":"clear"}
