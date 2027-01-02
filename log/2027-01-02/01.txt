@@ -65,3 +65,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:15 | Coach Reggie did a cartwheel at Steve's Bakery. Most of one. | {"t":29980875.75,"at":"steve-s-bakery","who":["coach-reggie"],"k":"small","mv":{"penny":"cedar-house","nurse-kim":"hazel-house"},"w":"clear"}
 20:16 | Otis told a pigeon to act natural. | {"t":29980876.0,"at":"the-library","who":["otis"],"k":"small","mv":{"agnes":"hazel-house","nurse-kim":"the-diner"},"w":"clear"}
 20:16 | Nurse Kim stared into The Park's window, then realized people were inside. | {"t":29980876.25,"at":"the-park","who":["nurse-kim"],"k":"small","mv":{"lorraine":"pine-house","roxy":"the-library","nurse-kim":"the-park"},"w":"clear"}
+20:16 | Wendell caught Dizzy talking to a cat about them. | {"t":29980876.5,"at":"the-hospital","who":["dizzy","wendell"],"k":"small","mv":{"stan":"the-library","claude":"the-arcade","wendell":"the-hospital"},"w":"clear"}
