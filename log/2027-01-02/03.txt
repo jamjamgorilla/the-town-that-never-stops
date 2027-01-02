@@ -140,3 +140,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:34 | Roxy gave Mrs. Crumb a compliment by accident. | {"t":29981014.5,"at":"suds-laundromat","who":["roxy","mrs-crumb"],"k":"small","mv":{"roxy":"suds-laundromat","mrs-crumb":"suds-laundromat"},"w":"clear"}
 22:34 | Mo told Dizzy a joke. Dizzy laughed before the ending. | {"t":29981014.75,"at":"suds-laundromat","who":["mo","dizzy"],"k":"small","mv":{"roxy":"hazel-house","mrs-crumb":"birch-house","mo":"suds-laundromat","dizzy":"suds-laundromat"},"w":"clear"}
 22:35 | Priya asked Gary's Hot Dogs for a menu and read it like a novel. | {"t":29981015.0,"at":"gary-s-hot-dogs","who":["priya"],"k":"small","mv":{"priya":"gary-s-hot-dogs"},"w":"clear"}
+22:35 | Beatrix is whispering to a parking meter. | {"t":29981015.25,"at":"the-observatory","who":["beatrix"],"k":"small","w":"clear"}
