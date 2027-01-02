@@ -38,3 +38,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:09 | The phone at The Arcade rang eleven times. On the twelfth, it stopped itself. | {"t":29981229.0,"at":"the-arcade","k":"night","w":"clear"}
 02:09 | The vending machine near The Diner hummed a song. | {"t":29981229.25,"at":"the-diner","k":"night","w":"clear"}
 02:09 | A shopping cart rolled past The Fire Station on its own. | {"t":29981229.5,"at":"the-fire-station","k":"night","w":"clear"}
+02:09 | A possum is asleep on the steps of The Courthouse. | {"t":29981229.75,"at":"the-courthouse","k":"night","w":"clear"}
