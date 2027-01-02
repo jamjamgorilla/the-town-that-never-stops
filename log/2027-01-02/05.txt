@@ -112,3 +112,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:27 | Agnes is reading old messages from Gary and getting important all over again. | {"t":29981127.5,"who":["agnes"],"k":"night","w":"clear"}
 00:27 | A frog is on the roof of Town Hall. It got there somehow. | {"t":29981127.75,"at":"town-hall","k":"night","w":"clear"}
 00:28 | Earl tapped twice on the wall of The Arcade. The wall tapped back once. | {"t":29981128.0,"at":"the-arcade","who":["earl"],"k":"night","mv":{"earl":"the-arcade"},"w":"clear"}
+00:28 | The moon came out over The Observatory for exactly one minute. | {"t":29981128.25,"at":"the-observatory","k":"night","w":"clear"}
