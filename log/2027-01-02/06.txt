@@ -238,3 +238,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:59 | All the birds on the roof of The Park moved over by one. | {"t":29981219.0,"at":"the-park","k":"night","w":"clear"}
 01:59 | A door that isn't there closing came from The Hospital. Then nothing. | {"t":29981219.25,"at":"the-hospital","k":"night","w":"clear"}
 01:59 | Claude rehearsed a phone call to Steve's Bakery. It went badly even in rehearsal. | {"t":29981219.5,"who":["claude"],"k":"night","w":"clear"}
+01:59 | Somebody is playing bonsai music far away. Nobody knows what that means. | {"t":29981219.75,"at":"cedar-house","k":"night","w":"clear"}
