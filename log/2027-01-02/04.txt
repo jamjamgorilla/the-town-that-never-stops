@@ -120,3 +120,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:29 | Fern and Moira are both awake and don't know it. | {"t":29981069.5,"who":["fern"],"k":"night","w":"clear"}
 23:29 | Earl left cold pizza on the steps of The Observatory with a note that says "for later." | {"t":29981069.75,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"clear"}
 23:30 | Fern dreamed that Priya was a turtle. Nothing else was different. | {"t":29981070.0,"who":["fern"],"k":"night","w":"clear"}
+23:30 | Nurse Kim had a picnic alone at Hank's Farm. A raccoon made it two. | {"t":29981070.25,"at":"hank-s-farm","who":["nurse-kim"],"k":"small","mv":{"nurse-kim":"hank-s-farm"},"w":"clear"}
