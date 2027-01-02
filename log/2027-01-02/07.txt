@@ -76,3 +76,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:18 | Somebody left the door at Mo's Garage open. The stray dog is inside. | {"t":29981238.5,"at":"mo-s-garage","k":"night","w":"clear"}
 02:18 | The streetlight by The Fire Station went pink for a second, then acted normal. | {"t":29981238.75,"at":"the-fire-station","k":"night","w":"clear"}
 02:19 | Earl finished Ferris's sentence. It was the wrong sentence. | {"t":29981239.0,"at":"suds-laundromat","who":["earl","ferris"],"k":"small","mv":{"ferris":"suds-laundromat"},"w":"clear"}
+02:19 | Earl ate waffles on a bench and checked the time every ten seconds. | {"t":29981239.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
