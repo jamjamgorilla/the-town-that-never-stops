@@ -37,3 +37,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:08 | Nurse Kim rolled over and is now fully off the bed. | {"t":29981048.75,"who":["nurse-kim"],"k":"night","w":"clear"}
 23:09 | Linda ate toast in the dark at 100 percent speed. | {"t":29981049.0,"who":["linda"],"k":"night","w":"clear"}
 23:09 | Harold sat up, said "a wet sock teaches twice", and went back to sleep. | {"t":29981049.25,"who":["harold"],"k":"night","w":"clear"}
+23:09 | A leaf blew all the way from Gary's Hot Dogs to somewhere better. | {"t":29981049.5,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
