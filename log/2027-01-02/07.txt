@@ -110,3 +110,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:27 | Chuck called Bucky about cold pizza. It couldn't wait. | {"t":29981247.0,"who":["chuck"],"k":"night","w":"clear"}
 02:27 | Tobias and Wendell argued about whether chili counts as a meal. | {"t":29981247.25,"at":"train-station","who":["tobias","wendell"],"k":"small","mv":{"tobias":"train-station","wendell":"train-station"},"w":"clear"}
 02:27 | Somebody is playing pottery music far away. Nobody knows what that means. | {"t":29981247.5,"at":"willow-house","k":"night","mv":{"tobias":"elm-house"},"w":"clear"}
+02:27 | A microwave finishing came from the roof of The Courthouse, then a pause, then an apology. | {"t":29981247.75,"at":"the-courthouse","k":"night","w":"clear"}
