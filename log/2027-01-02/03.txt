@@ -53,3 +53,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:12 | Hank borrowed a pen from The Bank three years ago and brought it back today. | {"t":29980992.75,"at":"the-bank","who":["hank"],"k":"small","mv":{"hank":"the-bank"},"w":"clear"}
 22:13 | Fern borrowed ten bucks from Stan and said the word "tomorrow." | {"t":29980993.0,"at":"hank-s-farm","who":["fern","stan"],"k":"small","mv":{"stan":"hank-s-farm"},"w":"clear"}
 22:13 | Ferris parked across three spaces. Ferris does not have a car. | {"t":29980993.25,"at":"the-bank","who":["ferris"],"k":"small","mv":{"agnes":"walnut-house","ferris":"the-bank"},"w":"clear"}
+22:13 | Mrs. Crumb ate a melted sundae and said it tasted like a Wednesday. | {"t":29980993.5,"at":"steve-s-bakery","who":["mrs-crumb"],"k":"small","mv":{"stan":"spruce-house","mrs-crumb":"steve-s-bakery"},"w":"clear"}
