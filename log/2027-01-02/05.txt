@@ -137,3 +137,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:33 | Doris is snoring. Coach Reggie can hear it from across town. | {"t":29981133.75,"who":["doris"],"k":"night","w":"clear"}
 00:34 | The streetlight by The Park went pink for a second, then acted normal. | {"t":29981134.0,"at":"the-park","k":"night","w":"clear"}
 00:34 | Mo is looking out the window at a squirrel. The squirrel is looking in. | {"t":29981134.25,"who":["mo"],"k":"night","w":"clear"}
+00:34 | Coach Reggie is sleepwalking near The Bank. Very polite about it. | {"t":29981134.5,"at":"the-bank","who":["coach-reggie"],"k":"night","mv":{"coach-reggie":"the-bank"},"w":"clear"}
