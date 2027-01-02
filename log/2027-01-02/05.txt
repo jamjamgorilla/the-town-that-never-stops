@@ -37,3 +37,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:08 | Earl is having a dream where a very tall baby runs Suds Laundromat. | {"t":29981108.75,"who":["earl"],"k":"night","mv":{"marge":"cedar-house"},"w":"clear"}
 00:09 | Every light near The Observatory went off for one second. Then they came back. | {"t":29981109.0,"at":"the-observatory","k":"night","w":"clear"}
 00:09 | Somebody whispering "no" came from the roof of The Bank, then a pause, then an apology. | {"t":29981109.25,"at":"the-bank","k":"night","w":"clear"}
+00:09 | The front window of The Fire Station fogged up from the inside. | {"t":29981109.5,"at":"the-fire-station","k":"night","w":"clear"}
