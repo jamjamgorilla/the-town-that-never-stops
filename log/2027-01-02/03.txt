@@ -11,3 +11,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:02 | Tobias is trying to return toast without a receipt. | {"t":29980982.25,"at":"the-library","who":["tobias"],"k":"small","mv":{"mo":"cedar-house","small-steve":"maple-house","tobias":"the-library"},"w":"clear"}
 22:02 | Officer Dan lost the door somewhere near Gary's Hot Dogs. | {"t":29980982.5,"at":"gary-s-hot-dogs","who":["officer-dan"],"k":"small","mv":{"penny":"spruce-house","pickles":"willow-house"},"w":"clear"}
 22:02 | Marge asked The Arcade if it does birthdays. It does not matter what The Arcade is. | {"t":29980982.75,"at":"the-arcade","who":["marge"],"k":"small","mv":{"claude":"willow-house","marge":"the-arcade"},"w":"clear"}
+22:03 | Beatrix told Stan a joke. Stan laughed before the ending. | {"t":29980983.0,"at":"the-courthouse","who":["beatrix","stan"],"k":"small","mv":{"beatrix":"the-courthouse","stan":"the-courthouse"},"w":"clear"}
