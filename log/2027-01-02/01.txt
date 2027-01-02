@@ -57,3 +57,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:13 | Penny is teaching Wendell magic tricks. Wendell is already better at it. | {"t":29980873.75,"at":"the-diner","who":["penny","wendell"],"k":"small","mv":{"nurse-kim":"pine-house","gladys":"the-park","penny":"the-diner","wendell":"the-diner"},"w":"clear"}
 20:14 | Coach Reggie fell asleep at The Park and woke up with a stray dog on them. | {"t":29980874.0,"at":"the-park","who":["coach-reggie"],"k":"small","mv":{"mo":"gary-s-hot-dogs","claude":"elm-house","coach-reggie":"the-park"},"w":"clear"}
 20:14 | Wendell tried on glasses that aren't theirs and saw everything. | {"t":29980874.25,"at":"the-diner","who":["wendell"],"k":"small","mv":{"penny":"elm-house","agnes":"the-observatory"},"w":"clear"}
+20:14 | Stan tried to pet a frog that turned out to be a hat. | {"t":29980874.5,"at":"gary-s-hot-dogs","who":["stan"],"k":"small","mv":{"james":"the-arcade"},"w":"clear"}
