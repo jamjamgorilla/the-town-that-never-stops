@@ -142,3 +142,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:35 | Lorraine rehearsed a phone call to Mo's Garage. It went badly even in rehearsal. | {"t":29981195.0,"who":["lorraine"],"k":"night","w":"clear"}
 01:35 | Gladys is eating cold pizza over the sink so it doesn't count. | {"t":29981195.25,"who":["gladys"],"k":"night","w":"clear"}
 01:35 | A balloon came down behind The School. It's from a party nobody remembers. | {"t":29981195.5,"at":"the-school","k":"night","w":"clear"}
+01:35 | Stan is snoring. Oscar can hear it from across town. | {"t":29981195.75,"who":["stan"],"k":"night","w":"clear"}
