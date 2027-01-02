@@ -17,3 +17,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:03 | The sign at The Park buzzed, said "PEN", and went dark. | {"t":29981163.75,"at":"the-park","k":"night","w":"clear"}
 01:04 | A balloon came down behind The Library. It's from a party nobody remembers. | {"t":29981164.0,"at":"the-library","k":"night","w":"clear"}
 01:04 | Earl dreamed of winning the lottery and spending it all on a whole onion. | {"t":29981164.25,"who":["earl"],"k":"night","mv":{"coach-reggie":"birch-house"},"w":"clear"}
+01:04 | Earl left leftover cake on the steps of Gary's Hot Dogs with a note that says "for later." | {"t":29981164.5,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"clear"}
