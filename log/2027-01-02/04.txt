@@ -34,3 +34,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:08 | Doris dreamed they were brave. Woke up unwell. | {"t":29981048.0,"who":["doris"],"k":"night","mv":{"penny":"spruce-house"},"w":"clear"}
 23:08 | Officer Dan set nine alarms and turned off all of them in advance. | {"t":29981048.25,"who":["officer-dan"],"k":"night","w":"clear"}
 23:08 | Dizzy is winning an argument with Nurse Kim in the shower. | {"t":29981048.5,"who":["dizzy"],"k":"night","w":"clear"}
+23:08 | Nurse Kim rolled over and is now fully off the bed. | {"t":29981048.75,"who":["nurse-kim"],"k":"night","w":"clear"}
