@@ -194,3 +194,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:48 | Gary is awake thinking about something they said in 2009. | {"t":29981208.0,"who":["gary"],"k":"night","w":"clear"}
 01:48 | Lou dreamed that Oscar was a goose. Nothing else was different. | {"t":29981208.25,"who":["lou"],"k":"night","w":"clear"}
 01:48 | Fern texted Pickles "you up?" by mistake. Pickles was up. | {"t":29981208.5,"who":["fern"],"k":"night","w":"clear"}
+01:48 | Pickles lost the blanket at some point tonight. The investigation is open. | {"t":29981208.75,"who":["pickles"],"k":"night","w":"clear"}
