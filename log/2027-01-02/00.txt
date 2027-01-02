@@ -133,3 +133,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-court
 19:32 | Brenda tried to high five a street sign. | {"t":29980832.75,"at":"suds-laundromat","who":["brenda"],"k":"small","mv":{"james":"steve-s-bakery","officer-dan":"hazel-house"},"w":"clear"}
 19:33 | Juniper is walking a cheese wheel on a leash. Nobody has said anything yet. | {"t":29980833.0,"at":"the-bank","who":["juniper"],"k":"small","mv":{"claude":"the-park","juniper":"the-bank"},"w":"clear"}
 19:33 | Linda dropped their keys, picked them up, and dropped them again. | {"t":29980833.25,"at":"mo-s-garage","who":["linda"],"k":"small","mv":{"roxy":"gary-s-hot-dogs","officer-dan":"steve-s-bakery","linda":"mo-s-garage"},"w":"clear"}
+19:33 | Doris flew a kite at Hank's Farm. The kite had other plans. | {"t":29980833.5,"at":"hank-s-farm","who":["doris"],"k":"small","mv":{"ferris":"steve-s-bakery","stan":"elm-house"},"w":"clear"}
