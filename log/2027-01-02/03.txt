@@ -42,3 +42,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:10 | Stan started a slow clap for Theo. It stayed slow. | {"t":29980990.0,"at":"mo-s-garage","who":["stan","theo"],"k":"small","mv":{"theo":"mo-s-garage"},"w":"clear"}
 22:10 | Chuck thanked Dizzy for something somebody else did. Dizzy took it. | {"t":29980990.25,"at":"duck-pond","who":["chuck","dizzy"],"k":"small","mv":{"dizzy":"duck-pond"},"w":"clear"}
 22:10 | Rocco saved Otis a seat at The Park. | {"t":29980990.5,"at":"the-park","who":["rocco","otis"],"k":"small","mv":{"otis":"the-park"},"w":"clear"}
+22:10 | Rocco set a record at The Arcade. Nobody was keeping records. | {"t":29980990.75,"at":"the-arcade","who":["rocco"],"k":"small","mv":{"wendell":"maple-house","rocco":"the-arcade"},"w":"clear"}
