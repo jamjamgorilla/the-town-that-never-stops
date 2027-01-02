@@ -94,3 +94,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:23 | Brenda has been "about to go to bed" since nine. | {"t":29981183.0,"who":["brenda"],"k":"night","w":"clear"}
 01:23 | Earl heard a microwave finishing from the kitchen and blamed the kitchen. | {"t":29981183.25,"who":["earl"],"k":"night","w":"clear"}
 01:23 | Ferris talked in their sleep. It was mostly the word "soup." | {"t":29981183.5,"who":["ferris"],"k":"night","w":"clear"}
+01:23 | James dreamed that the bakery uses store-bought bread. | {"t":29981183.75,"who":["james"],"k":"night","w":"clear"}
