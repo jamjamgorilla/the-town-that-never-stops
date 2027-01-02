@@ -99,3 +99,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:24 | Doris gave a long speech about being somebody who is retired. | {"t":29981124.25,"at":"duck-pond","who":["doris"],"k":"small","w":"clear"}
 00:24 | Hank told Lou a secret. Lou already told Hank that one. | {"t":29981124.5,"at":"town-hall","who":["hank","lou"],"k":"small","mv":{"lou":"town-hall"},"w":"clear"}
 00:24 | Oscar ate chili in the dark at 100 percent speed. | {"t":29981124.75,"who":["oscar"],"k":"night","w":"clear"}
+00:25 | Nurse Kim is winning an argument with Gary in the shower. | {"t":29981125.0,"who":["nurse-kim"],"k":"night","w":"clear"}
