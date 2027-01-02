@@ -8,3 +8,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:01 | Chuck dreamed Suds Laundromat was underwater and everybody was fine with it. | {"t":29981221.5,"who":["chuck"],"k":"night","w":"clear"}
 02:01 | A bus nobody has a schedule for stopped at The Bank. No one got off. | {"t":29981221.75,"at":"the-bank","k":"night","w":"clear"}
 02:02 | Theo woke up at the best part: their own elbow finally wouldn't stop clapping. | {"t":29981222.0,"who":["theo"],"k":"night","mv":{"claude":"willow-house"},"w":"clear"}
+02:02 | James remembered Stan's birthday. It was in the spring. | {"t":29981222.25,"who":["james"],"k":"night","w":"clear"}
