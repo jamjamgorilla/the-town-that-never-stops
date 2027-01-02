@@ -101,3 +101,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:24 | Oscar ate chili in the dark at 100 percent speed. | {"t":29981124.75,"who":["oscar"],"k":"night","w":"clear"}
 00:25 | Nurse Kim is winning an argument with Gary in the shower. | {"t":29981125.0,"who":["nurse-kim"],"k":"night","w":"clear"}
 00:25 | Ferris dreamed that Big Steve was a cat. Nothing else was different. | {"t":29981125.25,"who":["ferris"],"k":"night","w":"clear"}
+00:25 | A duck walked down the middle of the road like it owns The Diner. | {"t":29981125.5,"at":"the-diner","k":"night","w":"clear"}
