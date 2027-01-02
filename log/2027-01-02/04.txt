@@ -118,3 +118,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:29 | Roxy set nine alarms and turned off all of them in advance. | {"t":29981069.0,"who":["roxy"],"k":"night","w":"clear"}
 23:29 | James dreamed about a corn dog. It dreamed back. | {"t":29981069.25,"who":["james"],"k":"night","w":"clear"}
 23:29 | Fern and Moira are both awake and don't know it. | {"t":29981069.5,"who":["fern"],"k":"night","w":"clear"}
+23:29 | Earl left cold pizza on the steps of The Observatory with a note that says "for later." | {"t":29981069.75,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"clear"}
