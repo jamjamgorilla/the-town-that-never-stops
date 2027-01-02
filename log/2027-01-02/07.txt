@@ -46,3 +46,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:11 | Beatrix laughed out loud in their sleep. Juniper would like to know why. | {"t":29981231.0,"who":["beatrix"],"k":"night","w":"clear"}
 02:11 | A balloon came down behind Steve's Bakery. It's from a party nobody remembers. | {"t":29981231.25,"at":"steve-s-bakery","k":"night","w":"clear"}
 02:11 | The sign at Hank's Farm buzzed, said "PEN", and went dark. | {"t":29981231.5,"at":"hank-s-farm","k":"night","w":"clear"}
+02:11 | Gladys texted Lou "you up?" by mistake. Lou was up. | {"t":29981231.75,"who":["gladys"],"k":"night","w":"clear"}
