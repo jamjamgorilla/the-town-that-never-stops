@@ -42,3 +42,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:10 | The front window of Suds Laundromat fogged up from the inside. | {"t":29981050.0,"at":"suds-laundromat","k":"night","w":"clear"}
 23:10 | Two pigeons had a meeting outside The Bank. | {"t":29981050.25,"at":"the-bank","k":"night","w":"clear"}
 23:10 | A bus nobody has a schedule for stopped at Lorraine's Ice Cream. No one got off. | {"t":29981050.5,"at":"lorraine-s-ice-cream","k":"night","w":"clear"}
+23:10 | Doris is eating one single grape over the sink so it doesn't count. | {"t":29981050.75,"who":["doris"],"k":"night","w":"clear"}
