@@ -110,3 +110,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:27 | Roxy dreamed that Walt was a squirrel. Nothing else was different. | {"t":29981187.0,"who":["roxy"],"k":"night","w":"clear"}
 01:27 | Delphine tried to high five a street sign. | {"t":29981187.25,"at":"the-library","who":["delphine"],"k":"small","mv":{"delphine":"the-library"},"w":"clear"}
 01:27 | Earl tapped twice on the wall of Duck Pond. The wall tapped back once. | {"t":29981187.5,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"clear"}
+01:27 | Earl opened a door at The Park that nobody has seen before. Closed it. | {"t":29981187.75,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"clear"}
