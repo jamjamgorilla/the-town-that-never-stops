@@ -198,3 +198,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:49 | The sign at The Courthouse buzzed, said "PEN", and went dark. | {"t":29981209.0,"at":"the-courthouse","k":"night","w":"clear"}
 01:49 | Lorraine dreamed that Earl is actually three people. | {"t":29981209.25,"who":["lorraine"],"k":"night","w":"clear"}
 01:49 | Quiet. Even the possums are asleep. | {"t":29981209.5,"at":"spruce-house","k":"night","w":"clear"}
+01:49 | Ferris put on one sock, thought about it, and went back to bed like that. | {"t":29981209.75,"who":["ferris"],"k":"night","w":"clear"}
