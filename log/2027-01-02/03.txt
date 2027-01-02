@@ -226,3 +226,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:56 | Harold tried to pay at The Park with a really good story. | {"t":29981036.0,"at":"the-park","who":["harold"],"k":"small","mv":{"coach-reggie":"birch-house","mrs-crumb":"birch-house"},"w":"clear"}
 22:56 | Juniper is walking waffles on a leash. Nobody has said anything yet. | {"t":29981036.25,"at":"the-bank","who":["juniper"],"k":"small","mv":{"juniper":"the-bank"},"w":"clear"}
 22:56 | Walt and Priya are having a contest to see who cares less. Both are losing. | {"t":29981036.5,"at":"the-diner","who":["walt","priya"],"k":"small","mv":{"priya":"the-diner"},"w":"clear"}
+22:56 | Nurse Kim has a new theory: the pond is deeper than it looks. | {"t":29981036.75,"at":"mo-s-garage","who":["nurse-kim"],"k":"small","mv":{"priya":"elm-house"},"w":"clear"}
