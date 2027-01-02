@@ -16,3 +16,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:03 | The stars came out over The School. One of them left early. | {"t":29981103.5,"at":"the-school","k":"night","w":"clear"}
 00:03 | Tobias is reading old messages from Doris and getting dizzy all over again. | {"t":29981103.75,"who":["tobias"],"k":"night","w":"clear"}
 00:04 | Delphine tried counting sheep and got a duck. | {"t":29981104.0,"who":["delphine"],"k":"night","w":"clear"}
+00:04 | It's so quiet at The Observatory that you can hear the signs. | {"t":29981104.25,"at":"the-observatory","k":"night","w":"clear"}
