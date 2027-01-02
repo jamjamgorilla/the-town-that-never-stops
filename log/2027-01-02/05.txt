@@ -80,3 +80,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:19 | The vending machine near Town Hall hummed a song. | {"t":29981119.5,"at":"town-hall","k":"night","w":"clear"}
 00:19 | Marge wrote down a dream. In the morning it'll just say "seven pancakes." | {"t":29981119.75,"who":["marge"],"k":"night","w":"clear"}
 00:20 | A car drove up to The School slowly, changed its mind, and drove back. | {"t":29981120.0,"at":"the-school","k":"night","w":"clear"}
+00:20 | Priya rolled over and is now fully off the bed. | {"t":29981120.25,"who":["priya"],"k":"night","w":"clear"}
