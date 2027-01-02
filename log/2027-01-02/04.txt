@@ -102,3 +102,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:25 | Nurse Kim is sleepwalking near Train Station. Very polite about it. | {"t":29981065.0,"at":"train-station","who":["nurse-kim"],"k":"night","mv":{"nurse-kim":"train-station"},"w":"clear"}
 23:25 | Linda dreamed Town Hall was underwater and everybody was fine with it. | {"t":29981065.25,"who":["linda"],"k":"night","w":"clear"}
 23:25 | Gary rehearsed a phone call to Train Station. It went badly even in rehearsal. | {"t":29981065.5,"who":["gary"],"k":"night","w":"clear"}
+23:25 | Wendell is having a dream where a polite shark runs Train Station. | {"t":29981065.75,"who":["wendell"],"k":"night","w":"clear"}
