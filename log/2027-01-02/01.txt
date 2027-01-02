@@ -4,3 +4,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:00 | Walt made a sandcastle at The Arcade. There's no sand there. | {"t":29980860.5,"at":"the-arcade","who":["walt"],"k":"small","mv":{"delphine":"walnut-house","penny":"maple-house"},"w":"clear"}
 20:00 | Otis lost a race against a paper bag. | {"t":29980860.75,"at":"the-bank","who":["otis"],"k":"small","mv":{"claude":"cedar-house","james":"the-arcade"},"w":"clear"}
 20:01 | Juniper tried to high five a street sign. | {"t":29980861.0,"at":"the-courthouse","who":["juniper"],"k":"small","mv":{"mrs-crumb":"steve-s-bakery","lorraine":"spruce-house"},"w":"clear"}
+20:01 | Marge showed Tobias a disco ball. Tobias was not ready. | {"t":29980861.25,"at":"hank-s-farm","who":["marge","tobias"],"k":"small","mv":{"wendell":"spruce-house","mrs-crumb":"hazel-house","tobias":"hank-s-farm"},"w":"clear"}
