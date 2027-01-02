@@ -6,3 +6,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:01 | Doris is looking out the window at a chicken. The chicken is looking in. | {"t":29981041.0,"who":["doris"],"k":"night","w":"clear"}
 23:01 | A paper bag did a full lap around The School. | {"t":29981041.25,"at":"the-school","k":"night","mv":{"lorraine":"spruce-house"},"w":"clear"}
 23:01 | Doris woke up at the best part: an owl named Greg finally ate the roof. | {"t":29981041.5,"who":["doris"],"k":"night","w":"clear"}
+23:01 | Roxy wrote down a dream. In the morning it'll just say "a bun with no hot dog." | {"t":29981041.75,"who":["roxy"],"k":"night","w":"clear"}
