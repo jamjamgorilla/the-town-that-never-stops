@@ -191,3 +191,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:47 | Marge challenged Tobias to a walk-off. Neither of them knows what that is. | {"t":29981027.25,"at":"the-fire-station","who":["marge","tobias"],"k":"small","mv":{"lorraine":"spruce-house","marge":"the-fire-station","tobias":"the-fire-station"},"w":"clear"}
 22:47 | Nurse Kim told a goat to act natural. | {"t":29981027.5,"at":"gary-s-hot-dogs","who":["nurse-kim"],"k":"small","mv":{"nurse-kim":"gary-s-hot-dogs"},"w":"clear"}
 22:47 | Coach Reggie got stuck in a chair at Train Station and acted like it was on purpose. | {"t":29981027.75,"at":"train-station","who":["coach-reggie"],"k":"small","mv":{"coach-reggie":"train-station"},"w":"clear"}
+22:48 | Wendell bought a map of a different town at The Arcade. There was no plan. | {"t":29981028.0,"at":"the-arcade","who":["wendell"],"k":"small","mv":{"wendell":"the-arcade"},"w":"clear"}
