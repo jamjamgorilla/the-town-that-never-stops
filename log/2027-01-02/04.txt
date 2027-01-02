@@ -20,3 +20,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:04 | The phone at Hank's Farm rang eleven times. On the twelfth, it stopped itself. | {"t":29981044.5,"at":"hank-s-farm","k":"night","w":"clear"}
 23:04 | Doris can't sleep and has sorted every sock by how hungry it looks. | {"t":29981044.75,"who":["doris"],"k":"night","mv":{"mrs-crumb":"birch-house"},"w":"clear"}
 23:05 | Somebody left a chair facing the wall outside The Hospital. | {"t":29981045.0,"at":"the-hospital","k":"night","w":"clear"}
+23:05 | Brenda fixed a wobbly table at The Park with a hot dog with no bun. | {"t":29981045.25,"at":"the-park","who":["brenda"],"k":"small","w":"clear"}
