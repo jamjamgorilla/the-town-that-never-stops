@@ -11,3 +11,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:02 | Otis bought something online called "bird calls for beginners." It's arriving in six weeks. | {"t":29981162.25,"who":["otis"],"k":"night","w":"clear"}
 01:02 | A shopping cart rolled past The School on its own. | {"t":29981162.5,"at":"the-school","k":"night","w":"clear"}
 01:02 | Rocco opened the curtains, saw a possum, and closed the curtains. | {"t":29981162.75,"who":["rocco"],"k":"night","w":"clear"}
+01:03 | Somebody left the door at Duck Pond open. The goat is inside. | {"t":29981163.0,"at":"duck-pond","k":"night","w":"clear"}
