@@ -69,3 +69,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:16 | Lorraine is awake thinking about something they said in 2009. | {"t":29981236.75,"who":["lorraine"],"k":"night","w":"clear"}
 02:17 | Chuck is asleep with one eye open. The other one is the problem. | {"t":29981237.0,"who":["chuck"],"k":"night","w":"clear"}
 02:17 | Ferris dreamed of winning the lottery and spending it all on a pickle. | {"t":29981237.25,"who":["ferris"],"k":"night","w":"clear"}
+02:17 | Earl is carrying a ladder away from Suds Laundromat. They arrived without one. | {"t":29981237.5,"at":"suds-laundromat","who":["earl"],"k":"night","mv":{"earl":"suds-laundromat"},"w":"clear"}
