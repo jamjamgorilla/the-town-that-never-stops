@@ -178,3 +178,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:44 | Delphine entered the disco ball in a contest at Duck Pond. It came in third. | {"t":29981024.0,"at":"duck-pond","who":["delphine"],"k":"small","mv":{"roxy":"hazel-house","delphine":"duck-pond"},"w":"clear"}
 22:44 | Claude wrote a strongly worded letter to a pigeon. | {"t":29981024.25,"at":"the-library","who":["claude"],"k":"small","mv":{"ferris":"walnut-house"},"w":"clear"}
 22:44 | Stan and Doris agreed on something, then checked if they were sick. | {"t":29981024.5,"at":"duck-pond","who":["stan","doris"],"k":"small","mv":{"stan":"duck-pond","doris":"duck-pond"},"w":"clear"}
+22:44 | Mrs. Crumb raced a squirrel up a tree at The Park and is still up there. | {"t":29981024.75,"at":"the-park","who":["mrs-crumb"],"k":"small","mv":{"mrs-crumb":"the-park"},"w":"clear"}
