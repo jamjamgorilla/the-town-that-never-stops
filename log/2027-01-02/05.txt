@@ -220,3 +220,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:54 | Theo turned the pillow over to the cold side. Best moment of the week. | {"t":29981154.5,"who":["theo"],"k":"night","w":"clear"}
 00:54 | Stan is winning an argument with Big Steve in the shower. | {"t":29981154.75,"who":["stan"],"k":"night","w":"clear"}
 00:55 | Rocco found a plain bagel in a coat pocket at a very bad time to find it. | {"t":29981155.0,"who":["rocco"],"k":"night","w":"clear"}
+00:55 | Claude can't sleep and has sorted every sock by how brave it looks. | {"t":29981155.25,"who":["claude"],"k":"night","w":"clear"}
