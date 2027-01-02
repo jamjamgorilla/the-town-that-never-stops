@@ -27,3 +27,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:06 | Beatrix dreamed that a talking sandwich asked for directions. | {"t":29981046.25,"who":["beatrix"],"k":"night","w":"clear"}
 23:06 | Mo is teaching Pickles bonsai. Pickles is already better at it. | {"t":29981046.5,"at":"the-library","who":["mo","pickles"],"k":"small","mv":{"mo":"the-library","pickles":"the-library"},"w":"clear"}
 23:06 | The vending machine near The Hospital hummed a song. | {"t":29981046.75,"at":"the-hospital","k":"night","w":"clear"}
+23:07 | Penny took the long way to Suds Laundromat and is proud of it. | {"t":29981047.0,"at":"suds-laundromat","who":["penny"],"k":"small","mv":{"penny":"suds-laundromat"},"w":"clear"}
