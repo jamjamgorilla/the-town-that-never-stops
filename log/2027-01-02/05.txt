@@ -238,3 +238,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:59 | Earl ate cereal with orange juice on a bench and checked the time every ten seconds. | {"t":29981159.0,"at":"pine-house","who":["earl"],"k":"night","mv":{"james":"birch-house","earl":"pine-house"},"w":"clear"}
 00:59 | Ferris dreamed Steve's Bakery was underwater and everybody was fine with it. | {"t":29981159.25,"who":["ferris"],"k":"night","w":"clear"}
 00:59 | A leaf blew all the way from The Observatory to somewhere better. | {"t":29981159.5,"at":"the-observatory","k":"night","w":"clear"}
+00:59 | Beatrix tried sleeping on the other side of the bed. It's a different country over there. | {"t":29981159.75,"who":["beatrix"],"k":"night","w":"clear"}
