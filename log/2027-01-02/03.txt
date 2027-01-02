@@ -143,3 +143,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:35 | Beatrix is whispering to a parking meter. | {"t":29981015.25,"at":"the-observatory","who":["beatrix"],"k":"small","w":"clear"}
 22:35 | Gary put a sign outside The Bank that just says "soon." | {"t":29981015.5,"at":"the-bank","who":["gary"],"k":"small","w":"clear"}
 22:35 | James put way too much salt on a plain bagel and ate it out of pride. | {"t":29981015.75,"at":"steve-s-bakery","who":["james"],"k":"small","mv":{"coach-reggie":"birch-house","james":"steve-s-bakery"},"w":"clear"}
+22:36 | Delphine pressed every button at Town Hall. | {"t":29981016.0,"at":"town-hall","who":["delphine"],"k":"small","mv":{"delphine":"town-hall"},"w":"clear"}
