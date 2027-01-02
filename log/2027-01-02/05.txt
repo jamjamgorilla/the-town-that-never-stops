@@ -144,3 +144,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:35 | A long, slow creak came from the roof of The Courthouse, then a pause, then an apology. | {"t":29981135.5,"at":"the-courthouse","k":"night","w":"clear"}
 00:35 | Linda dreamed about Nurse Kim. In the dream, Nurse Kim was driving the bus. | {"t":29981135.75,"who":["linda"],"k":"night","mv":{"bucky":"hazel-house"},"w":"clear"}
 00:36 | Mo had a nightmare about beatboxing. There was a judge. | {"t":29981136.0,"who":["mo"],"k":"night","w":"clear"}
+00:36 | Mo woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29981136.25,"who":["mo"],"k":"night","w":"clear"}
