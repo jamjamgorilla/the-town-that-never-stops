@@ -224,3 +224,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:55 | Quiet. Even the chickens are asleep. | {"t":29981155.5,"at":"pine-house","k":"night","w":"clear"}
 00:55 | Earl waved up at the roof of Steve's Bakery. Something waved back. | {"t":29981155.75,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"clear"}
 00:56 | Harold dreamed that Pickles was a cat. Nothing else was different. | {"t":29981156.0,"who":["harold"],"k":"night","w":"clear"}
+00:56 | Mrs. Crumb looked up "can a crow hold a grudge" and is reading page nine. | {"t":29981156.25,"who":["mrs-crumb"],"k":"night","w":"clear"}
