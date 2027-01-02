@@ -219,3 +219,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:54 | Earl left cereal with orange juice on the steps of Mo's Garage with a note that says "for later." | {"t":29981094.25,"at":"mo-s-garage","who":["earl"],"k":"night","w":"clear"}
 23:54 | Hank opened the curtains, saw a goat, and closed the curtains. | {"t":29981094.5,"who":["hank"],"k":"night","w":"clear"}
 23:54 | Harold is eating egg salad over the sink so it doesn't count. | {"t":29981094.75,"who":["harold"],"k":"night","w":"clear"}
+23:55 | Mrs. Crumb had the same dream again: a king with no kingdom owed them nine dollars. | {"t":29981095.0,"who":["mrs-crumb"],"k":"night","w":"clear"}
