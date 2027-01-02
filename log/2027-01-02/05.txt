@@ -57,3 +57,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:13 | Earl shook hands with a goose. It looked official. | {"t":29981113.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 00:14 | Nurse Kim has been "about to go to bed" since nine. | {"t":29981114.0,"who":["nurse-kim"],"k":"night","w":"clear"}
 00:14 | Moira tried sleeping on the other side of the bed. It's a different country over there. | {"t":29981114.25,"who":["moira"],"k":"night","w":"clear"}
+00:14 | Gladys is awake thinking about something they said in 2009. | {"t":29981114.5,"who":["gladys"],"k":"night","w":"clear"}
