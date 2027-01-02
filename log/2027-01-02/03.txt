@@ -61,3 +61,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:14 | Otis and Moira started a club. The only rule is "the moon owes me money." | {"t":29980994.75,"at":"the-park","who":["otis","moira"],"k":"small","fx":"heart","mv":{"claude":"willow-house","penny":"spruce-house","moira":"the-park"},"w":"clear"}
 22:15 | Walt told Officer Dan that the clock tower runs on soup. Officer Dan already knew. | {"t":29980995.0,"at":"hank-s-farm","who":["walt","officer-dan"],"k":"small","mv":{"officer-dan":"hank-s-farm"},"w":"clear"}
 22:15 | Roxy got into a staring contest with a goose. The goose won. | {"t":29980995.25,"at":"the-school","who":["roxy"],"k":"small","mv":{"roxy":"the-school"},"w":"clear"}
+22:15 | Lou skipped a rock at Duck Pond. It skipped back. | {"t":29980995.5,"at":"duck-pond","who":["lou"],"k":"small","mv":{"officer-dan":"birch-house","lou":"duck-pond"},"w":"clear"}
