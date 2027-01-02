@@ -8,3 +8,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:01 | Hank heard a door that isn't there closing outside and decided it was none of their business. | {"t":29981161.5,"who":["hank"],"k":"night","w":"clear"}
 01:01 | Nurse Kim called Fern about one single grape. It couldn't wait. | {"t":29981161.75,"who":["nurse-kim"],"k":"night","w":"clear"}
 01:02 | Agnes talked in their sleep. It was mostly the word "soup." | {"t":29981162.0,"who":["agnes"],"k":"night","w":"clear"}
+01:02 | Otis bought something online called "bird calls for beginners." It's arriving in six weeks. | {"t":29981162.25,"who":["otis"],"k":"night","w":"clear"}
