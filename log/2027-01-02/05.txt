@@ -94,3 +94,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:23 | The wind moved a chair outside Duck Pond. It looks better there. | {"t":29981123.0,"at":"duck-pond","k":"night","w":"clear"}
 00:23 | Marge dreamed that an owl named Greg ate the roof. | {"t":29981123.25,"who":["marge"],"k":"night","w":"clear"}
 00:23 | A paper bag did a full lap around The Park. | {"t":29981123.5,"at":"the-park","k":"night","w":"clear"}
+00:23 | Wendell called Tobias about nachos. It couldn't wait. | {"t":29981123.75,"who":["wendell"],"k":"night","w":"clear"}
