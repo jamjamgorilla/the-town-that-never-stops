@@ -32,3 +32,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:07 | Mo put way too much salt on toast and ate it out of pride. | {"t":29980867.5,"at":"gary-s-hot-dogs","who":["mo"],"k":"small","mv":{"stan":"birch-house","james":"lorraine-s-ice-cream","mo":"gary-s-hot-dogs"},"w":"clear"}
 20:07 | Fern named the telescope The Colonel. | {"t":29980867.75,"at":"the-arcade","who":["fern"],"k":"small","mv":{"james":"hank-s-farm","pickles":"birch-house","fern":"the-arcade"},"w":"clear"}
 20:08 | Wendell practiced lifting medium weights at Train Station until somebody asked them to stop. | {"t":29980868.0,"at":"train-station","who":["wendell"],"k":"small","mv":{"mo":"walnut-house","pickles":"the-observatory","wendell":"train-station"},"w":"clear"}
+20:08 | Theo looked at The Library for a while and felt proud. | {"t":29980868.25,"at":"the-library","who":["theo"],"k":"small","mv":{"mrs-crumb":"the-observatory","wendell":"gary-s-hot-dogs"},"w":"clear"}
