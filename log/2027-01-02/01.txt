@@ -183,3 +183,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:45 | Mrs. Crumb practiced knitting at Suds Laundromat until somebody asked them to stop. | {"t":29980905.25,"at":"suds-laundromat","who":["mrs-crumb"],"k":"small","mv":{"agnes":"hank-s-farm","coach-reggie":"the-park","mrs-crumb":"suds-laundromat"},"w":"clear"}
 20:45 | Roxy lost a thumb war against themselves. | {"t":29980905.5,"at":"mo-s-garage","who":["roxy"],"k":"small","mv":{"ferris":"maple-house","wendell":"willow-house","roxy":"mo-s-garage"},"w":"clear"}
 20:45 | James asked Duck Pond how it was doing. It rippled. | {"t":29980905.75,"at":"duck-pond","who":["james"],"k":"small","mv":{"gladys":"the-library","nurse-kim":"hank-s-farm","james":"duck-pond"},"w":"clear"}
+20:46 | Moira sat on a bench and told the bench everything. | {"t":29980906.0,"at":"the-diner","who":["moira"],"k":"small","mv":{"penny":"the-park"},"w":"clear"}
