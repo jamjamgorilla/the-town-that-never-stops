@@ -173,3 +173,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:42 | Mrs. Crumb wrote down a dream. In the morning it'll just say "spaghetti." | {"t":29981142.75,"who":["mrs-crumb"],"k":"night","w":"clear"}
 00:43 | Earl left egg salad on the steps of The Observatory with a note that says "for later." | {"t":29981143.0,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"clear"}
 00:43 | Lou had the same dream again: a talking sandwich wouldn't stop clapping. | {"t":29981143.25,"who":["lou"],"k":"night","w":"clear"}
+00:43 | Rocco and Harold waved at each other from their windows and will never bring it up. | {"t":29981143.5,"who":["rocco"],"k":"night","w":"clear"}
