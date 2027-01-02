@@ -112,3 +112,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:27 | Earl opened a door at Suds Laundromat that nobody has seen before. Closed it. | {"t":29981067.5,"at":"suds-laundromat","who":["earl"],"k":"night","mv":{"earl":"suds-laundromat"},"w":"clear"}
 23:27 | Roxy dreamed that the inventor of stairs knew their password. | {"t":29981067.75,"who":["roxy"],"k":"night","w":"clear"}
 23:28 | A goose walked down the middle of the road like it owns The Courthouse. | {"t":29981068.0,"at":"the-courthouse","k":"night","w":"clear"}
+23:28 | Priya talked in their sleep. It was mostly the word "soup." | {"t":29981068.25,"who":["priya"],"k":"night","w":"clear"}
