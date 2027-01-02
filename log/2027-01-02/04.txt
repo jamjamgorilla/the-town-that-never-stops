@@ -161,3 +161,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:39 | Earl shook hands with a goat. It looked official. | {"t":29981079.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 23:40 | Earl swept the path to The Library and then walked on the grass. | {"t":29981080.0,"at":"the-library","who":["earl"],"k":"night","mv":{"earl":"the-library"},"w":"clear"}
 23:40 | A pigeon is asleep on the steps of The Library. | {"t":29981080.25,"at":"the-library","k":"night","w":"clear"}
+23:40 | Linda left the sword from a gift shop at Gary's Hot Dogs, ran back, and hugged it. | {"t":29981080.5,"at":"gary-s-hot-dogs","who":["linda"],"k":"small","mv":{"linda":"gary-s-hot-dogs"},"w":"clear"}
