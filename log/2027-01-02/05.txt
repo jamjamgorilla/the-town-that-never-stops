@@ -114,3 +114,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:28 | Earl tapped twice on the wall of The Arcade. The wall tapped back once. | {"t":29981128.0,"at":"the-arcade","who":["earl"],"k":"night","mv":{"earl":"the-arcade"},"w":"clear"}
 00:28 | The moon came out over The Observatory for exactly one minute. | {"t":29981128.25,"at":"the-observatory","k":"night","w":"clear"}
 00:28 | The stars came out over The Diner. One of them left early. | {"t":29981128.5,"at":"the-diner","k":"night","w":"clear"}
+00:28 | Lou told Hank a joke. Hank laughed before the ending. | {"t":29981128.75,"at":"mo-s-garage","who":["lou","hank"],"k":"small","mv":{"lou":"mo-s-garage","hank":"mo-s-garage"},"w":"clear"}
