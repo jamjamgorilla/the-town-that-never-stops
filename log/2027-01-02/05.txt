@@ -186,3 +186,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:46 | Earl counted the windows on Duck Pond and got a different number than last night. | {"t":29981146.0,"at":"duck-pond","who":["earl"],"k":"night","mv":{"earl":"duck-pond"},"w":"clear"}
 00:46 | Agnes ate a corn dog in the dark at 100 percent speed. | {"t":29981146.25,"who":["agnes"],"k":"night","mv":{"james":"birch-house"},"w":"clear"}
 00:46 | Earl paid a goat in cash. | {"t":29981146.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
+00:46 | Earl returned a library book through the mail slot at Town Hall. It isn't the library. | {"t":29981146.75,"at":"town-hall","who":["earl"],"k":"night","mv":{"earl":"town-hall"},"w":"clear"}
