@@ -59,3 +59,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:14 | Earl is at Steve's Bakery. Steve's Bakery is closed. | {"t":29981174.25,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"clear"}
 01:14 | The vending machine near Gary's Hot Dogs hummed a song. | {"t":29981174.5,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
 01:14 | Coach Reggie checked if the door was locked. It was. It still is. Checking again. | {"t":29981174.75,"who":["coach-reggie"],"k":"night","w":"clear"}
+01:15 | Earl wrote something down, looked at The Courthouse, and crossed it out. | {"t":29981175.0,"at":"the-courthouse","who":["earl"],"k":"night","mv":{"earl":"the-courthouse"},"w":"clear"}
