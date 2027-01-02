@@ -200,3 +200,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:49 | James bought something online called "karate for beginners." It's arriving in six weeks. | {"t":29981089.5,"who":["james"],"k":"night","w":"clear"}
 23:49 | Dizzy texted Roxy "you up?" by mistake. Roxy was up. | {"t":29981089.75,"who":["dizzy"],"k":"night","w":"clear"}
 23:50 | A car drove up to The Library slowly, changed its mind, and drove back. | {"t":29981090.0,"at":"the-library","k":"night","w":"clear"}
+23:50 | Lorraine dreamed that a librarian made of fog sold them a bridge. | {"t":29981090.25,"who":["lorraine"],"k":"night","mv":{"james":"birch-house"},"w":"clear"}
