@@ -96,3 +96,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:23 | Marge spelled Oscar's name wrong on purpose. | {"t":29981003.5,"at":"duck-pond","who":["marge","oscar"],"k":"small","mv":{"oscar":"duck-pond"},"w":"clear"}
 22:23 | Roxy asked Linda to describe The Library in one word. Linda used nine. | {"t":29981003.75,"at":"the-library","who":["roxy","linda"],"k":"small","mv":{"roxy":"the-library","linda":"the-library"},"w":"clear"}
 22:24 | Bucky got lost inside The Arcade. It is one room. | {"t":29981004.0,"at":"the-arcade","who":["bucky"],"k":"small","mv":{"roxy":"hazel-house"},"w":"clear"}
+22:24 | Coach Reggie yelled "I'm fine" from very far away. | {"t":29981004.25,"at":"gary-s-hot-dogs","who":["coach-reggie"],"k":"small","mv":{"coach-reggie":"gary-s-hot-dogs"},"w":"clear"}
