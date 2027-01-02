@@ -173,3 +173,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:42 | Oscar walked into Steve's Bakery, forgot why, and left. | {"t":29980902.75,"at":"steve-s-bakery","who":["oscar"],"k":"small","mv":{"agnes":"spruce-house","gladys":"maple-house"},"w":"clear"}
 20:43 | Oscar opened an umbrella indoors at The Arcade. Everybody left. | {"t":29980903.0,"at":"the-arcade","who":["oscar"],"k":"small","mv":{"roxy":"lorraine-s-ice-cream","ferris":"pine-house","oscar":"the-arcade"},"w":"clear"}
 20:43 | Otis looked at Suds Laundromat for a while and felt important. | {"t":29980903.25,"at":"suds-laundromat","who":["otis"],"k":"small","mv":{"mrs-crumb":"willow-house","roxy":"the-library"},"w":"clear"}
+20:43 | James had a picnic alone at Hank's Farm. A stray dog made it two. | {"t":29980903.5,"at":"hank-s-farm","who":["james"],"k":"small","mv":{"coach-reggie":"the-diner","delphine":"the-diner","james":"hank-s-farm"},"w":"clear"}
