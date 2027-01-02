@@ -235,3 +235,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 21:58 | Officer Dan named the door Debra. | {"t":29980978.25,"at":"the-bank","who":["officer-dan"],"k":"small","mv":{"claude":"the-observatory","stan":"pine-house","officer-dan":"the-bank"},"w":"clear"}
 21:58 | Marge practiced their signature on a napkin and then autographed The Diner. | {"t":29980978.5,"at":"the-diner","who":["marge"],"k":"small","mv":{"lorraine":"hazel-house","wendell":"pine-house"},"w":"clear"}
 21:58 | Beatrix tried to pay at Mo's Garage with a really good story. | {"t":29980978.75,"at":"mo-s-garage","who":["beatrix"],"k":"small","mv":{"mrs-crumb":"hank-s-farm","mo":"lorraine-s-ice-cream"},"w":"clear"}
+21:59 | Delphine borrowed the disco ball from Juniper. Juniper will never see it again. | {"t":29980979.0,"at":"steve-s-bakery","who":["juniper","delphine"],"k":"small","mv":{"agnes":"pine-house","delphine":"steve-s-bakery"},"w":"clear"}
