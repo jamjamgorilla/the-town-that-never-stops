@@ -180,3 +180,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:44 | Stan and Doris agreed on something, then checked if they were sick. | {"t":29981024.5,"at":"duck-pond","who":["stan","doris"],"k":"small","mv":{"stan":"duck-pond","doris":"duck-pond"},"w":"clear"}
 22:44 | Mrs. Crumb raced a squirrel up a tree at The Park and is still up there. | {"t":29981024.75,"at":"the-park","who":["mrs-crumb"],"k":"small","mv":{"mrs-crumb":"the-park"},"w":"clear"}
 22:45 | Chuck told Walt that the bank is out of pens. Walt already knew. | {"t":29981025.0,"at":"the-diner","who":["chuck","walt"],"k":"small","mv":{"chuck":"the-diner","walt":"the-diner"},"w":"clear"}
+22:45 | Chuck caught a boot at Duck Pond. It fits. | {"t":29981025.25,"at":"duck-pond","who":["chuck"],"k":"small","mv":{"delphine":"hazel-house","chuck":"duck-pond"},"w":"clear"}
