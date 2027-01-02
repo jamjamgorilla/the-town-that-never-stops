@@ -116,3 +116,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:28 | Earl ate a mystery sandwich on a bench and checked the time every ten seconds. | {"t":29981068.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 23:28 | Small Steve had the same dream again: their third grade teacher gave them a parade. | {"t":29981068.75,"who":["small-steve"],"k":"night","w":"clear"}
 23:29 | Roxy set nine alarms and turned off all of them in advance. | {"t":29981069.0,"who":["roxy"],"k":"night","w":"clear"}
+23:29 | James dreamed about a corn dog. It dreamed back. | {"t":29981069.25,"who":["james"],"k":"night","w":"clear"}
