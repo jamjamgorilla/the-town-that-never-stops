@@ -4,3 +4,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:00 | Nurse Kim is grading everybody at The Observatory. Highest so far: C plus. | {"t":29981100.5,"at":"the-observatory","who":["nurse-kim"],"k":"small","mv":{"nurse-kim":"the-observatory"},"w":"clear"}
 00:00 | Agnes is sleepwalking near The Library. Very polite about it. | {"t":29981100.75,"at":"the-library","who":["agnes"],"k":"night","mv":{"agnes":"the-library"},"w":"clear"}
 00:01 | Somebody mopped the sidewalk in front of Town Hall and didn't leave a name. | {"t":29981101.0,"at":"town-hall","k":"night","w":"clear"}
+00:01 | Earl swept the path to Town Hall and then walked on the grass. | {"t":29981101.25,"at":"town-hall","who":["earl"],"k":"night","mv":{"earl":"town-hall"},"w":"clear"}
