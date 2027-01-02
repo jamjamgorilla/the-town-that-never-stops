@@ -171,3 +171,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:42 | Bucky digs holes, but not today, apparently. | {"t":29980902.25,"at":"the-park","who":["bucky"],"k":"small","mv":{"coach-reggie":"birch-house","small-steve":"the-observatory"},"w":"clear"}
 20:42 | Earl bet Lorraine five bucks that a frog could read. Lorraine is five bucks richer. | {"t":29980902.5,"at":"town-hall","who":["earl","lorraine"],"k":"small","mv":{"penny":"elm-house","james":"the-arcade","earl":"town-hall","lorraine":"town-hall"},"w":"clear"}
 20:42 | Oscar walked into Steve's Bakery, forgot why, and left. | {"t":29980902.75,"at":"steve-s-bakery","who":["oscar"],"k":"small","mv":{"agnes":"spruce-house","gladys":"maple-house"},"w":"clear"}
+20:43 | Oscar opened an umbrella indoors at The Arcade. Everybody left. | {"t":29980903.0,"at":"the-arcade","who":["oscar"],"k":"small","mv":{"roxy":"lorraine-s-ice-cream","ferris":"pine-house","oscar":"the-arcade"},"w":"clear"}
