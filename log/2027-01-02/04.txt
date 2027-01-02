@@ -196,3 +196,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:48 | Somebody left the door at Gary's Hot Dogs open. The chicken is inside. | {"t":29981088.5,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
 23:48 | Officer Dan wrote down a dream. In the morning it'll just say "spaghetti." | {"t":29981088.75,"who":["officer-dan"],"k":"night","w":"clear"}
 23:49 | Delphine dreamed about Mo. In the dream, Mo had their face. | {"t":29981089.0,"who":["delphine"],"k":"night","w":"clear"}
+23:49 | Earl set his watch to the clock at Hank's Farm, then set the clock to his watch. | {"t":29981089.25,"at":"hank-s-farm","who":["earl"],"k":"night","mv":{"earl":"hank-s-farm"},"w":"clear"}
