@@ -60,3 +60,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:14 | Linda heard marbles outside and decided it was none of their business. | {"t":29981054.5,"who":["linda"],"k":"night","w":"clear"}
 23:14 | Earl paid a squirrel in cash. | {"t":29981054.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 23:15 | Mo lost the blanket at some point tonight. The investigation is open. | {"t":29981055.0,"who":["mo"],"k":"night","w":"clear"}
+23:15 | Lorraine remembered Agnes's birthday. It was in the spring. | {"t":29981055.25,"who":["lorraine"],"k":"night","w":"clear"}
