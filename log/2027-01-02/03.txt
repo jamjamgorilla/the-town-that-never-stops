@@ -205,3 +205,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:50 | Doris traded the jet ski for a cheese wheel. Worth it. | {"t":29981030.75,"at":"duck-pond","who":["doris"],"k":"small","mv":{"tobias":"elm-house","coach-reggie":"birch-house"},"w":"clear"}
 22:51 | Agnes did a cartwheel at The Arcade. Most of one. | {"t":29981031.0,"at":"the-arcade","who":["agnes"],"k":"small","mv":{"agnes":"the-arcade"},"w":"clear"}
 22:51 | Moira lost a race against a paper bag. | {"t":29981031.25,"at":"suds-laundromat","who":["moira"],"k":"small","w":"clear"}
+22:51 | Linda asked Bucky to hold the sword from a gift shop for "one second." It's been an hour. | {"t":29981031.5,"at":"the-arcade","who":["linda","bucky"],"k":"small","mv":{"agnes":"walnut-house","linda":"the-arcade","bucky":"the-arcade"},"w":"clear"}
