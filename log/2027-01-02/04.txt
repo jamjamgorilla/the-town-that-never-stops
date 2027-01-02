@@ -212,3 +212,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:52 | Otis fell asleep with the TV on. The TV is watching Otis now. | {"t":29981092.5,"who":["otis"],"k":"night","w":"clear"}
 23:52 | Earl ate a plain bagel on a bench and checked the time every ten seconds. | {"t":29981092.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 23:53 | All the birds on the roof of The Park moved over by one. | {"t":29981093.0,"at":"the-park","k":"night","w":"clear"}
+23:53 | Earl paid a raccoon in cash. | {"t":29981093.25,"at":"pine-house","who":["earl"],"k":"night","w":"clear"}
