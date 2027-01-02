@@ -238,3 +238,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:59 | Delphine bought a whole onion for a frog. It wanted the receipt. | {"t":29981039.0,"at":"the-courthouse","who":["delphine"],"k":"small","mv":{"delphine":"the-courthouse"},"w":"clear"}
 22:59 | Fern borrowed the disco ball from Chuck. Chuck will never see it again. | {"t":29981039.25,"at":"mo-s-garage","who":["chuck","fern"],"k":"small","mv":{"fern":"mo-s-garage"},"w":"clear"}
 22:59 | Fern practiced yoga at The Diner until somebody asked them to stop. | {"t":29981039.5,"at":"the-diner","who":["fern"],"k":"small","mv":{"fern":"the-diner"},"w":"clear"}
+22:59 | Dizzy showed Bucky a waffle iron. Bucky was not ready. | {"t":29981039.75,"at":"the-bank","who":["dizzy","bucky"],"k":"small","mv":{"dizzy":"the-bank","bucky":"the-bank"},"w":"clear"}
