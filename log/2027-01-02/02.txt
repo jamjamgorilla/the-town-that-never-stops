@@ -138,3 +138,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 21:34 | Rocco laughed at something from last week. | {"t":29980954.0,"at":"the-library","who":["rocco"],"k":"small","mv":{"stan":"the-library","gladys":"gary-s-hot-dogs"},"w":"clear"}
 21:34 | Otis walked into Lorraine's Ice Cream, forgot why, and left. | {"t":29980954.25,"at":"lorraine-s-ice-cream","who":["otis"],"k":"small","mv":{"nurse-kim":"lorraine-s-ice-cream","mrs-crumb":"the-library"},"w":"clear"}
 21:34 | Agnes got a phone call and just listened. For an hour. | {"t":29980954.5,"at":"the-park","who":["agnes"],"k":"small","mv":{"james":"the-park","pickles":"the-observatory","agnes":"the-park"},"w":"clear"}
+21:34 | A squirrel followed Bucky all the way to The School. | {"t":29980954.75,"at":"the-school","who":["bucky"],"k":"small","mv":{"officer-dan":"cedar-house","gladys":"lorraine-s-ice-cream"},"w":"clear"}
