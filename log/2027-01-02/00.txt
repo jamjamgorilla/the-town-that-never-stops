@@ -97,3 +97,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-court
 19:23 | Harold made a sandcastle at Gary's Hot Dogs. There's no sand there. | {"t":29980823.75,"at":"gary-s-hot-dogs","who":["harold"],"k":"small","mv":{"claude":"the-arcade"},"w":"clear"}
 19:24 | Tobias did a very slow lap around The Park. | {"t":29980824.0,"at":"the-park","who":["tobias"],"k":"small","mv":{"pickles":"hank-s-farm","gladys":"steve-s-bakery"},"w":"clear"}
 19:24 | Hank found a note that says "all ladders go down too." It's in their own handwriting. | {"t":29980824.25,"at":"town-hall","who":["hank"],"k":"small","mv":{"stan":"the-park","officer-dan":"the-observatory","hank":"town-hall"},"w":"clear"}
+19:24 | Gladys bet Doris five bucks that a squirrel could read. Doris is five bucks richer. | {"t":29980824.5,"at":"hank-s-farm","who":["gladys","doris"],"k":"small","mv":{"gladys":"hank-s-farm","lorraine":"spruce-house","doris":"hank-s-farm"},"w":"clear"}
