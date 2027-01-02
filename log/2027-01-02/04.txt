@@ -178,3 +178,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:44 | Earl said "not yet" to Lorraine's Ice Cream and left. | {"t":29981084.0,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"clear"}
 23:44 | Stan dreamed they were betrayed. Woke up unstoppable. | {"t":29981084.25,"who":["stan"],"k":"night","w":"clear"}
 23:44 | Laughing, then coughing came from the roof of Duck Pond, then a pause, then an apology. | {"t":29981084.5,"at":"duck-pond","k":"night","w":"clear"}
+23:44 | The streetlight by The Diner went pink for a second, then acted normal. | {"t":29981084.75,"at":"the-diner","k":"night","w":"clear"}
