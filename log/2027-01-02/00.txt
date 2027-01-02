@@ -20,3 +20,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-court
 19:04 | Moira gave Otis a compliment by accident. | {"t":29980804.5,"at":"the-park","who":["moira","otis"],"k":"small","mv":{"mo":"hank-s-farm","wendell":"hazel-house","moira":"the-park","otis":"the-park"},"w":"clear"}
 19:04 | Harold found a map, followed it, and ended up at Gary's Hot Dogs again. | {"t":29980804.75,"at":"gary-s-hot-dogs","who":["harold"],"k":"small","mv":{"pickles":"maple-house"},"w":"clear"}
 19:05 | Moira wrote a strongly worded letter to a goose. | {"t":29980805.0,"at":"the-park","who":["moira"],"k":"small","mv":{"stan":"willow-house","coach-reggie":"hazel-house"},"w":"clear"}
+19:05 | Stan told Agnes the story of how one bench was two countries. Agnes was there. | {"t":29980805.25,"at":"steve-s-bakery","who":["stan","agnes"],"k":"small","mv":{"claude":"the-arcade","mrs-crumb":"maple-house","stan":"steve-s-bakery","agnes":"steve-s-bakery"},"w":"clear"}
