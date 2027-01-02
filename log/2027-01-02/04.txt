@@ -81,3 +81,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:19 | Somebody whispering "no" came from The Observatory. Then nothing. | {"t":29981059.75,"at":"the-observatory","k":"night","w":"clear"}
 23:20 | Brenda had a nightmare about knitting. There was a judge. | {"t":29981060.0,"who":["brenda"],"k":"night","w":"clear"}
 23:20 | Hank opened the curtains, saw a chicken, and closed the curtains. | {"t":29981060.25,"who":["hank"],"k":"night","w":"clear"}
+23:20 | Somebody mopped the sidewalk in front of The Diner and didn't leave a name. | {"t":29981060.5,"at":"the-diner","k":"night","w":"clear"}
