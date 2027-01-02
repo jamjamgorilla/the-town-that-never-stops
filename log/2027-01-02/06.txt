@@ -35,3 +35,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:08 | The front window of The Courthouse fogged up from the inside. | {"t":29981168.25,"at":"the-courthouse","k":"night","w":"clear"}
 01:08 | Rocco had the same dream again: a polite shark taught them to fly, badly. | {"t":29981168.5,"who":["rocco"],"k":"night","w":"clear"}
 01:08 | Priya is eating soup over the sink so it doesn't count. | {"t":29981168.75,"who":["priya"],"k":"night","w":"clear"}
+01:09 | A stray dog looked at the moon for a long time. | {"t":29981169.0,"at":"elm-house","k":"night","w":"clear"}
