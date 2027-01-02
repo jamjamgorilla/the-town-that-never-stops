@@ -58,3 +58,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:14 | The light at Steve's Bakery flickered twice. Nobody was there to see it. | {"t":29981234.0,"at":"steve-s-bakery","k":"night","w":"clear"}
 02:14 | Stan had the same dream again: an owl named Greg asked for directions. | {"t":29981234.25,"who":["stan"],"k":"night","w":"clear"}
 02:14 | A car drove up to The Fire Station slowly, changed its mind, and drove back. | {"t":29981234.5,"at":"the-fire-station","k":"night","w":"clear"}
+02:14 | Lorraine put on one sock, thought about it, and went back to bed like that. | {"t":29981234.75,"who":["lorraine"],"k":"night","w":"clear"}
