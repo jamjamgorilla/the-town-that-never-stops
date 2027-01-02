@@ -97,3 +97,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:23 | Dizzy and Earl started a club. The only rule is "you can't un-toast bread." | {"t":29981063.75,"at":"the-courthouse","who":["dizzy","earl"],"k":"small","fx":"heart","mv":{"dizzy":"the-courthouse"},"w":"clear"}
 23:24 | Somebody is playing puppetry music far away. Nobody knows what that means. | {"t":29981064.0,"at":"walnut-house","k":"night","w":"clear"}
 23:24 | Linda has been "about to go to bed" since nine. | {"t":29981064.25,"who":["linda"],"k":"night","w":"clear"}
+23:24 | A pigeon is on the roof of The Park. It got there somehow. | {"t":29981064.5,"at":"the-park","k":"night","w":"clear"}
