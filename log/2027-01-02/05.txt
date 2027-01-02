@@ -170,3 +170,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:42 | The sign at The School buzzed, said "PEN", and went dark. | {"t":29981142.0,"at":"the-school","k":"night","w":"clear"}
 00:42 | A stray dog looked at the moon for a long time. | {"t":29981142.25,"at":"maple-house","k":"night","w":"clear"}
 00:42 | The vending machine near The Arcade hummed a song. | {"t":29981142.5,"at":"the-arcade","k":"night","w":"clear"}
+00:42 | Mrs. Crumb wrote down a dream. In the morning it'll just say "spaghetti." | {"t":29981142.75,"who":["mrs-crumb"],"k":"night","w":"clear"}
