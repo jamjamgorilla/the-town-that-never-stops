@@ -206,3 +206,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:51 | Agnes did a cartwheel at The Arcade. Most of one. | {"t":29981031.0,"at":"the-arcade","who":["agnes"],"k":"small","mv":{"agnes":"the-arcade"},"w":"clear"}
 22:51 | Moira lost a race against a paper bag. | {"t":29981031.25,"at":"suds-laundromat","who":["moira"],"k":"small","w":"clear"}
 22:51 | Linda asked Bucky to hold the sword from a gift shop for "one second." It's been an hour. | {"t":29981031.5,"at":"the-arcade","who":["linda","bucky"],"k":"small","mv":{"agnes":"walnut-house","linda":"the-arcade","bucky":"the-arcade"},"w":"clear"}
+22:51 | Beatrix gave the beanbag to Roxy. Roxy said "oh" for a long time. | {"t":29981031.75,"at":"steve-s-bakery","who":["beatrix","roxy"],"k":"small","fx":"heart","mv":{"roxy":"steve-s-bakery"},"w":"clear"}
