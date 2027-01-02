@@ -157,3 +157,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:38 | Claude told Oscar a joke. Oscar laughed before the ending. | {"t":29980898.75,"at":"steve-s-bakery","who":["claude","oscar"],"k":"small","mv":{"coach-reggie":"the-park","pickles":"the-observatory"},"w":"clear"}
 20:39 | Ferris found a dollar outside Steve's Bakery and bragged about it. | {"t":29980899.0,"at":"steve-s-bakery","who":["ferris"],"k":"small","mv":{"penny":"steve-s-bakery","roxy":"the-arcade"},"w":"clear"}
 20:39 | Dizzy ordered fried rice at Steve's Bakery and sent it back for being "too loud." | {"t":29980899.25,"at":"steve-s-bakery","who":["dizzy"],"k":"small","mv":{"claude":"elm-house","ferris":"the-library","dizzy":"steve-s-bakery"},"w":"clear"}
+20:39 | Brenda found a map, followed it, and ended up at Steve's Bakery again. | {"t":29980899.5,"at":"steve-s-bakery","who":["brenda"],"k":"small","mv":{"lorraine":"elm-house","penny":"hazel-house"},"w":"clear"}
