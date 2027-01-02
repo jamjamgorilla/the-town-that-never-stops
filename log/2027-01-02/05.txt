@@ -227,3 +227,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:56 | Mrs. Crumb looked up "can a crow hold a grudge" and is reading page nine. | {"t":29981156.25,"who":["mrs-crumb"],"k":"night","w":"clear"}
 00:56 | Two frogs had a meeting outside The Bank. | {"t":29981156.5,"at":"the-bank","k":"night","w":"clear"}
 00:56 | Claude lost a thumb war against themselves. | {"t":29981156.75,"at":"the-courthouse","who":["claude"],"k":"small","mv":{"claude":"the-courthouse"},"w":"clear"}
+00:57 | Lou put a sign outside Mo's Garage that just says "soon." | {"t":29981157.0,"at":"mo-s-garage","who":["lou"],"k":"small","w":"clear"}
