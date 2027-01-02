@@ -199,3 +199,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:49 | A squirrel got into the trash behind The School. It has a system. | {"t":29981149.25,"at":"the-school","k":"night","w":"clear"}
 00:49 | A paper bag did a full lap around The Park. | {"t":29981149.5,"at":"the-park","k":"night","w":"clear"}
 00:49 | Earl set his watch to the clock at The Park, then set the clock to his watch. | {"t":29981149.75,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"clear"}
+00:50 | Every light near Town Hall went off for one second. Then they came back. | {"t":29981150.0,"at":"town-hall","k":"night","w":"clear"}
