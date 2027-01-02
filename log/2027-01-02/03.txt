@@ -72,3 +72,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:17 | Fern fell in at Duck Pond and said it was on purpose. | {"t":29980997.5,"at":"duck-pond","who":["fern"],"k":"small","mv":{"james":"birch-house","fern":"duck-pond"},"w":"clear"}
 22:17 | Priya is allergic to Hank's Farm now, apparently. | {"t":29980997.75,"at":"hank-s-farm","who":["priya"],"k":"small","mv":{"priya":"hank-s-farm"},"w":"clear"}
 22:18 | Oscar got recognized as "the one who is a plumber" and signed a napkin. | {"t":29980998.0,"at":"the-school","who":["oscar"],"k":"small","mv":{"oscar":"the-school"},"w":"clear"}
+22:18 | Chuck gave a long speech about being somebody who sells ladders door to door. | {"t":29980998.25,"at":"duck-pond","who":["chuck"],"k":"small","w":"clear"}
