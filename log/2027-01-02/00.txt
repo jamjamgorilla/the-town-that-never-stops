@@ -153,3 +153,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-court
 19:37 | Big Steve tried to pay at The Park with a really good story. | {"t":29980837.75,"at":"the-park","who":["big-steve"],"k":"small","mv":{"pickles":"willow-house","ferris":"willow-house"},"w":"clear"}
 19:38 | Linda held a tiny funeral for egg salad. | {"t":29980838.0,"at":"mo-s-garage","who":["linda"],"k":"small","mv":{"claude":"the-park","wendell":"lorraine-s-ice-cream"},"w":"clear"}
 19:38 | Gladys told a pigeon to act natural. | {"t":29980838.25,"at":"the-bank","who":["gladys"],"k":"small","mv":{"gladys":"the-bank","pickles":"hazel-house"},"w":"clear"}
+19:38 | Penny wrote a strong letter to a stray dog. | {"t":29980838.5,"at":"the-park","who":["penny"],"k":"small","mv":{"small-steve":"pine-house","claude":"spruce-house"},"w":"clear"}
