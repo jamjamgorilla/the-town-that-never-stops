@@ -232,3 +232,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:57 | The cooler at The Library turned itself on and is very proud of it. | {"t":29981217.5,"at":"the-library","k":"night","mv":{"tobias":"elm-house"},"w":"clear"}
 01:57 | Somebody mopped the sidewalk in front of Steve's Bakery and didn't leave a name. | {"t":29981217.75,"at":"steve-s-bakery","k":"night","w":"clear"}
 01:58 | Earl walked past The Observatory, nodded at nothing, and kept going. | {"t":29981218.0,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"clear"}
+01:58 | The awning at Hank's Farm let go of all its water at once. | {"t":29981218.25,"at":"hank-s-farm","k":"night","w":"clear"}
