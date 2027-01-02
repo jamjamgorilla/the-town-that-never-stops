@@ -91,3 +91,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:22 | Earl counted the windows on The Courthouse and got a different number than last night. | {"t":29981062.25,"at":"the-courthouse","who":["earl"],"k":"night","mv":{"earl":"the-courthouse"},"w":"clear"}
 23:22 | Gary bowed after sitting down at Hank's Farm. | {"t":29981062.5,"at":"hank-s-farm","who":["gary"],"k":"small","mv":{"gary":"hank-s-farm"},"w":"clear"}
 23:22 | Dizzy and Fern waved at each other from their windows and will never bring it up. | {"t":29981062.75,"who":["dizzy"],"k":"night","w":"clear"}
+23:23 | The wind moved a chair outside Hank's Farm. It looks better there. | {"t":29981063.0,"at":"hank-s-farm","k":"night","w":"clear"}
