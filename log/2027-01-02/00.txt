@@ -178,3 +178,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-court
 19:44 | Claude is telling people that there are only 11 real trees. | {"t":29980844.0,"at":"duck-pond","who":["claude"],"k":"small","mv":{"lorraine":"the-arcade","stan":"willow-house","claude":"duck-pond"},"w":"clear"}
 19:44 | Delphine left the inflatable dolphin at The Courthouse, ran back, and hugged it. | {"t":29980844.25,"at":"the-courthouse","who":["delphine"],"k":"small","mv":{"gladys":"elm-house","delphine":"the-courthouse"},"w":"clear"}
 19:44 | Lorraine stared into The Arcade's window, then realized people were inside. | {"t":29980844.5,"at":"the-arcade","who":["lorraine"],"k":"small","mv":{"mo":"steve-s-bakery","ferris":"the-diner"},"w":"clear"}
+19:44 | Harold finished Wendell's sentence. It was the wrong sentence. | {"t":29980844.75,"at":"duck-pond","who":["harold","wendell"],"k":"small","mv":{"ferris":"willow-house","wendell":"duck-pond"},"w":"clear"}
