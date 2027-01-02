@@ -25,3 +25,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-court
 19:05 | Rocco tried to haggle at Mo's Garage and somehow paid more. | {"t":29980805.75,"at":"mo-s-garage","who":["rocco"],"k":"small","mv":{"coach-reggie":"willow-house","agnes":"the-library","rocco":"mo-s-garage"},"w":"clear"}
 19:06 | Priya is a lawyer, but not today, apparently. | {"t":29980806.0,"at":"the-diner","who":["priya"],"k":"small","mv":{"gladys":"maple-house","delphine":"elm-house"},"w":"clear"}
 19:06 | Marge got a phone call and just listened. For an hour. | {"t":29980806.25,"at":"the-library","who":["marge"],"k":"small","mv":{"coach-reggie":"elm-house","delphine":"maple-house","marge":"the-library"},"w":"clear"}
+19:06 | Hank read a whole sign at Lorraine's Ice Cream out loud, slowly. | {"t":29980806.5,"at":"lorraine-s-ice-cream","who":["hank"],"k":"small","mv":{"nurse-kim":"elm-house","mrs-crumb":"hank-s-farm","hank":"lorraine-s-ice-cream"},"w":"clear"}
