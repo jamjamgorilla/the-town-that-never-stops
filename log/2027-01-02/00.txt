@@ -70,3 +70,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-court
 19:17 | Theo polished the jet ski again. It's the third time today. | {"t":29980817.0,"at":"duck-pond","who":["theo"],"k":"small","mv":{"officer-dan":"the-library","mo":"hank-s-farm"},"w":"clear"}
 19:17 | Fern did a cartwheel at The Hospital. Most of one. | {"t":29980817.25,"at":"the-hospital","who":["fern"],"k":"small","mv":{"claude":"cedar-house","gladys":"birch-house"},"w":"clear"}
 19:17 | Tobias fell asleep at The Park and woke up with a turtle on them. | {"t":29980817.5,"at":"the-park","who":["tobias"],"k":"small","mv":{"officer-dan":"hank-s-farm","mrs-crumb":"elm-house","tobias":"the-park"},"w":"clear"}
+19:17 | Rocco and Wendell both think they invented chili. | {"t":29980817.75,"at":"the-arcade","who":["rocco","wendell"],"k":"small","mv":{"nurse-kim":"walnut-house","ferris":"hank-s-farm","wendell":"the-arcade"},"w":"clear"}
