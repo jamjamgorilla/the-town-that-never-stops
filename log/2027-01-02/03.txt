@@ -217,3 +217,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:53 | A tourist asked Tobias if it's true that Stan sued a fire and won. Tobias charged them two bucks. | {"t":29981033.75,"at":"lorraine-s-ice-cream","who":["tobias"],"k":"small","mv":{"tobias":"lorraine-s-ice-cream"},"w":"clear"}
 22:54 | Juniper's mailbox is back. It's cleaner. | {"t":29981034.0,"at":"the-park","who":["juniper"],"k":"light","mv":{"bucky":"hazel-house","juniper":"the-park"},"w":"clear"}
 22:54 | Pickles is wearing their shirt backwards. It's been hours. | {"t":29981034.25,"at":"the-courthouse","who":["pickles"],"k":"small","mv":{"pickles":"the-courthouse"},"w":"clear"}
+22:54 | Nurse Kim returned something to Mo's Garage that was never from Mo's Garage. | {"t":29981034.5,"at":"mo-s-garage","who":["nurse-kim"],"k":"small","mv":{"tobias":"elm-house","juniper":"willow-house","nurse-kim":"mo-s-garage"},"w":"clear"}
