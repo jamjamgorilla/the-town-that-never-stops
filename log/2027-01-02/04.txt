@@ -12,3 +12,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:02 | Earl is carrying a ladder away from Gary's Hot Dogs. They arrived without one. | {"t":29981042.5,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"stan":"spruce-house","earl":"gary-s-hot-dogs"},"w":"clear"}
 23:02 | Gladys talked in their sleep. It was mostly the word "soup." | {"t":29981042.75,"who":["gladys"],"k":"night","w":"clear"}
 23:03 | The clock at The Courthouse struck thirteen. Everyone let it. | {"t":29981043.0,"at":"the-courthouse","k":"night","w":"clear"}
+23:03 | Earl shook hands with a crow. It looked official. | {"t":29981043.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
