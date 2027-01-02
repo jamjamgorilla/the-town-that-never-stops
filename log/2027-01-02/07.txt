@@ -101,3 +101,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:24 | Tobias dreamed about a second town. It had the same people but better parking. | {"t":29981244.75,"who":["tobias"],"k":"night","w":"clear"}
 02:25 | The mannequin in the window of The Fire Station is facing the other way now. | {"t":29981245.0,"at":"the-fire-station","k":"night","w":"clear"}
 02:25 | Small Steve dreamed The Bank was underwater and everybody was fine with it. | {"t":29981245.25,"who":["small-steve"],"k":"night","w":"clear"}
+02:25 | A bus nobody has a schedule for stopped at Gary's Hot Dogs. No one got off. | {"t":29981245.5,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
