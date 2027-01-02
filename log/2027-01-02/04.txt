@@ -58,3 +58,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:14 | Claude just remembered they left soup at Duck Pond. | {"t":29981054.0,"who":["claude"],"k":"night","w":"clear"}
 23:14 | Bucky whispered "bees have meetings" to the ceiling. The ceiling has heard it before. | {"t":29981054.25,"who":["bucky"],"k":"night","w":"clear"}
 23:14 | Linda heard marbles outside and decided it was none of their business. | {"t":29981054.5,"who":["linda"],"k":"night","w":"clear"}
+23:14 | Earl paid a squirrel in cash. | {"t":29981054.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
