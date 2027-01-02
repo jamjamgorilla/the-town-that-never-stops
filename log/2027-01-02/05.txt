@@ -96,3 +96,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:23 | A paper bag did a full lap around The Park. | {"t":29981123.5,"at":"the-park","k":"night","w":"clear"}
 00:23 | Wendell called Tobias about nachos. It couldn't wait. | {"t":29981123.75,"who":["wendell"],"k":"night","w":"clear"}
 00:24 | Earl is carrying a ladder away from Suds Laundromat. They arrived without one. | {"t":29981124.0,"at":"suds-laundromat","who":["earl"],"k":"night","mv":{"earl":"suds-laundromat"},"w":"clear"}
+00:24 | Doris gave a long speech about being somebody who is retired. | {"t":29981124.25,"at":"duck-pond","who":["doris"],"k":"small","w":"clear"}
