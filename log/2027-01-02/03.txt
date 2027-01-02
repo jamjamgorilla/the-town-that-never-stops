@@ -2,3 +2,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:00 | Big Steve bought waffles for a crow. It wanted the receipt. | {"t":29980980.0,"at":"town-hall","who":["big-steve"],"k":"small","mv":{"ferris":"walnut-house","stan":"spruce-house","agnes":"walnut-house","roxy":"hazel-house"},"w":"clear"}
 22:00 | Tobias put a sign outside The Hospital that just says "soon." | {"t":29980980.25,"at":"the-hospital","who":["tobias"],"k":"small","mv":{"delphine":"hazel-house","james":"birch-house","mo":"cedar-house"},"w":"clear"}
 22:00 | A turtle followed Dizzy all the way to Steve's Bakery. | {"t":29980980.5,"at":"steve-s-bakery","who":["dizzy"],"k":"small","w":"clear"}
+22:00 | Earl feels dizzy and won't say why. | {"t":29980980.75,"at":"the-observatory","who":["earl"],"k":"small","mv":{"nurse-kim":"maple-house","officer-dan":"birch-house","earl":"the-observatory"},"w":"clear"}
