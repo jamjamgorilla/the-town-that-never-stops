@@ -47,3 +47,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-court
 19:11 | Dizzy ordered ice cream in the rain at Steve's Bakery and sent it back for being "too loud." | {"t":29980811.25,"at":"steve-s-bakery","who":["dizzy"],"k":"small","mv":{"delphine":"birch-house","claude":"cedar-house","dizzy":"steve-s-bakery"},"w":"clear"}
 19:11 | Doris sneezed so loud that Hank's Farm went quiet. | {"t":29980811.5,"at":"hank-s-farm","who":["doris"],"k":"small","mv":{"gladys":"gary-s-hot-dogs","officer-dan":"birch-house"},"w":"clear"}
 19:11 | Rocco keeps saying "long story short" and then telling all of it. | {"t":29980811.75,"at":"mo-s-garage","who":["rocco"],"k":"small","mv":{"lorraine":"the-arcade","small-steve":"lorraine-s-ice-cream"},"w":"clear"}
+19:12 | Walt gave a long speech about being somebody who fishes. | {"t":29980812.0,"at":"steve-s-bakery","who":["walt"],"k":"small","mv":{"pickles":"walnut-house","mrs-crumb":"lorraine-s-ice-cream"},"w":"clear"}
