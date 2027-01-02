@@ -30,3 +30,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:07 | Big Steve spelled Oscar's name wrong on purpose. | {"t":29980867.0,"at":"suds-laundromat","who":["big-steve","oscar"],"k":"small","mv":{"james":"hazel-house","big-steve":"suds-laundromat","oscar":"suds-laundromat"},"w":"clear"}
 20:07 | Hank is walking backwards so the day lasts longer. | {"t":29980867.25,"at":"the-courthouse","who":["hank"],"k":"small","mv":{"penny":"the-arcade","wendell":"elm-house"},"w":"clear"}
 20:07 | Mo put way too much salt on toast and ate it out of pride. | {"t":29980867.5,"at":"gary-s-hot-dogs","who":["mo"],"k":"small","mv":{"stan":"birch-house","james":"lorraine-s-ice-cream","mo":"gary-s-hot-dogs"},"w":"clear"}
+20:07 | Fern named the telescope The Colonel. | {"t":29980867.75,"at":"the-arcade","who":["fern"],"k":"small","mv":{"james":"hank-s-farm","pickles":"birch-house","fern":"the-arcade"},"w":"clear"}
