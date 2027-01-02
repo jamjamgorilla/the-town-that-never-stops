@@ -39,3 +39,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:09 | Somebody whispering "no" came from the roof of The Bank, then a pause, then an apology. | {"t":29981109.25,"at":"the-bank","k":"night","w":"clear"}
 00:09 | The front window of The Fire Station fogged up from the inside. | {"t":29981109.5,"at":"the-fire-station","k":"night","w":"clear"}
 00:09 | Chuck got up for water and stepped on something. The town heard about it. | {"t":29981109.75,"who":["chuck"],"k":"night","w":"clear"}
+00:10 | Nurse Kim dreamed The Observatory was underwater and everybody was fine with it. | {"t":29981110.0,"who":["nurse-kim"],"k":"night","w":"clear"}
