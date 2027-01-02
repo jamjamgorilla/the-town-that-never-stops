@@ -102,3 +102,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:25 | Coach Reggie tried sleeping on the other side of the bed. It's a different country over there. | {"t":29981185.0,"who":["coach-reggie"],"k":"night","mv":{"tobias":"elm-house"},"w":"clear"}
 01:25 | Penny is awake thinking about something they said in 2009. | {"t":29981185.25,"who":["penny"],"k":"night","w":"clear"}
 01:25 | Chuck woke up at the best part: a librarian made of fog finally won an argument. | {"t":29981185.5,"who":["chuck"],"k":"night","w":"clear"}
+01:25 | The sign at The School buzzed, said "PEN", and went dark. | {"t":29981185.75,"at":"the-school","k":"night","w":"clear"}
