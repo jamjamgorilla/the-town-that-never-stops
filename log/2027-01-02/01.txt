@@ -6,3 +6,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:01 | Juniper tried to high five a street sign. | {"t":29980861.0,"at":"the-courthouse","who":["juniper"],"k":"small","mv":{"mrs-crumb":"steve-s-bakery","lorraine":"spruce-house"},"w":"clear"}
 20:01 | Marge showed Tobias a disco ball. Tobias was not ready. | {"t":29980861.25,"at":"hank-s-farm","who":["marge","tobias"],"k":"small","mv":{"wendell":"spruce-house","mrs-crumb":"hazel-house","tobias":"hank-s-farm"},"w":"clear"}
 20:01 | Mrs. Crumb asked Lou to describe Train Station in one word. Lou used nine. | {"t":29980861.5,"at":"train-station","who":["mrs-crumb","lou"],"k":"small","mv":{"small-steve":"the-park","gladys":"cedar-house","mrs-crumb":"train-station","lou":"train-station"},"w":"clear"}
+20:01 | Mo tipped The Diner in buttons. | {"t":29980861.75,"at":"the-diner","who":["mo"],"k":"small","mv":{"delphine":"hank-s-farm","wendell":"gary-s-hot-dogs","mo":"the-diner"},"w":"clear"}
