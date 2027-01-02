@@ -18,3 +18,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:04 | Fern is awake thinking about something they said in 2009. | {"t":29981044.0,"who":["fern"],"k":"night","w":"clear"}
 23:04 | Mrs. Crumb got banned from The Library, apologized, and got un-banned. | {"t":29981044.25,"at":"the-library","who":["mrs-crumb"],"k":"small","mv":{"mrs-crumb":"the-library"},"w":"clear"}
 23:04 | The phone at Hank's Farm rang eleven times. On the twelfth, it stopped itself. | {"t":29981044.5,"at":"hank-s-farm","k":"night","w":"clear"}
+23:04 | Doris can't sleep and has sorted every sock by how hungry it looks. | {"t":29981044.75,"who":["doris"],"k":"night","mv":{"mrs-crumb":"birch-house"},"w":"clear"}
