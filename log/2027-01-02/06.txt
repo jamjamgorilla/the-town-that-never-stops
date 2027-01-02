@@ -56,3 +56,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:13 | Earl is carrying a ladder away from The Courthouse. They arrived without one. | {"t":29981173.5,"at":"the-courthouse","who":["earl"],"k":"night","mv":{"earl":"the-courthouse"},"w":"clear"}
 01:13 | Stan rolled over and is now fully off the bed. | {"t":29981173.75,"who":["stan"],"k":"night","w":"clear"}
 01:14 | Big Steve just remembered they left waffles at The Park. | {"t":29981174.0,"who":["big-steve"],"k":"night","w":"clear"}
+01:14 | Earl is at Steve's Bakery. Steve's Bakery is closed. | {"t":29981174.25,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"clear"}
