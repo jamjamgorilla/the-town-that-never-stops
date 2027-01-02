@@ -4,3 +4,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:00 | Delphine is eating leftover cake over the sink so it doesn't count. | {"t":29981220.5,"who":["delphine"],"k":"night","w":"clear"}
 02:00 | Agnes dreamed about a second town. It had the same people but better parking. | {"t":29981220.75,"who":["agnes"],"k":"night","w":"clear"}
 02:01 | The mannequin in the window of Hank's Farm is facing the other way now. | {"t":29981221.0,"at":"hank-s-farm","k":"night","w":"clear"}
+02:01 | Coach Reggie whispered "rain is free" to the ceiling. The ceiling has heard it before. | {"t":29981221.25,"who":["coach-reggie"],"k":"night","w":"clear"}
