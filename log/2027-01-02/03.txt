@@ -193,3 +193,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:47 | Coach Reggie got stuck in a chair at Train Station and acted like it was on purpose. | {"t":29981027.75,"at":"train-station","who":["coach-reggie"],"k":"small","mv":{"coach-reggie":"train-station"},"w":"clear"}
 22:48 | Wendell bought a map of a different town at The Arcade. There was no plan. | {"t":29981028.0,"at":"the-arcade","who":["wendell"],"k":"small","mv":{"wendell":"the-arcade"},"w":"clear"}
 22:48 | Wendell saved Delphine a seat at The Arcade. | {"t":29981028.25,"at":"the-arcade","who":["wendell","delphine"],"k":"small","mv":{"coach-reggie":"birch-house","delphine":"the-arcade"},"w":"clear"}
+22:48 | Brenda drew Coach Reggie as a goose. Coach Reggie wants a copy. | {"t":29981028.5,"at":"the-park","who":["brenda","coach-reggie"],"k":"small","fx":"heart","mv":{"james":"birch-house","brenda":"the-park","coach-reggie":"the-park"},"w":"clear"}
