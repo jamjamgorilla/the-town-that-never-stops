@@ -38,3 +38,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:09 | A stray dog looked at the moon for a long time. | {"t":29981169.0,"at":"elm-house","k":"night","w":"clear"}
 01:09 | Brenda got up for water and stepped on something. The town heard about it. | {"t":29981169.25,"who":["brenda"],"k":"night","w":"clear"}
 01:09 | Earl paid a squirrel in cash. | {"t":29981169.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
+01:09 | Bucky tried on glasses that aren't theirs and saw everything. | {"t":29981169.75,"at":"lorraine-s-ice-cream","who":["bucky"],"k":"small","mv":{"bucky":"lorraine-s-ice-cream"},"w":"clear"}
