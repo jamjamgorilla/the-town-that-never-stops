@@ -16,3 +16,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 21:03 | Gladys rang the little bell at The Courthouse and ran. | {"t":29980923.5,"at":"the-courthouse","who":["gladys"],"k":"small","mv":{"gladys":"the-courthouse","coach-reggie":"the-arcade"},"w":"clear"}
 21:03 | Otis named the parking meter Professor. | {"t":29980923.75,"at":"the-park","who":["otis"],"k":"small","mv":{"stan":"the-arcade","roxy":"the-arcade","otis":"the-park"},"w":"clear"}
 21:04 | Gladys asked The Arcade for a refund on a good time. | {"t":29980924.0,"at":"the-arcade","who":["gladys"],"k":"small","mv":{"claude":"the-observatory","pickles":"cedar-house","gladys":"the-arcade"},"w":"clear"}
+21:04 | Juniper made Coach Reggie promise not to tell. Coach Reggie told Suds Laundromat. | {"t":29980924.25,"at":"suds-laundromat","who":["juniper","coach-reggie"],"k":"small","mv":{"mo":"pine-house","agnes":"the-arcade","coach-reggie":"suds-laundromat"},"w":"clear"}
