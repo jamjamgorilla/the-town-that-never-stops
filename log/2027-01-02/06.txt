@@ -68,3 +68,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:16 | Earl returned a library book through the mail slot at Suds Laundromat. It isn't the library. | {"t":29981176.5,"at":"suds-laundromat","who":["earl"],"k":"night","mv":{"earl":"suds-laundromat"},"w":"clear"}
 01:16 | Harold texted Fern "you up?" by mistake. Fern was up. | {"t":29981176.75,"who":["harold"],"k":"night","w":"clear"}
 01:17 | Otis and Doris sat at The Park and said nothing. It was nice. | {"t":29981177.0,"at":"the-park","who":["otis","doris"],"k":"small","fx":"heart","mv":{"doris":"the-park"},"w":"clear"}
+01:17 | Agnes sat up, said "the moon owes me money", and went back to sleep. | {"t":29981177.25,"who":["agnes"],"k":"night","w":"clear"}
