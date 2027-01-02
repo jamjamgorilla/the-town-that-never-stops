@@ -56,3 +56,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:13 | Mrs. Crumb ate a melted sundae and said it tasted like a Wednesday. | {"t":29980993.5,"at":"steve-s-bakery","who":["mrs-crumb"],"k":"small","mv":{"stan":"spruce-house","mrs-crumb":"steve-s-bakery"},"w":"clear"}
 22:13 | Big Steve keeps saying "long story short" and then telling all of it. | {"t":29980993.75,"at":"lorraine-s-ice-cream","who":["big-steve"],"k":"small","mv":{"ferris":"walnut-house"},"w":"clear"}
 22:14 | Small Steve and Delphine agreed to meet at The Courthouse and waited on opposite sides of it. | {"t":29980994.0,"at":"the-courthouse","who":["small-steve","delphine"],"k":"small","mv":{"small-steve":"the-courthouse","delphine":"the-courthouse"},"w":"clear"}
+22:14 | Walt is carrying one shoe. It isn't theirs. | {"t":29980994.25,"at":"hank-s-farm","who":["walt"],"k":"small","mv":{"mrs-crumb":"birch-house","walt":"hank-s-farm"},"w":"clear"}
