@@ -86,3 +86,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:21 | Penny told a stranger "the best time was 3:15" and walked off. | {"t":29981001.0,"at":"lorraine-s-ice-cream","who":["penny"],"k":"small","mv":{"wendell":"maple-house","penny":"lorraine-s-ice-cream"},"w":"clear"}
 22:21 | Priya gave directions to Hank's Farm. They were for a different town. | {"t":29981001.25,"at":"hank-s-farm","who":["priya"],"k":"small","mv":{"stan":"spruce-house"},"w":"clear"}
 22:21 | Nurse Kim took the long way to The Park and is proud of it. | {"t":29981001.5,"at":"the-park","who":["nurse-kim"],"k":"small","mv":{"penny":"spruce-house","nurse-kim":"the-park"},"w":"clear"}
+22:21 | Walt polished the typewriter again. It's the third time today. | {"t":29981001.75,"at":"duck-pond","who":["walt"],"k":"small","mv":{"ferris":"walnut-house","walt":"duck-pond"},"w":"clear"}
