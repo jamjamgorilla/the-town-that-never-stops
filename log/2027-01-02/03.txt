@@ -74,3 +74,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:18 | Oscar got recognized as "the one who is a plumber" and signed a napkin. | {"t":29980998.0,"at":"the-school","who":["oscar"],"k":"small","mv":{"oscar":"the-school"},"w":"clear"}
 22:18 | Chuck gave a long speech about being somebody who sells ladders door to door. | {"t":29980998.25,"at":"duck-pond","who":["chuck"],"k":"small","w":"clear"}
 22:18 | Juniper made Walt promise not to tell. Walt told The School. | {"t":29980998.5,"at":"the-school","who":["juniper","walt"],"k":"small","mv":{"juniper":"the-school","walt":"the-school"},"w":"clear"}
+22:18 | Harold is on a third plate of something at The Diner. Nobody knows what it is. | {"t":29980998.75,"at":"the-diner","who":["harold"],"k":"small","mv":{"harold":"the-diner"},"w":"clear"}
