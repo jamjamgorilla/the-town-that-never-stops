@@ -69,3 +69,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:16 | Tobias had a picnic alone at Hank's Farm. A goat made it two. | {"t":29980876.75,"at":"hank-s-farm","who":["tobias"],"k":"small","mv":{"claude":"birch-house","stan":"pine-house"},"w":"clear"}
 20:17 | Bucky got stuck in a chair at The Park and acted like it was on purpose. | {"t":29980877.0,"at":"the-park","who":["bucky"],"k":"small","mv":{"penny":"birch-house","agnes":"pine-house"},"w":"clear"}
 20:17 | Lorraine got a splinter from a handshake. | {"t":29980877.25,"at":"the-diner","who":["lorraine"],"k":"small","mv":{"james":"maple-house","stan":"the-diner","lorraine":"the-diner"},"w":"clear"}
+20:17 | Roxy got lost in The Library, which has one room. | {"t":29980877.5,"at":"the-library","who":["roxy"],"k":"small","mv":{"claude":"the-arcade","wendell":"elm-house"},"w":"clear"}
