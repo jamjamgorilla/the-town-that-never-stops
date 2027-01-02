@@ -48,3 +48,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:11 | Lou remembered Mrs. Crumb's birthday. It was in the spring. | {"t":29981111.5,"who":["lou"],"k":"night","w":"clear"}
 00:11 | A goat is asleep on the steps of Mo's Garage. | {"t":29981111.75,"at":"mo-s-garage","k":"night","w":"clear"}
 00:12 | Roxy bought something online called "chess for beginners." It's arriving in six weeks. | {"t":29981112.0,"who":["roxy"],"k":"night","w":"clear"}
+00:12 | Wendell woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29981112.25,"who":["wendell"],"k":"night","w":"clear"}
