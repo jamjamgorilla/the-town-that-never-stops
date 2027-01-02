@@ -25,3 +25,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:05 | Roxy checked if the door was locked. It was. It still is. Checking again. | {"t":29981225.75,"who":["roxy"],"k":"night","w":"clear"}
 02:06 | Small Steve woke up, checked the fridge, and went back to bed disappointed. | {"t":29981226.0,"who":["small-steve"],"k":"night","mv":{"marge":"cedar-house"},"w":"clear"}
 02:06 | Brenda can't sleep and has sorted every sock by how nostalgic it looks. | {"t":29981226.25,"who":["brenda"],"k":"night","w":"clear"}
+02:06 | Earl opened a door at The Courthouse that nobody has seen before. Closed it. | {"t":29981226.5,"at":"the-courthouse","who":["earl"],"k":"night","mv":{"earl":"the-courthouse"},"w":"clear"}
