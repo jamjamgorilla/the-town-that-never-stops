@@ -2,3 +2,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:00 | Mo looked up "can a cat hold a grudge" and is reading page nine. | {"t":29981100.0,"who":["mo"],"k":"night","w":"clear"}
 00:00 | The wind moved a chair outside Lorraine's Ice Cream. It looks better there. | {"t":29981100.25,"at":"lorraine-s-ice-cream","k":"night","w":"clear"}
 00:00 | Nurse Kim is grading everybody at The Observatory. Highest so far: C plus. | {"t":29981100.5,"at":"the-observatory","who":["nurse-kim"],"k":"small","mv":{"nurse-kim":"the-observatory"},"w":"clear"}
+00:00 | Agnes is sleepwalking near The Library. Very polite about it. | {"t":29981100.75,"at":"the-library","who":["agnes"],"k":"night","mv":{"agnes":"the-library"},"w":"clear"}
