@@ -121,3 +121,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:29 | Otis said "you too" when nobody had said anything. | {"t":29980889.75,"at":"the-library","who":["otis"],"k":"small","mv":{"ferris":"the-observatory","wendell":"walnut-house"},"w":"clear"}
 20:30 | Dizzy flew a kite at Hank's Farm. The kite had other plans. | {"t":29980890.0,"at":"hank-s-farm","who":["dizzy"],"k":"small","mv":{"lorraine":"spruce-house","pickles":"gary-s-hot-dogs","dizzy":"hank-s-farm"},"w":"clear"}
 20:30 | Linda whistled the same four notes for half an hour. | {"t":29980890.25,"at":"the-park","who":["linda"],"k":"small","mv":{"mrs-crumb":"birch-house","gladys":"the-arcade"},"w":"clear"}
+20:30 | Theo and Rocco both think they invented leftover cake. | {"t":29980890.5,"at":"the-diner","who":["theo","rocco"],"k":"small","mv":{"james":"maple-house","coach-reggie":"steve-s-bakery","rocco":"the-diner"},"w":"clear"}
