@@ -49,3 +49,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:11 | Gladys texted Lou "you up?" by mistake. Lou was up. | {"t":29981231.75,"who":["gladys"],"k":"night","w":"clear"}
 02:12 | Wendell dreamed about a melted sundae. It dreamed back. | {"t":29981232.0,"who":["wendell"],"k":"night","w":"clear"}
 02:12 | It's so quiet at Mo's Garage that you can hear the signs. | {"t":29981232.25,"at":"mo-s-garage","k":"night","w":"clear"}
+02:12 | Walt heard a honk outside and decided it was none of their business. | {"t":29981232.5,"who":["walt"],"k":"night","w":"clear"}
