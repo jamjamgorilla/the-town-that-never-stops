@@ -47,3 +47,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:11 | Linda proposed a toast at Lorraine's Ice Cream, to toast. | {"t":29980871.25,"at":"lorraine-s-ice-cream","who":["linda"],"k":"small","mv":{"roxy":"steve-s-bakery","delphine":"the-park","linda":"lorraine-s-ice-cream"},"w":"clear"}
 20:11 | Linda did a very slow lap around Lorraine's Ice Cream. | {"t":29980871.5,"at":"lorraine-s-ice-cream","who":["linda"],"k":"small","mv":{"lorraine":"hazel-house","coach-reggie":"the-arcade"},"w":"clear"}
 20:11 | Fern asked a goose for advice and seems happy with it. | {"t":29980871.75,"at":"the-arcade","who":["fern"],"k":"small","mv":{"mo":"elm-house","penny":"the-park"},"w":"clear"}
+20:12 | Linda found a sword from a gift shop in a bush near Lorraine's Ice Cream and kept it. | {"t":29980872.0,"at":"lorraine-s-ice-cream","who":["linda"],"k":"small","mv":{"stan":"spruce-house","james":"birch-house"},"w":"clear"}
