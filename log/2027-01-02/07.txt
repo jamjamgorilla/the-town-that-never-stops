@@ -81,3 +81,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:19 | Quiet. Even the frogs are asleep. | {"t":29981239.75,"at":"hazel-house","k":"night","w":"clear"}
 02:20 | Officer Dan woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29981240.0,"who":["officer-dan"],"k":"night","w":"clear"}
 02:20 | The awning at The School let go of all its water at once. | {"t":29981240.25,"at":"the-school","k":"night","mv":{"ferris":"walnut-house"},"w":"clear"}
+02:20 | Doris dreamed that Mrs. Crumb was a chicken. Nothing else was different. | {"t":29981240.5,"who":["doris"],"k":"night","w":"clear"}
