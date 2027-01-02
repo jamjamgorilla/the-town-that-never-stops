@@ -50,3 +50,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:12 | Roxy bought something online called "chess for beginners." It's arriving in six weeks. | {"t":29981112.0,"who":["roxy"],"k":"night","w":"clear"}
 00:12 | Wendell woke up sure that today is Saturday. It isn't. It's barely today. | {"t":29981112.25,"who":["wendell"],"k":"night","w":"clear"}
 00:12 | Somebody left a chair facing the wall outside The Arcade. | {"t":29981112.5,"at":"the-arcade","k":"night","w":"clear"}
+00:12 | Gary dreamed they were hungry. Woke up suspicious. | {"t":29981112.75,"who":["gary"],"k":"night","w":"clear"}
