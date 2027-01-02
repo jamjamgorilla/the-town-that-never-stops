@@ -209,3 +209,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:51 | Earl is carrying a ladder away from Gary's Hot Dogs. They arrived without one. | {"t":29981151.75,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"clear"}
 00:52 | Earl walked past The Hospital, nodded at nothing, and kept going. | {"t":29981152.0,"at":"the-hospital","who":["earl"],"k":"night","mv":{"earl":"the-hospital"},"w":"clear"}
 00:52 | Mrs. Crumb fell asleep with the TV on. The TV is watching Mrs. Crumb now. | {"t":29981152.25,"who":["mrs-crumb"],"k":"night","w":"clear"}
+00:52 | Somebody mopped the sidewalk in front of The Bank and didn't leave a name. | {"t":29981152.5,"at":"the-bank","k":"night","w":"clear"}
