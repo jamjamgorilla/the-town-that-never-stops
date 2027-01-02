@@ -43,3 +43,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:10 | Chuck thanked Dizzy for something somebody else did. Dizzy took it. | {"t":29980990.25,"at":"duck-pond","who":["chuck","dizzy"],"k":"small","mv":{"dizzy":"duck-pond"},"w":"clear"}
 22:10 | Rocco saved Otis a seat at The Park. | {"t":29980990.5,"at":"the-park","who":["rocco","otis"],"k":"small","mv":{"otis":"the-park"},"w":"clear"}
 22:10 | Rocco set a record at The Arcade. Nobody was keeping records. | {"t":29980990.75,"at":"the-arcade","who":["rocco"],"k":"small","mv":{"wendell":"maple-house","rocco":"the-arcade"},"w":"clear"}
+22:11 | Beatrix tried to high five a street sign. | {"t":29980991.0,"at":"the-courthouse","who":["beatrix"],"k":"small","mv":{"gladys":"cedar-house"},"w":"clear"}
