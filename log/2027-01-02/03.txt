@@ -166,3 +166,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:41 | Doris started a slow clap at The Bank. It never got faster. | {"t":29981021.0,"at":"the-bank","who":["doris"],"k":"small","mv":{"officer-dan":"birch-house","doris":"the-bank"},"w":"clear"}
 22:41 | Bucky finished Doris's sentence. It was the wrong sentence. | {"t":29981021.25,"at":"the-fire-station","who":["bucky","doris"],"k":"small","mv":{"ferris":"walnut-house","bucky":"the-fire-station","doris":"the-fire-station"},"w":"clear"}
 22:41 | Doris came to The Hospital dressed for a different event. | {"t":29981021.5,"at":"the-hospital","who":["doris"],"k":"small","mv":{"bucky":"hazel-house","doris":"the-hospital"},"w":"clear"}
+22:41 | Theo practiced their signature on a napkin and then autographed Duck Pond. | {"t":29981021.75,"at":"duck-pond","who":["theo"],"k":"small","w":"clear"}
