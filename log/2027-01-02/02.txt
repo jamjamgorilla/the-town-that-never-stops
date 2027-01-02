@@ -36,3 +36,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 21:08 | Bucky ordered a plain bagel at The Diner and sent it back for being "too loud." | {"t":29980928.5,"at":"the-diner","who":["bucky"],"k":"small","mv":{"coach-reggie":"cedar-house","mo":"walnut-house","bucky":"the-diner"},"w":"clear"}
 21:08 | Juniper started learning chess. It is not going well. | {"t":29980928.75,"at":"suds-laundromat","who":["juniper"],"k":"small","mv":{"pickles":"birch-house","ferris":"cedar-house"},"w":"clear"}
 21:09 | Fern dropped their keys, picked them up, and dropped them again. | {"t":29980929.0,"at":"suds-laundromat","who":["fern"],"k":"small","mv":{"pickles":"elm-house","mrs-crumb":"walnut-house"},"w":"clear"}
+21:09 | Marge proposed a toast at The Diner, to toast. | {"t":29980929.25,"at":"the-diner","who":["marge"],"k":"small","mv":{"penny":"maple-house","mrs-crumb":"willow-house","marge":"the-diner"},"w":"clear"}
