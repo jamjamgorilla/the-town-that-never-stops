@@ -166,3 +166,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:41 | James found fried rice in a coat pocket at a very bad time to find it. | {"t":29981081.0,"who":["james"],"k":"night","w":"clear"}
 23:41 | Wendell tried sleeping on the other side of the bed. It's a different country over there. | {"t":29981081.25,"who":["wendell"],"k":"night","w":"clear"}
 23:41 | Moira dreamed about a second town. It had the same people but better parking. | {"t":29981081.5,"who":["moira"],"k":"night","w":"clear"}
+23:41 | Beatrix dreamed that the laundromat never closes because it can't. | {"t":29981081.75,"who":["beatrix"],"k":"night","w":"clear"}
