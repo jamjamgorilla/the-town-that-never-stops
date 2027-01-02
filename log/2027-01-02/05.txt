@@ -66,3 +66,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:16 | A seagull looked at the moon for a long time. | {"t":29981116.0,"at":"elm-house","k":"night","w":"clear"}
 00:16 | Earl is at The Fire Station. The Fire Station is closed. | {"t":29981116.25,"at":"the-fire-station","who":["earl"],"k":"night","w":"clear"}
 00:16 | James texted Bucky "you up?" by mistake. Bucky was up. | {"t":29981116.5,"who":["james"],"k":"night","w":"clear"}
+00:16 | James checked if the door was locked. It was. It still is. Checking again. | {"t":29981116.75,"who":["james"],"k":"night","w":"clear"}
