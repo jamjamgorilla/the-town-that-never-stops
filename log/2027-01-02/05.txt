@@ -142,3 +142,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:35 | Bucky walked into The Park, forgot why, and left. | {"t":29981135.0,"at":"the-park","who":["bucky"],"k":"small","mv":{"coach-reggie":"birch-house","bucky":"the-park"},"w":"clear"}
 00:35 | A cat is asleep on the steps of Hank's Farm. | {"t":29981135.25,"at":"hank-s-farm","k":"night","w":"clear"}
 00:35 | A long, slow creak came from the roof of The Courthouse, then a pause, then an apology. | {"t":29981135.5,"at":"the-courthouse","k":"night","w":"clear"}
+00:35 | Linda dreamed about Nurse Kim. In the dream, Nurse Kim was driving the bus. | {"t":29981135.75,"who":["linda"],"k":"night","mv":{"bucky":"hazel-house"},"w":"clear"}
