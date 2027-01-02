@@ -2,3 +2,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:00 | The mannequin in the window of The Courthouse is facing the other way now. | {"t":29981040.0,"at":"the-courthouse","k":"night","w":"clear"}
 23:00 | Moira fell asleep with the TV on. The TV is watching Moira now. | {"t":29981040.25,"who":["moira"],"k":"night","mv":{"delphine":"hazel-house"},"w":"clear"}
 23:00 | The moon came out over Lorraine's Ice Cream for exactly one minute. | {"t":29981040.5,"at":"lorraine-s-ice-cream","k":"night","mv":{"gladys":"cedar-house"},"w":"clear"}
+23:00 | A stray dog looked at the moon for a long time. | {"t":29981040.75,"at":"spruce-house","k":"night","w":"clear"}
