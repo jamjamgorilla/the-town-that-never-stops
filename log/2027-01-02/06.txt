@@ -42,3 +42,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:10 | It's so quiet at The Fire Station that you can hear the signs. | {"t":29981170.0,"at":"the-fire-station","k":"night","w":"clear"}
 01:10 | Earl wrote down a dream. In the morning it'll just say "nachos." | {"t":29981170.25,"who":["earl"],"k":"night","w":"clear"}
 01:10 | Coach Reggie is lying completely still and being confused about it. | {"t":29981170.5,"who":["coach-reggie"],"k":"night","w":"clear"}
+01:10 | The light at The School flickered twice. Nobody was there to see it. | {"t":29981170.75,"at":"the-school","k":"night","w":"clear"}
