@@ -128,3 +128,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:31 | Dizzy plays the trumpet, but not today, apparently. | {"t":29981011.5,"at":"gary-s-hot-dogs","who":["dizzy"],"k":"small","mv":{"dizzy":"gary-s-hot-dogs"},"w":"clear"}
 22:31 | Officer Dan proposed a toast at Steve's Bakery, to toast. | {"t":29981011.75,"at":"steve-s-bakery","who":["officer-dan"],"k":"small","mv":{"officer-dan":"steve-s-bakery"},"w":"clear"}
 22:32 | Penny named the rubber chicken Toast. | {"t":29981012.0,"at":"the-park","who":["penny"],"k":"small","mv":{"penny":"the-park"},"w":"clear"}
+22:32 | Gladys took a picture of Duck Pond. It's mostly thumb. | {"t":29981012.25,"at":"duck-pond","who":["gladys"],"k":"small","mv":{"penny":"spruce-house","gladys":"duck-pond"},"w":"clear"}
