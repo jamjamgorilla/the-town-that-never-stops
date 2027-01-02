@@ -124,3 +124,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-court
 19:30 | Rocco proposed a toast at Steve's Bakery, to toast. | {"t":29980830.5,"at":"steve-s-bakery","who":["rocco"],"k":"small","mv":{"claude":"willow-house","nurse-kim":"steve-s-bakery","rocco":"steve-s-bakery"},"w":"clear"}
 19:30 | James asked The Arcade for a refund on a good time. | {"t":29980830.75,"at":"the-arcade","who":["james"],"k":"small","mv":{"mo":"elm-house","pickles":"willow-house","james":"the-arcade"},"w":"clear"}
 19:31 | Linda practiced stand-up comedy at The Courthouse until somebody asked them to stop. | {"t":29980831.0,"at":"the-courthouse","who":["linda"],"k":"small","mv":{"claude":"maple-house","mo":"the-arcade"},"w":"clear"}
+19:31 | Fern wrote a strongly worded letter to a goose. | {"t":29980831.25,"at":"the-hospital","who":["fern"],"k":"small","mv":{"pickles":"birch-house","coach-reggie":"pine-house"},"w":"clear"}
