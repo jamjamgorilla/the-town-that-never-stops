@@ -49,3 +49,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:11 | Otis dreamed about a second town. It had the same people but better parking. | {"t":29981171.75,"who":["otis"],"k":"night","mv":{"wendell":"maple-house"},"w":"clear"}
 01:12 | Stan rehearsed a phone call to Lorraine's Ice Cream. It went badly even in rehearsal. | {"t":29981172.0,"who":["stan"],"k":"night","w":"clear"}
 01:12 | Linda is snoring. Wendell can hear it from across town. | {"t":29981172.25,"who":["linda"],"k":"night","w":"clear"}
+01:12 | Stan ate a burrito the size of a boot in the dark at 100 percent speed. | {"t":29981172.5,"who":["stan"],"k":"night","mv":{"bucky":"hazel-house"},"w":"clear"}
