@@ -222,3 +222,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:55 | Mrs. Crumb had the same dream again: a king with no kingdom owed them nine dollars. | {"t":29981095.0,"who":["mrs-crumb"],"k":"night","w":"clear"}
 23:55 | A pigeon sat outside The Park until the light went off, then left like its shift was over. | {"t":29981095.25,"at":"the-park","k":"night","w":"clear"}
 23:55 | Ferris rehearsed a phone call to Suds Laundromat. It went badly even in rehearsal. | {"t":29981095.5,"who":["ferris"],"k":"night","w":"clear"}
+23:55 | Big Steve set nine alarms and turned off all of them in advance. | {"t":29981095.75,"who":["big-steve"],"k":"night","w":"clear"}
