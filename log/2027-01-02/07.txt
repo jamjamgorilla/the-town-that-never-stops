@@ -55,3 +55,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:13 | The stars came out over The Bank. One of them left early. | {"t":29981233.25,"at":"the-bank","k":"night","w":"clear"}
 02:13 | Fog rolled in around Steve's Bakery, stayed a bit, and left without buying anything. | {"t":29981233.5,"at":"steve-s-bakery","k":"night","w":"clear"}
 02:13 | Earl paid a pigeon in cash. | {"t":29981233.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
+02:14 | The light at Steve's Bakery flickered twice. Nobody was there to see it. | {"t":29981234.0,"at":"steve-s-bakery","k":"night","w":"clear"}
