@@ -54,3 +54,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:13 | Priya is looking out the window at a frog. The frog is looking in. | {"t":29981113.0,"who":["priya"],"k":"night","w":"clear"}
 00:13 | Somebody left the door at The Diner open. The squirrel is inside. | {"t":29981113.25,"at":"the-diner","k":"night","w":"clear"}
 00:13 | Penny laughed out loud in their sleep. Oscar would like to know why. | {"t":29981113.5,"who":["penny"],"k":"night","w":"clear"}
+00:13 | Earl shook hands with a goose. It looked official. | {"t":29981113.75,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
