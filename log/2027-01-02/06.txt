@@ -225,3 +225,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:55 | Bucky counted the windows at Train Station twice and got two answers. | {"t":29981215.75,"at":"train-station","who":["bucky"],"k":"small","mv":{"bucky":"train-station"},"w":"clear"}
 01:56 | The streetlight by The Hospital went pink for a second, then acted normal. | {"t":29981216.0,"at":"the-hospital","k":"night","mv":{"bucky":"hazel-house"},"w":"clear"}
 01:56 | Walt is lying completely still and being sleepy about it. | {"t":29981216.25,"who":["walt"],"k":"night","w":"clear"}
+01:56 | A seagull got into the trash behind Suds Laundromat. It has a system. | {"t":29981216.5,"at":"suds-laundromat","k":"night","w":"clear"}
