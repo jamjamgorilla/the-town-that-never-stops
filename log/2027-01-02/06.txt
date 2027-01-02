@@ -30,3 +30,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:07 | Theo and Lorraine had the same dream and will never find out. | {"t":29981167.0,"who":["theo"],"k":"night","w":"clear"}
 01:07 | Pickles is practicing lifting medium weights in the dark. The neighbors know. | {"t":29981167.25,"who":["pickles"],"k":"night","w":"clear"}
 01:07 | All the birds on the roof of The School moved over by one. | {"t":29981167.5,"at":"the-school","k":"night","w":"clear"}
+01:07 | A raccoon sat outside Town Hall until the light went off, then left like its shift was over. | {"t":29981167.75,"at":"town-hall","k":"night","w":"clear"}
