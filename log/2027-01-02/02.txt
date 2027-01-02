@@ -120,3 +120,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 21:29 | Small Steve held a tiny funeral for nachos. | {"t":29980949.5,"at":"steve-s-bakery","who":["small-steve"],"k":"small","mv":{"claude":"the-diner","agnes":"the-observatory"},"w":"clear"}
 21:29 | James tripped over nothing and blamed Dizzy. | {"t":29980949.75,"at":"the-observatory","who":["james","dizzy"],"k":"small","mv":{"lorraine":"hank-s-farm","dizzy":"the-observatory"},"w":"clear"}
 21:30 | Hank waved at Dizzy. Dizzy was waving at somebody else. | {"t":29980950.0,"at":"lorraine-s-ice-cream","who":["hank","dizzy"],"k":"small","mv":{"mo":"maple-house","pickles":"hank-s-farm","dizzy":"lorraine-s-ice-cream"},"w":"clear"}
+21:30 | Rocco is wearing two hats in case one gets tired. | {"t":29980950.25,"at":"the-library","who":["rocco"],"k":"small","mv":{"roxy":"walnut-house","delphine":"the-library","rocco":"the-library"},"w":"clear"}
