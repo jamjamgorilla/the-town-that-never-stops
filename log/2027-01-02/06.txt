@@ -113,3 +113,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:27 | Earl opened a door at The Park that nobody has seen before. Closed it. | {"t":29981187.75,"at":"the-park","who":["earl"],"k":"night","mv":{"earl":"the-park"},"w":"clear"}
 01:28 | A thud came from under Lorraine's Ice Cream. | {"t":29981188.0,"at":"lorraine-s-ice-cream","k":"night","w":"clear"}
 01:28 | Brenda whispered "a wet sock teaches twice" to the ceiling. The ceiling has heard it before. | {"t":29981188.25,"who":["brenda"],"k":"night","w":"clear"}
+01:28 | Rocco and Chuck are both awake and don't know it. | {"t":29981188.5,"who":["rocco"],"k":"night","w":"clear"}
