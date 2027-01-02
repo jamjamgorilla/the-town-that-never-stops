@@ -2,3 +2,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:00 | Hank came to The Courthouse dressed for a different event. | {"t":29980860.0,"at":"the-courthouse","who":["hank"],"k":"small","mv":{"james":"steve-s-bakery","ferris":"elm-house","hank":"the-courthouse"},"w":"clear"}
 20:00 | Fern told Moira a joke. Moira laughed before the ending. | {"t":29980860.25,"at":"mo-s-garage","who":["fern","moira"],"k":"small","mv":{"officer-dan":"the-diner","roxy":"willow-house","fern":"mo-s-garage","moira":"mo-s-garage"},"w":"clear"}
 20:00 | Walt made a sandcastle at The Arcade. There's no sand there. | {"t":29980860.5,"at":"the-arcade","who":["walt"],"k":"small","mv":{"delphine":"walnut-house","penny":"maple-house"},"w":"clear"}
+20:00 | Otis lost a race against a paper bag. | {"t":29980860.75,"at":"the-bank","who":["otis"],"k":"small","mv":{"claude":"cedar-house","james":"the-arcade"},"w":"clear"}
