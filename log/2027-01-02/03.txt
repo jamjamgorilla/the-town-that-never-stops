@@ -48,3 +48,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:11 | Otis asked Penny to hold the parking meter for "one second." It's been an hour. | {"t":29980991.5,"at":"the-park","who":["otis","penny"],"k":"small","mv":{"penny":"the-park"},"w":"clear"}
 22:11 | Moira and Beatrix split spaghetti and it got awkward. | {"t":29980991.75,"at":"train-station","who":["moira","beatrix"],"k":"small","mv":{"penny":"spruce-house","stan":"spruce-house","beatrix":"train-station"},"w":"clear"}
 22:12 | Tobias came to The Library dressed for a different event. | {"t":29980992.0,"at":"the-library","who":["tobias"],"k":"small","w":"clear"}
+22:12 | Harold made a sandcastle at The Observatory. There's no sand there. | {"t":29980992.25,"at":"the-observatory","who":["harold"],"k":"small","w":"clear"}
