@@ -102,3 +102,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 21:25 | Theo told Gary "we need to talk", then forgot about what. | {"t":29980945.0,"at":"gary-s-hot-dogs","who":["theo","gary"],"k":"small","mv":{"agnes":"cedar-house","wendell":"the-park","theo":"gary-s-hot-dogs","gary":"gary-s-hot-dogs"},"w":"clear"}
 21:25 | Stan did a cartwheel at Lorraine's Ice Cream. Most of one. | {"t":29980945.25,"at":"lorraine-s-ice-cream","who":["stan"],"k":"small","mv":{"lorraine":"cedar-house","mo":"hank-s-farm"},"w":"clear"}
 21:25 | Otis tried to high five a street sign. | {"t":29980945.5,"at":"lorraine-s-ice-cream","who":["otis"],"k":"small","mv":{"claude":"hank-s-farm","wendell":"elm-house"},"w":"clear"}
+21:25 | Juniper drew Bucky as a raccoon. Bucky wants a copy. | {"t":29980945.75,"at":"the-school","who":["juniper","bucky"],"k":"small","fx":"heart","mv":{"penny":"the-park","bucky":"the-school"},"w":"clear"}
