@@ -145,3 +145,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:35 | Stan is snoring. Oscar can hear it from across town. | {"t":29981195.75,"who":["stan"],"k":"night","w":"clear"}
 01:36 | Earl left spaghetti on the steps of Hank's Farm with a note that says "for later." | {"t":29981196.0,"at":"hank-s-farm","who":["earl"],"k":"night","mv":{"earl":"hank-s-farm"},"w":"clear"}
 01:36 | Juniper got up for water and stepped on something. The town heard about it. | {"t":29981196.25,"who":["juniper"],"k":"night","w":"clear"}
+01:36 | Agnes wrote down a dream. In the morning it'll just say "a baked potato." | {"t":29981196.5,"who":["agnes"],"k":"night","w":"clear"}
