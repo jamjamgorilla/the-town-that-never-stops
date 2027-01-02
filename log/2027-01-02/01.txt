@@ -145,3 +145,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:35 | Walt tried to haggle at Mo's Garage and somehow paid more. | {"t":29980895.75,"at":"mo-s-garage","who":["walt"],"k":"small","mv":{"nurse-kim":"hazel-house","james":"steve-s-bakery","walt":"mo-s-garage"},"w":"clear"}
 20:36 | Beatrix sold Walt a map of The Diner. It's a drawing of a door. | {"t":29980896.0,"at":"the-diner","who":["beatrix","walt"],"k":"small","mv":{"nurse-kim":"the-arcade","walt":"the-diner"},"w":"clear"}
 20:36 | Oscar tried to pay at Steve's Bakery with a really good story. | {"t":29980896.25,"at":"steve-s-bakery","who":["oscar"],"k":"small","mv":{"small-steve":"birch-house","penny":"maple-house"},"w":"clear"}
+20:36 | A turtle followed Agnes all the way to Lorraine's Ice Cream. | {"t":29980896.5,"at":"lorraine-s-ice-cream","who":["agnes"],"k":"small","mv":{"small-steve":"elm-house"},"w":"clear"}
