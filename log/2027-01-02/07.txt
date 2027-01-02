@@ -70,3 +70,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:17 | Chuck is asleep with one eye open. The other one is the problem. | {"t":29981237.0,"who":["chuck"],"k":"night","w":"clear"}
 02:17 | Ferris dreamed of winning the lottery and spending it all on a pickle. | {"t":29981237.25,"who":["ferris"],"k":"night","w":"clear"}
 02:17 | Earl is carrying a ladder away from Suds Laundromat. They arrived without one. | {"t":29981237.5,"at":"suds-laundromat","who":["earl"],"k":"night","mv":{"earl":"suds-laundromat"},"w":"clear"}
+02:17 | A leaf blew all the way from Steve's Bakery to somewhere better. | {"t":29981237.75,"at":"steve-s-bakery","k":"night","w":"clear"}
