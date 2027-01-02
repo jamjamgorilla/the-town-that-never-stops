@@ -49,3 +49,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:11 | Fern asked a goose for advice and seems happy with it. | {"t":29980871.75,"at":"the-arcade","who":["fern"],"k":"small","mv":{"mo":"elm-house","penny":"the-park"},"w":"clear"}
 20:12 | Linda found a sword from a gift shop in a bush near Lorraine's Ice Cream and kept it. | {"t":29980872.0,"at":"lorraine-s-ice-cream","who":["linda"],"k":"small","mv":{"stan":"spruce-house","james":"birch-house"},"w":"clear"}
 20:12 | Officer Dan fixed a wobbly table at Gary's Hot Dogs with one single grape. | {"t":29980872.25,"at":"gary-s-hot-dogs","who":["officer-dan"],"k":"small","mv":{"mo":"the-diner","coach-reggie":"pine-house"},"w":"clear"}
+20:12 | Brenda took a picture of Suds Laundromat. It's mostly thumb. | {"t":29980872.5,"at":"suds-laundromat","who":["brenda"],"k":"small","mv":{"wendell":"cedar-house","small-steve":"the-library"},"w":"clear"}
