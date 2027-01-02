@@ -181,3 +181,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:44 | Stan woke up, said "The Hospital" very clearly, and has no memory of it. | {"t":29981144.75,"who":["stan"],"k":"night","w":"clear"}
 00:45 | Bucky told a stranger "a chair is a bed for sitting" and walked off. | {"t":29981145.0,"at":"the-hospital","who":["bucky"],"k":"small","mv":{"bucky":"the-hospital"},"w":"clear"}
 00:45 | Ferris and Stan are both awake and don't know it. | {"t":29981145.25,"who":["ferris"],"k":"night","w":"clear"}
+00:45 | Delphine is lying completely still and being betrayed about it. | {"t":29981145.5,"who":["delphine"],"k":"night","w":"clear"}
