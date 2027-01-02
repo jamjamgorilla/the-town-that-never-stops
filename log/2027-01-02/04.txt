@@ -45,3 +45,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:10 | Doris is eating one single grape over the sink so it doesn't count. | {"t":29981050.75,"who":["doris"],"k":"night","w":"clear"}
 23:11 | Moira is reading old messages from Pickles and getting important all over again. | {"t":29981051.0,"who":["moira"],"k":"night","w":"clear"}
 23:11 | Earl walked past Mo's Garage, nodded at nothing, and kept going. | {"t":29981051.25,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"clear"}
+23:11 | Theo has decided to only walk in straight lines today. | {"t":29981051.5,"at":"duck-pond","who":["theo"],"k":"small","w":"clear"}
