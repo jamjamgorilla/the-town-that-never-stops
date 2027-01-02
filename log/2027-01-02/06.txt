@@ -148,3 +148,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:36 | Agnes wrote down a dream. In the morning it'll just say "a baked potato." | {"t":29981196.5,"who":["agnes"],"k":"night","w":"clear"}
 01:36 | The mannequin in the window of The Fire Station is facing the other way now. | {"t":29981196.75,"at":"the-fire-station","k":"night","w":"clear"}
 01:37 | The front window of Town Hall fogged up from the inside. | {"t":29981197.0,"at":"town-hall","k":"night","w":"clear"}
+01:37 | A bus nobody has a schedule for stopped at The School. No one got off. | {"t":29981197.25,"at":"the-school","k":"night","w":"clear"}
