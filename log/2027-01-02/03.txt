@@ -201,3 +201,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:49 | Big Steve held the door at Gary's Hot Dogs for eleven people and is now stuck there. | {"t":29981029.75,"at":"gary-s-hot-dogs","who":["big-steve"],"k":"small","mv":{"tobias":"elm-house"},"w":"clear"}
 22:50 | Tobias asked Suds Laundromat if they had this in blue. It was a wall. | {"t":29981030.0,"at":"suds-laundromat","who":["tobias"],"k":"small","mv":{"tobias":"suds-laundromat"},"w":"clear"}
 22:50 | Moira yelled "I'm fine" from very far away. | {"t":29981030.25,"at":"suds-laundromat","who":["moira"],"k":"small","w":"clear"}
+22:50 | Lou polished the framed photo of soup again. It's the third time today. | {"t":29981030.5,"at":"the-diner","who":["lou"],"k":"small","w":"clear"}
