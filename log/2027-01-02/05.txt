@@ -84,3 +84,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:20 | Earl is standing very still next to Mo's Garage. A pigeon is copying him. | {"t":29981120.5,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"clear"}
 00:20 | Mrs. Crumb is lying completely still and being unwell about it. | {"t":29981120.75,"who":["mrs-crumb"],"k":"night","w":"clear"}
 00:21 | A balloon came down behind Suds Laundromat. It's from a party nobody remembers. | {"t":29981121.0,"at":"suds-laundromat","k":"night","w":"clear"}
+00:21 | The awning at Steve's Bakery let go of all its water at once. | {"t":29981121.25,"at":"steve-s-bakery","k":"night","w":"clear"}
