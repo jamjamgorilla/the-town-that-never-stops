@@ -59,3 +59,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:14 | Wendell tried on glasses that aren't theirs and saw everything. | {"t":29980874.25,"at":"the-diner","who":["wendell"],"k":"small","mv":{"penny":"elm-house","agnes":"the-observatory"},"w":"clear"}
 20:14 | Stan tried to pet a frog that turned out to be a hat. | {"t":29980874.5,"at":"gary-s-hot-dogs","who":["stan"],"k":"small","mv":{"james":"the-arcade"},"w":"clear"}
 20:14 | Agnes returned something to Suds Laundromat that was never from Suds Laundromat. | {"t":29980874.75,"at":"suds-laundromat","who":["agnes"],"k":"small","mv":{"james":"the-park","coach-reggie":"steve-s-bakery","agnes":"suds-laundromat"},"w":"clear"}
+20:15 | Stan opened an umbrella indoors at Steve's Bakery. Everybody left. | {"t":29980875.0,"at":"steve-s-bakery","who":["stan"],"k":"small","mv":{"claude":"gary-s-hot-dogs","roxy":"birch-house","stan":"steve-s-bakery"},"w":"clear"}
