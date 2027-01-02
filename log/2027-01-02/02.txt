@@ -212,3 +212,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 21:52 | Wendell read a whole sign at The School out loud, slowly. | {"t":29980972.5,"at":"the-school","who":["wendell"],"k":"small","mv":{"mo":"steve-s-bakery","nurse-kim":"the-arcade","wendell":"the-school"},"w":"clear"}
 21:52 | Brenda started learning whittling. It is not going well. | {"t":29980972.75,"at":"the-courthouse","who":["brenda"],"k":"small","mv":{"lorraine":"steve-s-bakery","wendell":"willow-house","brenda":"the-courthouse"},"w":"clear"}
 21:53 | Officer Dan is wearing their shirt backwards. It's been hours. | {"t":29980973.0,"at":"the-diner","who":["officer-dan"],"k":"small","mv":{"james":"spruce-house","mo":"hank-s-farm"},"w":"clear"}
+21:53 | Officer Dan put way too much salt on a baked potato and ate it out of pride. | {"t":29980973.25,"at":"the-diner","who":["officer-dan"],"k":"small","mv":{"stan":"the-park","nurse-kim":"the-observatory"},"w":"clear"}
