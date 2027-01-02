@@ -52,3 +52,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:12 | James is asleep with one eye open. The other one is the problem. | {"t":29981052.5,"who":["james"],"k":"night","w":"clear"}
 23:12 | Otis is snoring. Rocco can hear it from across town. | {"t":29981052.75,"who":["otis"],"k":"night","w":"clear"}
 23:13 | A shopping cart rolled past Hank's Farm on its own. | {"t":29981053.0,"at":"hank-s-farm","k":"night","w":"clear"}
+23:13 | Somebody left the door at The Courthouse open. The turtle is inside. | {"t":29981053.25,"at":"the-courthouse","k":"night","w":"clear"}
