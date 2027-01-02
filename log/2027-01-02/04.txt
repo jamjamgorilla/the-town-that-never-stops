@@ -47,3 +47,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:11 | Earl walked past Mo's Garage, nodded at nothing, and kept going. | {"t":29981051.25,"at":"mo-s-garage","who":["earl"],"k":"night","mv":{"earl":"mo-s-garage"},"w":"clear"}
 23:11 | Theo has decided to only walk in straight lines today. | {"t":29981051.5,"at":"duck-pond","who":["theo"],"k":"small","w":"clear"}
 23:11 | A cat sat outside Lorraine's Ice Cream until the light went off, then left like its shift was over. | {"t":29981051.75,"at":"lorraine-s-ice-cream","k":"night","w":"clear"}
+23:12 | The streetlight by Suds Laundromat went pink for a second, then acted normal. | {"t":29981052.0,"at":"suds-laundromat","k":"night","w":"clear"}
