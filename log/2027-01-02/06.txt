@@ -222,3 +222,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:55 | Roxy started one chapter four chapters ago. | {"t":29981215.0,"who":["roxy"],"k":"night","w":"clear"}
 01:55 | A crow tried the door at The Fire Station. Then the window. Then it knocked. | {"t":29981215.25,"at":"the-fire-station","k":"night","w":"clear"}
 01:55 | Brenda and Officer Dan had the same dream and will never find out. | {"t":29981215.5,"who":["brenda"],"k":"night","w":"clear"}
+01:55 | Bucky counted the windows at Train Station twice and got two answers. | {"t":29981215.75,"at":"train-station","who":["bucky"],"k":"small","mv":{"bucky":"train-station"},"w":"clear"}
