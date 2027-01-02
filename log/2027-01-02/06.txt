@@ -119,3 +119,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:29 | The cooler at Steve's Bakery turned itself on and is very proud of it. | {"t":29981189.25,"at":"steve-s-bakery","k":"night","w":"clear"}
 01:29 | Earl ate a pickle on a bench and checked the time every ten seconds. | {"t":29981189.5,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 01:29 | Harold heard marbles outside and decided it was none of their business. | {"t":29981189.75,"who":["harold"],"k":"night","w":"clear"}
+01:30 | Chuck is whispering to a parking meter. | {"t":29981190.0,"at":"steve-s-bakery","who":["chuck"],"k":"small","mv":{"chuck":"steve-s-bakery"},"w":"clear"}
