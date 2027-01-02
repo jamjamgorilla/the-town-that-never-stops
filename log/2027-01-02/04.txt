@@ -227,3 +227,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:56 | The mannequin in the window of Suds Laundromat is facing the other way now. | {"t":29981096.25,"at":"suds-laundromat","k":"night","w":"clear"}
 23:56 | Delphine woke up, said "The School" very clearly, and has no memory of it. | {"t":29981096.5,"who":["delphine"],"k":"night","w":"clear"}
 23:56 | The awning at The Arcade let go of all its water at once. | {"t":29981096.75,"at":"the-arcade","k":"night","w":"clear"}
+23:57 | Bucky keeps hearing marbles. It's the pipes. It's probably the pipes. | {"t":29981097.0,"who":["bucky"],"k":"night","w":"clear"}
