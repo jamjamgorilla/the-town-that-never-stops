@@ -156,3 +156,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 21:38 | Claude found a dollar outside Mo's Garage and bragged about it. | {"t":29980958.5,"at":"mo-s-garage","who":["claude"],"k":"small","mv":{"ferris":"cedar-house"},"w":"clear"}
 21:38 | Agnes said "you too" when nobody had said anything. | {"t":29980958.75,"at":"the-park","who":["agnes"],"k":"small","mv":{"penny":"steve-s-bakery","gladys":"spruce-house","agnes":"the-park"},"w":"clear"}
 21:39 | Fern caught Lorraine talking to a goat about them. | {"t":29980959.0,"at":"the-library","who":["lorraine","fern"],"k":"small","mv":{"pickles":"maple-house","wendell":"cedar-house","lorraine":"the-library","fern":"the-library"},"w":"clear"}
+21:39 | Bucky got recognized as "the one who digs holes" and signed a napkin. | {"t":29980959.25,"at":"the-school","who":["bucky"],"k":"small","mv":{"penny":"maple-house","lorraine":"pine-house"},"w":"clear"}
