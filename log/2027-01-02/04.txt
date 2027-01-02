@@ -171,3 +171,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:42 | Brenda tried counting sheep and got a cat. | {"t":29981082.25,"who":["brenda"],"k":"night","w":"clear"}
 23:42 | The front window of Gary's Hot Dogs fogged up from the inside. | {"t":29981082.5,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
 23:42 | A crow got into the trash behind The Fire Station. It has a system. | {"t":29981082.75,"at":"the-fire-station","k":"night","w":"clear"}
+23:43 | Linda whispered "soup is just hot weather" to the ceiling. The ceiling has heard it before. | {"t":29981083.0,"who":["linda"],"k":"night","w":"clear"}
