@@ -232,3 +232,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:57 | The wind moved a chair outside The Courthouse. It looks better there. | {"t":29981157.5,"at":"the-courthouse","k":"night","w":"clear"}
 00:57 | Earl tapped twice on the wall of Steve's Bakery. The wall tapped back once. | {"t":29981157.75,"at":"steve-s-bakery","who":["earl"],"k":"night","w":"clear"}
 00:58 | Coach Reggie made James promise not to tell. James told The Bank. | {"t":29981158.0,"at":"the-bank","who":["coach-reggie","james"],"k":"small","mv":{"coach-reggie":"the-bank","james":"the-bank"},"w":"clear"}
+00:58 | Laughing, then coughing came from the roof of Train Station, then a pause, then an apology. | {"t":29981158.25,"at":"train-station","k":"night","w":"clear"}
