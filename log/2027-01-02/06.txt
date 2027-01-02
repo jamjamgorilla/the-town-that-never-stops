@@ -190,3 +190,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:47 | Marge fell asleep with the TV on. The TV is watching Marge now. | {"t":29981207.0,"who":["marge"],"k":"night","w":"clear"}
 01:47 | Earl counted the windows on The School and got a different number than last night. | {"t":29981207.25,"at":"the-school","who":["earl"],"k":"night","mv":{"earl":"the-school"},"w":"clear"}
 01:47 | The phone at Train Station rang eleven times. On the twelfth, it stopped itself. | {"t":29981207.5,"at":"train-station","k":"night","w":"clear"}
+01:47 | Earl tapped twice on the wall of Steve's Bakery. The wall tapped back once. | {"t":29981207.75,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"clear"}
