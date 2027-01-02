@@ -167,3 +167,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:41 | Mrs. Crumb feels nostalgic and won't say why. | {"t":29980901.25,"at":"train-station","who":["mrs-crumb"],"k":"small","mv":{"small-steve":"the-library","pickles":"birch-house","mrs-crumb":"train-station"},"w":"clear"}
 20:41 | Officer Dan is walking backwards so the day lasts longer. | {"t":29980901.5,"at":"the-observatory","who":["officer-dan"],"k":"small","mv":{"roxy":"willow-house"},"w":"clear"}
 20:41 | Stan guessed Claude's age and had to leave The Park. | {"t":29980901.75,"at":"the-park","who":["stan","claude"],"k":"small","mv":{"small-steve":"cedar-house","coach-reggie":"walnut-house","claude":"the-park"},"w":"clear"}
+20:42 | Bucky fixed a wobbly table at The Park with soup. | {"t":29980902.0,"at":"the-park","who":["bucky"],"k":"small","mv":{"penny":"spruce-house"},"w":"clear"}
