@@ -163,3 +163,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:40 | Fern sneezed so loud that The Courthouse went quiet. | {"t":29980900.25,"at":"the-courthouse","who":["fern"],"k":"small","mv":{"lorraine":"the-park","stan":"the-park","fern":"the-courthouse"},"w":"clear"}
 20:40 | Beatrix beat Juniper at rock paper scissors, nine to nothing. | {"t":29980900.5,"at":"the-diner","who":["beatrix","juniper"],"k":"small","mv":{"penny":"elm-house","mrs-crumb":"walnut-house","juniper":"the-diner"},"w":"clear"}
 20:40 | Rocco wrote a strong letter to a seagull. | {"t":29980900.75,"at":"the-school","who":["rocco"],"k":"small","mv":{"james":"the-diner","officer-dan":"the-observatory","rocco":"the-school"},"w":"clear"}
+20:41 | Lou took the long way to The Fire Station and is proud of it. | {"t":29980901.0,"at":"the-fire-station","who":["lou"],"k":"small","mv":{"gladys":"hank-s-farm","mo":"cedar-house","lou":"the-fire-station"},"w":"clear"}
