@@ -28,3 +28,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:06 | Otis described Dizzy as "has not played the trumpet well." Dizzy is thinking about it. | {"t":29980986.5,"at":"duck-pond","who":["dizzy","otis"],"k":"small","mv":{"otis":"duck-pond"},"w":"clear"}
 22:06 | Roxy asked Duck Pond how it was doing. It rippled. | {"t":29980986.75,"at":"duck-pond","who":["roxy"],"k":"small","mv":{"nurse-kim":"maple-house","roxy":"duck-pond"},"w":"clear"}
 22:07 | Rocco is wearing two hats in case one gets tired. | {"t":29980987.0,"at":"mo-s-garage","who":["rocco"],"k":"small","w":"clear"}
+22:07 | Rocco told a stray dog to act natural. | {"t":29980987.25,"at":"the-park","who":["rocco"],"k":"small","mv":{"penny":"spruce-house","rocco":"the-park"},"w":"clear"}
