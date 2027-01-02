@@ -92,3 +92,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:22 | Tobias works at Mo's Garage now, because they stood there too long. | {"t":29981182.5,"at":"mo-s-garage","who":["tobias"],"k":"small","mv":{"tobias":"mo-s-garage"},"w":"clear"}
 01:22 | Quiet. Even the chickens are asleep. | {"t":29981182.75,"at":"walnut-house","k":"night","w":"clear"}
 01:23 | Brenda has been "about to go to bed" since nine. | {"t":29981183.0,"who":["brenda"],"k":"night","w":"clear"}
+01:23 | Earl heard a microwave finishing from the kitchen and blamed the kitchen. | {"t":29981183.25,"who":["earl"],"k":"night","w":"clear"}
