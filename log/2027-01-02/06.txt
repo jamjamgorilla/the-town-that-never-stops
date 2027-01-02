@@ -208,3 +208,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:51 | Hank had a nightmare about competitive napping. There was a judge. | {"t":29981211.5,"who":["hank"],"k":"night","w":"clear"}
 01:51 | Earl waved up at the roof of The Courthouse. Something waved back. | {"t":29981211.75,"at":"the-courthouse","who":["earl"],"k":"night","mv":{"earl":"the-courthouse"},"w":"clear"}
 01:52 | Gladys had the same dream again: the inventor of stairs had their face. | {"t":29981212.0,"who":["gladys"],"k":"night","w":"clear"}
+01:52 | Walt and Claude both think they invented ice cream in the rain. | {"t":29981212.25,"at":"the-school","who":["walt","claude"],"k":"small","mv":{"claude":"the-school"},"w":"clear"}
