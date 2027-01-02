@@ -193,3 +193,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:47 | Chuck asked Bucky for help. Bucky said "it was already like that." | {"t":29980907.75,"at":"the-park","who":["bucky","chuck"],"k":"small","mv":{"james":"the-diner","small-steve":"spruce-house","chuck":"the-park"},"w":"clear"}
 20:48 | Marge did a cartwheel at Suds Laundromat. Most of one. | {"t":29980908.0,"at":"suds-laundromat","who":["marge"],"k":"small","mv":{"stan":"the-library","nurse-kim":"birch-house"},"w":"clear"}
 20:48 | Theo stared into The Library's window, then realized people were inside. | {"t":29980908.25,"at":"the-library","who":["theo"],"k":"small","mv":{"stan":"willow-house","mo":"the-arcade"},"w":"clear"}
+20:48 | Walt is still talking about the time Ferris brought a door to dinner. | {"t":29980908.5,"at":"the-observatory","who":["walt"],"k":"small","mv":{"agnes":"the-library"},"w":"clear"}
