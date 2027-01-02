@@ -140,3 +140,4 @@ start | {"people":{"gary":["Gary","the-park",638827],"linda":["Linda","the-court
 19:34 | Mrs. Crumb made Beatrix promise not to tell. Beatrix told The Bank. | {"t":29980834.5,"at":"the-bank","who":["mrs-crumb","beatrix"],"k":"small","mv":{"lorraine":"gary-s-hot-dogs","ferris":"hazel-house","mrs-crumb":"the-bank","beatrix":"the-bank"},"w":"clear"}
 19:34 | Chuck lost a thumb war against themselves. | {"t":29980834.75,"at":"the-diner","who":["chuck"],"k":"small","mv":{"gladys":"the-observatory","wendell":"the-library","chuck":"the-diner"},"w":"clear"}
 19:35 | Moira challenged Oscar to a walk-off. Neither of them knows what that is. | {"t":29980835.0,"at":"the-observatory","who":["moira","oscar"],"k":"small","mv":{"penny":"the-park","oscar":"the-observatory"},"w":"clear"}
+19:35 | Otis pressed every button at The Arcade. | {"t":29980835.25,"at":"the-arcade","who":["otis"],"k":"small","mv":{"james":"the-diner","otis":"the-arcade"},"w":"clear"}
