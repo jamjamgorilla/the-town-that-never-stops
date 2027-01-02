@@ -9,3 +9,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:01 | Mo tipped The Diner in buttons. | {"t":29980861.75,"at":"the-diner","who":["mo"],"k":"small","mv":{"delphine":"hank-s-farm","wendell":"gary-s-hot-dogs","mo":"the-diner"},"w":"clear"}
 20:02 | Coach Reggie challenged Juniper to a walk-off. Neither of them knows what that is. | {"t":29980862.0,"at":"train-station","who":["coach-reggie","juniper"],"k":"small","mv":{"officer-dan":"steve-s-bakery","coach-reggie":"train-station","juniper":"train-station"},"w":"clear"}
 20:02 | Walt whistled the same four notes for half an hour. | {"t":29980862.25,"at":"the-arcade","who":["walt"],"k":"small","mv":{"mo":"spruce-house","ferris":"birch-house"},"w":"clear"}
+20:02 | Juniper caught a boot at Duck Pond. It fits. | {"t":29980862.5,"at":"duck-pond","who":["juniper"],"k":"small","mv":{"roxy":"pine-house","nurse-kim":"elm-house","juniper":"duck-pond"},"w":"clear"}
