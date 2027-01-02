@@ -14,3 +14,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:03 | A possum tried the door at Hank's Farm. Then the window. Then it knocked. | {"t":29981103.0,"at":"hank-s-farm","k":"night","w":"clear"}
 00:03 | Roxy sat up, said "if it squeaks, it's working", and went back to sleep. | {"t":29981103.25,"who":["roxy"],"k":"night","w":"clear"}
 00:03 | The stars came out over The School. One of them left early. | {"t":29981103.5,"at":"the-school","k":"night","w":"clear"}
+00:03 | Tobias is reading old messages from Doris and getting dizzy all over again. | {"t":29981103.75,"who":["tobias"],"k":"night","w":"clear"}
