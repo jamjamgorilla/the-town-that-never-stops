@@ -212,3 +212,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:52 | Tobias talked in their sleep. It was mostly the word "soup." | {"t":29981212.5,"who":["tobias"],"k":"night","w":"clear"}
 01:52 | Earl is carrying a ladder away from Town Hall. They arrived without one. | {"t":29981212.75,"at":"town-hall","who":["earl"],"k":"night","mv":{"earl":"town-hall"},"w":"clear"}
 01:53 | Small Steve tried sleeping on the other side of the bed. It's a different country over there. | {"t":29981213.0,"who":["small-steve"],"k":"night","w":"clear"}
+01:53 | Somebody left the door at Mo's Garage open. The stray dog is inside. | {"t":29981213.25,"at":"mo-s-garage","k":"night","w":"clear"}
