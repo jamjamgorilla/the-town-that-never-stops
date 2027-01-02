@@ -115,3 +115,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:28 | A paper bag did a full lap around Suds Laundromat. | {"t":29981248.25,"at":"suds-laundromat","k":"night","mv":{"wendell":"maple-house"},"w":"clear"}
 02:28 | Beatrix and Pickles are both awake and don't know it. | {"t":29981248.5,"who":["beatrix"],"k":"night","w":"clear"}
 02:28 | Gladys rehearsed a phone call to Suds Laundromat. It went badly even in rehearsal. | {"t":29981248.75,"who":["gladys"],"k":"night","w":"clear"}
+02:29 | Somebody left a chair facing the wall outside Hank's Farm. | {"t":29981249.0,"at":"hank-s-farm","k":"night","w":"clear"}
