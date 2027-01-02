@@ -98,3 +98,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:24 | Somebody is playing puppetry music far away. Nobody knows what that means. | {"t":29981064.0,"at":"walnut-house","k":"night","w":"clear"}
 23:24 | Linda has been "about to go to bed" since nine. | {"t":29981064.25,"who":["linda"],"k":"night","w":"clear"}
 23:24 | A pigeon is on the roof of The Park. It got there somehow. | {"t":29981064.5,"at":"the-park","k":"night","w":"clear"}
+23:24 | Harold is burying something at Hank's Farm and humming. | {"t":29981064.75,"at":"hank-s-farm","who":["harold"],"k":"small","mv":{"harold":"hank-s-farm"},"w":"clear"}
