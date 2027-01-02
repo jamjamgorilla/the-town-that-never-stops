@@ -112,3 +112,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:27 | James stood in the wrong line at The Hospital for forty minutes. | {"t":29981007.5,"at":"the-hospital","who":["james"],"k":"small","mv":{"james":"the-hospital"},"w":"clear"}
 22:27 | Mo waved at Mrs. Crumb. Mrs. Crumb was waving at somebody else. | {"t":29981007.75,"at":"the-library","who":["mo","mrs-crumb"],"k":"small","mv":{"mo":"the-library","mrs-crumb":"the-library"},"w":"clear"}
 22:28 | Tobias flew a kite at The Park. The kite had other plans. | {"t":29981008.0,"at":"the-park","who":["tobias"],"k":"small","mv":{"mo":"cedar-house","tobias":"the-park"},"w":"clear"}
+22:28 | Beatrix and Dizzy high fived and missed. They are both pretending it was planned. | {"t":29981008.25,"at":"the-observatory","who":["beatrix","dizzy"],"k":"small","mv":{"tobias":"elm-house","beatrix":"the-observatory","dizzy":"the-observatory"},"w":"clear"}
