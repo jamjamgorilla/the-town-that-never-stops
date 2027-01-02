@@ -161,3 +161,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:39 | Beatrix asked what's good at Steve's Bakery. Everybody looked at the floor. | {"t":29981019.75,"at":"steve-s-bakery","who":["beatrix"],"k":"small","mv":{"beatrix":"steve-s-bakery"},"w":"clear"}
 22:40 | Claude tried to high five a street sign. | {"t":29981020.0,"at":"duck-pond","who":["claude"],"k":"small","mv":{"claude":"duck-pond"},"w":"clear"}
 22:40 | Officer Dan lost the metal detector somewhere near The Arcade. | {"t":29981020.25,"at":"the-arcade","who":["officer-dan"],"k":"small","mv":{"officer-dan":"the-arcade"},"w":"clear"}
+22:40 | Doris moved a chair at The School one inch. Much better. | {"t":29981020.5,"at":"the-school","who":["doris"],"k":"small","mv":{"delphine":"hazel-house"},"w":"clear"}
