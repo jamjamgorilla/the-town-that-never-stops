@@ -69,3 +69,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:16 | Lorraine and Oscar agreed on something, then checked if they were sick. | {"t":29980996.75,"at":"hank-s-farm","who":["lorraine","oscar"],"k":"small","mv":{"lorraine":"hank-s-farm"},"w":"clear"}
 22:17 | James lost a race against a paper bag. | {"t":29980997.0,"at":"the-courthouse","who":["james"],"k":"small","mv":{"james":"the-courthouse"},"w":"clear"}
 22:17 | Stan asked to speak to whoever is in charge at Train Station. It was them. | {"t":29980997.25,"at":"train-station","who":["stan"],"k":"small","mv":{"small-steve":"maple-house","lorraine":"spruce-house","stan":"train-station"},"w":"clear"}
+22:17 | Fern fell in at Duck Pond and said it was on purpose. | {"t":29980997.5,"at":"duck-pond","who":["fern"],"k":"small","mv":{"james":"birch-house","fern":"duck-pond"},"w":"clear"}
