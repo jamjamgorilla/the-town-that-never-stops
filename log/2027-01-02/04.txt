@@ -69,3 +69,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:16 | Small Steve started one chapter four chapters ago. | {"t":29981056.75,"who":["small-steve"],"k":"night","w":"clear"}
 23:17 | The awning at The Hospital let go of all its water at once. | {"t":29981057.0,"at":"the-hospital","k":"night","w":"clear"}
 23:17 | A raccoon is asleep on the steps of Gary's Hot Dogs. | {"t":29981057.25,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
+23:17 | Otis keeps hearing one clap. It's the pipes. It's probably the pipes. | {"t":29981057.5,"who":["otis"],"k":"night","w":"clear"}
