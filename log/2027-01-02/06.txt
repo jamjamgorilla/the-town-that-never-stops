@@ -96,3 +96,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:23 | Ferris talked in their sleep. It was mostly the word "soup." | {"t":29981183.5,"who":["ferris"],"k":"night","w":"clear"}
 01:23 | James dreamed that the bakery uses store-bought bread. | {"t":29981183.75,"who":["james"],"k":"night","w":"clear"}
 01:24 | Rocco turned the pillow over to the cold side. Best moment of the week. | {"t":29981184.0,"who":["rocco"],"k":"night","w":"clear"}
+01:24 | Gary dreamed they were dizzy. Woke up important. | {"t":29981184.25,"who":["gary"],"k":"night","w":"clear"}
