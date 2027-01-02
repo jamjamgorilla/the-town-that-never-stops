@@ -105,3 +105,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:25 | The sign at The School buzzed, said "PEN", and went dark. | {"t":29981185.75,"at":"the-school","k":"night","w":"clear"}
 01:26 | Somebody left the door at The School open. The raccoon is inside. | {"t":29981186.0,"at":"the-school","k":"night","w":"clear"}
 01:26 | Fern dreamed about Moira. In the dream, Moira knew their password. | {"t":29981186.25,"who":["fern"],"k":"night","w":"clear"}
+01:26 | Dizzy had a nightmare about birdwatching. There was a judge. | {"t":29981186.5,"who":["dizzy"],"k":"night","w":"clear"}
