@@ -158,3 +158,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:39 | A shopping cart rolled past Duck Pond on its own. | {"t":29981139.0,"at":"duck-pond","k":"night","w":"clear"}
 00:39 | Pickles checked if the door was locked. It was. It still is. Checking again. | {"t":29981139.25,"who":["pickles"],"k":"night","w":"clear"}
 00:39 | Beatrix dreamed they were electric. Woke up nostalgic. | {"t":29981139.5,"who":["beatrix"],"k":"night","w":"clear"}
+00:39 | Big Steve dreamed of winning the lottery and spending it all on a hot dog with no bun. | {"t":29981139.75,"who":["big-steve"],"k":"night","w":"clear"}
