@@ -236,3 +236,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:58 | A paper bag did a full lap around The Park. | {"t":29981218.5,"at":"the-park","k":"night","w":"clear"}
 01:58 | A goat is on the roof of Gary's Hot Dogs. It got there somehow. | {"t":29981218.75,"at":"gary-s-hot-dogs","k":"night","mv":{"ferris":"walnut-house"},"w":"clear"}
 01:59 | All the birds on the roof of The Park moved over by one. | {"t":29981219.0,"at":"the-park","k":"night","w":"clear"}
+01:59 | A door that isn't there closing came from The Hospital. Then nothing. | {"t":29981219.25,"at":"the-hospital","k":"night","w":"clear"}
