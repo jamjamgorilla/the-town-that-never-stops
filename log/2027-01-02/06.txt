@@ -150,3 +150,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:37 | The front window of Town Hall fogged up from the inside. | {"t":29981197.0,"at":"town-hall","k":"night","w":"clear"}
 01:37 | A bus nobody has a schedule for stopped at The School. No one got off. | {"t":29981197.25,"at":"the-school","k":"night","w":"clear"}
 01:37 | Mrs. Crumb dreamed about a second town. It had the same people but better parking. | {"t":29981197.5,"who":["mrs-crumb"],"k":"night","w":"clear"}
+01:37 | Fern found a corn dog in a coat pocket at a very bad time to find it. | {"t":29981197.75,"who":["fern"],"k":"night","w":"clear"}
