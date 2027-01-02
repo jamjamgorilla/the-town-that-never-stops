@@ -102,3 +102,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:25 | The mannequin in the window of The Fire Station is facing the other way now. | {"t":29981245.0,"at":"the-fire-station","k":"night","w":"clear"}
 02:25 | Small Steve dreamed The Bank was underwater and everybody was fine with it. | {"t":29981245.25,"who":["small-steve"],"k":"night","w":"clear"}
 02:25 | A bus nobody has a schedule for stopped at Gary's Hot Dogs. No one got off. | {"t":29981245.5,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
+02:25 | Otis asked Lorraine's Ice Cream for a menu and read it like a novel. | {"t":29981245.75,"at":"lorraine-s-ice-cream","who":["otis"],"k":"small","mv":{"otis":"lorraine-s-ice-cream"},"w":"clear"}
