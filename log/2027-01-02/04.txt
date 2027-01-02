@@ -50,3 +50,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:12 | The streetlight by Suds Laundromat went pink for a second, then acted normal. | {"t":29981052.0,"at":"suds-laundromat","k":"night","w":"clear"}
 23:12 | Walt called Doris about gas station sushi. It couldn't wait. | {"t":29981052.25,"who":["walt"],"k":"night","w":"clear"}
 23:12 | James is asleep with one eye open. The other one is the problem. | {"t":29981052.5,"who":["james"],"k":"night","w":"clear"}
+23:12 | Otis is snoring. Rocco can hear it from across town. | {"t":29981052.75,"who":["otis"],"k":"night","w":"clear"}
