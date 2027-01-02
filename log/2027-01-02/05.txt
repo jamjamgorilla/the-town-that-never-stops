@@ -70,3 +70,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:17 | Earl said "not yet" to Steve's Bakery and left. | {"t":29981117.0,"at":"steve-s-bakery","who":["earl"],"k":"night","mv":{"earl":"steve-s-bakery"},"w":"clear"}
 00:17 | Officer Dan dreamed about a pickle. It dreamed back. | {"t":29981117.25,"who":["officer-dan"],"k":"night","w":"clear"}
 00:17 | Ferris put on one sock, thought about it, and went back to bed like that. | {"t":29981117.5,"who":["ferris"],"k":"night","w":"clear"}
+00:17 | Mrs. Crumb and Roxy waved at each other from their windows and will never bring it up. | {"t":29981117.75,"who":["mrs-crumb"],"k":"night","w":"clear"}
