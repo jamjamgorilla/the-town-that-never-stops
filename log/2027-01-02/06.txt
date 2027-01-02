@@ -186,3 +186,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:46 | Earl is at Lorraine's Ice Cream. Lorraine's Ice Cream is closed. | {"t":29981206.0,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"clear"}
 01:46 | Nurse Kim is looking out the window at a raccoon. The raccoon is looking in. | {"t":29981206.25,"who":["nurse-kim"],"k":"night","w":"clear"}
 01:46 | The light at The Fire Station flickered twice. Nobody was there to see it. | {"t":29981206.5,"at":"the-fire-station","k":"night","w":"clear"}
+01:46 | Two goats had a meeting outside Train Station. | {"t":29981206.75,"at":"train-station","k":"night","w":"clear"}
