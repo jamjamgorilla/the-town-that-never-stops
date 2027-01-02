@@ -80,3 +80,4 @@ start | {"people":{"gary":["Gary","the-fire-station",638827],"linda":["Linda","t
 21:19 | Big Steve keeps saying "long story short" and then telling all of it. | {"t":29980939.5,"at":"duck-pond","who":["big-steve"],"k":"small","mv":{"stan":"the-observatory","small-steve":"pine-house"},"w":"clear"}
 21:19 | Lou feels confused and won't say why. | {"t":29980939.75,"at":"the-park","who":["lou"],"k":"small","mv":{"agnes":"walnut-house","wendell":"the-park"},"w":"clear"}
 21:20 | Beatrix guessed Officer Dan's age and had to leave The Bank. | {"t":29980940.0,"at":"the-bank","who":["beatrix","officer-dan"],"k":"small","mv":{"officer-dan":"the-bank","lorraine":"gary-s-hot-dogs","beatrix":"the-bank"},"w":"clear"}
+21:20 | Theo gave the jet ski to Doris. Doris said "oh" for a long time. | {"t":29980940.25,"at":"mo-s-garage","who":["theo","doris"],"k":"small","fx":"heart","mv":{"nurse-kim":"hank-s-farm","coach-reggie":"pine-house","doris":"mo-s-garage"},"w":"clear"}
