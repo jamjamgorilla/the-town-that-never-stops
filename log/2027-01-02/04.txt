@@ -9,3 +9,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:01 | Roxy wrote down a dream. In the morning it'll just say "a bun with no hot dog." | {"t":29981041.75,"who":["roxy"],"k":"night","w":"clear"}
 23:02 | Earl tapped twice on the wall of The Arcade. The wall tapped back once. | {"t":29981042.0,"at":"the-arcade","who":["earl"],"k":"night","mv":{"bucky":"hazel-house","earl":"the-arcade"},"w":"clear"}
 23:02 | Stan borrowed a pen from The Bank three years ago and brought it back today. | {"t":29981042.25,"at":"the-bank","who":["stan"],"k":"small","mv":{"stan":"the-bank"},"w":"clear"}
+23:02 | Earl is carrying a ladder away from Gary's Hot Dogs. They arrived without one. | {"t":29981042.5,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"stan":"spruce-house","earl":"gary-s-hot-dogs"},"w":"clear"}
