@@ -152,3 +152,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:37 | Marge lost a thumb war against themselves. | {"t":29981017.5,"at":"duck-pond","who":["marge"],"k":"small","mv":{"delphine":"hazel-house","lorraine":"spruce-house"},"w":"clear"}
 22:37 | Small Steve is walking backwards so the day lasts longer. | {"t":29981017.75,"at":"the-observatory","who":["small-steve"],"k":"small","mv":{"mo":"cedar-house","oscar":"pine-house","small-steve":"the-observatory"},"w":"clear"}
 22:38 | Oscar sat on a bench and told the bench everything. | {"t":29981018.0,"at":"mo-s-garage","who":["oscar"],"k":"small","mv":{"oscar":"mo-s-garage"},"w":"clear"}
+22:38 | Moira works at Suds Laundromat now, because they stood there too long. | {"t":29981018.25,"at":"suds-laundromat","who":["moira"],"k":"small","mv":{"small-steve":"maple-house","wendell":"maple-house","moira":"suds-laundromat"},"w":"clear"}
