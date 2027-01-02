@@ -132,3 +132,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:32 | Quiet. Even the crows are asleep. | {"t":29981132.5,"at":"cedar-house","k":"night","w":"clear"}
 00:32 | Somebody is playing whittling music far away. Nobody knows what that means. | {"t":29981132.75,"at":"cedar-house","k":"night","w":"clear"}
 00:33 | Doris started one chapter four chapters ago. | {"t":29981133.0,"who":["doris"],"k":"night","w":"clear"}
+00:33 | A leaf blew all the way from Gary's Hot Dogs to somewhere better. | {"t":29981133.25,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
