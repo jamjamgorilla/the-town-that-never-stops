@@ -195,3 +195,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:48 | A goose and Earl looked at each other for a while. Earl went first. | {"t":29981148.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 00:48 | The light at The Park flickered twice. Nobody was there to see it. | {"t":29981148.5,"at":"the-park","k":"night","w":"clear"}
 00:48 | Earl lost the blanket at some point tonight. The investigation is open. | {"t":29981148.75,"who":["earl"],"k":"night","w":"clear"}
+00:49 | Oscar dreamed that the moon had their face. | {"t":29981149.0,"who":["oscar"],"k":"night","w":"clear"}
