@@ -13,3 +13,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:02 | Marge and James high fived and missed. They are both pretending it was planned. | {"t":29981222.75,"at":"suds-laundromat","who":["marge","james"],"k":"small","mv":{"marge":"suds-laundromat","james":"suds-laundromat"},"w":"clear"}
 02:03 | Brenda called Oscar about fried rice. It couldn't wait. | {"t":29981223.0,"who":["brenda"],"k":"night","w":"clear"}
 02:03 | Earl left nachos on the steps of Gary's Hot Dogs with a note that says "for later." | {"t":29981223.25,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"clear"}
+02:03 | Earl swept the path to Suds Laundromat and then walked on the grass. | {"t":29981223.5,"at":"suds-laundromat","who":["earl"],"k":"night","mv":{"earl":"suds-laundromat"},"w":"clear"}
