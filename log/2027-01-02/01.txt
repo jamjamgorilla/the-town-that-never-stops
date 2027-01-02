@@ -19,3 +19,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:04 | Nurse Kim told a stranger "the best time was 3:15" and walked off. | {"t":29980864.25,"at":"the-school","who":["nurse-kim"],"k":"small","mv":{"mrs-crumb":"pine-house","pickles":"elm-house"},"w":"clear"}
 20:04 | Coach Reggie feels dizzy and won't say why. | {"t":29980864.5,"at":"mo-s-garage","who":["coach-reggie"],"k":"small","mv":{"mo":"lorraine-s-ice-cream","gladys":"the-observatory","coach-reggie":"mo-s-garage"},"w":"clear"}
 20:04 | Lorraine skipped a rock at Duck Pond. It skipped back. | {"t":29980864.75,"at":"duck-pond","who":["lorraine"],"k":"small","mv":{"roxy":"birch-house","mo":"the-diner","lorraine":"duck-pond"},"w":"clear"}
+20:05 | Penny is wearing their shirt backwards. It's been hours. | {"t":29980865.0,"at":"the-fire-station","who":["penny"],"k":"small","mv":{"ferris":"cedar-house","james":"birch-house","penny":"the-fire-station"},"w":"clear"}
