@@ -23,3 +23,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 01:05 | Bucky set nine alarms and turned off all of them in advance. | {"t":29981165.25,"who":["bucky"],"k":"night","w":"clear"}
 01:05 | The moon came out over Town Hall for exactly one minute. | {"t":29981165.5,"at":"town-hall","k":"night","w":"clear"}
 01:05 | A duck is asleep on the steps of The School. | {"t":29981165.75,"at":"the-school","k":"night","w":"clear"}
+01:06 | The awning at The Hospital let go of all its water at once. | {"t":29981166.0,"at":"the-hospital","k":"night","w":"clear"}
