@@ -31,3 +31,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:07 | A goose looked at the moon for a long time. | {"t":29981227.25,"at":"maple-house","k":"night","w":"clear"}
 02:07 | Nurse Kim is reading old messages from James and getting betrayed all over again. | {"t":29981227.5,"who":["nurse-kim"],"k":"night","w":"clear"}
 02:07 | Theo heard a very small bell from the kitchen and blamed the kitchen. | {"t":29981227.75,"who":["theo"],"k":"night","w":"clear"}
+02:08 | Somebody left a chair facing the wall outside The Diner. | {"t":29981228.0,"at":"the-diner","k":"night","w":"clear"}
