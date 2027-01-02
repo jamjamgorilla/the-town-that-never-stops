@@ -45,3 +45,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:10 | Rocco set a record at The Arcade. Nobody was keeping records. | {"t":29980990.75,"at":"the-arcade","who":["rocco"],"k":"small","mv":{"wendell":"maple-house","rocco":"the-arcade"},"w":"clear"}
 22:11 | Beatrix tried to high five a street sign. | {"t":29980991.0,"at":"the-courthouse","who":["beatrix"],"k":"small","mv":{"gladys":"cedar-house"},"w":"clear"}
 22:11 | Rocco wrote a strongly worded letter to a goat. | {"t":29980991.25,"at":"the-arcade","who":["rocco"],"k":"small","w":"clear"}
+22:11 | Otis asked Penny to hold the parking meter for "one second." It's been an hour. | {"t":29980991.5,"at":"the-park","who":["otis","penny"],"k":"small","mv":{"penny":"the-park"},"w":"clear"}
