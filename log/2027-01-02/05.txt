@@ -62,3 +62,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:15 | Earl left a melted sundae on the steps of Gary's Hot Dogs with a note that says "for later." | {"t":29981115.0,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"clear"}
 00:15 | Earl ate a bun with no hot dog on a bench and checked the time every ten seconds. | {"t":29981115.25,"at":"pine-house","who":["earl"],"k":"night","mv":{"earl":"pine-house"},"w":"clear"}
 00:15 | Earl counted the windows on Lorraine's Ice Cream and got a different number than last night. | {"t":29981115.5,"at":"lorraine-s-ice-cream","who":["earl"],"k":"night","mv":{"earl":"lorraine-s-ice-cream"},"w":"clear"}
+00:15 | Earl walked past The Fire Station, nodded at nothing, and kept going. | {"t":29981115.75,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"clear"}
