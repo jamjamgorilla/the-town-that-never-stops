@@ -85,3 +85,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:20 | Priya turned the pillow over to the cold side. Best moment of the week. | {"t":29981060.75,"who":["priya"],"k":"night","w":"clear"}
 23:21 | Lou texted Small Steve "you up?" by mistake. Small Steve was up. | {"t":29981061.0,"who":["lou"],"k":"night","w":"clear"}
 23:21 | Priya put on one sock, thought about it, and went back to bed like that. | {"t":29981061.25,"who":["priya"],"k":"night","w":"clear"}
+23:21 | Mrs. Crumb laughed out loud in their sleep. James would like to know why. | {"t":29981061.5,"who":["mrs-crumb"],"k":"night","w":"clear"}
