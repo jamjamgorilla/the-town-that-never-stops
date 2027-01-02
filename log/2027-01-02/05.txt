@@ -190,3 +190,4 @@ start | {"people":{"gary":["Gary","the-school",638827],"linda":["Linda","gary-s-
 00:47 | Theo just remembered they left fried rice at The Fire Station. | {"t":29981147.0,"who":["theo"],"k":"night","w":"clear"}
 00:47 | Otis remembered Nurse Kim's birthday. It was in the spring. | {"t":29981147.25,"who":["otis"],"k":"night","w":"clear"}
 00:47 | A possum walked down the middle of the road like it owns Suds Laundromat. | {"t":29981147.5,"at":"suds-laundromat","k":"night","w":"clear"}
+00:47 | Earl is standing very still next to Suds Laundromat. A turtle is copying him. | {"t":29981147.75,"at":"suds-laundromat","who":["earl"],"k":"night","mv":{"bucky":"hazel-house","earl":"suds-laundromat"},"w":"clear"}
