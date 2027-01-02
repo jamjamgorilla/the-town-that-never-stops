@@ -103,3 +103,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:25 | Moira walked into The Hospital, forgot why, and left. | {"t":29981005.25,"at":"the-hospital","who":["moira"],"k":"small","mv":{"bucky":"hazel-house","moira":"the-hospital"},"w":"clear"}
 22:25 | Agnes got a splinter from a handshake. | {"t":29981005.5,"at":"the-library","who":["agnes"],"k":"small","mv":{"agnes":"the-library"},"w":"clear"}
 22:25 | James taught Big Steve a secret handshake. It takes four minutes. | {"t":29981005.75,"at":"the-school","who":["james","big-steve"],"k":"small","fx":"heart","mv":{"small-steve":"maple-house","agnes":"walnut-house","tobias":"elm-house","james":"the-school","big-steve":"the-school"},"w":"clear"}
+22:26 | Beatrix did one push-up and told everybody at Train Station. | {"t":29981006.0,"at":"train-station","who":["beatrix"],"k":"small","w":"clear"}
