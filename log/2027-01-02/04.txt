@@ -23,3 +23,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:05 | Brenda fixed a wobbly table at The Park with a hot dog with no bun. | {"t":29981045.25,"at":"the-park","who":["brenda"],"k":"small","w":"clear"}
 23:05 | The sign at The Park buzzed, said "PEN", and went dark. | {"t":29981045.5,"at":"the-park","k":"night","w":"clear"}
 23:05 | Earl and Otis had the same dream and will never find out. | {"t":29981045.75,"who":["earl"],"k":"night","w":"clear"}
+23:06 | A duck got into the trash behind Gary's Hot Dogs. It has a system. | {"t":29981046.0,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
