@@ -103,3 +103,4 @@ start | {"people":{"gary":["Gary","the-courthouse",638827],"linda":["Linda","gar
 02:25 | Small Steve dreamed The Bank was underwater and everybody was fine with it. | {"t":29981245.25,"who":["small-steve"],"k":"night","w":"clear"}
 02:25 | A bus nobody has a schedule for stopped at Gary's Hot Dogs. No one got off. | {"t":29981245.5,"at":"gary-s-hot-dogs","k":"night","w":"clear"}
 02:25 | Otis asked Lorraine's Ice Cream for a menu and read it like a novel. | {"t":29981245.75,"at":"lorraine-s-ice-cream","who":["otis"],"k":"small","mv":{"otis":"lorraine-s-ice-cream"},"w":"clear"}
+02:26 | Earl is standing very still next to Gary's Hot Dogs. A seagull is copying him. | {"t":29981246.0,"at":"gary-s-hot-dogs","who":["earl"],"k":"night","mv":{"earl":"gary-s-hot-dogs"},"w":"clear"}
