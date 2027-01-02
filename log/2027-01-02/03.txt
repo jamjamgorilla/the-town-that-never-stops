@@ -41,3 +41,4 @@ start | {"people":{"gary":["Gary","train-station",638827],"linda":["Linda","the-
 22:09 | Brenda is teaching Wendell bagpipes. Wendell is already better at it. | {"t":29980989.75,"at":"the-courthouse","who":["brenda","wendell"],"k":"small","mv":{"wendell":"the-courthouse"},"w":"clear"}
 22:10 | Stan started a slow clap for Theo. It stayed slow. | {"t":29980990.0,"at":"mo-s-garage","who":["stan","theo"],"k":"small","mv":{"theo":"mo-s-garage"},"w":"clear"}
 22:10 | Chuck thanked Dizzy for something somebody else did. Dizzy took it. | {"t":29980990.25,"at":"duck-pond","who":["chuck","dizzy"],"k":"small","mv":{"dizzy":"duck-pond"},"w":"clear"}
+22:10 | Rocco saved Otis a seat at The Park. | {"t":29980990.5,"at":"the-park","who":["rocco","otis"],"k":"small","mv":{"otis":"the-park"},"w":"clear"}
