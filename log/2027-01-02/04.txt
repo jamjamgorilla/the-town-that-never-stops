@@ -233,3 +233,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:57 | Earl opened a door at The Arcade that nobody has seen before. Closed it. | {"t":29981097.75,"at":"the-arcade","who":["earl"],"k":"night","mv":{"earl":"the-arcade"},"w":"clear"}
 23:58 | Penny ate leftover cake in the dark at 100 percent speed. | {"t":29981098.0,"who":["penny"],"k":"night","w":"clear"}
 23:58 | Earl returned a library book through the mail slot at The Observatory. It isn't the library. | {"t":29981098.25,"at":"the-observatory","who":["earl"],"k":"night","mv":{"earl":"the-observatory"},"w":"clear"}
+23:58 | Earl is carrying a ladder away from The Fire Station. They arrived without one. | {"t":29981098.5,"at":"the-fire-station","who":["earl"],"k":"night","mv":{"earl":"the-fire-station"},"w":"clear"}
