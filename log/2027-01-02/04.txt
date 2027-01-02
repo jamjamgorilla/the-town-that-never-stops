@@ -67,3 +67,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:16 | Tobias woke up, said "The Hospital" very clearly, and has no memory of it. | {"t":29981056.25,"who":["tobias"],"k":"night","w":"clear"}
 23:16 | Tobias is lying completely still and being electric about it. | {"t":29981056.5,"who":["tobias"],"k":"night","w":"clear"}
 23:16 | Small Steve started one chapter four chapters ago. | {"t":29981056.75,"who":["small-steve"],"k":"night","w":"clear"}
+23:17 | The awning at The Hospital let go of all its water at once. | {"t":29981057.0,"at":"the-hospital","k":"night","w":"clear"}
