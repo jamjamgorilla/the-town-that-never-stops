@@ -191,3 +191,4 @@ start | {"people":{"gary":["Gary","duck-pond",638827],"linda":["Linda","mo-s-gar
 23:47 | Claude asked The Library for a refund on a good time. | {"t":29981087.25,"at":"the-library","who":["claude"],"k":"small","mv":{"claude":"the-library"},"w":"clear"}
 23:47 | Quiet. Even the ducks are asleep. | {"t":29981087.5,"at":"elm-house","k":"night","w":"clear"}
 23:47 | A stray dog looked at the moon for a long time. | {"t":29981087.75,"at":"elm-house","k":"night","w":"clear"}
+23:48 | The vending machine near The Park hummed a song. | {"t":29981088.0,"at":"the-park","k":"night","mv":{"claude":"willow-house"},"w":"clear"}
