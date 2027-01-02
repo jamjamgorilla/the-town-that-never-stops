@@ -85,3 +85,4 @@ start | {"people":{"gary":["Gary","the-bank",638827],"linda":["Linda","the-libra
 20:20 | Claude gave Rocco a nickname. Rocco hates it. | {"t":29980880.75,"at":"the-arcade","who":["claude","rocco"],"k":"small","mv":{"wendell":"the-arcade","pickles":"hank-s-farm","rocco":"the-arcade"},"w":"clear"}
 20:21 | Penny bought Lou a melted sundae. Lou cried a little. | {"t":29980881.0,"at":"the-arcade","who":["penny","lou"],"k":"small","fx":"heart","mv":{"claude":"pine-house","lou":"the-arcade"},"w":"clear"}
 20:21 | Hank yelled "I'm fine" from very far away. | {"t":29980881.25,"at":"the-courthouse","who":["hank"],"k":"small","mv":{"penny":"the-library","mo":"hank-s-farm"},"w":"clear"}
+20:21 | Agnes and Rocco raced to The Diner. A squirrel beat both. | {"t":29980881.5,"at":"the-diner","who":["agnes","rocco"],"k":"small","mv":{"penny":"the-park","james":"the-diner","rocco":"the-diner"},"w":"clear"}
